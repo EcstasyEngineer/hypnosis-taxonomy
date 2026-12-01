@@ -11,7 +11,7 @@ An induction is the opening procedure that marks the shift from ordinary talk to
 
 **Choosing:** Choose by medium, listener and time. Recorded audio and text cannot see the listener or touch them, so use progressive relaxation, breath, counting, visualization, eye closure or sensation focus, and avoid the in-person rapid variants. For analytical or restless listeners, give the mind work (confusion, overload, 5-4-3-2-1, a concurrent task) or use tense-and-release. For experienced listeners, use revivification or a re-induction trigger and spend the saved time on suggestions. Most scripts combine two or three: a fixation or breath opening, an eye closure, then a count that hands over to a deepener.
 
-**Not to be confused with:** Deepening (deepening intensifies a trance that has already been started; induction starts it); Induction section (the section is the place in the script; the family is the devices that fill it); Suggestibility test (a test shows responsiveness before induction and does not itself claim to start trance).
+**Not to be confused with:** Deepening (deepening intensifies a trance that has already been started; induction starts it); Suggestibility test (a test shows responsiveness before induction and does not itself claim to start trance).
 
 **Intent:** absorbed attention.
 
@@ -1001,7 +1001,7 @@ Deepening is anything said after the first signs of trance that asks the listene
 
 **Choosing:** Choose by what the listener can already do and by the medium. For a first-time or analytical listener use something with a clear task (countdown-deepener, losing-numbers, depth-scale). For audio with unknown surroundings add deepening-by-linkage and breath-deepener, because they turn whatever happens into depth. For a strong step change use fractionation; for a long slow slide use staircase-deepener, heaviness-lightness or cognitive-quieting. Use two or three different deepeners in a row instead of one long one, and stop when the script has what it needs: the suggestions do the work, not the depth.
 
-**Not to be confused with:** Induction (induction starts trance from ordinary attention; deepening presupposes it has started); Deepener section (that is the section of the script; this family is the devices used inside it); Convincers and tests (a convincer proves the state to the listener; a deepener asks for more of it).
+**Not to be confused with:** Induction (induction starts trance from ordinary attention; deepening presupposes it has started); Convincers and tests (a convincer proves the state to the listener; a deepener asks for more of it).
 
 **Intent:** feeling deeper.
 
@@ -1430,7 +1430,7 @@ Emergence groups devices that end a session or govern its ending. Its exits incl
 
 **Choosing:** First choose the exit by how the file will be used: a counted wake or self-paced wake for daytime listening, drift into sleep for bedtime files, loop back only for files built to repeat. Add a reorientation check whenever the session suggested heaviness, numbness, immobility, time distortion or strong emotion; a count alone does not cancel those. Place sealing and next-time-deeper just before the exit, not inside it, so the wake itself stays clean. Treat partial wake, amnesia on waking, drift into sleep and loop back as choices that leave something open, and say so in the file description. A complete default ending is: seal, cancel what should not persist, count up, check orientation.
 
-**Not to be confused with:** Emergence section (the section is the place in the script; the family is the set of devices used there); Fractionation (a wake that exists only to be followed by another drop is deepening, not an ending); Emergency wake (an emergency wake is a standing instruction given early, not the planned exit).
+**Not to be confused with:** Fractionation (a wake that exists only to be followed by another drop is deepening, not an ending); Emergency wake (an emergency wake is a standing instruction given early, not the planned exit).
 
 **Intent:** waking alert.
 
@@ -11225,9 +11225,9 @@ Listening conditions are practical instructions about the setting: never while d
 
 Also called: script structure, session architecture, script anatomy, session shape.
 
-Session structure names the places where devices go, not devices. It holds two kinds of entry: sections (pre-talk, induction, deepener, suggestion, convincer, emergence, recap), which are spans of a script defined by their job, and shapes (loop, series, story frame, call and response, multi-drop, lesson, branching, countdown finale), which describe how a whole session or set of sessions is laid out. Labels from this family attach to sections or whole files; the devices inside each section are labelled from the other families.
+Session structure holds devices that work at the scale of a whole session or a long passage: how the file is laid out, not what any one line says. A loop returns to its own beginning, a series spreads the work over several files, a story frame wraps the session in a narrative, a recap gathers what was suggested. The stages of a session (pre-talk, induction, deepening, suggestion, emergence) are not in this family; they are where devices go, and are described under By stage.
 
-**Choosing:** Start every script from the standard section order: pre-talk, induction, deepener, suggestion, optional convincer, emergence. Then choose one shape for the whole file by how it will be used: a loop for repeat play, a series for multi-week training, a lesson for practice drills, a story frame when the content is roleplay, multi-drop when depth matters more than content. Add a recap before the emergence when the suggestion section is long. Pick shapes deliberately; most files need only one, and stacking several (a branching loop inside a story frame) makes the script hard to follow and hard to end safely.
+**Choosing:** Lay the script out in the usual stage order first. Then choose a shape for the whole file by how it will be used: a loop for repeat play, a series for training over weeks, a practice session for drills, a story frame when the content is roleplay, a multi-drop session when depth matters more than content. Add a recap before the emergence when several suggestions were given.
 
 **Not to be confused with:** Induction (the induction family lists ways to start trance; the induction section is the span where one of them sits); Emergence (emergence devices are the moves; the emergence section is their place in the script); Delivery and production (delivery is how the script is voiced and mixed, not how its parts are ordered).
 
@@ -11236,136 +11236,7 @@ Session structure names the places where devices go, not devices. It holds two k
 **Why it works:** Event segmentation theory, Response expectancy theory.
 
 
-### Pre-talk *(structure)*
-
-Also called: intro, preamble, pre-induction talk, pre-hypnosis talk, opening.
-
-The pre-talk is the span of the script that comes before any attempt to start trance. Its job is framing: what will happen, what hypnosis is and is not, what the file contains, how to sit or lie, and how to stop. It ends where the induction begins, usually at the first instruction to close the eyes, fix the gaze or breathe in a particular way.
-
-**How:** Keep it short in audio files; one to three minutes is typical. Cover, in order: what the file is for, what the listener will notice, one or two corrections of common fears, listening conditions and how to stop, then a physical set-up instruction that hands off to the induction. Speak in an ordinary waking register here and save trance pacing for after the handoff. A pre-talk that runs long or already contains deepening language blurs the boundary the listener uses to know trance has started.
-
-> Before we begin, find somewhere you can sit or lie comfortably for the next twenty minutes, somewhere you won't need to drive or be alert.
-
-> Hypnosis isn't sleep. You'll hear everything, and you can open your eyes and stop whenever you choose.
-
-> In this session you'll relax, practice a simple focus exercise, and wake up feeling clear. When you're ready, let's start.
-
-**Spot it by:** opening span before the first eye-closure, fixation or breathing instruction; 'before we begin', 'in this session', 'what you'll experience'; statements about what hypnosis is or is not ('it isn't sleep', 'you stay in control'); listening-condition and stopping instructions ('don't listen while driving', 'you can stop any time'); set-up instructions ('get comfortable', 'headphones on', 'find a quiet place').
-
-**Not to be confused with:** Expectation setting (a device that can appear anywhere; the pre-talk is the opening span where it usually sits); Induction section (starts at the first instruction that aims to produce trance); Content note (one statement about contents, often placed in the pre-talk or the description).
-
-**Evidence:** clinical-tradition. Preparatory information that corrects misconceptions is standard clinical practice and studies of pre-hypnotic information suggest it can raise responsiveness modestly; the best content and length are not settled.
-
-**Intent:** expecting it to work.
-
-**Why it works:** Conversational framing, Forewarning effect, Pre-suasion, Sociocognitive theory of hypnosis.
-
-**Consent:** The pre-talk is the natural place to state what the file installs and how to stop; leaving that out removes the listener's chance to decline.
-
-
-### Induction section *(structure)*
-
-Also called: induction phase, trance entry.
-
-The induction section is the part of a script that moves the listener from ordinary attention into trance. It contains one or more induction devices (eye fixation, progressive relaxation, confusion, counting and so on). It is labelled as a span; the devices inside it are labelled separately from the induction family. Its end is often blurred into the deepener, and a labeler marks the boundary at the first passage whose job is intensifying rather than starting.
-
-**How:** Choose one main induction method and run it to a clear marker of entry, such as eyes closing, an arm dropping or a stated 'now you are in trance'. Keep it focused; mixing three induction styles in one section usually reads as padding. Open with a clean handoff from the pre-talk and close with a short ratification before the deepener starts, so both edges are visible.
-
-> Now let your eyes rest on one spot in front of you. Keep them there as I talk.
-
-> Your eyelids are getting heavier, blinking more slowly, and when they want to close, let them close.
-
-> That's right. Eyes closed, breathing slow, and already beginning to drift.
-
-**Spot it by:** first sustained instruction to fix the gaze, close the eyes, breathe in a set rhythm or relax the body; shift into slow, repetitive, present-tense language after the pre-talk; an entry marker: 'eyes closed', 'that's right', 'now you're beginning to go into trance'; the span ends where depth words ('deeper', 'further down', countdowns to depth) take over.
-
-**Not to be confused with:** Induction (the family of techniques; this is the span of the script where they are used); Deepener section (intensifies a trance already begun); Pre-talk (talks about trance without yet trying to produce it).
-
-**Evidence:** clinical-tradition. Research scales and clinical texts treat the induction as a distinct phase; studies find the specific induction method matters less than expectation and the listener's hypnotizability.
-
-**Intent:** absorbed attention.
-
-**Why it works:** Hypnotic induction, Hypnotizability.
-
-
-### Deepener section *(structure)*
-
-Also called: deepening phase, deepening section.
-
-The deepener section is the part of a script between the induction and the suggestion section, built from deepening devices such as countdowns, descent imagery, fractionation or breath-linked deepening. It is labelled as a span; the devices inside are labelled from the deepening family. It differs from the induction section by assuming trance has begun and from the suggestion section by carrying no change-work content of its own.
-
-**How:** Use one or two deepeners that fit the induction (a staircase after a visualization induction, a countdown after a counting one). End with a stated arrival point ('at the bottom now', 'deeply relaxed') so the suggestion section has a clear start. Keep it proportionate: in a twenty-minute file a few minutes is typical. If the file needs much more depth, use a multi-drop structure rather than an ever-longer deepener.
-
-> Now I'm going to count from ten down to one. Let each number take you twice as deep.
-
-> Ten, drifting down. Nine, deeper still. Eight, every muscle letting go.
-
-> One. All the way down now, resting here, ready to listen.
-
-**Spot it by:** dense depth vocabulary: 'deeper', 'further down', 'sinking', 'twice as deep'; countdown or descent imagery (stairs, elevator) immediately after the induction; an arrival line: 'all the way down', 'at the bottom', 'deeper than before'; absence of change-work content (no new habits, traits or triggers yet).
-
-**Not to be confused with:** Deepening (the family of techniques; this is the span where they are used); Induction section (starts trance rather than intensifying it); Multi-drop session (repeated wake-and-drop cycles as the skeleton of the whole session, not one span).
-
-**Evidence:** clinical-tradition. Deepening is a standard phase in clinical scripts; there is little controlled evidence that deepeners change responsiveness beyond the listener's own expectation of depth.
-
-**Intent:** feeling deeper.
-
-**Why it works:** Sociocognitive theory of hypnosis.
-
-
-### Suggestion section *(structure)*
-
-Also called: body, change work, therapeutic section, suggestion phase, work section.
-
-The suggestion section is the part of a script, after deepening and before emergence, that carries the file's main content. Everything before it prepares; everything after it seals and exits. It is the span where triggers are installed, beliefs stated, imagery for change is run and posthypnotic suggestions are given. A labeler marks it from the first content suggestion after the deepener's arrival line to the start of the recap or emergence.
-
-**How:** Open with a short transition that signals the work is starting ('and now, while you rest here...'). Deliver a small number of suggestions, each stated more than once in varied form, and group related ones together. Order them from easy to accept toward the harder ones, and keep a light thread of depth language running through so the trance holds. Close with a recap or a sealing line before the count-up so the section has a visible end.
-
-> And now, resting here, your mind is open to ideas that help you.
-
-> Each time you sit down to work, focus comes easily, the way it does right now.
-
-> You'll notice it tomorrow, and the day after, a little more each time.
-
-**Spot it by:** transition line after the deepener: 'and now', 'while you rest here', 'your mind is open'; future-tense or posthypnotic language: 'from now on', 'each time you', 'whenever'; dense identity, trigger or belief statements on the file's topic; span ends at a recap, sealing passage or count-up.
-
-**Not to be confused with:** Deepener section (builds depth without delivering the file's content); Recap (restates suggestions already given rather than giving them).
-
-**Evidence:** clinical-tradition. Clinical scripts and research scales place the targeted suggestions after the induction, though suggestions also work with no induction; the ordering and number of suggestions within the section is convention, not tested.
-
-**Intent:** acting on it later.
-
-**Why it works:** Direct verbal suggestion, Hypnotic suggestibility, Posthypnotic suggestion.
-
-
-### Emergence section *(structure)*
-
-Also called: wakener, awakener, closing.
-
-The emergence section is the last part of a script, from the end of the suggestion work (or recap) to the end of the file. It contains emergence devices: sealing, counted wake, reorientation, or a deliberate non-wake such as drift into sleep or loop back. It is labelled as a span; its devices are labelled from the emergence family.
-
-**How:** Mark the start clearly ('in a moment I'll bring you back'). Seal what should stay, cancel anything temporary (heaviness, numbness, locks, amnesia that should lift), then run the exit. Give the wake its own space and do not slip new content into it. If the file ends in sleep or a loop, say so in the pre-talk or description, since the listener then has no explicit wake.
-
-> In a moment I'm going to bring you back up, and everything useful from today comes with you.
-
-> Any heaviness in your arms and legs is gone now, completely back to normal.
-
-> One, two, three, four, five. Eyes open, wide awake.
-
-**Spot it by:** 'in a moment I'll bring you back', 'it's time to return', 'coming back up'; cancellation of temporary effects: 'back to normal', 'all sensation returns'; ascending count or 'wide awake', 'eyes open' near the end of the file; alternatively, 'drift into sleep' or a return to the opening lines.
-
-**Not to be confused with:** Emergence (the family of exit devices; this is the span where they sit); Multi-drop session (a mid-session wake followed by another drop is not the exit); Recap (restates suggestions before the exit begins).
-
-**Evidence:** clinical-tradition. An explicit termination is standard in clinical texts and research scales; reports of lingering after-effects make it a safety norm, but no wording has been shown superior.
-
-**Intent:** waking alert.
-
-**Why it works:** Event segmentation theory.
-
-**Consent:** An emergence that leaves trance, amnesia or a locked state in place should be disclosed before the session starts.
-
-
-### Loop *(structure)*
+### Loop *(unit)*
 
 Also called: loopable file, loop file, repeat file.
 
@@ -11392,7 +11263,7 @@ A loop is a stretch of script built to repeat: its last lines lead into its firs
 **Consent:** A loop has no built-in end or wake; listeners should be told how long it is meant to run and how to stop it.
 
 
-### Series *(structure)*
+### Series *(unit)*
 
 Also called: training program, curriculum, multi-part series, program.
 
@@ -11419,7 +11290,7 @@ A series is a multi-file shape: each file is a complete session, but the set is 
 **Consent:** Effects build across files, so the listener should be told where the series ends up before starting it, and how to undo it.
 
 
-### Story frame *(structure)*
+### Story frame *(unit)*
 
 Also called: roleplay scene, scenario, narrative frame, fictional setting.
 
@@ -11446,7 +11317,7 @@ A story frame is a whole-file shape in which the session is narrated as a scene:
 **Consent:** Suggestions delivered as plot can persist outside the story; say in the description what is meant to stay after the fiction ends.
 
 
-### Call and response *(structure)*
+### Call and response *(unit)*
 
 Also called: call-and-response, responsive session, repeat-after-me session, interactive session.
 
@@ -11471,7 +11342,7 @@ Call and response is a whole-session shape in which the speaker's lines are inte
 **Why it works:** Commitment and consistency, Generation effect, Self-perception theory.
 
 
-### Countdown finale *(structure)*
+### Countdown finale *(unit)*
 
 Also called: JOI countdown, final countdown, counted climax, climax countdown.
 
@@ -11498,7 +11369,7 @@ A countdown finale is a session shape in which the main build of the file resolv
 **Consent:** If the finale ends in sexual release or fires a trigger installed earlier, that should be in the file's content note.
 
 
-### Multi-drop session *(structure)*
+### Multi-drop session *(unit)*
 
 Also called: multiple inductions, fractionated session, drop cycles.
 
@@ -11523,7 +11394,7 @@ A multi-drop session uses fractionation as its skeleton: the file repeatedly bri
 **Why it works:** Habituation.
 
 
-### Practice session *(structure)*
+### Practice session *(unit)*
 
 Also called: lesson, training session, skill session, instructional session.
 
@@ -11548,7 +11419,7 @@ An instructional session presents its content as a skill being taught: the speak
 **Why it works:** Automaticity, Operant conditioning.
 
 
-### Recap *(structure)*
+### Recap *(unit)*
 
 Also called: summary of suggestions, review, restatement, summary passage.
 
@@ -11573,7 +11444,7 @@ A recap is a section near the end of a script that restates, compactly, the sugg
 **Why it works:** Illusory truth effect, Spacing effect.
 
 
-### Branching *(structure)*
+### Branching *(unit)*
 
 Also called: choose your own adventure, branching session, interactive branching, multiple paths.
 

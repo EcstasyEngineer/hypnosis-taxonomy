@@ -115,8 +115,8 @@ code{background:var(--chip);padding:1px 5px;border-radius:4px;font-size:.9em}
 const $ = (s, r = document) => r.querySelector(s);
 const esc = s => String(s == null ? "" : s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const norm = s => String(s || "").toLowerCase().replace(/[^a-z0-9]+/g, " ").trim();
-const KIND = {family:"Family", unit:"Device", variant:"Variant", recipe:"Recipe", structure:"Structure", delivery:"Delivery"};
-const STAGES = [["pretalk","Pre-talk"],["induction","Induction"],["deepening","Deepening"],["suggestion","Suggestion"],["emergence","Emergence"],["post-session","After the session"]];
+const KIND = {family:"Family", unit:"Device", variant:"Variant", recipe:"Recipe", delivery:"Delivery"};
+let STAGES = [], STAGE_PAGES = [], sby = {};   // filled from the data: stages.json
 const GRADE = {
   "experimental":"Experimental: the effect has controlled studies behind it.",
   "clinical-tradition":"Clinical tradition: standard in clinical hypnosis texts; not necessarily tested in isolation.",
@@ -125,16 +125,19 @@ const GRADE = {
   "contested":"Contested: studied, with mixed or failed replication."};
 // Every way of slicing the entries: where it lives, what it is called, and its colour class (see the CSS).
 const FACETS = [["#/", "Families", "f"], ["#/stages", "Stage", "s"], ["#/intent", "Intent", "i"], ["#/kind", "Kind", "k"], ["#/evidence", "Evidence", "g"], ["#/theory", "Theory", "t"]];
-const KINDS = {family: "A group of devices. Families nest.", unit: "One thing a writer does.", variant: "A named, narrower form of one device.", recipe: "A named, ordered combination of devices.", structure: "A session-scale part or shape: where devices go.", delivery: "A voice or audio choice: heard, not read."};
+const KINDS = {family: "A group of devices. Families nest.", unit: "One thing a writer does.", variant: "A named, narrower form of one device.", recipe: "A named, ordered combination of devices.", delivery: "A voice or audio choice: heard, not read."};
 const kindTag = k => `<a class="badge k" href="#/kind/${k}">${KIND[k]}</a>`;
 const stageTag = s => s === "any" ? `<a class="badge s" href="#/stages/throughout">Throughout</a>` : `<a class="badge s" href="#/stages/${s}">${esc((STAGES.find(x => x[0] === s) || [s, s])[1])}</a>`;
 const intentTag = r => rby[r] ? `<a class="badge i" href="#/intent/${r}">${esc(rby[r].name)}</a>` : "";
 const gradeTag = g => g ? `<a class="badge g" href="#/evidence/${esc(g)}">${esc(g.replace("-", " "))}</a>` : "";
 // The tag block: every facet an entry is filed under, each a link to everything else filed there.
 const tagBlock = rows => `<dl class="tags">${rows.filter(r => r[1]).map(([k, v]) => `<dt>${k}</dt><dd>${v}</dd>`).join("")}</dl>`;
-// A stage is the same thing as the session part a labeler marks, and three stages also have a family of whole methods.
-const STAGE_PART = {pretalk: "pretalk", induction: "induction-section", deepening: "deepener-section", suggestion: "suggestion-section", emergence: "emergence-section"};
+// Three stages also have a family of whole methods for doing them.
 const STAGE_FAMILY = {induction: "induction", deepening: "deepening", emergence: "emergence"};
+// Links to the five retired session-part pages lead to their stage.
+const OLD_PART = {"pretalk": "pretalk", "induction-section": "induction", "deepener-section": "deepening", "suggestion-section": "suggestion", "emergence-section": "emergence"};
+// A device tagged for one or two stages belongs to them; one tagged for more, or for any, only passes through.
+const specific = e => !(e.stages || []).includes("any") && (e.stages || []).length <= 2;
 const STATUS = {E: "Empirical construct", T: "Theoretical framework", P: "Practitioner vocabulary"};
 const TESTED = {"hypnosis": "Tested in hypnosis research.", "other-setting": "Tested in another setting (persuasion, learning or memory research) and borrowed.", "effect-only": "The effect is established; this way of producing it has not been tested."};
 let D, by = {}, kids = {}, tby = {}, rby = {}, idx = [];
@@ -148,6 +151,9 @@ function init() {
   for (const e of D.entries) { by[e.id] = e; (kids[e.parent || ""] = kids[e.parent || ""] || []).push(e); }
   for (const t of D.theory) tby[t.id] = t;
   for (const r of D.responses || []) rby[r.id] = r;
+  for (const st of D.stages || []) sby[st.id === "any" ? "throughout" : st.id] = st;
+  STAGES = (D.stages || []).filter(st => st.id !== "any").map(st => [st.id, st.name]);
+  STAGE_PAGES = STAGES.concat([["throughout", (sby.throughout || {}).name || "Throughout the session"]]);
   for (const e of D.entries) idx.push({e, name: norm(e.name), id: norm(e.id), aka: (e.aliases || []).map(norm), text: norm(e.summary + " " + (e.cues || []).join(" ")), more: norm([e.definition, e.how_to, e.why, (e.evidence || {}).note, ...(e.not_this || []).map(n => n.why)].filter(Boolean).join(" "))});
   for (const t of D.theory) idx.push({t, name: norm(t.name), id: norm(t.id), aka: [], text: norm(t.summary), more: norm([t.claim, t.evidence_note, t.writer_takeaway].filter(Boolean).join(" "))});
   $("#topnav").innerHTML = FACETS.map(([h, l, c]) => `<a href="${h}" class="${c}">${l}</a>`).join("");
@@ -198,9 +204,10 @@ function entryPage(e) {
   const chList = ch.length ? `<ul class="plain">${ch.map(c => `<li><a href="#/e/${c.id}"><b>${esc(c.name)}</b></a> ${kindTag(c.kind)}<small>${esc(c.summary)}</small></li>`).join("")}</ul>` : "";
   const ev = e.evidence || {}, src = (e.origin || {}).source, srcUrl = /^https?:\/\//.test((e.origin || {}).url || "") ? e.origin.url : null;
   let h = crumbs(e) + `<h1>${esc(e.name)}</h1>` + tagBlock([
-    ["Kind", kindTag(e.kind)],
-    ["Stage", (e.stages || []).map(stageTag).join("")],
-    ["Intent", (e.aims_at || []).map(intentTag).join("")],
+    ["Is a", kindTag(e.kind) + (e.kind !== "family" && by[e.group] ? `<span class="aka" style="margin-right:6px">in</span><a class="badge f" href="#/e/${e.group}">${esc(by[e.group].name)}</a>` : "")],
+    [e.kind === "family" ? "Ways to do" : "A way to do", e.kind === "family" ? (STAGE_FAMILY[e.id] ? stageTag(e.id) : "") : (e.way_to_do || []).map(stageTag).join("")],
+    [specific(e) ? "Used during" : "Can be used during", (e.stages || []).filter(x => !(e.way_to_do || []).includes(x) && !(e.kind === "family" && STAGE_FAMILY[e.id] === x)).map(stageTag).join("")],
+    ["Used to get", (e.aims_at || []).map(intentTag).join("")],
     ["Evidence", e.kind === "family" ? "" : gradeTag((e.evidence || {}).grade)]]);
   if ((e.aliases || []).length) h += `<p class="aka">Also called: ${e.aliases.map(esc).join(", ")}</p>`;
   h += `<p class="lead">${esc(e.summary)}</p><p>${esc(e.definition)}</p>`;
@@ -234,26 +241,31 @@ function theoryPage(t) {
 function home() {
   const k = D.meta.kinds || {};
   return `<h1>Hypnotic and rhetorical devices</h1><p class="lead">A reference of things a writer can do in a script: what each device is, how to write it, how to recognize it, and how well supported it is.</p>
-  <p>${(k.unit || 0)} devices and ${(k.variant || 0)} named variants in ${(kids[""] || []).length} families, plus ${(k.recipe || 0)} recipes, ${(k.structure || 0)} session structures and ${D.theory.length} theory notes. Every device is one move with a plain name. Compounds, scenes and themes are left out on purpose; see <a href="#/about">About</a>.</p>
+  <p>${(k.unit || 0)} devices and ${(k.variant || 0)} named variants in ${(kids[""] || []).length} families, plus ${(k.recipe || 0)} recipes and ${D.theory.length} theory notes. Every device is one move with a plain name. Compounds, scenes and themes are left out on purpose; see <a href="#/about">About</a>.</p>
   <div class="cards">${(kids[""] || []).map(f => `<a class="card" href="#/e/${f.id}"><b>${esc(f.name)}</b><small>${esc(f.summary)}</small><span class="n">${count(f)} entries</span></a>`).join("")}</div>`;
 }
 // A device tagged for most stages belongs to none in particular; list it only where it is specific.
 const atStage = (e, s) => e.kind !== "family" && (e.stages || []).includes(s === "throughout" ? "any" : s);
-const STAGE_PAGES = STAGES.concat([["throughout","Throughout the session"]]);
 function stagesPage(s) {
-  if (!s) return `<h1>By stage</h1><p class="lead">When in a session a device is used. A device is listed under every stage it is tagged for; ones that work at any point are under Throughout.</p><div class="cards">${STAGE_PAGES.map(([id, l]) => `<a class="card" href="#/stages/${id}"><b>${l}</b><small>${esc(by[STAGE_PART[id]] ? by[STAGE_PART[id]].summary : id === "throughout" ? "Devices that are not tied to any one point." : "What goes with the file, or happens once it has ended.")}</small><span class="n">${D.entries.filter(e => atStage(e, id)).length} entries</span></a>`).join("")}</div>`;
-  const lab = (STAGE_PAGES.find(x => x[0] === s) || [s, s])[1];
-  const part = by[STAGE_PART[s]], fam = by[STAGE_FAMILY[s]];
-  const inFam = e => fam && e.family === fam.id;
+  if (!s || !sby[s]) return `<h1>By stage</h1><p class="lead">When in a session a device is used. A device is listed under every stage it is tagged for; ones that work at any point are under Throughout.</p><div class="cards">${STAGE_PAGES.map(([id, l]) => `<a class="card" href="#/stages/${id}"><b>${esc(l)}</b><small>${esc(sby[id].summary)}</small><span class="n">${D.entries.filter(e => atStage(e, id)).length} entries</span></a>`).join("")}</div>`;
+  const st = sby[s], fam = by[STAGE_FAMILY[s]];
   const rows = l => `<ul class="plain">${l.map(e => `<li>${link(e.id)} ${kindTag(e.kind)}<small>${esc(e.summary)}</small></li>`).join("")}</ul>`;
-  const own = fam ? D.entries.filter(e => e.kind !== "family" && inFam(e)) : [];
-  const used = D.entries.filter(e => atStage(e, s) && !inFam(e) && e !== part);
-  const g = {}; for (const e of used) (g[e.family] = g[e.family] || []).push(e);
-  return `<div class="crumb"><a href="#/stages">By stage</a></div><h1>${esc(lab)}</h1>` +
-    tagBlock([["Kind", `<a class="badge s" href="#/stages">Stage</a>`], ["Labeled as", part ? link(part.id) : ""], ["Family", fam ? link(fam.id) : ""]]) +
-    (part ? `<p class="lead">${esc(part.summary)}</p>` : "") +
-    (fam ? `<h2>${esc(fam.name)}: whole methods (${own.length})</h2><p class="aka">Each of these is a way of doing the ${esc(lab.toLowerCase())} itself.</p>${rows(own)}<h2>Also used during ${esc(lab.toLowerCase())} (${used.length})</h2><p class="aka">Devices from other families that go inside it.</p>` : `<p class="aka">${used.length} entries tagged for this stage.</p>`) +
-    Object.keys(g).map(f => `<h2><a href="#/e/${f}" style="color:inherit">${esc(by[f].name)}</a></h2>${rows(g[f])}`).join("");
+  const grouped = l => { const g = {}; for (const e of l) (g[e.family] = g[e.family] || []).push(e); return Object.keys(g).map(f => `<h3 style="margin:1.2em 0 .2em"><a href="#/e/${f}" style="color:inherit">${esc(by[f].name)}</a></h3>${rows(g[f])}`).join(""); };
+  const own = D.entries.filter(e => (e.way_to_do || []).includes(s));
+  const rest = D.entries.filter(e => atStage(e, s) && !own.includes(e));
+  const mainly = rest.filter(specific), also = rest.filter(e => !specific(e));
+  const low = esc(st.name.toLowerCase());
+  return `<div class="crumb"><a href="#/stages">By stage</a></div><h1>${esc(st.name)}</h1>` +
+    tagBlock([["Is a", `<a class="badge s" href="#/stages">Stage</a>`], ["Ways to do it", fam ? `<a class="badge f" href="#/e/${fam.id}">${esc(fam.name)}</a>` : ""]]) +
+    ((st.aliases || []).length ? `<p class="aka">Also called: ${st.aliases.map(esc).join(", ")}</p>` : "") +
+    `<p class="lead">${esc(st.summary)}</p><p>${esc(st.definition)}</p>` +
+    sec("How to write it", st.how_to ? `<p>${esc(st.how_to)}</p>` : "") +
+    sec("Spot it by", (st.cues || []).length ? `<div class="chips">${st.cues.map(c => `<span>${esc(c)}</span>`).join("")}</div>` : "") +
+    (st.consent_note ? sec("Consent", `<div class="note">${esc(st.consent_note)}</div>`) : "") +
+    (own.length ? `<h2>Ways to do it (${own.length})</h2><p class="aka">Each of these is a whole method for the ${low}.</p>${rows(own)}` : "") +
+    (s === "throughout" ? `<h2>Devices (${rest.length})</h2>${grouped(rest)}` :
+      `<h2>Used during ${low} (${mainly.length})</h2><p class="aka">Devices that belong to this stage, or to this and one other.</p>${grouped(mainly)}` +
+      (also.length ? `<details class="fold"><summary>Can also be used here: ${also.length} devices that work at several stages</summary>${grouped(also)}</details>` : ""));
 }
 // Any tag on a page leads to everything that carries it.
 function listPage(crumb, title, lead, list) {
@@ -264,10 +276,7 @@ function listPage(crumb, title, lead, list) {
 function kindPage(k) {
   const home = `<a href="#/">Devices</a>`;
   if (!KINDS[k]) return `<div class="crumb">${home}</div><h1>By kind</h1><div class="cards">${Object.keys(KINDS).map(x => `<a class="card" href="#/kind/${x}"><b>${KIND[x]}</b><small>${KINDS[x]}</small><span class="n">${D.entries.filter(e => e.kind === x).length} entries</span></a>`).join("")}</div>`;
-  const page = listPage(`${home} / <a href="#/kind">By kind</a>`, KIND[k], KINDS[k], D.entries.filter(e => e.kind === k));
-  if (k !== "structure") return page;
-  const parts = Object.entries(STAGE_PART).map(([st, id]) => `${link(id)} (${stageTag(st)})`).join(", ");
-  return page + `<h2>Parts and shapes</h2><p>Five of these are session parts: a stage seen from the script's side, the stretch a labeler marks. ${parts}. The rest are shapes a whole session or passage can take (a loop, a series, a story frame) and belong to no one stage.</p>`;
+  return listPage(`${home} / <a href="#/kind">By kind</a>`, KIND[k], KINDS[k], D.entries.filter(e => e.kind === k));
 }
 function evidencePage(g) {
   const home = `<a href="#/">Devices</a>`;
@@ -294,12 +303,12 @@ function theoryIndex(status) {
 }
 function about() {
   return `<h1>About this reference</h1><p class="lead">A device is listed here only if it is one move, has a plain name, works whatever the theme, and can be pointed at in the text.</p>
-  <h2>Kinds of entry</h2><table><tr><td><b>Device</b></td><td>One thing a writer does.</td></tr><tr><td><b>Variant</b></td><td>A named, narrower form of one device. A yes set is a variant of the compliance ladder.</td></tr><tr><td><b>Recipe</b></td><td>A named, ordered combination of devices.</td></tr><tr><td><b>Structure</b></td><td>A session-scale part or shape. Where devices go.</td></tr><tr><td><b>Delivery</b></td><td>A voice or audio choice: heard, not read.</td></tr><tr><td><b>Theory</b></td><td>Why devices work. Not labelable.</td></tr></table>
+  <h2>Kinds of entry</h2><table><tr><td><b>Device</b></td><td>One thing a writer does.</td></tr><tr><td><b>Variant</b></td><td>A named, narrower form of one device. A yes set is a variant of the compliance ladder.</td></tr><tr><td><b>Recipe</b></td><td>A named, ordered combination of devices.</td></tr><tr><td><b>Delivery</b></td><td>A voice or audio choice: heard, not read.</td></tr><tr><td><b>Theory</b></td><td>Why devices work. Not labelable.</td></tr></table>
   <h2>Technique, explanation, response</h2><p>Three different things are kept apart. A <b>device</b> is what the writer does. A <b>theory note</b> is an explanation someone has offered for why it works. A <b>response</b> is what the listener may then show. Each device page says which responses it is <a href="#/intent">intended</a> to get and which explanations have been offered. Neither is a claim that the response will happen.</p>
   <p>Theory is not a family. A family groups things a writer does; a theory note is a reason someone has given for why they work, so it has its own section and its own colour.</p>
   <h2>Tags</h2><p>Each device has one home, its family. Everything else is a tag, and every tag is a link to everything that carries it. The colours say what kind of tag it is, and the buttons under the search use the same ones: ${FACETS.map(([h, l, c]) => `<a class="badge ${c}" href="${h}">${l}</a>`).join("")}</p>
   <p>Families: where a device lives. Stage: when in a session. Intent: what it is for. Kind: what sort of entry. Evidence: how well supported. Theory: an explanation, not a device.</p>
-  <p>Some words name more than one thing. "Induction" is a stage (when), a family (whole methods for doing it) and a session part a labeler marks. The stage page shows all three and keeps them apart.</p>
+  <p>Some words name two things. "Induction" is a stage (when in the session) and a family (whole methods for doing it). A device page says which it means: "a way to do" induction, or "used during" one.</p>
   <h2>Evidence grades</h2><table>${Object.entries(GRADE).map(([k, v]) => `<tr><td><b>${k.replace("-", " ")}</b></td><td>${esc(v.split(": ")[1])}</td></tr>`).join("")}</table><p class="aka">A grade rates what is known about the device. It is never a promise that a line will work on a given listener.</p>
   <h2>Consent</h2><p>This is a reference for consensual hypnosis and for recognizing influence. Entries that depend on the listener not noticing, that persist after a session, or that come from coercive-control research carry a consent note. Used on someone who has not agreed, those are abuse.</p>
   <h2>Licence</h2><p>Content: CC BY-SA 4.0.</p>`;
@@ -314,6 +323,7 @@ function labelPage() {
 function route() {
   const p = decodeURIComponent(location.hash.replace(/^#\/?/, "")).split("/");
   let h, id = null;
+  if (p[0] === "e" && !by[p[1]] && OLD_PART[p[1]]) { location.hash = "#/stages/" + OLD_PART[p[1]]; return; }
   if (p[0] === "e" && by[p[1]]) { h = entryPage(by[p[1]]); id = p[1]; document.title = by[p[1]].name + " - Hypnotic Devices"; }
   else if (p[0] === "t" && tby[p[1]]) { h = theoryPage(tby[p[1]]); document.title = tby[p[1]].name + " - Hypnotic Devices"; }
   else {
