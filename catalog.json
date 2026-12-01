@@ -15430,172 +15430,8 @@
   "detectable_from": "wording"
  },
  {
-  "id": "pretalk",
-  "kind": "structure",
-  "parent": "structure",
-  "name": "Pre-talk",
-  "aliases": [
-   "intro",
-   "preamble",
-   "pre-induction talk",
-   "pre-hypnosis talk",
-   "opening"
-  ],
-  "summary": "The opening stretch before the induction, where the speaker sets expectations, corrects misconceptions, states safety terms and asks the listener to get ready.",
-  "cues": [
-   "opening span before the first eye-closure, fixation or breathing instruction",
-   "'before we begin', 'in this session', 'what you'll experience'",
-   "statements about what hypnosis is or is not ('it isn't sleep', 'you stay in control')",
-   "listening-condition and stopping instructions ('don't listen while driving', 'you can stop any time')",
-   "set-up instructions ('get comfortable', 'headphones on', 'find a quiet place')"
-  ],
-  "not_this": [
-   {
-    "id": "expectation-setting",
-    "why": "a device that can appear anywhere; the pre-talk is the opening span where it usually sits"
-   },
-   {
-    "id": "induction-section",
-    "why": "starts at the first instruction that aims to produce trance"
-   },
-   {
-    "id": "content-warning",
-    "why": "one statement about contents, often placed in the pre-talk or the description"
-   }
-  ],
-  "detectable_from": "passage"
- },
- {
-  "id": "induction-section",
-  "kind": "structure",
-  "parent": "structure",
-  "name": "Induction section",
-  "aliases": [
-   "induction phase",
-   "trance entry"
-  ],
-  "summary": "The span of the script whose job is to start trance, from the first trance-directed instruction to the point where deepening begins.",
-  "cues": [
-   "first sustained instruction to fix the gaze, close the eyes, breathe in a set rhythm or relax the body",
-   "shift into slow, repetitive, present-tense language after the pre-talk",
-   "an entry marker: 'eyes closed', 'that's right', 'now you're beginning to go into trance'",
-   "the span ends where depth words ('deeper', 'further down', countdowns to depth) take over"
-  ],
-  "not_this": [
-   {
-    "id": "induction",
-    "why": "the family of techniques; this is the span of the script where they are used"
-   },
-   {
-    "id": "deepener-section",
-    "why": "intensifies a trance already begun"
-   },
-   {
-    "id": "pretalk",
-    "why": "talks about trance without yet trying to produce it"
-   }
-  ],
-  "detectable_from": "passage"
- },
- {
-  "id": "deepener-section",
-  "kind": "structure",
-  "parent": "structure",
-  "name": "Deepener section",
-  "aliases": [
-   "deepening phase",
-   "deepening section"
-  ],
-  "summary": "The span after the induction whose job is to intensify trance before the main suggestions are given.",
-  "cues": [
-   "dense depth vocabulary: 'deeper', 'further down', 'sinking', 'twice as deep'",
-   "countdown or descent imagery (stairs, elevator) immediately after the induction",
-   "an arrival line: 'all the way down', 'at the bottom', 'deeper than before'",
-   "absence of change-work content (no new habits, traits or triggers yet)"
-  ],
-  "not_this": [
-   {
-    "id": "deepening",
-    "why": "the family of techniques; this is the span where they are used"
-   },
-   {
-    "id": "induction-section",
-    "why": "starts trance rather than intensifying it"
-   },
-   {
-    "id": "fractionated-structure",
-    "why": "repeated wake-and-drop cycles as the skeleton of the whole session, not one span"
-   }
-  ],
-  "detectable_from": "passage"
- },
- {
-  "id": "suggestion-section",
-  "kind": "structure",
-  "parent": "structure",
-  "name": "Suggestion section",
-  "aliases": [
-   "body",
-   "change work",
-   "therapeutic section",
-   "suggestion phase",
-   "work section"
-  ],
-  "summary": "The middle span where the script delivers the suggestions it exists to deliver: the change, skill, trigger or experience the file is about.",
-  "cues": [
-   "transition line after the deepener: 'and now', 'while you rest here', 'your mind is open'",
-   "future-tense or posthypnotic language: 'from now on', 'each time you', 'whenever'",
-   "dense identity, trigger or belief statements on the file's topic",
-   "span ends at a recap, sealing passage or count-up"
-  ],
-  "not_this": [
-   {
-    "id": "deepener-section",
-    "why": "builds depth without delivering the file's content"
-   },
-   {
-    "id": "recap-structure",
-    "why": "restates suggestions already given rather than giving them"
-   }
-  ],
-  "detectable_from": "passage"
- },
- {
-  "id": "emergence-section",
-  "kind": "structure",
-  "parent": "structure",
-  "name": "Emergence section",
-  "aliases": [
-   "wakener",
-   "awakener",
-   "closing"
-  ],
-  "summary": "The closing span that ends trance or hands it off: sealing, cancelling what should not persist, waking or sending to sleep, and reorienting.",
-  "cues": [
-   "'in a moment I'll bring you back', 'it's time to return', 'coming back up'",
-   "cancellation of temporary effects: 'back to normal', 'all sensation returns'",
-   "ascending count or 'wide awake', 'eyes open' near the end of the file",
-   "alternatively, 'drift into sleep' or a return to the opening lines"
-  ],
-  "not_this": [
-   {
-    "id": "emergence",
-    "why": "the family of exit devices; this is the span where they sit"
-   },
-   {
-    "id": "fractionated-structure",
-    "why": "a mid-session wake followed by another drop is not the exit"
-   },
-   {
-    "id": "recap-structure",
-    "why": "restates suggestions before the exit begins"
-   }
-  ],
-  "detectable_from": "passage"
- },
- {
   "id": "loop-structure",
-  "kind": "structure",
+  "kind": "unit",
   "parent": "structure",
   "name": "Loop",
   "aliases": [
@@ -15629,7 +15465,7 @@
  },
  {
   "id": "series-structure",
-  "kind": "structure",
+  "kind": "unit",
   "parent": "structure",
   "name": "Series",
   "aliases": [
@@ -15663,7 +15499,7 @@
  },
  {
   "id": "story-frame-structure",
-  "kind": "structure",
+  "kind": "unit",
   "parent": "structure",
   "name": "Story frame",
   "aliases": [
@@ -15697,7 +15533,7 @@
  },
  {
   "id": "call-and-response-structure",
-  "kind": "structure",
+  "kind": "unit",
   "parent": "structure",
   "name": "Call and response",
   "aliases": [
@@ -15731,7 +15567,7 @@
  },
  {
   "id": "countdown-finale",
-  "kind": "structure",
+  "kind": "unit",
   "parent": "structure",
   "name": "Countdown finale",
   "aliases": [
@@ -15765,7 +15601,7 @@
  },
  {
   "id": "fractionated-structure",
-  "kind": "structure",
+  "kind": "unit",
   "parent": "structure",
   "name": "Multi-drop session",
   "aliases": [
@@ -15798,7 +15634,7 @@
  },
  {
   "id": "instructional-structure",
-  "kind": "structure",
+  "kind": "unit",
   "parent": "structure",
   "name": "Practice session",
   "aliases": [
@@ -15833,7 +15669,7 @@
  },
  {
   "id": "recap-structure",
-  "kind": "structure",
+  "kind": "unit",
   "parent": "structure",
   "name": "Recap",
   "aliases": [
@@ -15867,7 +15703,7 @@
  },
  {
   "id": "choose-your-own-structure",
-  "kind": "structure",
+  "kind": "unit",
   "parent": "structure",
   "name": "Branching",
   "aliases": [

@@ -4,22 +4,22 @@
   {
    "line_start": 1,
    "line_end": 5,
-   "structure": "induction-section"
+   "stage": "induction"
   },
   {
    "line_start": 7,
    "line_end": 14,
-   "structure": "deepener-section"
+   "stage": "deepening"
   },
   {
    "line_start": 16,
    "line_end": 20,
-   "structure": "suggestion-section"
+   "stage": "suggestion"
   },
   {
    "line_start": 22,
    "line_end": 23,
-   "structure": "emergence-section"
+   "stage": "emergence"
   }
  ],
  "spans": [
