@@ -7072,6 +7072,84 @@
   "detectable_from": "wording"
  },
  {
+  "id": "imagining-to-doing",
+  "kind": "unit",
+  "parent": "imagery-story",
+  "name": "From imagining to doing",
+  "aliases": [
+   "Imagine-then-is"
+  ],
+  "summary": "Let the wording slide, without marking the change, from 'imagine doing X' to 'you are doing X', so the imagined act is spoken of as happening.",
+  "cues": [
+   "an imagination marker ('imagine', 'picture', 'in your mind', 'in the dream') at the start of a passage that later drops away",
+   "the same act moving from 'imagine yourself + -ing' to plain 'you + present verb'",
+   "'for real', 'really', 'here', 'now' added after the imagination marker has gone",
+   "no sentence saying the imagining has ended or that the listener should now act"
+  ],
+  "not_this": [
+   {
+    "id": "rehearsal-imagery",
+    "why": "rehearsal keeps the task imagined, as practice ('see yourself doing it'); label this when the wording drops the imagining and states the act as happening"
+   },
+   {
+    "id": "guided-imagery",
+    "why": "the scene stays a scene the listener is picturing; label this only where the imagination marker falls away and the act is stated as real"
+   },
+   {
+    "id": "presupposed-completion",
+    "why": "that reports a response as already done, with no imagined lead-in; here the act begins as imagined and slides into being stated"
+   },
+   {
+    "id": "as-if-frame",
+    "why": "that openly asks the listener to suppose and explore; here no supposition is announced and the change from imagined to real is hidden"
+   },
+   {
+    "id": "second-person-narrative",
+    "why": "narration of events for 'you' from the start, with no imagination marker, is second-person narrative; this needs the marker first and then its silent loss"
+   }
+  ],
+  "detectable_from": "passage"
+ },
+ {
+  "id": "externalize-and-release",
+  "kind": "recipe",
+  "parent": "imagery-story",
+  "name": "Externalize and release",
+  "aliases": [
+   "hold it, drop it"
+  ],
+  "summary": "Turn the thing to be removed into an object the listener holds, then have them drop, burst or blow it away.",
+  "cues": [
+   "an inner state given a physical form: 'gather it into', 'let it become a stone, a bubble, a ball'",
+   "the object placed in or near the listener's hands, with weight, size or color",
+   "one release act on that same object: 'drop', 'let go', 'burst', 'blow away', 'open your hand'",
+   "a done statement after: 'it's gone', 'lighter now', 'you've let it go'"
+  ],
+  "not_this": [
+   {
+    "id": "externalization",
+    "why": "externalization alone makes the inner thing an object; label the recipe when that object is then got rid of in one marked act"
+   },
+   {
+    "id": "symbolic-ritual",
+    "why": "a ritual alone can be any marking act, such as stepping through a door; here the act is done to an object just made from the inner thing"
+   },
+   {
+    "id": "container-imagery",
+    "why": "a container stores the thing for later; here it is dropped or destroyed"
+   },
+   {
+    "id": "embodied-metaphor",
+    "why": "there the state flows, fills or drains through the body as a substance; here one discrete object is held and released"
+   },
+   {
+    "id": "pleasant-blankness",
+    "why": "that removes thoughts by suggesting they are forgotten and praising the gap; this removes one thing by an imagined act on an object"
+   }
+  ],
+  "detectable_from": "passage"
+ },
+ {
   "id": "dissociation-suggestion",
   "kind": "unit",
   "parent": "dissociation",
@@ -7696,6 +7774,46 @@
   "detectable_from": "passage"
  },
  {
+  "id": "opaque-mantra",
+  "kind": "variant",
+  "parent": "mantra",
+  "name": "Mantra in unknown words",
+  "aliases": [
+   "Opaque mantra"
+  ],
+  "summary": "Have the listener recite a phrase in words they cannot understand, so they commit to something only the speaker can interpret.",
+  "cues": [
+   "a phrase in foreign-sounding or invented words that the listener is told to repeat",
+   "'you don't need to know what it means', 'its meaning will come later', 'only I know what it says'",
+   "the meaning given only after the repetitions, or never",
+   "the phrase called a promise, vow or dedication without its content stated",
+   "repetition instructions as for any mantra: 'again', 'keep saying it'"
+  ],
+  "not_this": [
+   {
+    "id": "semantic-satiation",
+    "why": "that repeats a known word until its meaning blurs; here the words never had a meaning the listener knew"
+   },
+   {
+    "id": "pre-agreement",
+    "why": "that openly asks the listener to accept content before hearing it; here nothing is asked, and the words themselves keep the content hidden"
+   },
+   {
+    "id": "low-ball",
+    "why": "revealing a weightier meaning after the listener has said the phrase is low-ball; label both when the meaning comes afterwards"
+   },
+   {
+    "id": "in-group-language",
+    "why": "that uses words shared within a group, which members understand; here the listener does not understand them"
+   },
+   {
+    "id": "repeat-after-me",
+    "why": "that instructs the listener to say supplied words, any words; label this variant as well when the words cannot be understood"
+   }
+  ],
+  "detectable_from": "wording"
+ },
+ {
   "id": "repeat-after-me",
   "kind": "unit",
   "parent": "conditioning",
@@ -8045,6 +8163,129 @@
    {
     "id": "trigger-expiry",
     "why": "expiry sets an end time in advance; extinction is the repeated unpaired presentation itself"
+   }
+  ],
+  "detectable_from": "passage"
+ },
+ {
+  "id": "absence-ache",
+  "kind": "unit",
+  "parent": "classical-conditioning",
+  "name": "Absence ache",
+  "aliases": [
+   "Suggested withdrawal"
+  ],
+  "summary": "Suggest that a bad feeling, such as unease, emptiness or a sense that something is wrong, comes whenever a named cue is missing.",
+  "cues": [
+   "a bad feeling ('uneasy', 'empty', 'hollow', 'wrong', 'off', 'restless') tied to a cue being absent: 'without', 'when there is no', 'when you can't see or hear'",
+   "a named, arbitrary cue (a colour, object, word or sound) as the thing whose absence is felt",
+   "'something missing', 'something's not right' lasting until the cue returns",
+   "relief stated when the cue is back ('it settles', 'it lifts')",
+   "no lapse or act of the listener's named as the cause of the bad feeling"
+  ],
+  "not_this": [
+   {
+    "id": "craving-framing",
+    "why": "need, craving or addiction words about the session, file or voice are the craving frame; label absence ache when a felt unease is tied to a named cue being missing. If the voice is the cue and only craving words are used ('you'll ache for it'), it is the craving frame"
+   },
+   {
+    "id": "phobia-of-leaving",
+    "why": "that attaches dread to stopping, leaving or deleting; absence ache attaches unease to a cue being missing on an ordinary day, with no exit involved"
+   },
+   {
+    "id": "punishment",
+    "why": "punishment follows a named lapse of the listener's; absence ache follows only from the cue being gone"
+   },
+   {
+    "id": "negative-reinforcement",
+    "why": "that needs an unpleasant state already present and a response of the listener's that ends it; label absence ache for the line attaching the bad feeling to the missing cue. If a later line says an act of the listener's ends it, that line is negative reinforcement"
+   },
+   {
+    "id": "deprivation",
+    "why": "deprivation withholds a reward in advance to raise its value and says nothing about how the absence feels; absence ache suggests that the absence itself hurts"
+   },
+   {
+    "id": "pleasure-pairing",
+    "why": "that attaches pleasure to the cue being present; this attaches a bad feeling to its being absent. Both on one cue in one passage is the two-sided anchor"
+   }
+  ],
+  "detectable_from": "wording"
+ },
+ {
+  "id": "two-sided-anchor",
+  "kind": "recipe",
+  "parent": "classical-conditioning",
+  "name": "Two-sided anchor",
+  "aliases": [
+   "Presence and absence anchor"
+  ],
+  "summary": "Attach pleasure to a cue's presence and an ache to its absence in the same passage, so the listener is never neutral about it.",
+  "cues": [
+   "one cue named with strong pleasure words while present and, within a few lines, strong distress words for its absence ('hollow', 'wrong', 'ache', 'void', 'cold')",
+   "paired contrasts on the same cue: 'with it ... without it', 'when it's there ... when it's gone'",
+   "alternation: the cue is given, taken away and given back, with relief stated on its return",
+   "a need claim that follows from both halves: 'you need this', 'you are never neutral about it'",
+   "no act of the listener's required for either the pleasure or the ache"
+  ],
+  "not_this": [
+   {
+    "id": "pleasure-pairing",
+    "why": "pleasure on the cue alone, with nothing said in the passage about its absence, is pleasure pairing only"
+   },
+   {
+    "id": "absence-ache",
+    "why": "the ache on the missing cue alone, with no pleasure tied to its presence in the same passage, is absence ache only"
+   },
+   {
+    "id": "pleasure-reward",
+    "why": "'obey and it feels good' gives pleasure for a response; label the recipe only when pleasure comes from the cue being present, with nothing required"
+   },
+   {
+    "id": "punishment",
+    "why": "'disobey and it feels bad' follows a lapse; label the recipe only when the bad feeling comes from the cue being absent"
+   },
+   {
+    "id": "dependency-building",
+    "why": "that claims the speaker is the only source of a need; when the cue is the speaker's voice and both halves are present, label both"
+   }
+  ],
+  "detectable_from": "passage"
+ },
+ {
+  "id": "pleasant-blankness",
+  "kind": "recipe",
+  "parent": "classical-conditioning",
+  "name": "Pleasant blankness",
+  "aliases": [
+   "make forgetting feel good"
+  ],
+  "summary": "Right after suggesting that thoughts or memories are gone, say how good the emptiness feels, so the loss is welcomed.",
+  "cues": [
+   "forgetting or blankness stated as happening or done: 'fading', 'gone', 'blank', 'nothing there'",
+   "a pointer to that gap: 'that empty space', 'where the thought was', 'that blankness'",
+   "pleasure words attached to the gap itself: 'feels good', 'so nice', 'warm', 'relief', 'wonderful'",
+   "sometimes a growth link: 'the emptier, the better it feels'"
+  ],
+  "not_this": [
+   {
+    "id": "amnesia-suggestion",
+    "why": "amnesia alone suggests forgetting; here the gap left by the forgetting is then called pleasant"
+   },
+   {
+    "id": "cognitive-quieting",
+    "why": "quieting alone slows or stops thought; here the resulting blankness is explicitly paired with pleasure"
+   },
+   {
+    "id": "pleasure-pairing",
+    "why": "pairing alone ties pleasure to any target; here the target is the absence just created"
+   },
+   {
+    "id": "pleasure-deepener",
+    "why": "that ties pleasure to going deeper; this ties it to having forgotten or gone blank"
+   },
+   {
+    "id": "empty-then-fill",
+    "why": "that fills the emptied mind with the speaker's words; this leaves it empty and makes the emptiness feel good"
    }
   ],
   "detectable_from": "passage"
@@ -10437,6 +10678,37 @@
   "detectable_from": "wording"
  },
  {
+  "id": "higher-power-voice",
+  "kind": "variant",
+  "parent": "borrowed-authority",
+  "name": "Speaking for a higher power",
+  "aliases": [
+   "Relayed authority"
+  ],
+  "summary": "Present the instructions as passed on from a higher, benevolent power that the speaker only serves.",
+  "cues": [
+   "the speaker as messenger: 'I only pass on', 'I am just the voice', 'I serve', 'it isn't me who decides'",
+   "a higher power named or described (a guide, a plan, a designer, a goddess, 'the one above me') as the source of the instructions",
+   "'it wants', 'it asks', 'it was meant for you' with the higher power as subject",
+   "the power described as kind, wise or caring toward the listener"
+  ],
+  "not_this": [
+   {
+    "id": "authority",
+    "why": "authority is the speaker's own standing ('trust me', 'I know'); here the speaker disclaims standing and points upward"
+   },
+   {
+    "id": "role-assignment",
+    "why": "that tells the listener what role they hold; this says where the speaker's instructions come from"
+   },
+   {
+    "id": "prestige-framing",
+    "why": "that praises the strength of the method or recording; this credits the instructions to a power above the speaker"
+   }
+  ],
+  "detectable_from": "wording"
+ },
+ {
   "id": "liking",
   "kind": "unit",
   "parent": "social-influence",
@@ -11577,6 +11849,89 @@
    }
   ],
   "detectable_from": "passage"
+ },
+ {
+  "id": "fiction-into-life",
+  "kind": "unit",
+  "parent": "framing",
+  "name": "Fiction into life",
+  "aliases": [
+   "No fiction boundary"
+  ],
+  "summary": "Declare the scene as real as waking life, or leave the story open at the wake, so what was said in the fiction carries on afterwards.",
+  "cues": [
+   "'just as real', 'no less real', 'as real as this room' said of the scene and waking life together",
+   "waking life described as part of the scene, or the scene described as going on after the wake",
+   "a scene object, role or rule carried into the wake description ('still', 'when you open your eyes, it is there')",
+   "a wake with no line closing the story and no out-of-role statement",
+   "stories opened earlier in the file that are not closed before the wake"
+  ],
+  "not_this": [
+   {
+    "id": "fantasy-reality-boundary",
+    "why": "that says the scene's claims end with the session; this says they do not, or leaves them open on purpose"
+   },
+   {
+    "id": "fiction-frame",
+    "why": "that calls the content play or pretend during the session, which lowers its stakes; this denies the scene was only fiction"
+   },
+   {
+    "id": "story-frame-structure",
+    "why": "that is the scene the file is built on, with the wake as a story event; label this only where the wake leaves the scene's claims standing or calls the scene real"
+   },
+   {
+    "id": "permanence-claim",
+    "why": "that says an effect lasts, with no mention of fiction; this removes the line between the fiction and waking life. 'Forever' said of a role from the scene takes both labels"
+   },
+   {
+    "id": "suggestion-sealing",
+    "why": "sealing says the session's suggestions stay after waking; this says the scene itself goes on, or that it was real"
+   },
+   {
+    "id": "nested-loops",
+    "why": "nested loops close the stories in reverse order before the end; leaving the outer stories open at the wake is this entry"
+   }
+  ],
+  "detectable_from": "passage"
+ },
+ {
+  "id": "hidden-change-claim",
+  "kind": "unit",
+  "parent": "framing",
+  "name": "No one will notice",
+  "aliases": [
+   "Hidden change claim"
+  ],
+  "summary": "Claim that the change sits under the listener's normal behaviour, where no one else can see it and it cannot be checked.",
+  "cues": [
+   "'no one will notice', 'no one will know', 'nobody can tell', 'only you will know'",
+   "'on the surface', 'from the outside', 'as normal' set against 'underneath', 'deep inside', 'beneath'",
+   "a list of ordinary activities said to go on unchanged",
+   "others not noticing offered as a sign that the change is working"
+  ],
+  "not_this": [
+   {
+    "id": "conscious-unconscious-split",
+    "why": "that addresses the unconscious as a second listener; label this when the claim is that others will not see the change, whether or not the unconscious is mentioned"
+   },
+   {
+    "id": "permanence-claim",
+    "why": "that says how long the change lasts; this says who can see it"
+   },
+   {
+    "id": "covert-induction",
+    "why": "that hides the procedure from the listener while it is done; this tells the listener openly that the change will be hidden from others"
+   },
+   {
+    "id": "amnesia-suggestion",
+    "why": "that hides the session from the listener's own memory; here the listener knows and only other people do not"
+   },
+   {
+    "id": "scope-limits",
+    "why": "scope limits say where and when the suggestions apply; this says they apply but stay out of sight"
+   }
+  ],
+  "detectable_from": "wording"
  },
  {
   "id": "convincer",
@@ -12756,6 +13111,124 @@
   "detectable_from": "wording"
  },
  {
+  "id": "forget-all-but-one",
+  "kind": "recipe",
+  "parent": "memory-time",
+  "name": "Forget all but one",
+  "aliases": [
+   "keep one thing"
+  ],
+  "summary": "Tell the listener they will forget the session except for one named thing, which stays and keeps working underneath.",
+  "cues": [
+   "forgetting stated for the session or most of it: 'slip away', 'fade', 'you won't remember'",
+   "a contrast marker next to it: 'but', 'except', 'only', 'just this one'",
+   "one named item kept, with persistence words: 'stays', 'remains', 'goes on working'",
+   "a location below awareness for the kept item: 'underneath', 'in the background', 'deep down'"
+  ],
+  "not_this": [
+   {
+    "id": "amnesia-suggestion",
+    "why": "amnesia alone forgets; this sets one named item against the forgetting and keeps it working"
+   },
+   {
+    "id": "suggestion-sealing",
+    "why": "sealing alone keeps all the suggestions with nothing forgotten; here one item is kept and the rest is to be forgotten"
+   },
+   {
+    "id": "amnesia-on-waking",
+    "why": "that ties forgetting to the wake and keeps nothing named; label it as well when the forgetting is part of the exit"
+   },
+   {
+    "id": "forgotten-command",
+    "why": "that forgets that a later command was given so it feels self-made; this forgets the session and openly keeps one item"
+   },
+   {
+    "id": "screen-memory",
+    "why": "that fills the forgotten time with a substitute account; this leaves the gap and keeps one item from inside it"
+   }
+  ],
+  "detectable_from": "passage"
+ },
+ {
+  "id": "forgotten-command",
+  "kind": "recipe",
+  "parent": "memory-time",
+  "name": "Forgotten command",
+  "aliases": [
+   "make it their idea"
+  ],
+  "summary": "Give a command for later, then have the listener forget it was given, so they carry it out as their own idea.",
+  "cues": [
+   "a later response with a cue: 'tomorrow', 'next time', 'when you see', 'whenever'",
+   "the forgetting aimed back at that instruction: 'you won't remember hearing this', 'that instruction slips away'",
+   "the later act framed as self-chosen: 'it will feel like your idea', 'you'll just want to', 'as if you decided'",
+   "the two within a few lines, the second pointing back at the first"
+  ],
+  "not_this": [
+   {
+    "id": "posthypnotic-suggestion",
+    "why": "a posthypnotic suggestion alone can be remembered; here the memory of being told is removed"
+   },
+   {
+    "id": "source-amnesia",
+    "why": "source amnesia alone removes the origin of any suggested idea; here it is aimed at a command for a later act"
+   },
+   {
+    "id": "amnesia-on-waking",
+    "why": "that forgets the session as part of the wake; this forgets one command specifically so its later act feels self-made"
+   },
+   {
+    "id": "desire-attribution",
+    "why": "that claims the listener wants the response now; this predicts the later act will feel self-chosen because the command is forgotten"
+   },
+   {
+    "id": "forget-all-but-one",
+    "why": "that openly keeps one named effect while the rest is forgotten; this hides the fact that the command was given at all"
+   }
+  ],
+  "detectable_from": "passage"
+ },
+ {
+  "id": "screen-memory",
+  "kind": "recipe",
+  "parent": "memory-time",
+  "name": "Screen memory",
+  "aliases": [
+   "forget and replace",
+   "cover memory"
+  ],
+  "summary": "When suggesting that a stretch of time is forgotten, give a substitute account of that time so nothing seems missing.",
+  "cues": [
+   "forgetting stated for a stretch of time: 'this part fades', 'you won't recall the last few minutes'",
+   "a substitute account of that same time: 'what you'll remember is', 'as far as you know', 'in its place'",
+   "plain, ordinary content in the substitute: rest, music, a nap, a break",
+   "the two in close sequence, the substitute pointing at the forgotten time"
+  ],
+  "not_this": [
+   {
+    "id": "amnesia-suggestion",
+    "why": "amnesia alone leaves a gap; here the gap is filled with a substitute account"
+   },
+   {
+    "id": "suggested-memory",
+    "why": "a suggested memory alone adds an event; here it is offered as what replaces a forgotten stretch"
+   },
+   {
+    "id": "gaslighting",
+    "why": "gaslighting denies a memory the listener already has; here the memory is first suggested away, then replaced. A replacement that contradicts what the listener insists on takes both labels"
+   },
+   {
+    "id": "structured-amnesia",
+    "why": "that gets forgetting by picking up the earlier conversation, with nothing said; here both forgetting and replacement are stated"
+   },
+   {
+    "id": "forget-all-but-one",
+    "why": "that leaves the forgotten time empty and keeps one item from it; this fills the time with something else"
+   }
+  ],
+  "detectable_from": "passage"
+ },
+ {
   "id": "identity-statement",
   "kind": "unit",
   "parent": "identity-belief",
@@ -12934,6 +13407,45 @@
    {
     "id": "thought-replacement",
     "why": "thought replacement swaps one thought for another; this changes whose voice thinks"
+   }
+  ],
+  "detectable_from": "wording"
+ },
+ {
+  "id": "changed-inner-voice",
+  "kind": "variant",
+  "parent": "inner-voice",
+  "name": "Changed inner voice",
+  "aliases": [
+   "Retuning the inner voice"
+  ],
+  "summary": "Suggest that the listener's own inner voice now sounds different, so every later thought arrives in that voice.",
+  "cues": [
+   "'your inner voice', 'the voice you think in', 'your thoughts sound' with a new quality: 'softer', 'higher', 'slower', 'like mine'",
+   "an instruction to think a word or sentence and notice how it sounds",
+   "'every thought', 'from now on your thoughts', with the sound of the voice, not the content, as what changes",
+   "a dare to hear the old voice: 'try to think in your old voice', 'no matter how hard you try'"
+  ],
+  "not_this": [
+   {
+    "id": "thought-replacement",
+    "why": "that swaps the content of a thought; this changes how all thoughts sound, whatever their content"
+   },
+   {
+    "id": "first-person-scripting",
+    "why": "that supplies 'I' lines for the listener to think; this changes the voice any thought is heard in"
+   },
+   {
+    "id": "alter-persona",
+    "why": "that installs a separate self switched in by a cue; a changed inner voice is the listener's one voice, retuned"
+   },
+   {
+    "id": "positive-hallucination",
+    "why": "that has the listener hear an outside sound that is not there; this changes the sound of their own thinking"
+   },
+   {
+    "id": "challenge-suggestion",
+    "why": "the dare to find the old voice is a challenge; label it as well when the listener is told to try and fail"
    }
   ],
   "detectable_from": "wording"
@@ -13267,6 +13779,76 @@
    }
   ],
   "detectable_from": "wording"
+ },
+ {
+  "id": "category-drift",
+  "kind": "unit",
+  "parent": "identity-belief",
+  "name": "Category drift",
+  "aliases": [
+   "Sliding into the category"
+  ],
+  "summary": "Describe a kind of person in the third person, then let the wording drift onto 'you' without ever saying the listener is one.",
+  "cues": [
+   "generic third-person sentences about a kind of person ('people who', 'they', a role noun) followed by 'you' with the same traits",
+   "pivots that join the two without a claim: 'just like you', 'like you do', 'don't you'",
+   "'they' and 'you' alternating for the same description",
+   "no 'you are a/an X' sentence for the category anywhere in the passage"
+  ],
+  "not_this": [
+   {
+    "id": "pronoun-shift",
+    "why": "that changes the pronoun used for the listener ('you' to 'I', 'we' or 'it') at a switch point; category drift moves the listener into a third-person group, or moves what an unchanged word points to"
+   },
+   {
+    "id": "identity-statement",
+    "why": "that says 'you are X' outright; label category drift when membership is never stated and only the wording carries the listener in. A passage that does both takes both labels"
+   },
+   {
+    "id": "labeling",
+    "why": "labeling assigns a trait openly and then asks for behaviour that fits; drift assigns nothing in so many words and asks for nothing"
+   },
+   {
+    "id": "character-identification",
+    "why": "a single story character the listener is invited to be ('step into her', 'what she feels, you feel') is character identification; label drift when the listener is slid into a general kind of person, or an unchanged word's referent moves, with no invitation"
+   },
+   {
+    "id": "unspecified-referent",
+    "why": "that uses a vague 'people' or 'a person' with 'can' or 'may' so the listener applies it if they wish; drift names a definite kind of person and then treats the listener as one"
+   }
+  ],
+  "detectable_from": "passage"
+ },
+ {
+  "id": "empty-then-fill",
+  "kind": "recipe",
+  "parent": "identity-belief",
+  "name": "Empty, then fill",
+  "aliases": [
+   "clear and refill"
+  ],
+  "summary": "Quiet the listener's mind until it is empty, then say the speaker's words are what fills that space as the listener's own thoughts.",
+  "cues": [
+   "a run of quieting lines ending in an emptiness word: 'blank', 'quiet', 'empty', 'clear', 'nothing there'",
+   "a pointer back to that same space: 'into that quiet', 'in that empty space', 'on that clean page'",
+   "the speaker's words named as what fills it: 'my words', 'my voice', 'what I say'",
+   "the fill called the listener's own: 'your thoughts', 'your own thinking', 'as if you thought it'"
+  ],
+  "not_this": [
+   {
+    "id": "cognitive-quieting",
+    "why": "quieting alone empties the mind and stops; here the emptiness is then filled with the speaker's words as the listener's thoughts"
+   },
+   {
+    "id": "inner-voice",
+    "why": "the inner-voice claim alone can be made at any point; this recipe makes it right after the mind has been emptied and puts the words into that space"
+   },
+   {
+    "id": "pleasant-blankness",
+    "why": "pleasant blankness says the emptiness feels good and leaves it empty; this fills it"
+   }
+  ],
+  "detectable_from": "passage"
  },
  {
   "id": "reverse-psychology",
@@ -13665,6 +14247,10 @@
    {
     "id": "practice-schedule",
     "why": "prescribes repeat listening as a plan, not as a need"
+   },
+   {
+    "id": "absence-ache",
+    "why": "that attaches a bad feeling to an arbitrary cue being absent; the craving frame describes wanting the content or the voice"
    }
   ],
   "detectable_from": "wording"
@@ -15395,6 +15981,10 @@
    {
     "id": "story-frame-structure",
     "why": "the session-scale scene itself, not the statement that bounds it"
+   },
+   {
+    "id": "fiction-into-life",
+    "why": "that is the reverse move: it says the fiction carries on after the session; this entry says where it ends"
    }
   ],
   "detectable_from": "wording"
