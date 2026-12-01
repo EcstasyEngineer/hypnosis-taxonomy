@@ -2,8 +2,7 @@
 
 One line per labelable device: `id` (kind) Name - summary. Cues: surface markers. Not: nearest confusions.
 A variant label also counts as its parent; use the most specific id that fits.
-[needs: ...] says what a labeler must have beyond one sentence. An entry marked as needing knowledge the
-script does not contain, or the listener's response, is labeled only where the script itself states it.
+[needs: the surrounding passage] means read around the line before deciding.
 
 
 ## Induction (`induction`)
@@ -109,7 +108,7 @@ Ways of starting trance: moving the listener from ordinary attention into focuse
 - `arousal-induction` (variant, variant of `kinesthetic-induction`) [needs: the surrounding passage] **Arousal-focus induction** - Use the listener's rising arousal as the sensation that absorbs and narrows attention.
   - Cues: 'arousal' / 'that warm feeling' / 'pleasure' as the object of 'focus on' / 'notice'; 'the more aroused... the deeper / the less you think'; arousal language preceding any relaxation or eye-closure language; 'let it pull you down'; build-up verbs: 'growing', 'building', 'rising' applied to the sensation
   - Not: `pleasure-deepener` (the deepener ties pleasure to depth once trance exists; this uses arousal to start it); `the-more-the-more` (leverage uses arousal to get a suggestion accepted; this uses it as the fixation for induction); `kinesthetic-induction` (same method with a neutral sensation such as warmth or weight)
-- `reinduction-trigger` (unit) [needs: knowledge the script does not contain] **Re-induction trigger** - Use a cue installed in an earlier session to return the listener to trance at once.
+- `reinduction-trigger` (unit) [needs: the surrounding passage] **Re-induction trigger** - Use a cue installed in an earlier session to return the listener to trance at once.
   - Cues: a short cue phrase standing alone: 'deep sleep', 'drop', 'sleep now'; 'you know what happens when' / 'you remember this word'; 'back to where you were last time'; 'if you have listened before'; snap or tone stage direction followed by depth language with no induction passage before it
   - Not: `trigger-installation` (installation states the cue and its response for future use; this is the cue being used to induce); `rapid-induction` (a rapid induction needs no prior cue and relies on a startle or interrupt); `reinduction-seed` (the seed is a general suggestion before waking that future sessions go faster, with no specific cue); `trigger-test` (a trigger test fires any trigger in-session to prove it; this fires the trance cue as the session's opening)
 - `induction-by-reading` (unit) **Text induction** - Use the act of reading itself, the eyes moving line by line and the inner voice saying the words, as the fixation.
@@ -436,7 +435,7 @@ Start from what is already true for the listener, and give whatever happens a jo
 - `incorporation` (variant, variant of `utilization`) **Incorporation of distractions** - Name likely interruptions in advance and make them part of the trance.
   - Cues: 'any sounds', 'noises around you', 'outside sounds', 'whatever you hear'; a list of everyday interruptions: traffic, doors, phones, voices, a clock; outcome clauses: 'fade into the background', 'won't disturb you', 'only help you', 'part of the experience'; exception clause for emergencies nearby ('unless it needs your attention'); placed in the first minutes of an induction
   - Not: `deepening-by-linkage` (that deepener declares every stimulus sends the listener deeper; incorporation only neutralizes or absorbs interruptions); `narrowing-attention` (narrowing attention makes everything but one thing fade; incorporation lets the distraction stay and gives it a place); `safety-override` (the emergency clause that often follows is a separate safety device)
-- `symptom-utilization` (variant, variant of `utilization`) [needs: knowledge the script does not contain] **Using the listener's own material** - Build the suggestion from the listener's own words, interests, habits or complaint.
+- `symptom-utilization` (variant, variant of `utilization`) [needs: the surrounding passage] **Using the listener's own material** - Build the suggestion from the listener's own words, interests, habits or complaint.
   - Cues: attribution to the listener: 'you told me', 'you said', 'as you described', 'your word for it'; a prompt for the listener to supply content, then reuse of it: 'think of a place you know... that place'; the listener's occupation, hobby or habit used as the model for the response ('the way you do when you ...'); quoted or unusual vocabulary repeated verbatim from an earlier listener statement; the presenting problem recast as a skill ('the same persistence that keeps you worrying')
   - Not: `matching` (matching mirrors tempo, breathing or sensory vocabulary for rapport; this entry builds the suggestion out of the listener's content); `analogy` (an analogy can use any familiar thing; here the comparison is taken from what this listener supplied); `values-linking` (values linking ties a suggestion to what the listener cares about as a reason; this uses their material as the form of the suggestion)
 - `resistance-utilization` (variant, variant of `utilization`) **Using resistance** - Give the listener's resistance a task, so that resisting carries out the suggestion.
