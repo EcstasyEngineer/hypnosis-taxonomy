@@ -2558,7 +2558,7 @@ The suggestion is phrased in specific sensory terms instead of abstract ones: 'a
 
 **Spot it by:** concrete sense words: warm, heavy, soft, bright, dim, hum, smooth, cool; sensory similes: 'like warm water', 'like sun through a window'; verbs of perceiving: see, hear, feel, smell, taste; abstract state nouns are absent or immediately given a physical form.
 
-**Not to be confused with:** Multi-sensory description (immersion is a passage with three or more senses within a few sentences, written to hold attention; with fewer senses, or inside a single suggestion, label this entry); Nominalization (nominalization is the opposite choice: an abstract noun the listener fills in); Guided imagery (guided imagery leads through a scene step by step and is already written in sense words; a scene takes that label and not this one as well); Synaesthetic metaphor (synaesthetic metaphor describes one sense in terms of another; this stays within each sense); Suggested sensation (there the listener is told they feel something in a named part of their own body now, and it takes that label alone; this entry is sense wording given to a suggestion about something else); Heaviness and floating (weight or floating words about the whole body take that label alone); Travelling sensation (a sensation described moving through the body takes that label alone).
+**Not to be confused with:** Multi-sensory description (immersion is a passage with three or more senses within a few sentences, written to hold attention; with fewer senses, or inside a single suggestion, label this entry); Nominalization (nominalization is the opposite choice: an abstract noun the listener fills in); Guided imagery (guided imagery leads through a scene step by step and is already written in sense words; a scene takes that label and not this one as well); Sense crossing (synaesthetic metaphor describes one sense in terms of another; this stays within each sense); Suggested sensation (there the listener is told they feel something in a named part of their own body now, and it takes that label alone; this entry is sense wording given to a suggestion about something else); Heaviness and floating (weight or floating words about the whole body take that label alone); Travelling sensation (a sensation described moving through the body takes that label alone).
 
 **Evidence:** clinical-tradition. Imagery-rich suggestions are standard and concrete language is easier to imagine and remember; the NLP claim that people have a preferred representational system to be matched has failed controlled tests.
 
@@ -5067,7 +5067,7 @@ The writer has the listener imagine taking in an agent: swallowing a drink, brea
 
 Also called: overlapping representational systems, overlap, cross-modal lead, leading between senses.
 
-The writer describes the scene first in the sense that comes easily to the listener, then names a feature that belongs to two senses at once (movement that can be seen and felt, a rhythm that can be heard and felt) and uses it to cross into the second sense. It is a lead with a direction: sense A, a bridge, sense B. That separates it from synaesthetic metaphor, which describes one sense in the words of another inside a single phrase, and from plain sensory language, which simply uses each sense in turn.
+The writer describes the scene first in the sense that comes easily to the listener, then names a feature that belongs to two senses at once (movement that can be seen and felt, a rhythm that can be heard and felt) and uses it to cross into the second sense. It is a lead with a direction: sense A, a bridge, sense B. That separates it from sense crossing, which describes one sense in the words of another inside a single phrase, and from plain sensory language, which simply uses each sense in turn.
 
 **How:** Find out, or guess from the listener's own words, which sense is easiest for them, and build the scene there first with two or three details. Then pick a bridge that naturally involves both senses: wind seen in the leaves and felt on the skin, waves seen and heard, footsteps heard and felt. Cross on the bridge and stay in the new sense for a few lines before crossing again. It is most used to give feeling or pictures to listeners who say they cannot get them. Do not jump senses with no bridge; that is just a list.
 
@@ -5079,7 +5079,7 @@ The writer describes the scene first in the sense that comes easily to the liste
 
 **Spot it by:** a run of predicates in one sense followed by a switch to another within one passage (see... see... feel); bridge clauses: 'as you watch X move, you can feel...', 'and as you hear it, notice how it looks'; one object given properties in two senses in sequence (waves heard, then felt; fire seen, then warm); 'the same breeze', 'that same rhythm' carrying across the switch; 'you may not see it yet, but you can feel...' followed by a lead back toward seeing.
 
-**Not to be confused with:** Synaesthetic metaphor (synaesthetic metaphor describes one sense in terms of another in a single figure; overlap leads step by step from one sense to the next); Sensory language (sensory language uses sight, sound and feeling words in any order; overlap needs a start sense, a bridge and a destination); Pacing and leading (pace-and-lead moves from verifiable statements to any suggestion; overlap is a lead between senses inside imagery); Multi-sensory description (immersion is density of description across senses to crowd out the room, with no directed crossing).
+**Not to be confused with:** Sense crossing (synaesthetic metaphor describes one sense in terms of another in a single figure; overlap leads step by step from one sense to the next); Sensory language (sensory language uses sight, sound and feeling words in any order; overlap needs a start sense, a bridge and a destination); Pacing and leading (pace-and-lead moves from verifiable statements to any suggestion; overlap is a lead between senses inside imagery); Multi-sensory description (immersion is density of description across senses to crowd out the room, with no directed crossing).
 
 **Evidence:** practitioner-lore. Taught in NLP as overlapping representational systems; the claim that people have a preferred sense system has failed controlled tests, and the lead itself has not been studied, though people do differ in how vivid their imagery is in each sense.
 
@@ -10082,7 +10082,7 @@ Also called: rhetorical figures, hypnotic language texture, figures of speech.
 
 This family holds the stylistic figures of rhetoric and poetics as they appear in scripts: repeated words, balanced clause shapes, rhyme and beat, questions asked for effect, written pauses, sentence-length trends and a few tropes. They do not carry a suggestion by themselves; they carry the rhythm, emphasis and memorability of whatever suggestion they hold. A span can carry a figure from this family and a suggestion-form device at the same time.
 
-**Choosing:** Pick by the job. For emphasis and memory, use the repetition figures: anaphora, epistrophe, epizeuxis, refrain. For momentum and a sense of completeness, use the shape figures: tricolon, parallelism, polysyndeton, anadiplosis, antithesis, chiasmus. For a lulling, chant-like surface, use rhyme, meter and alliteration, and pace the page with written pauses, lengthening or shortening sentences, counted passages and the present tense. Questions for effect (rhetorical question, hypophora) and tropes (euphemism, hyperbole, synaesthetic metaphor) change how a claim is received; use them sparingly. These are choices in the wording; their spoken counterparts (tempo, silence, whisper) are in the delivery family.
+**Choosing:** Pick by the job. For emphasis and memory, use the repetition figures: anaphora, epistrophe, epizeuxis, refrain. For momentum and a sense of completeness, use the shape figures: tricolon, parallelism, polysyndeton, anadiplosis, antithesis, chiasmus. For a lulling, chant-like surface, use rhyme, meter and alliteration, and pace the page with written pauses, lengthening or shortening sentences, counted passages and the present tense. Questions for effect (rhetorical question, hypophora) and tropes (euphemism, hyperbole, sense crossing) change how a claim is received; use them sparingly. These are choices in the wording; their spoken counterparts (tempo, silence, whisper) are in the delivery family.
 
 **Not to be confused with:** Delivery and production (delivery entries are heard in the voice or audio, not read in the wording); Suggestion forms (suggestion forms phrase what is suggested; these figures shape how it sounds).
 
@@ -10551,11 +10551,11 @@ Hyperbole is deliberate exaggeration ('a thousand times deeper', 'heavier than s
 **Aims at:** changed body sensation, feeling deeper.
 
 
-### Synaesthetic metaphor *(unit)*
+### Sense crossing *(unit)*
 
-Also called: synesthesia, feel my voice, words as touch, sense crossing.
+Also called: synesthesia, feel my voice, words as touch, synaesthetic metaphor.
 
-Synaesthetic metaphor describes a perception in one modality using words from another ('my voice wraps around you', 'a warm color of calm'). It makes the speaker's words seem physically present and blends attention across senses. It differs from sensory overlap, which leads step by step from one active sense into another, and from plain sensory language, which stays within each sense.
+Sense crossing describes a perception in one modality using words from another ('my voice wraps around you', 'a warm color of calm'). It makes the speaker's words seem physically present and blends attention across senses. It differs from sensory overlap, which leads step by step from one active sense into another, and from plain sensory language, which stays within each sense.
 
 **How:** Pick the sense the listener is receiving (usually hearing) and describe it with touch, temperature or weight words. Use it to make the voice tangible or a state visible. It fails when mixed so densely that nothing is concrete.
 
