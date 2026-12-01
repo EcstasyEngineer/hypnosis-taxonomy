@@ -8396,7 +8396,7 @@ This family holds the phenomena a script suggests in order to be noticed: locked
 
 **Choosing:** Pick by what the listener can check alone with a recording. Body challenges (eyelid lock, rigid arm, stuck hand, freeze) give a clear pass or fail and suit a first session; sensation and numbness are gentler and almost always succeed partly; hallucinations and amnesia are harder and should come after easier items have worked. Use a suggestibility test before the induction, a convincer after deepening, and an after-the-fact proof after waking. Always ratify the result whatever it was, and prefer items that cannot visibly fail when you cannot see the listener.
 
-**Not to be confused with:** Convincer section (the section is the place in the script; the family is the set of devices used there); Ratification (ratification interprets a response as proof; a convincer is the suggestion that produces the response); Challenge suggestion (the challenge is the 'try and you can't' wording; convincers are the phenomena it is often attached to).
+**Not to be confused with:** Ratification (ratification interprets a response as proof; a convincer is the suggestion that produces the response); Challenge suggestion (the challenge is the 'try and you can't' wording; convincers are the phenomena it is often attached to).
 
 **Intent:** feeling it happen by itself, changed belief.
 
@@ -11329,38 +11329,13 @@ The suggestion section is the part of a script, after deepening and before emerg
 
 **Spot it by:** transition line after the deepener: 'and now', 'while you rest here', 'your mind is open'; future-tense or posthypnotic language: 'from now on', 'each time you', 'whenever'; dense identity, trigger or belief statements on the file's topic; span ends at a recap, sealing passage or count-up.
 
-**Not to be confused with:** Deepener section (builds depth without delivering the file's content); Recap (restates suggestions already given rather than giving them); Convincer section (stages proof of trance or control, not the change itself).
+**Not to be confused with:** Deepener section (builds depth without delivering the file's content); Recap (restates suggestions already given rather than giving them).
 
 **Evidence:** clinical-tradition. Clinical scripts and research scales place the targeted suggestions after the induction, though suggestions also work with no induction; the ordering and number of suggestions within the section is convention, not tested.
 
 **Intent:** acting on it later.
 
 **Why it works:** Direct verbal suggestion, Hypnotic suggestibility, Posthypnotic suggestion.
-
-
-### Convincer section *(structure)*
-
-Also called: test phase, proof section, convincer phase.
-
-The convincer section is a bounded part of a script given over to suggested phenomena used as proof: eyelid lock, rigid arm, stuck hand, number amnesia, a trigger test. It is labelled as a span; the convincers inside are labelled from the convincers family. It usually sits between the deepener and the suggestion section, or after the suggestion section to prove a new trigger works.
-
-**How:** Pick convincers that are very likely to succeed for the depth reached; a failed test does more harm than no test. Set up the suggestion, invite the attempt with permission to fail framed in advance, ratify the result, then cancel it explicitly before moving on. Keep the section short, and follow it with a line that links the proof to what comes next ('and because that worked, the rest will too').
-
-> Your eyelids are so relaxed now that they simply won't open. Go ahead and try, and find they stay closed.
-
-> That's right. Now stop trying, let it go, and relax even deeper.
-
-> Your mind just showed you how well it responds. Everything that follows will work just as easily.
-
-**Spot it by:** 'go ahead and try', 'try to', 'you'll find you can't'; a lock, stuck, rigid or forgotten phenomenon followed by a test; explicit cancellation: 'stop trying', 'let it go', 'back to normal'; a bridge line using the success as evidence for later suggestions.
-
-**Not to be confused with:** Convincer (the single device; this is the span that stages one or more of them); Suggestibility test (done before induction, in waking state, to show responsiveness); Suggestion section (delivers the file's content rather than proof of trance).
-
-**Evidence:** clinical-tradition. Challenge items are standard in research scales and stage practice; that passing one raises later responsiveness is widely taught but not well tested.
-
-**Intent:** expecting it to work.
-
-**Why it works:** Ideomotor effect, Self-perception theory.
 
 
 ### Emergence section *(structure)*

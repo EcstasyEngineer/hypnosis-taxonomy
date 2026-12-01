@@ -267,7 +267,7 @@ function kindPage(k) {
   const page = listPage(`${home} / <a href="#/kind">By kind</a>`, KIND[k], KINDS[k], D.entries.filter(e => e.kind === k));
   if (k !== "structure") return page;
   const parts = Object.entries(STAGE_PART).map(([st, id]) => `${link(id)} (${stageTag(st)})`).join(", ");
-  return page + `<h2>Parts and shapes</h2><p>Six of these are session parts: the stretch of a script a labeler marks. Five of them are a stage seen from the script's side: ${parts}. The sixth, ${link("convincer-section")}, is a part but not a stage, because a test can sit anywhere in the work. The rest are shapes a whole session or passage can take (a loop, a series, a story frame) and belong to no one stage.</p>`;
+  return page + `<h2>Parts and shapes</h2><p>Five of these are session parts: a stage seen from the script's side, the stretch a labeler marks. ${parts}. The rest are shapes a whole session or passage can take (a loop, a series, a story frame) and belong to no one stage.</p>`;
 }
 function evidencePage(g) {
   const home = `<a href="#/">Devices</a>`;

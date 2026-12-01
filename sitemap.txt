@@ -447,7 +447,6 @@ https://ecstasyengineer.github.io/hypnosis-taxonomy/e/pretalk.html
 https://ecstasyengineer.github.io/hypnosis-taxonomy/e/induction-section.html
 https://ecstasyengineer.github.io/hypnosis-taxonomy/e/deepener-section.html
 https://ecstasyengineer.github.io/hypnosis-taxonomy/e/suggestion-section.html
-https://ecstasyengineer.github.io/hypnosis-taxonomy/e/convincer-section.html
 https://ecstasyengineer.github.io/hypnosis-taxonomy/e/emergence-section.html
 https://ecstasyengineer.github.io/hypnosis-taxonomy/e/loop-structure.html
 https://ecstasyengineer.github.io/hypnosis-taxonomy/e/series-structure.html
