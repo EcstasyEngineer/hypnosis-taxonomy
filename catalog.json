@@ -13955,8 +13955,7 @@
   "parent": "rhetoric-sound",
   "name": "Parallelism",
   "aliases": [
-   "parallel structure",
-   "isocolon"
+   "parallel structure"
   ],
   "summary": "Write successive clauses or sentences in the same grammatical shape so they read as a set.",
   "cues": [
@@ -13992,11 +13991,11 @@
   "id": "tricolon",
   "kind": "unit",
   "parent": "rhetoric-sound",
-  "name": "Rule of three",
+  "name": "Tricolon",
   "aliases": [
-   "tricolon",
    "triad",
-   "three-part list"
+   "three-part list",
+   "rule of three"
   ],
   "summary": "Group items, clauses or phrases in threes so the set feels complete.",
   "cues": [
@@ -14053,13 +14052,12 @@
   "id": "gradatio",
   "kind": "unit",
   "parent": "rhetoric-sound",
-  "name": "Gradatio",
+  "name": "Anadiplosis",
   "aliases": [
-   "climax",
-   "anadiplosis",
-   "chain linking"
+   "chain linking",
+   "gradatio"
   ],
-  "summary": "Begin each clause with the end of the one before and go one step further each time.",
+  "summary": "Begin a clause with the word or phrase that ended the one before, usually several times in a chain.",
   "cues": [
    "the last word of one clause repeated as the first word of the next",
    "chains of 'X brings Y, Y brings Z'",
@@ -14072,15 +14070,15 @@
    },
    {
     "id": "contingent-suggestion",
-    "why": "contingent suggestion attaches a response to an ongoing event; gradatio is the repeated-word chain"
+    "why": "contingent suggestion attaches a response to an ongoing event; anadiplosis is the repeated-word chain"
    },
    {
     "id": "cause-effect-claim",
-    "why": "cause-effect is the assertion that X makes or brings Y; gradatio is the carrying of the last term of one clause into the start of the next. A chain of 'X brings Y, Y brings Z' takes both labels"
+    "why": "cause-effect is the assertion that X makes or brings Y; anadiplosis is the carrying of the last term of one clause into the start of the next. A chain of 'X brings Y, Y brings Z' takes both labels"
    },
    {
     "id": "parallelism",
-    "why": "parallelism repeats the clause shape with new words; gradatio needs the end word of one clause repeated at the head of the next"
+    "why": "parallelism repeats the clause shape with new words; anadiplosis needs the end word of one clause repeated at the head of the next"
    }
   ],
   "detectable_from": "wording"
@@ -14226,8 +14224,7 @@
   "aliases": [
    "soft sounds",
    "s sounds",
-   "sibilance",
-   "consonance"
+   "sibilance"
   ],
   "summary": "Repeat the same initial consonant, or soft hissing and humming sounds, across nearby words.",
   "cues": [
