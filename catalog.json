@@ -25,25 +25,26 @@
    },
    {
     "id": "eye-contact-imagery",
-    "why": "gaze capture uses imagined or on-screen eyes as an attention hold, not a tiring stare at a neutral point"
+    "why": "hypnotic gaze uses imagined or on-screen eyes as an attention hold, not a tiring stare at a neutral point"
    },
    {
     "id": "narrowing-attention",
     "why": "narrowing says everything else fades; fixation gives the eyes one physical target"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "wording"
  },
  {
   "id": "pendulum-fixation",
   "kind": "variant",
   "parent": "eye-fixation",
-  "name": "Pendulum / pocket watch",
+  "name": "Pendulum fixation",
   "aliases": [
    "pocketwatch",
    "swinging watch",
    "pendant",
-   "pendulum induction"
+   "pendulum induction",
+   "pocket watch"
   ],
   "summary": "Have the listener follow a swinging object with their eyes until the eyes tire.",
   "cues": [
@@ -67,7 +68,7 @@
     "why": "the Chevreul pendulum is held by the listener to show ideomotor movement, not watched to tire the eyes"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "wording"
  },
  {
   "id": "spiral-fixation",
@@ -101,13 +102,13 @@
     "why": "descent imagery deepens after trance starts; the spiral is the fixation target that starts it"
    }
   ],
-  "text_detectable": "partial"
+  "detectable_from": "wording"
  },
  {
   "id": "candle-fixation",
   "kind": "variant",
   "parent": "eye-fixation",
-  "name": "Candle / light fixation",
+  "name": "Candle fixation",
   "aliases": [
    "flame gazing",
    "candle induction",
@@ -131,12 +132,12 @@
     "why": "the spiral is a moving graphic; the flame is a near-still light source"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "wording"
  },
  {
   "id": "eye-roll-induction",
-  "kind": "variant",
-  "parent": "eye-fixation",
+  "kind": "unit",
+  "parent": "induction",
   "name": "Eye roll",
   "aliases": [
    "Spiegel eye roll",
@@ -165,12 +166,12 @@
     "why": "eye-closure suggests heaviness until the lids close; here closing is a deliberate step"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "wording"
  },
  {
   "id": "peripheral-vision-induction",
-  "kind": "variant",
-  "parent": "eye-fixation",
+  "kind": "unit",
+  "parent": "induction",
   "name": "Peripheral vision",
   "aliases": [
    "hakalau",
@@ -199,7 +200,7 @@
     "why": "5-4-3-2-1 names individual seen items in turn; this holds the whole field with no naming"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "wording"
  },
  {
   "id": "eye-closure",
@@ -233,7 +234,7 @@
     "why": "that deepener spreads heaviness through the body; this one targets the lids and ends in closing"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "wording"
  },
  {
   "id": "progressive-relaxation",
@@ -268,7 +269,7 @@
     "why": "that is a depth cue for the whole body, without an ordered tour"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "passage"
  },
  {
   "id": "tension-release",
@@ -302,12 +303,12 @@
     "why": "that pairs two suggested experiences in one sentence; this is a physical act followed by its release"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "wording"
  },
  {
   "id": "autogenic-phrases",
-  "kind": "variant",
-  "parent": "progressive-relaxation",
+  "kind": "unit",
+  "parent": "induction",
   "name": "Autogenic phrases",
   "aliases": [
    "autogenic training",
@@ -334,9 +335,13 @@
    {
     "id": "mantra",
     "why": "a mantra is one phrase repeated for its own sake; these are a sequence of formulae that move through the body"
+   },
+   {
+    "id": "progressive-relaxation",
+    "why": "Passively repeating a sensation formula does not instruct successive muscle groups to loosen."
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "wording"
  },
  {
   "id": "body-scan",
@@ -369,7 +374,7 @@
     "why": "sensation focus picks one sensation and stays with it"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "passage"
  },
  {
   "id": "breath-induction",
@@ -378,7 +383,6 @@
   "name": "Breath-focus induction",
   "aliases": [
    "breathing induction",
-   "breath pacing",
    "breath-counting induction"
   ],
   "summary": "Use attention to the breath, or a paced breathing pattern, as the way into trance.",
@@ -407,7 +411,7 @@
     "why": "'take a breath for me' used as a small order is compliance building, not breath as the trance route"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "wording"
  },
  {
   "id": "counting-induction",
@@ -445,7 +449,7 @@
     "why": "a count upward that restores alertness ends the session"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "passage"
  },
  {
   "id": "visualization-induction",
@@ -479,7 +483,7 @@
     "why": "descent imagery maps downward movement to depth after trance has begun"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "passage"
  },
  {
   "id": "confusion-induction",
@@ -512,7 +516,7 @@
     "why": "a rapid induction uses a sudden interruption of seconds, not a sustained verbal tangle"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "passage"
  },
  {
   "id": "overload-induction",
@@ -546,7 +550,7 @@
     "why": "5-4-3-2-1 lists sense items one after another in a set pattern, not all at once"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "passage"
  },
  {
   "id": "rapid-induction",
@@ -581,17 +585,17 @@
     "why": "a startle alone is that unit; here it is used to open a moment for 'sleep'"
    }
   ],
-  "text_detectable": "partial"
+  "detectable_from": "wording"
  },
  {
   "id": "handshake-induction",
   "kind": "variant",
   "parent": "rapid-induction",
-  "name": "Handshake interrupt",
+  "name": "Handshake induction",
   "aliases": [
    "Erickson handshake",
    "Bandler handshake",
-   "handshake induction"
+   "handshake interrupt"
   ],
   "summary": "Start a handshake, break it off partway, and suggest trance while the listener's hand hangs with no next step.",
   "cues": [
@@ -615,7 +619,7 @@
     "why": "the hand drop removes a support the listener is pressing on; the handshake breaks a social routine"
    }
   ],
-  "text_detectable": "partial"
+  "detectable_from": "wording"
  },
  {
   "id": "hand-drop-induction",
@@ -649,7 +653,7 @@
     "why": "the handshake leaves the hand suspended; here it falls"
    }
   ],
-  "text_detectable": "partial"
+  "detectable_from": "wording"
  },
  {
   "id": "arm-pull-induction",
@@ -674,14 +678,14 @@
    },
    {
     "id": "handshake-induction",
-    "why": "the handshake interrupt breaks a social routine without any pull"
+    "why": "the handshake induction breaks a social routine without any pull"
    },
    {
     "id": "physical-deepener",
     "why": "the deepener drops a relaxed limb; the pull is the inducing startle"
    }
   ],
-  "text_detectable": "partial"
+  "detectable_from": "wording"
  },
  {
   "id": "conversational-induction",
@@ -716,17 +720,17 @@
     "why": "an indirect suggestion is a single phrasing; this is an induction built from many"
    }
   ],
-  "text_detectable": "partial"
+  "detectable_from": "passage"
  },
  {
   "id": "covert-induction",
   "kind": "unit",
   "parent": "induction",
-  "name": "Unannounced induction",
+  "name": "Covert induction",
   "aliases": [
-   "covert induction",
    "disguised induction",
-   "stealth induction"
+   "stealth induction",
+   "unannounced induction"
   ],
   "summary": "Run an induction while presenting it as something else, such as a story, an exercise or a relaxation tip.",
   "cues": [
@@ -750,7 +754,7 @@
     "why": "that delivers suggestions through a described third person, with or without concealment"
    }
   ],
-  "text_detectable": "partial"
+  "detectable_from": "passage"
  },
  {
   "id": "revivification-induction",
@@ -784,17 +788,17 @@
     "why": "that compares trance to everyday absorption to normalize it, without reliving a specific memory"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "wording"
  },
  {
   "id": "pretend-induction",
   "kind": "unit",
   "parent": "induction",
-  "name": "Pretend / as-if induction",
+  "name": "Pretend induction",
   "aliases": [
-   "act as if",
    "fake it till you make it induction",
-   "pretend game"
+   "pretend game",
+   "as-if induction"
   ],
   "summary": "Ask the listener to pretend to be hypnotized and act the part; the acting turns into the response.",
   "cues": [
@@ -818,7 +822,7 @@
     "why": "the eyelid lock is the tested convincer; pretending is one way of setting it up"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "wording"
  },
  {
   "id": "repetition-induction",
@@ -851,7 +855,7 @@
     "why": "monotony is uneventful delivery of any content; this is literal repetition of one phrase"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "passage"
  },
  {
   "id": "ideomotor-induction",
@@ -884,7 +888,7 @@
     "why": "puppeteering says the speaker moves the body as proof of control; here the movement is the entry procedure"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "wording"
  },
  {
   "id": "arm-levitation",
@@ -919,7 +923,7 @@
     "why": "magnetic hands draws two hands together sideways; levitation lifts one hand"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "wording"
  },
  {
   "id": "magnetic-hands",
@@ -953,7 +957,7 @@
     "why": "levitation lifts one hand slowly; this draws two together quickly"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "wording"
  },
  {
   "id": "elman-induction",
@@ -988,7 +992,7 @@
     "why": "losing the numbers is the final step on its own; the recipe is the whole sequence"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "passage"
  },
  {
   "id": "betty-erickson-induction",
@@ -1024,7 +1028,7 @@
     "why": "pacing is any verifiable statement; this is a fixed pattern of them used as a whole induction"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "passage"
  },
  {
   "id": "double-induction",
@@ -1058,7 +1062,7 @@
     "why": "a subliminal track is mixed below easy hearing; both voices here are fully audible"
    }
   ],
-  "text_detectable": "partial"
+  "detectable_from": "passage"
  },
  {
   "id": "kinesthetic-induction",
@@ -1096,7 +1100,7 @@
     "why": "arousal focus is this same method with arousal as the sensation"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "passage"
  },
  {
   "id": "arousal-induction",
@@ -1130,7 +1134,7 @@
     "why": "same method with a neutral sensation such as warmth or weight"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "passage"
  },
  {
   "id": "reinduction-trigger",
@@ -1169,7 +1173,7 @@
     "why": "a trigger test fires any trigger in-session to prove it; this fires the trance cue as the session's opening"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "relationship"
  },
  {
   "id": "induction-by-reading",
@@ -1204,7 +1208,7 @@
     "why": "naming the technique is commentary on method; this describes the reader's act of reading in order to pace it"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "wording"
  },
  {
   "id": "waking-hypnosis",
@@ -1242,7 +1246,7 @@
     "why": "a test before the induction claims no trance; here the same exercises are the induction and are followed by working suggestions"
    }
   ],
-  "text_detectable": "partial"
+  "detectable_from": "passage"
  },
  {
   "id": "gateway-induction",
@@ -1253,7 +1257,6 @@
    "Monroe Gateway",
    "Gateway Experience",
    "Gateway Process",
-   "Focus 10",
    "Hemi-Sync induction"
   ],
   "summary": "The Monroe Institute sequence: box away concerns, breathe with a sustained hum, recite an affirmation, then count the body to sleep while the mind stays awake, over binaural tones.",
@@ -1279,7 +1282,7 @@
     "why": "that is a region-by-region relaxation used alone; here it is one counted step after three preparatory ones"
    }
   ],
-  "text_detectable": "partial"
+  "detectable_from": "passage"
  },
  {
   "id": "countdown-deepener",
@@ -1325,7 +1328,7 @@
     "why": "that is how a sentence is built; a command inside the count takes both labels"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "passage"
  },
  {
   "id": "staircase-deepener",
@@ -1367,12 +1370,12 @@
     "why": "that is the sentence form 'with each X, Y'; a sentence tying each step to depth takes both labels"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "wording"
  },
  {
   "id": "false-bottom",
-  "kind": "variant",
-  "parent": "staircase-deepener",
+  "kind": "unit",
+  "parent": "deepening",
   "name": "False bottom",
   "aliases": [
    "bottomless descent",
@@ -1402,7 +1405,7 @@
     "why": "fractionation brings the listener partly up before each drop; here there is no rise, only a further drop"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "passage"
  },
  {
   "id": "fractionation",
@@ -1437,7 +1440,7 @@
     "why": "the whole session built on wake-and-drop cycles; label the unit for a passage"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "passage"
  },
  {
   "id": "breath-deepener",
@@ -1474,7 +1477,7 @@
     "why": "a delivery choice about timing the voice, not a suggestion in the text"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "wording"
  },
  {
   "id": "deepening-by-linkage",
@@ -1509,13 +1512,13 @@
     "why": "narrows attention to the voice without claiming the voice deepens"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "wording"
  },
  {
   "id": "silence-deepener",
   "kind": "unit",
   "parent": "deepening",
-  "name": "Silence / pause deepener",
+  "name": "Silence deepener",
   "aliases": [
    "deepening by silence",
    "quiet time",
@@ -1544,7 +1547,7 @@
     "why": "also uses a gap, but suggests the gap feels far longer than it is"
    }
   ],
-  "text_detectable": "partial"
+  "detectable_from": "passage"
  },
  {
   "id": "losing-numbers",
@@ -1579,7 +1582,7 @@
     "why": "gives the mind a counting job to occupy it; here the job is suggested away"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "wording"
  },
  {
   "id": "depth-scale",
@@ -1615,7 +1618,7 @@
     "why": "the general imagined dial or switch for any quantity; label both when the dial sets depth"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "wording"
  },
  {
   "id": "cognitive-quieting",
@@ -1652,13 +1655,13 @@
     "why": "a lasting change in the ability to think; this is a passing quiet inside the session"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "wording"
  },
  {
   "id": "heaviness-lightness",
   "kind": "unit",
   "parent": "deepening",
-  "name": "Heaviness / floating",
+  "name": "Heaviness and floating",
   "aliases": [
    "sinking into the bed",
    "floating away",
@@ -1700,7 +1703,7 @@
     "why": "a local feeling in a named place with no depth claim; whole-body weight or floating is this entry"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "wording"
  },
  {
   "id": "physical-deepener",
@@ -1735,7 +1738,7 @@
     "why": "the arm is made rigid as proof; here it is made limp and falls"
    }
   ],
-  "text_detectable": "partial"
+  "detectable_from": "wording"
  },
  {
   "id": "pleasure-deepener",
@@ -1777,7 +1780,7 @@
     "why": "uses arousal as the focus that starts trance"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "wording"
  },
  {
   "id": "vicarious-deepening",
@@ -1816,7 +1819,7 @@
     "why": "cites what others do as a reason; here the other's experience is narrated for the listener to mirror"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "passage"
  },
  {
   "id": "nested-trance",
@@ -1856,7 +1859,7 @@
     "why": "someone else is described going under; here the listener's own imagined self is induced"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "passage"
  },
  {
   "id": "approach-deepener",
@@ -1892,18 +1895,19 @@
     "why": "a count ties depth to numbers; an approach ties it to distance, and a counted approach takes both labels"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "wording"
  },
  {
   "id": "count-up-emergence",
   "kind": "unit",
   "parent": "emergence",
-  "name": "Count-up wake",
+  "name": "Counted wake",
   "aliases": [
    "count-up",
    "one to five",
    "counting out",
-   "wake-up count"
+   "wake-up count",
+   "count-up wake"
   ],
   "summary": "Count upward, usually one to five, giving each number a step of returning alertness, and end on a clear wake instruction.",
   "cues": [
@@ -1931,19 +1935,20 @@
     "why": "numbers that only mark off content, with no return to alertness; a count that wakes takes this label alone and not counted passage as well"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "wording"
  },
  {
   "id": "suggestion-sealing",
   "kind": "unit",
   "parent": "emergence",
-  "name": "Sealing suggestions before waking",
+  "name": "Suggestion sealing",
   "aliases": [
    "locking in",
    "carry this with you",
    "sealing",
    "lock it in",
-   "everything stays"
+   "everything stays",
+   "sealing suggestions before waking"
   ],
   "summary": "Just before waking, state that the session's suggestions stay in place and keep working afterward.",
   "cues": [
@@ -1967,7 +1972,7 @@
     "why": "that asserts irreversibility of a change; sealing says the suggestions carry past the wake"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "wording"
  },
  {
   "id": "partial-emergence",
@@ -2004,7 +2009,7 @@
     "why": "that follows a full wake and fires later on a cue; here the trance itself is declared ongoing"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "wording"
  },
  {
   "id": "sleep-ending",
@@ -2040,7 +2045,7 @@
     "why": "'sleep' as a command there means trance, at the start, not real sleep at the end"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "passage"
  },
  {
   "id": "loop-ending",
@@ -2075,7 +2080,7 @@
     "why": "that repeats a short phrase to induce; this repeats the entire file"
    }
   ],
-  "text_detectable": "partial"
+  "detectable_from": "passage"
  },
  {
   "id": "reinduction-seed",
@@ -2115,7 +2120,7 @@
     "why": "that tells the listener when to listen, not that listening will go deeper"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "wording"
  },
  {
   "id": "self-paced-emergence",
@@ -2154,7 +2159,7 @@
     "why": "label the exit as self-paced wake; add implied directive only when the sentence has all three parts (time clause, inner task, outward signal such as the eyes opening)"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "wording"
  },
  {
   "id": "gentle-reorientation",
@@ -2196,18 +2201,18 @@
     "why": "that declares the scene's claims and roles fiction that ends with the session; this restores body, senses and orientation"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "wording"
  },
  {
   "id": "positive-closing-suggestions",
   "kind": "unit",
   "parent": "emergence",
-  "name": "Wellbeing suggestions",
+  "name": "Ego strengthening",
   "aliases": [
-   "ego strengthening",
    "ego-strengthening suggestions",
    "feel good",
-   "general wellbeing suggestions"
+   "general wellbeing suggestions",
+   "wellbeing suggestions"
   ],
   "summary": "Before waking, give general suggestions of calm, good sleep, confidence and feeling well for the rest of the day.",
   "cues": [
@@ -2220,7 +2225,7 @@
   "not_this": [
    {
     "id": "posthypnotic-suggestion",
-    "why": "specifies a particular response to occur after the session, with or without a cue; wellbeing suggestions give general wishes for calm, rest or confidence after waking"
+    "why": "specifies a particular response to occur after the session, with or without a cue; ego strengthening give general wishes for calm, rest or confidence after waking"
    },
    {
     "id": "suggestion-sealing",
@@ -2235,7 +2240,7 @@
     "why": "a closing suggestion about the next session (faster, deeper), not about the listener's day"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "wording"
  },
  {
   "id": "conditional-wake",
@@ -2272,7 +2277,7 @@
     "why": "that attaches dread to stopping; a conditional wake asserts the listener cannot stop yet, with no threat attached"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "wording"
  },
  {
   "id": "direct-suggestion",
@@ -2319,7 +2324,7 @@
     "why": "the deepener is what the count does; a command or flat statement inside the count is still a direct suggestion and takes both labels"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "wording"
  },
  {
   "id": "indirect-suggestion",
@@ -2353,7 +2358,7 @@
     "why": "metaphor carries the suggestion in a parallel story or image; label that when a story is present"
    }
   ],
-  "text_detectable": "partial"
+  "detectable_from": "passage"
  },
  {
   "id": "permissive-suggestion",
@@ -2389,7 +2394,7 @@
     "why": "indirect suggestion does not state the response to the listener at all"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "wording"
  },
  {
   "id": "contingent-suggestion",
@@ -2433,7 +2438,7 @@
     "why": "'with each step down, deeper' is descent imagery and is also built as a contingent suggestion; label both"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "wording"
  },
  {
   "id": "stepwise-doubling",
@@ -2473,7 +2478,7 @@
     "why": "that says an installed cue grows stronger with each use; this multiplies the present state, not the strength of a cue"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "wording"
  },
  {
   "id": "compound-suggestion",
@@ -2511,7 +2516,7 @@
     "why": "polysyndeton is a long run of 'and' clauses for rhythm, without the true-then-suggested pairing"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "wording"
  },
  {
   "id": "truism",
@@ -2546,7 +2551,7 @@
     "why": "that labels the 'every/always' word and need not be true"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "wording"
  },
  {
   "id": "embedded-command",
@@ -2583,7 +2588,7 @@
     "why": "a direct suggestion is an imperative standing as its own sentence"
    }
   ],
-  "text_detectable": "partial"
+  "detectable_from": "wording"
  },
  {
   "id": "interspersal",
@@ -2621,7 +2626,7 @@
     "why": "that labels one sentence giving a thing a human feeling; interspersal is the pattern across the passage"
    }
   ],
-  "text_detectable": "partial"
+  "detectable_from": "passage"
  },
  {
   "id": "embedded-question",
@@ -2658,7 +2663,7 @@
     "why": "mind reading claims to know what the listener thinks; this states what the speaker does not know"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "wording"
  },
  {
   "id": "conversational-postulate",
@@ -2696,7 +2701,7 @@
     "why": "agreement harvest wants a stated yes; this wants the action"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "wording"
  },
  {
   "id": "tag-question",
@@ -2734,7 +2739,7 @@
     "why": "a yes set is a run of items each getting a yes; a tag is one device that may be used inside it"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "wording"
  },
  {
   "id": "negative-suggestion",
@@ -2773,13 +2778,13 @@
     "why": "when the target response itself sits under a negation, with or without 'yet', label it here; keep implication for inferences carried some other way (a limit, a remark about other people, a permission)"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "wording"
  },
  {
   "id": "not-doing-not-knowing",
   "kind": "unit",
   "parent": "suggestion-form",
-  "name": "Not doing / not knowing",
+  "name": "Not knowing, not doing",
   "aliases": [
    "you don't need to",
    "without knowing how",
@@ -2809,7 +2814,7 @@
     "why": "permission says a held-back response is okay; this says no action is required at all"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "wording"
  },
  {
   "id": "open-ended-suggestion",
@@ -2843,12 +2848,12 @@
     "why": "a bind offers named alternatives that all lead to one outcome; here the outcome itself is left open"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "wording"
  },
  {
   "id": "covering-all-possibilities",
-  "kind": "variant",
-  "parent": "open-ended-suggestion",
+  "kind": "unit",
+  "parent": "suggestion-form",
   "name": "Covering all possibilities",
   "aliases": [
    "all classes of response",
@@ -2875,18 +2880,21 @@
    {
     "id": "failure-reframing",
     "why": "no-fail framing is a blanket statement that anything is right, without listing the possibilities"
+   },
+   {
+    "id": "open-ended-suggestion",
+    "why": "Open-ended suggestion leaves the response unnamed. This device names the alternatives exhaustively, including no response."
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "wording"
  },
  {
   "id": "implied-directive",
-  "kind": "unit",
+  "kind": "recipe",
   "parent": "suggestion-form",
   "name": "Implied directive",
   "aliases": [
    "as soon as... then",
-   "when your unconscious is ready, your finger will lift",
    "signal-contingent directive"
   ],
   "summary": "Say that when an inner response is complete, a small outward signal will occur by itself.",
@@ -2911,7 +2919,7 @@
     "why": "that labels the time clause alone; the implied directive adds the behavioral signal of completion"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "wording"
  },
  {
   "id": "posthypnotic-suggestion",
@@ -2921,8 +2929,7 @@
   "aliases": [
    "post-hypnotic",
    "PHS",
-   "post-hypnotic suggestion",
-   "posthypnotic cue"
+   "post-hypnotic suggestion"
   ],
   "summary": "Suggest during the session a response that is to occur after it ends, usually when a named cue appears.",
   "cues": [
@@ -2947,10 +2954,10 @@
    },
    {
     "id": "habit-cue",
-    "why": "habit stacking attaches a deliberate behavior to a daily cue as a plan; the posthypnotic response is suggested as automatic"
+    "why": "implementation intention attaches a deliberate behavior to a daily cue as a plan; the posthypnotic response is suggested as automatic"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "wording"
  },
  {
   "id": "quoted-suggestion",
@@ -2989,7 +2996,7 @@
     "why": "citing an expert lends weight to a claim; the quotes pattern uses the citation as cover for a direct suggestion"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "wording"
  },
  {
   "id": "my-friend-john",
@@ -3027,7 +3034,7 @@
     "why": "covert induction is any induction framed as something else; this is one specific way of doing it"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "passage"
  },
  {
   "id": "challenge-suggestion",
@@ -3070,7 +3077,7 @@
     "why": "a 'the harder you try, the...' line with no invitation to test a named inability is the comparative yoke, not a challenge"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "wording"
  },
  {
   "id": "the-more-the-more",
@@ -3082,11 +3089,7 @@
    "yoked suggestion",
    "the more the more",
    "the more... the less",
-   "correlative suggestion",
-   "Arousal as leverage",
-   "horny is suggestible",
-   "the more aroused the more you agree",
-   "arousal lowers resistance"
+   "correlative suggestion"
   ],
   "summary": "State that as one thing increases, another increases or decreases with it.",
   "cues": [
@@ -3118,7 +3121,7 @@
     "why": "when the first term is resisting, fighting or trying not to respond, label that entry; this one covers every other pairing"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "wording"
  },
  {
   "id": "compounding-loop",
@@ -3152,7 +3155,7 @@
     "why": "says each accepted suggestion strengthens the others, not that two states feed each other"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "wording"
  },
  {
   "id": "resistance-deepens",
@@ -3162,8 +3165,7 @@
   "aliases": [
    "resistance loses",
    "struggling makes it stronger",
-   "the more you fight it",
-   "law of reversed effort"
+   "the more you fight it"
   ],
   "summary": "Declare that the effort of resisting itself strengthens the effect, so fighting it feeds it.",
   "cues": [
@@ -3186,7 +3188,7 @@
     "why": "resistance as participation calls resistance useful without claiming it backfires"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "wording"
  },
  {
   "id": "ratification",
@@ -3225,12 +3227,12 @@
     "why": "a tag asks the listener to confirm; ratification is the speaker confirming"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "wording"
  },
  {
   "id": "ratifying-trance-signs",
-  "kind": "variant",
-  "parent": "ratification",
+  "kind": "unit",
+  "parent": "suggestion-form",
   "name": "Pacing trance signs",
   "aliases": [
    "ratifying trance",
@@ -3264,7 +3266,7 @@
     "why": "a convincer stages a suggested phenomenon as proof; this entry interprets an ordinary sign of settling as evidence of trance"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "wording"
  },
  {
   "id": "apposition-of-opposites",
@@ -3307,7 +3309,7 @@
     "why": "that yokes any two amounts with 'the more..., the more/less'; label this entry only when the two halves are opposite experiences that are both being suggested, and both labels when such a pair is written in the comparative form"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "wording"
  },
  {
   "id": "suggestion-by-question",
@@ -3350,7 +3352,7 @@
     "why": "ask-and-answer has the speaker answer at once; here the answer is left to the listener"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "wording"
  },
  {
   "id": "repetition-of-suggestion",
@@ -3400,16 +3402,15 @@
     "why": "consecutive lines sharing only their opening words; this entry is for a suggestion's content coming back"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "passage"
  },
  {
   "id": "deepening-by-repetition",
-  "kind": "variant",
-  "parent": "repetition-of-suggestion",
+  "kind": "unit",
+  "parent": "suggestion-form",
   "name": "Deeper and deeper",
   "aliases": [
    "repetition deepener",
-   "deeper and deeper",
    "down and down"
   ],
   "summary": "Repeat depth words such as deeper, down, further, sinking many times through a passage, with no other mechanism.",
@@ -3437,7 +3438,7 @@
     "why": "a repeated phrase or loop used to start trance"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "passage"
  },
  {
   "id": "suggestion-compounding",
@@ -3476,7 +3477,7 @@
     "why": "the self-reinforcing loop yokes two states to feed each other; compounding is about acceptance of suggestions"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "wording"
  },
  {
   "id": "reason-giving",
@@ -3515,7 +3516,7 @@
     "why": "contingent wording links by time ('as', 'when'), not by justification"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "wording"
  },
  {
   "id": "sensory-specific-language",
@@ -3551,7 +3552,7 @@
    },
    {
     "id": "synesthesia",
-    "why": "sense crossing describes one sense in terms of another; this stays within each sense"
+    "why": "synaesthetic metaphor describes one sense in terms of another; this stays within each sense"
    },
    {
     "id": "suggested-sensation",
@@ -3566,7 +3567,7 @@
     "why": "a sensation described moving through the body takes that label alone"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "wording"
  },
  {
   "id": "first-person-scripting",
@@ -3613,7 +3614,7 @@
     "why": "autogenic phrases are the specific heavy-and-warm formulae used as an induction"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "wording"
  },
  {
   "id": "affirmation",
@@ -3649,7 +3650,7 @@
     "why": "first-person formulae about body sensations used as an induction, not self-evaluations"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "wording"
  },
  {
   "id": "breathe-in-breathe-out",
@@ -3685,7 +3686,7 @@
     "why": "apposition sets two opposite experiences side by side in any wording; here the opposites are mapped onto the two halves of the breath"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "wording"
  },
  {
   "id": "presupposition-unit",
@@ -3733,7 +3734,7 @@
     "why": "a clause holding something already true or checkable assumes nothing new; label a presupposition only when what is assumed is a response the script wants and has not shown to be there"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "wording"
  },
  {
   "id": "temporal-presupposition",
@@ -3772,7 +3773,7 @@
     "why": "a phase verb inside a time clause ('as you begin to sink') takes this label alone"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "wording"
  },
  {
   "id": "ordinal-presupposition",
@@ -3807,7 +3808,7 @@
     "why": "'again' alone stays here; label suggested memory when the script goes on to describe an earlier occasion that did not happen"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "wording"
  },
  {
   "id": "awareness-presupposition",
@@ -3847,18 +3848,19 @@
     "why": "'notice how easily' has both triggers; the awareness verb governs, so the sentence takes this label alone"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "wording"
  },
  {
   "id": "adverb-presupposition",
   "kind": "variant",
   "parent": "presupposition-unit",
-  "name": "Adverb / adjective presupposition",
+  "name": "Adverb presupposition",
   "aliases": [
    "commentary adverb",
    "commentary adjective",
    "adverbial presupposition",
-   "easily/deeply/already/still"
+   "easily/deeply/already/still",
+   "adjective presupposition"
   ],
   "summary": "Attach an adverb or adjective of manner, degree or attitude to the response, so the response is assumed and only its quality is open.",
   "cues": [
@@ -3887,7 +3889,7 @@
     "why": "'notice how easily' has both triggers; the awareness verb governs, so the sentence takes that label alone"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "wording"
  },
  {
   "id": "change-of-state-presupposition",
@@ -3926,7 +3928,7 @@
     "why": "a phase verb inside a time clause ('as you begin to sink') takes the time-clause label alone"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "wording"
  },
  {
   "id": "presupposed-completion",
@@ -3975,7 +3977,7 @@
     "why": "'already' with a present verb ('you are already relaxing') comments on a response in progress; with a past or perfect verb it is this entry alone"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "wording"
  },
  {
   "id": "loaded-question",
@@ -4022,7 +4024,7 @@
     "why": "a rhetorical question makes a point without seeking an answer; a loaded question solicits an answer that concedes its assumption"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "wording"
  },
  {
   "id": "implication",
@@ -4061,12 +4063,12 @@
     "why": "indirect suggestion is the general style, covering story and possibility; implication is one specific inference left to the listener"
    }
   ],
-  "text_detectable": "partial"
+  "detectable_from": "wording"
  },
  {
   "id": "if-then-implication",
-  "kind": "variant",
-  "parent": "implication",
+  "kind": "unit",
+  "parent": "presupposition",
   "name": "If-then implication",
   "aliases": [
    "conditional implication",
@@ -4097,9 +4099,13 @@
    {
     "id": "self-perception-proof",
     "why": "that points back at something already done; this sets the meaning before the act"
+   },
+   {
+    "id": "implication",
+    "why": "The conditional can explicitly say that closing one’s eyes signals readiness. The assigned meaning works even when the listener has nothing to infer."
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "wording"
  },
  {
   "id": "enthymeme",
@@ -4142,7 +4148,7 @@
     "why": "a cause-effect link asserts that X causes Y; this argues from X to Y through an unspoken rule"
    }
   ],
-  "text_detectable": "partial"
+  "detectable_from": "wording"
  },
  {
   "id": "assumed-common-ground",
@@ -4183,7 +4189,7 @@
     "why": "social proof cites what other people do; this cites agreement between speaker and listener"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "wording"
  },
  {
   "id": "nominalization",
@@ -4217,7 +4223,7 @@
     "why": "that tells the listener what their present state is called; a nominalization only refers to a state loosely"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "wording"
  },
  {
   "id": "unspecified-verb",
@@ -4249,7 +4255,7 @@
     "why": "deletion removes an object or topic from the sentence; here the verb itself is under-specified"
    }
   ],
-  "text_detectable": "partial"
+  "detectable_from": "wording"
  },
  {
   "id": "unspecified-referent",
@@ -4289,7 +4295,7 @@
     "why": "that describes a specific third person responding in detail; this names no one"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "wording"
  },
  {
   "id": "comparative-deletion",
@@ -4322,7 +4328,7 @@
     "why": "'even more' and 'still deeper' also presuppose a prior amount; label that when the point is the assumed earlier state, this when the point is the open standard"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "wording"
  },
  {
   "id": "lost-performative",
@@ -4360,7 +4366,7 @@
     "why": "normalizing says the response is common; this says it is good or right"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "wording"
  },
  {
   "id": "mind-reading",
@@ -4393,7 +4399,7 @@
     "why": "that names a likely objection in order to answer it; mind reading need not answer anything"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "wording"
  },
  {
   "id": "cause-effect-claim",
@@ -4427,7 +4433,7 @@
     "why": "there the 'because' clause gives grounds for doing or accepting what is asked; here a present event is said to produce a response that just happens. If the main clause is an instruction or a 'you can', it is reason-giving"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "wording"
  },
  {
   "id": "complex-equivalence",
@@ -4465,7 +4471,7 @@
     "why": "when X is something the listener voluntarily did and Y is what they want or are, label that; this covers the remaining X-means-Y claims"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "wording"
  },
  {
   "id": "universal-quantifier",
@@ -4476,8 +4482,7 @@
    "always",
    "every",
    "all",
-   "never",
-   "generalization"
+   "never"
   ],
   "summary": "Use all, every, always, never or nothing so the statement covers every case without exception.",
   "cues": [
@@ -4508,7 +4513,7 @@
     "why": "that specifically says any stimulus deepens trance; label that narrower device when the quantifier ranges over stimuli linked to deepening"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "wording"
  },
  {
   "id": "modal-operator",
@@ -4549,7 +4554,7 @@
     "why": "that asserts the outcome is certain as its whole point; a bare 'will' or 'must' inside another suggestion is the modal"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "wording"
  },
  {
   "id": "simple-deletion",
@@ -4582,19 +4587,19 @@
     "why": "there a noun is present but picks out no one in particular; here the element is absent altogether"
    }
   ],
-  "text_detectable": "partial"
+  "detectable_from": "wording"
  },
  {
   "id": "phonological-ambiguity",
   "kind": "unit",
   "parent": "vague-language",
-  "name": "Sound-alike ambiguity",
+  "name": "Phonological ambiguity",
   "aliases": [
-   "phonological ambiguity",
    "homophone",
    "your/you're",
    "by now/buy now",
-   "here/hear"
+   "here/hear",
+   "sound-alike ambiguity"
   ],
   "summary": "Use a word or phrase that sounds like a different word, so a second instruction is heard inside the sentence.",
   "cues": [
@@ -4617,7 +4622,7 @@
     "why": "an embedded command is plainly present in the wording; here the command exists only in the alternate hearing"
    }
   ],
-  "text_detectable": "partial"
+  "detectable_from": "wording"
  },
  {
   "id": "syntactic-ambiguity",
@@ -4625,8 +4630,7 @@
   "parent": "vague-language",
   "name": "Syntactic ambiguity",
   "aliases": [
-   "structural ambiguity",
-   "hypnotizing hypnotists"
+   "structural ambiguity"
   ],
   "summary": "Write a phrase whose grammar can be parsed two ways, so who does what to whom stays open.",
   "cues": [
@@ -4649,7 +4653,7 @@
     "why": "that depends on one word's two senses, not on grammar"
    }
   ],
-  "text_detectable": "partial"
+  "detectable_from": "wording"
  },
  {
   "id": "scope-ambiguity",
@@ -4680,18 +4684,18 @@
     "why": "'I wonder if' alone is an embedded question; this entry needs the trailing 'and' clause whose coverage is open"
    }
   ],
-  "text_detectable": "partial"
+  "detectable_from": "wording"
  },
  {
   "id": "punctuation-ambiguity",
   "kind": "unit",
   "parent": "vague-language",
-  "name": "Run-on ambiguity",
+  "name": "Punctuation ambiguity",
   "aliases": [
-   "punctuation ambiguity",
    "overlapping sentences",
    "pivot word",
-   "run-on sentence ambiguity"
+   "run-on sentence ambiguity",
+   "run-on ambiguity"
   ],
   "summary": "Let the last word of one sentence also be the first word of the next, so the two run together.",
   "cues": [
@@ -4715,17 +4719,17 @@
     "why": "that drops in an irrelevant statement; here the join, not the content, is what is odd"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "wording"
  },
  {
   "id": "selectional-restriction-violation",
   "kind": "unit",
   "parent": "vague-language",
-  "name": "Attributing feeling to things",
+  "name": "Selectional restriction violation",
   "aliases": [
-   "selectional restriction violation",
    "the chair can relax",
-   "displaced referent"
+   "displaced referent",
+   "attributing feeling to things"
   ],
   "summary": "Say that an object feels or does something only a person can, so the listener takes the statement as about themselves.",
   "cues": [
@@ -4748,7 +4752,7 @@
     "why": "that uses a generic human subject; this uses a non-human one"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "wording"
  },
  {
   "id": "double-meaning",
@@ -4782,7 +4786,7 @@
     "why": "interspersal scatters suggestion words through unrelated narrative; label double meaning when one word is doing two jobs at once"
    }
   ],
-  "text_detectable": "partial"
+  "detectable_from": "wording"
  },
  {
   "id": "pacing",
@@ -4821,11 +4825,11 @@
     "why": "that entry paces specific signs and claims they mean trance; plain pacing attaches no meaning"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "wording"
  },
  {
   "id": "pacing-and-leading",
-  "kind": "unit",
+  "kind": "recipe",
   "parent": "pacing-utilization",
   "name": "Pacing and leading",
   "aliases": [
@@ -4856,7 +4860,7 @@
     "why": "contingent suggestion makes the response depend on a specific event ('as X, then Y'); here the paces only lend credibility"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "wording"
  },
  {
   "id": "utilization",
@@ -4891,7 +4895,7 @@
     "why": "no-fail framing declares every outcome a success; utilization takes one specific behavior and puts it to use"
    }
   ],
-  "text_detectable": "partial"
+  "detectable_from": "wording"
  },
  {
   "id": "incorporation",
@@ -4925,7 +4929,7 @@
     "why": "the emergency clause that often follows is a separate safety device"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "wording"
  },
  {
   "id": "symptom-utilization",
@@ -4961,7 +4965,7 @@
     "why": "values linking ties a suggestion to what the listener cares about as a reason; this uses their material as the form of the suggestion"
    }
   ],
-  "text_detectable": "partial"
+  "detectable_from": "relationship"
  },
  {
   "id": "resistance-utilization",
@@ -4970,7 +4974,6 @@
   "name": "Using resistance",
   "aliases": [
    "utilizing resistance",
-   "polarity response",
    "resistance utilization"
   ],
   "summary": "Give the listener's resistance a task, so that resisting carries out the suggestion.",
@@ -4994,7 +4997,7 @@
     "why": "a reverse-set bind offers choices built for a contrary listener; using resistance needs no choice"
    }
   ],
-  "text_detectable": "partial"
+  "detectable_from": "wording"
  },
  {
   "id": "normalizing",
@@ -5002,7 +5005,6 @@
   "parent": "pacing-utilization",
   "name": "Normalizing",
   "aliases": [
-   "everyone does",
    "it's natural",
    "natural-state framing",
    "normalization",
@@ -5034,7 +5036,7 @@
     "why": "permission says the listener is allowed to respond; normalizing says the response is common"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "wording"
  },
  {
   "id": "trance-as-everyday",
@@ -5069,7 +5071,7 @@
     "why": "analogy is the general device of explaining by likeness; this is its specific use to make trance familiar"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "wording"
  },
  {
   "id": "permission-giving",
@@ -5105,7 +5107,7 @@
     "why": "there the listener asks the speaker for permission; here the speaker grants it unasked"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "wording"
  },
  {
   "id": "double-bind",
@@ -5116,12 +5118,7 @@
    "therapeutic double bind",
    "Ericksonian double bind",
    "no-lose bind",
-   "bind",
-   "Or presupposition",
-   "whether-or",
-   "either-or presupposition",
-   "alternative question",
-   "disjunctive presupposition"
+   "bind"
   ],
   "summary": "Offer two or more alternatives that all lead to the wanted response, so choosing any of them is accepting it.",
   "cues": [
@@ -5145,7 +5142,7 @@
     "why": "forced choice requires a pick from substantively different options; a double bind offers alternatives that share the target outcome, whether or not the listener is asked to pick one"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "wording"
  },
  {
   "id": "illusion-of-choice",
@@ -5181,7 +5178,7 @@
     "why": "that is an 'or' inside a sentence that moves on; here the listener is asked to actually choose"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "wording"
  },
  {
   "id": "conscious-unconscious-bind",
@@ -5215,7 +5212,7 @@
     "why": "an implied directive adds a time clause and a signal that the inner response has happened; it can contain this bind"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "wording"
  },
  {
   "id": "time-bind",
@@ -5250,7 +5247,7 @@
     "why": "label illusion of choice when the options differ in manner or place, not time"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "wording"
  },
  {
   "id": "non-sequitur-bind",
@@ -5283,7 +5280,7 @@
     "why": "chiasmus is the ABBA word order as style; here the reversal is offered as a choice between two things"
    }
   ],
-  "text_detectable": "partial"
+  "detectable_from": "wording"
  },
  {
   "id": "reverse-set-bind",
@@ -5318,7 +5315,7 @@
     "why": "a challenge invites an attempt expected to fail as proof; this uses established opposition or explicitly covers both reactions"
    }
   ],
-  "text_detectable": "partial"
+  "detectable_from": "passage"
  },
  {
   "id": "false-dilemma",
@@ -5353,7 +5350,7 @@
     "why": "forced choice asks the listener to pick; a false dilemma is a claim about what options exist and may ask for nothing"
    }
   ],
-  "text_detectable": "partial"
+  "detectable_from": "wording"
  },
  {
   "id": "forced-choice",
@@ -5392,7 +5389,7 @@
     "why": "a consent check offers stopping as a real, unpenalized option; a forced choice restricts the listener to the writer's list"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "wording"
  },
  {
   "id": "confusion-technique",
@@ -5426,7 +5423,7 @@
     "why": "that is one odd phrase plus a reframe in a request; this is a sustained passage plus a suggestion"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "wording"
  },
  {
   "id": "time-confusion",
@@ -5460,7 +5457,7 @@
     "why": "regression sends the listener to a specific earlier time; time confusion may precede it but is only the scrambling"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "wording"
  },
  {
   "id": "spatial-confusion",
@@ -5495,7 +5492,7 @@
     "why": "a single pun that serves the suggestion, not a pile-up meant to confuse"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "wording"
  },
  {
   "id": "double-negative-confusion",
@@ -5530,7 +5527,7 @@
     "why": "a clear statement that no effort is needed; negation is not stacked"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "wording"
  },
  {
   "id": "non-sequitur",
@@ -5564,7 +5561,7 @@
     "why": "shock relies on suddenness or intensity; a non sequitur is flat and only fails to follow"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "wording"
  },
  {
   "id": "wordplay-confusion",
@@ -5603,7 +5600,7 @@
     "why": "a single pun where both senses serve the suggestion"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "wording"
  },
  {
   "id": "pattern-interrupt",
@@ -5637,7 +5634,7 @@
     "why": "that is an induction that uses an interrupt plus a sleep command; this is the interrupt wherever it occurs"
    }
   ],
-  "text_detectable": "partial"
+  "detectable_from": "passage"
  },
  {
   "id": "cognitive-overload",
@@ -5671,18 +5668,19 @@
     "why": "dense detail that builds one scene to absorb the listener, not competing items to track"
    }
   ],
-  "text_detectable": "partial"
+  "detectable_from": "wording"
  },
  {
   "id": "shock-surprise",
   "kind": "unit",
   "parent": "confusion-overload",
-  "name": "Shock / surprise",
+  "name": "Surprise",
   "aliases": [
    "startle",
    "unexpected statement",
    "surprise technique",
-   "shock technique"
+   "shock technique",
+   "shock"
   ],
   "summary": "Insert one sudden, unexpected word, sound or claim, and place a suggestion right after it.",
   "cues": [
@@ -5710,7 +5708,7 @@
     "why": "that raises and then removes alarm as a two-step emotional move"
    }
   ],
-  "text_detectable": "partial"
+  "detectable_from": "wording"
  },
  {
   "id": "paradox",
@@ -5752,7 +5750,7 @@
     "why": "two opposites experienced side by side without contradiction"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "wording"
  },
  {
   "id": "incomplete-sentence",
@@ -5791,7 +5789,7 @@
     "why": "a complete promise or question whose answer is delayed for minutes, not a broken sentence"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "wording"
  },
  {
   "id": "boredom-monotony",
@@ -5834,7 +5832,7 @@
     "why": "outlasts active resistance by length; monotony keeps the material uneventful"
    }
   ],
-  "text_detectable": "partial"
+  "detectable_from": "passage"
  },
  {
   "id": "distraction-of-conscious-mind",
@@ -5873,12 +5871,12 @@
     "why": "suggests the critic relaxes or steps aside; here it is kept busy"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "wording"
  },
  {
   "id": "dual-task",
-  "kind": "variant",
-  "parent": "distraction-of-conscious-mind",
+  "kind": "unit",
+  "parent": "confusion-overload",
   "name": "Concurrent task",
   "aliases": [
    "count while listening",
@@ -5908,7 +5906,7 @@
     "why": "the writer counts and ties each number to depth; the listener is not given a competing task"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "wording"
  },
  {
   "id": "semantic-satiation",
@@ -5943,7 +5941,7 @@
     "why": "that loops one word through different senses and sound-alikes; this holds one word in one sense until the sense fades"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "wording"
  },
  {
   "id": "voice-focus",
@@ -5979,7 +5977,7 @@
     "why": "that entry restricts a response to this voice and no other; it is about who can evoke the response, not where attention is"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "wording"
  },
  {
   "id": "narrowing-attention",
@@ -6019,7 +6017,7 @@
     "why": "setting doubt aside gives doubts or worries a stated place to wait until later; narrowing lets them recede with everything else"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "wording"
  },
  {
   "id": "inward-focus",
@@ -6055,17 +6053,17 @@
     "why": "dissociation places the listener outside their experience watching it; inward focus places them inside it"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "wording"
  },
  {
   "id": "sensory-detail-immersion",
   "kind": "unit",
   "parent": "attention-absorption",
-  "name": "Sensory immersion",
+  "name": "Multi-sensory description",
   "aliases": [
    "immersive description",
-   "multi-sensory description",
-   "sensory saturation"
+   "sensory saturation",
+   "sensory immersion"
   ],
   "summary": "Describe a scene or sensation in dense detail across several senses so it takes over attention.",
   "cues": [
@@ -6090,10 +6088,10 @@
    },
    {
     "id": "narrative-transportation",
-    "why": "story absorption depends on story events and characters; immersion needs no plot"
+    "why": "immersive story depends on story events and characters; immersion needs no plot"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "wording"
  },
  {
   "id": "curiosity-hook",
@@ -6129,7 +6127,7 @@
     "why": "that breaks off inside a sentence; a hook is a complete statement that defers its content"
    }
   ],
-  "text_detectable": "partial"
+  "detectable_from": "wording"
  },
  {
   "id": "direct-address",
@@ -6164,18 +6162,18 @@
     "why": "that simulates a personal relationship; direct address is only the grammatical choice it is built on"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "wording"
  },
  {
   "id": "name-use",
   "kind": "variant",
   "parent": "direct-address",
-  "name": "Using the listener's name",
+  "name": "Term of address",
   "aliases": [
    "pet name",
-   "term of address",
    "vocative",
-   "endearment"
+   "endearment",
+   "using the listener's name"
   ],
   "summary": "Address the listener by their name, a pet name or a title, placed where attention should sharpen.",
   "cues": [
@@ -6199,7 +6197,7 @@
     "why": "a title that comes with expected behavior assigns a role; a term of address alone does not"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "wording"
  },
  {
   "id": "time-distortion",
@@ -6239,7 +6237,7 @@
     "why": "future progression moves the listener to a future point; time distortion changes felt duration or the sense of time passing"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "wording"
  },
  {
   "id": "time-in-trance",
@@ -6274,19 +6272,19 @@
     "why": "points at elapsed time after waking as evidence, a different moment and purpose"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "wording"
  },
  {
   "id": "eye-contact-imagery",
   "kind": "unit",
   "parent": "attention-absorption",
-  "name": "Gaze capture",
+  "name": "Hypnotic gaze",
   "aliases": [
    "look into my eyes",
    "glowing eyes",
    "eye contact",
-   "hypnotic gaze",
-   "held gaze"
+   "held gaze",
+   "gaze capture"
   ],
   "summary": "Use the speaker's eyes, imagined or shown on screen, as the point the listener's attention locks onto.",
   "cues": [
@@ -6299,7 +6297,7 @@
   "not_this": [
    {
     "id": "eye-fixation",
-    "why": "label by the target: a spot, light or object is eye fixation; a person's eyes, real, on screen or imagined, are gaze capture, even when tired eyes and closure follow"
+    "why": "label by the target: a spot, light or object is eye fixation; a person's eyes, real, on screen or imagined, are hypnotic gaze, even when tired eyes and closure follow"
    },
    {
     "id": "spiral-fixation",
@@ -6307,10 +6305,10 @@
    },
    {
     "id": "authority",
-    "why": "authority is the claim of entitlement to direct; gaze capture is the fixation move that often carries it"
+    "why": "authority is the claim of entitlement to direct; hypnotic gaze is the fixation move that often carries it"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "wording"
  },
  {
   "id": "novelty-orienting",
@@ -6320,7 +6318,6 @@
   "aliases": [
    "attention reset",
    "sudden change",
-   "attention call",
    "re-engagement cue",
    "wake-up line"
   ],
@@ -6350,7 +6347,7 @@
     "why": "voice focus makes the speaker's voice the object of attention; an orienting cue calls attention to what follows without making the voice itself the focus"
    }
   ],
-  "text_detectable": "partial"
+  "detectable_from": "wording"
  },
  {
   "id": "guided-imagery",
@@ -6386,7 +6383,7 @@
    },
    {
     "id": "narrative-transportation",
-    "why": "story absorption needs events and stakes, not just a place to be in"
+    "why": "immersive story needs events and stakes, not just a place to be in"
    },
    {
     "id": "sensory-specific-language",
@@ -6405,7 +6402,7 @@
     "why": "add that label to a scene only when three or more senses come within a few sentences"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "wording"
  },
  {
   "id": "safe-place",
@@ -6442,7 +6439,7 @@
     "why": "that is an emergency-wake provision, not a scene"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "wording"
  },
  {
   "id": "metaphor",
@@ -6482,7 +6479,7 @@
     "why": "the listener is placed in the scene and it is not a stand-in for anything"
    }
   ],
-  "text_detectable": "partial"
+  "detectable_from": "passage"
  },
  {
   "id": "extended-metaphor",
@@ -6522,7 +6519,7 @@
     "why": "seeding mentions an idea once early so it is familiar later; this builds on the image at every stage"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "passage"
  },
  {
   "id": "embodied-metaphor",
@@ -6564,7 +6561,7 @@
     "why": "that relaxes regions by instruction; the substance image is an optional vehicle for it"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "wording"
  },
  {
   "id": "container-imagery",
@@ -6601,13 +6598,13 @@
     "why": "that suggests forgetting directly; a locked box may serve it but is the image, not the suggestion"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "wording"
  },
  {
   "id": "control-device-imagery",
   "kind": "unit",
   "parent": "imagery-story",
-  "name": "Dial / switch imagery",
+  "name": "Dial imagery",
   "aliases": [
    "control room",
    "control panel",
@@ -6615,7 +6612,8 @@
    "off switch",
    "thermostat",
    "lever",
-   "remote control"
+   "remote control",
+   "switch imagery"
   ],
   "summary": "Have the listener imagine a dial, switch or control panel that sets a sensation, thought level or feeling.",
   "cues": [
@@ -6639,7 +6637,7 @@
     "why": "that offers a number as a reference point for judgment, with no control to operate"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "wording"
  },
  {
   "id": "nested-loops",
@@ -6674,18 +6672,18 @@
     "why": "that nests a second induction inside the first trance, not stories inside stories"
    }
   ],
-  "text_detectable": "partial"
+  "detectable_from": "passage"
  },
  {
   "id": "narrative-transportation",
   "kind": "unit",
   "parent": "imagery-story",
-  "name": "Story absorption",
+  "name": "Immersive story",
   "aliases": [
    "narrative transportation",
-   "immersive story",
    "narrative absorption",
-   "getting lost in a story"
+   "getting lost in a story",
+   "story absorption"
   ],
   "summary": "Tell a story with enough plot, character and concrete detail that the listener lives its events instead of judging them.",
   "cues": [
@@ -6713,7 +6711,7 @@
     "why": "that is dense description without plot; it supports transportation but is not a story"
    }
   ],
-  "text_detectable": "partial"
+  "detectable_from": "passage"
  },
  {
   "id": "character-identification",
@@ -6755,12 +6753,12 @@
     "why": "that installs a named alternate self to be switched in by cue after the story ends"
    }
   ],
-  "text_detectable": "partial"
+  "detectable_from": "wording"
  },
  {
   "id": "second-person-narrative",
-  "kind": "variant",
-  "parent": "character-identification",
+  "kind": "unit",
+  "parent": "imagery-story",
   "name": "Second-person narration",
   "aliases": [
    "you are the protagonist",
@@ -6791,9 +6789,13 @@
    {
     "id": "direct-suggestion",
     "why": "that tells the real listener what to do or feel now, outside any story world"
+   },
+   {
+    "id": "character-identification",
+    "why": "A story can assign actions to 'you' without offering another character's viewpoint or inviting the listener to share that character's experience."
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "wording"
  },
  {
   "id": "symbolic-ritual",
@@ -6834,7 +6836,7 @@
     "why": "that stores an item in a vessel; a ritual marks a transition and need not contain anything"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "wording"
  },
  {
   "id": "rehearsal-imagery",
@@ -6874,12 +6876,12 @@
     "why": "that fires and resets a real response repeatedly in session, not an imagined one"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "wording"
  },
  {
   "id": "future-pacing",
-  "kind": "variant",
-  "parent": "rehearsal-imagery",
+  "kind": "unit",
+  "parent": "imagery-story",
   "name": "Future pacing",
   "aliases": [
    "future pace",
@@ -6906,9 +6908,13 @@
    {
     "id": "trigger-test",
     "why": "that fires the trigger for real in session; future pacing fires it in an imagined later scene"
+   },
+   {
+    "id": "rehearsal-imagery",
+    "why": "Imagining a cue bringing on calm requires no deliberate action. Mental rehearsal requires practising the steps of a behaviour the listener will perform."
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "wording"
  },
  {
   "id": "analogy",
@@ -6948,7 +6954,7 @@
     "why": "that asks the listener to suppose something is true and explore it, not to compare two things"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "wording"
  },
  {
   "id": "personification",
@@ -6986,7 +6992,7 @@
     "why": "that says the response happens by itself, without giving the thing a will or voice"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "wording"
  },
  {
   "id": "imagined-substance",
@@ -7024,7 +7030,7 @@
     "why": "that aims at perceiving an absent thing as present; here the tasting or smelling is only the vehicle for an effect"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "wording"
  },
  {
   "id": "sensory-overlap",
@@ -7048,7 +7054,7 @@
   "not_this": [
    {
     "id": "synesthesia",
-    "why": "sense crossing describes one sense in terms of another in a single figure; overlap leads step by step from one sense to the next"
+    "why": "synaesthetic metaphor describes one sense in terms of another in a single figure; overlap leads step by step from one sense to the next"
    },
    {
     "id": "sensory-specific-language",
@@ -7063,19 +7069,20 @@
     "why": "immersion is density of description across senses to crowd out the room, with no directed crossing"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "wording"
  },
  {
   "id": "dissociation-suggestion",
   "kind": "unit",
   "parent": "dissociation",
-  "name": "Dissociation",
+  "name": "Watching from outside",
   "aliases": [
    "watch yourself",
    "floating above",
    "detached",
    "stepping outside yourself",
-   "third-person view"
+   "third-person view",
+   "watching from a distance"
   ],
   "summary": "Suggest that the listener watches their own body, thoughts or feelings from outside, at a distance.",
   "cues": [
@@ -7099,16 +7106,15 @@
     "why": "that moves a thought or feeling out; here the listener moves out"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "wording"
  },
  {
   "id": "observer-self",
-  "kind": "variant",
-  "parent": "dissociation-suggestion",
+  "kind": "unit",
+  "parent": "dissociation",
   "name": "Observer self",
   "aliases": [
    "hidden observer",
-   "watching from a distance",
    "the witness",
    "the part that watches"
   ],
@@ -7136,9 +7142,13 @@
    {
     "id": "distraction-of-conscious-mind",
     "why": "that gives the analytical mind a decoy task so it stops monitoring; the observer continues to watch"
+   },
+   {
+    "id": "dissociation-suggestion",
+    "why": "The listener can stay fully involved while one part watches. Dissociation moves the listener's own viewpoint away from the experience."
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "wording"
  },
  {
   "id": "automaticity-framing",
@@ -7146,8 +7156,6 @@
   "parent": "dissociation",
   "name": "It happens by itself",
   "aliases": [
-   "involuntariness",
-   "classic suggestion effect",
    "automatic",
    "all by itself",
    "non-volitional framing"
@@ -7179,13 +7187,13 @@
     "why": "that uses a movement as the route into trance; this is wording that presents a response as unwilled"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "wording"
  },
  {
   "id": "conscious-unconscious-split",
   "kind": "unit",
   "parent": "dissociation",
-  "name": "Conscious / unconscious split",
+  "name": "Conscious-unconscious split",
   "aliases": [
    "subconscious mind",
    "unconscious address",
@@ -7219,15 +7227,14 @@
     "why": "a part is picked out by a function ('the part of you that worries') and can be one of many; the unconscious is the one generic second mind, called by that name"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "wording"
  },
  {
   "id": "parts-work",
   "kind": "unit",
   "parent": "dissociation",
-  "name": "Parts",
+  "name": "Parts work",
   "aliases": [
-   "parts work",
    "ego states",
    "the part of you that",
    "parts therapy",
@@ -7264,7 +7271,7 @@
     "why": "personification gives a body part, state or object a will; a part is a division of the self"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "wording"
  },
  {
   "id": "positive-intention",
@@ -7300,7 +7307,7 @@
     "why": "plain reframing gives a new meaning to an experience or event; this one always works through a part and its motive"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "wording"
  },
  {
   "id": "body-dissociation",
@@ -7336,19 +7343,20 @@
     "why": "heavy or floating is still the listener's own body"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "wording"
  },
  {
   "id": "alter-persona",
   "kind": "unit",
   "parent": "dissociation",
-  "name": "Persona / alter",
+  "name": "Persona",
   "aliases": [
    "named alter",
    "character install",
    "tulpa",
    "alternate self",
-   "hypnotic persona"
+   "hypnotic persona",
+   "alter"
   ],
   "summary": "Define a named alternate self with its own traits, presented as separate from the everyday self and able to take its place.",
   "cues": [
@@ -7373,7 +7381,7 @@
     "why": "a part is a function without name, traits or switch cue"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "wording"
  },
  {
   "id": "externalization",
@@ -7413,7 +7421,7 @@
     "why": "personification gives a thing wants, knowledge or a voice; externalization is the move outside, and an externalized thing that then wants or speaks takes both labels"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "wording"
  },
  {
   "id": "six-step-reframing",
@@ -7448,7 +7456,7 @@
     "why": "a reframe gives an experience a new meaning in a sentence or two; this is a procedure that changes the behavior, not a statement"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "passage"
  },
  {
   "id": "pronoun-shift",
@@ -7482,12 +7490,12 @@
     "why": "first-person suggestion uses 'I' throughout, including an 'I' voice running at the same time as a 'you' lead; a pronoun shift needs a switch point"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "wording"
  },
  {
   "id": "third-person-self-reference",
-  "kind": "variant",
-  "parent": "pronoun-shift",
+  "kind": "unit",
+  "parent": "dissociation",
   "name": "Third-person self-reference",
   "aliases": [
    "illeism",
@@ -7509,9 +7517,13 @@
    {
     "id": "first-person-scripting",
     "why": "first-person suggestion has the listener say 'I'; this removes 'I'"
+   },
+   {
+    "id": "pronoun-shift",
+    "why": "The listener can be prompted to speak in the third person while the writer addresses them as 'you' throughout. Pronoun shift's switch need never occur."
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "wording"
  },
  {
   "id": "practice-schedule",
@@ -7550,19 +7562,19 @@
     "why": "repeats the response many times inside one session, not across days"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "wording"
  },
  {
   "id": "habit-cue",
   "kind": "unit",
   "parent": "conditioning",
-  "name": "Habit stacking",
+  "name": "Implementation intention",
   "aliases": [
-   "implementation intention",
    "if-then plan",
    "when-then plan",
    "habit anchor",
-   "piggybacking"
+   "piggybacking",
+   "habit stacking"
   ],
   "summary": "Attach the new behavior to something the listener already does every day, in a when-then sentence.",
   "cues": [
@@ -7579,14 +7591,14 @@
    },
    {
     "id": "posthypnotic-suggestion",
-    "why": "any suggestion for a later response; habit stacking is specifically an openly stated plan tied to an existing routine"
+    "why": "any suggestion for a later response; implementation intention is specifically an openly stated plan tied to an existing routine"
    },
    {
     "id": "contingent-suggestion",
     "why": "links a response to something happening now in the session, not to a recurring cue in daily life"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "wording"
  },
  {
   "id": "overlearning",
@@ -7626,7 +7638,7 @@
     "why": "repeats a fixed line with no cue fired and no reset between; a drill is rounds of cue, response and reset, and takes this label alone even when the wording of each round is identical"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "passage"
  },
  {
   "id": "mantra",
@@ -7681,7 +7693,7 @@
     "why": "a line repeated word for word is not rhyme, alliteration or meter; label a sound device only when it is inside the phrase itself"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "passage"
  },
  {
   "id": "repeat-after-me",
@@ -7689,9 +7701,7 @@
   "parent": "conditioning",
   "name": "Repeat after me",
   "aliases": [
-   "self-voiced avowal",
    "say it",
-   "call and response",
    "say it with me",
    "echo instruction"
   ],
@@ -7725,7 +7735,7 @@
     "why": "repeats a fixed phrase many times by any voice; repeat after me is the instruction to voice supplied words, even once, and both labels can apply"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "wording"
  },
  {
   "id": "stimulus-pairing",
@@ -7761,7 +7771,7 @@
     "why": "there the pleasant event follows something the listener did; here nothing is required of the listener"
    }
   ],
-  "text_detectable": "partial"
+  "detectable_from": "passage"
  },
  {
   "id": "pleasure-pairing",
@@ -7772,7 +7782,6 @@
    "arousal pairing",
    "eroticized association",
    "pleasure association",
-   "obedience is pleasure",
    "pleasure linking"
   ],
   "summary": "Pair a target word, act or idea with pleasure or arousal, so the target itself comes to feel good.",
@@ -7797,12 +7806,12 @@
     "why": "that changes liking by pairing with already-valued things in general; this specifically uses a felt pleasure or arousal state"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "passage"
  },
  {
   "id": "evaluative-conditioning",
-  "kind": "variant",
-  "parent": "stimulus-pairing",
+  "kind": "unit",
+  "parent": "classical-conditioning",
   "name": "Evaluative conditioning",
   "aliases": [
    "liking by association",
@@ -7834,9 +7843,13 @@
    {
     "id": "seeding",
     "why": "seeding makes an idea familiar for later use; this changes its value by its company"
+   },
+   {
+    "id": "stimulus-pairing",
+    "why": "Pairing requires a state the listener already feels. Here, pairing the target with valued words or images suffices."
    }
   ],
-  "text_detectable": "partial"
+  "detectable_from": "passage"
  },
  {
   "id": "higher-order-conditioning",
@@ -7875,7 +7888,7 @@
     "why": "stacking adds more responses to one cue; this adds more cues to one response"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "passage"
  },
  {
   "id": "counterconditioning",
@@ -7884,9 +7897,7 @@
   "name": "Counterconditioning",
   "aliases": [
    "reciprocal inhibition",
-   "systematic desensitization",
-   "response replacement",
-   "desensitization"
+   "response replacement"
   ],
   "summary": "Present a cue that brings an unwanted reaction while the listener is in an incompatible state, so the new reaction replaces the old.",
   "cues": [
@@ -7914,7 +7925,7 @@
     "why": "that only places a target among liked or disliked things; label counterconditioning when the cue has a named existing reaction and a felt state or sensation is held against it"
    }
   ],
-  "text_detectable": "partial"
+  "detectable_from": "passage"
  },
  {
   "id": "stimulus-generalization",
@@ -7957,7 +7968,7 @@
     "why": "a bare 'always' or 'everywhere' is the quantifier; label generalization when it extends a conditioned response to new cues or settings"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "wording"
  },
  {
   "id": "stimulus-discrimination",
@@ -7997,7 +8008,7 @@
     "why": "generalization widens the range of cues and settings; discrimination narrows it"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "passage"
  },
  {
   "id": "extinction",
@@ -8036,7 +8047,7 @@
     "why": "expiry sets an end time in advance; extinction is the repeated unpaired presentation itself"
    }
   ],
-  "text_detectable": "partial"
+  "detectable_from": "passage"
  },
  {
   "id": "positive-reinforcement",
@@ -8074,7 +8085,7 @@
     "why": "negative reinforcement removes something unpleasant; positive reinforcement adds something wanted"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "wording"
  },
  {
   "id": "praise",
@@ -8106,10 +8117,10 @@
    },
    {
     "id": "love-bombing",
-    "why": "affection flooding is heavy approval given up front, not contingent on any response"
+    "why": "love bombing is heavy approval given up front, not contingent on any response"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "wording"
  },
  {
   "id": "pleasure-reward",
@@ -8144,7 +8155,7 @@
     "why": "a suggested sensation on its own is a phenomenon or proof; it becomes a reward only when made contingent on a response"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "wording"
  },
  {
   "id": "clicker-training",
@@ -8180,7 +8191,7 @@
     "why": "ratification confirms a response in ordinary words; a marker is a trained signal backed by reward"
    }
   ],
-  "text_detectable": "partial"
+  "detectable_from": "passage"
  },
  {
   "id": "negative-reinforcement",
@@ -8215,7 +8226,7 @@
     "why": "tense-and-release is a relaxation method using muscle contrast, with no contingency on compliance"
    }
   ],
-  "text_detectable": "partial"
+  "detectable_from": "wording"
  },
  {
   "id": "punishment",
@@ -8253,7 +8264,7 @@
     "why": "fear of leaving attaches dread to stopping the relationship or practice, not to one specified response"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "wording"
  },
  {
   "id": "response-cost",
@@ -8292,7 +8303,7 @@
     "why": "extinction simply stops delivering the outcome; response cost takes back what was already given"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "wording"
  },
  {
   "id": "time-out",
@@ -8332,7 +8343,7 @@
     "why": "hot-and-cold withdraws warmth unpredictably to tighten attachment; time-out follows a stated rule, has a stated length and ends on schedule"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "wording"
  },
  {
   "id": "shaping",
@@ -8367,7 +8378,7 @@
     "why": "chaining links several different responses into a sequence; shaping refines one response"
    }
   ],
-  "text_detectable": "partial"
+  "detectable_from": "passage"
  },
  {
   "id": "intermittent-reinforcement",
@@ -8403,7 +8414,7 @@
     "why": "anticipation announces something coming and delays it once; a schedule governs reward across many responses"
    }
   ],
-  "text_detectable": "partial"
+  "detectable_from": "passage"
  },
  {
   "id": "differential-reinforcement",
@@ -8443,7 +8454,7 @@
     "why": "thought replacement instructs a swap directly; differential reinforcement arranges consequences so the swap pays"
    }
   ],
-  "text_detectable": "partial"
+  "detectable_from": "wording"
  },
  {
   "id": "chaining",
@@ -8473,7 +8484,7 @@
    },
    {
     "id": "habit-cue",
-    "why": "habit stacking attaches a new behavior to an existing daily routine; behavior chaining links distinct acts so completion of each cues the next"
+    "why": "implementation intention attaches a new behavior to an existing daily routine; behavior chaining links distinct acts so completion of each cues the next"
    },
    {
     "id": "contingent-suggestion",
@@ -8484,19 +8495,19 @@
     "why": "shaping moves the criterion on one response; chaining joins different responses end to end"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "wording"
  },
  {
   "id": "premack-principle",
   "kind": "unit",
   "parent": "operant-conditioning",
-  "name": "Earn-it contingency",
+  "name": "Premack principle",
   "aliases": [
-   "Premack principle",
    "first-then",
    "permission as reward",
    "grandma's rule",
-   "earn it"
+   "earn it",
+   "earn-it contingency"
   ],
   "summary": "Make something the listener wants to do available only after they do something they want less.",
   "cues": [
@@ -8520,20 +8531,19 @@
     "why": "a contingent suggestion links a response to something already happening; here a wanted activity is withheld until a task is done"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "wording"
  },
  {
   "id": "token-economy",
   "kind": "unit",
   "parent": "operant-conditioning",
-  "name": "Points and tokens",
+  "name": "Token economy",
   "aliases": [
-   "token economy",
    "score",
    "streak",
    "points system",
    "gold stars",
-   "levels"
+   "points and tokens"
   ],
   "summary": "Give symbolic rewards (points, stars, a streak count) that add up toward something the listener wants.",
   "cues": [
@@ -8557,7 +8567,7 @@
     "why": "the sunk-cost appeal cites past investment as a reason to continue; a token system is the counting itself"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "wording"
  },
  {
   "id": "deprivation",
@@ -8592,7 +8602,7 @@
     "why": "anticipation announces and delays an event; deprivation restricts access to a reward the listener already knows"
    }
   ],
-  "text_detectable": "partial"
+  "detectable_from": "wording"
  },
  {
   "id": "satiation",
@@ -8631,7 +8641,7 @@
     "why": "wearing down outlasts the listener's opposition; satiation uses up the value of a reward or urge"
    }
   ],
-  "text_detectable": "partial"
+  "detectable_from": "wording"
  },
  {
   "id": "self-reinforcement",
@@ -8666,7 +8676,7 @@
     "why": "an internal-event trigger makes a thought or feeling the cue for a response; here the listener's response is followed by a self-given reward"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "wording"
  },
  {
   "id": "group-contingency",
@@ -8702,7 +8712,7 @@
     "why": "unity invokes shared identity with no consequence attached; a group contingency attaches a stated reward or cost"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "wording"
  },
  {
   "id": "anchoring",
@@ -8714,7 +8724,9 @@
    "anchor",
    "state anchor",
    "setting an anchor",
-   "resource anchor"
+   "resource anchor",
+   "kinesthetic anchor",
+   "self-touch anchor"
   ],
   "summary": "Build or recall a state, and at its strongest moment attach a distinct cue so the cue can bring the state back.",
   "cues": [
@@ -8742,7 +8754,7 @@
     "why": "that is the judgment bias from a reference number, unrelated to state cues"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "wording"
  },
  {
   "id": "trigger-installation",
@@ -8782,13 +8794,13 @@
     "why": "also a when-then sentence, but the response is a deliberate act the listener plans to carry out; an installed response is worded as happening by itself"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "wording"
  },
  {
   "id": "trigger-word",
   "kind": "variant",
   "parent": "trigger-installation",
-  "name": "Trigger word / phrase",
+  "name": "Trigger word",
   "aliases": [
    "keyword",
    "command word",
@@ -8820,7 +8832,7 @@
     "why": "a cue recognized by its look (symbol, color, picture); a word is a trigger word whether it is heard, read on a screen or said inwardly"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "wording"
  },
  {
   "id": "sound-trigger",
@@ -8856,20 +8868,19 @@
     "why": "a continuous beat for pacing, not a discrete cue with a response"
    }
   ],
-  "text_detectable": "partial"
+  "detectable_from": "wording"
  },
  {
   "id": "physical-trigger",
   "kind": "variant",
   "parent": "trigger-installation",
-  "name": "Touch / gesture trigger",
+  "name": "Physical trigger",
   "aliases": [
-   "kinesthetic anchor",
-   "self-touch anchor",
    "gesture trigger",
    "posture trigger",
    "worn-object trigger",
-   "collar"
+   "collar",
+   "touch trigger"
   ],
   "summary": "Install a touch, gesture, posture or worn object as the cue.",
   "cues": [
@@ -8893,7 +8904,7 @@
     "why": "an imagined or one-time act that stands for the change, not a reusable cue"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "wording"
  },
  {
   "id": "visual-trigger",
@@ -8931,7 +8942,7 @@
     "why": "the production choice of showing visuals, not a rule tying one to a response"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "wording"
  },
  {
   "id": "environmental-trigger",
@@ -8955,7 +8966,7 @@
   "not_this": [
    {
     "id": "habit-cue",
-    "why": "habit stacking attaches a deliberate behavior to a routine; this attaches an automatic state or response"
+    "why": "implementation intention attaches a deliberate behavior to a routine; this attaches an automatic state or response"
    },
    {
     "id": "visual-trigger",
@@ -8966,7 +8977,7 @@
     "why": "spreading an existing response to more cues, not installing a rule on a named everyday event"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "wording"
  },
  {
   "id": "internal-trigger",
@@ -9001,7 +9012,7 @@
     "why": "the cue is an outside event, not a thought or feeling"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "wording"
  },
  {
   "id": "thought-replacement",
@@ -9034,7 +9045,7 @@
     "why": "inner-voice suggestion changes whose voice thinks, not which thought"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "wording"
  },
  {
   "id": "trigger-test",
@@ -9072,7 +9083,7 @@
     "why": "a trance cue fired as the way into trance, with no proof framing, is the re-induction trigger; any cue fired just after its install and followed by 'feel that work' is a test"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "passage"
  },
  {
   "id": "trigger-stacking",
@@ -9116,7 +9127,7 @@
     "why": "that declares suggestions strengthen each other, with no shared cue"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "passage"
  },
  {
   "id": "trigger-chaining",
@@ -9155,7 +9166,7 @@
     "why": "that transfers a response to a new cue; it does not build a sequence of different responses"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "passage"
  },
  {
   "id": "collapsing-anchors",
@@ -9189,7 +9200,7 @@
     "why": "a phrasing that sets opposites side by side, with no anchors"
    }
   ],
-  "text_detectable": "partial"
+  "detectable_from": "passage"
  },
  {
   "id": "trigger-reinforcement",
@@ -9228,7 +9239,7 @@
     "why": "a drill makes the trigger stronger by actually firing it many times"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "wording"
  },
  {
   "id": "trigger-scope",
@@ -9268,7 +9279,7 @@
     "why": "tells the listener when not to play the recording; this says when an installed trigger does nothing"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "wording"
  },
  {
   "id": "shared-trigger",
@@ -9304,7 +9315,7 @@
     "why": "asks the listener to bring others in to the content, not to let others fire a cue"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "wording"
  },
  {
   "id": "trigger-removal",
@@ -9341,7 +9352,7 @@
     "why": "forgetting the trigger hides it and leaves it active; removal ends it"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "wording"
  },
  {
   "id": "trigger-expiry",
@@ -9377,7 +9388,7 @@
     "why": "the opposite move: asserting the effect never ends"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "wording"
  },
  {
   "id": "compliance-ladder",
@@ -9412,7 +9423,7 @@
     "why": "chaining makes each response the cue for the next, without any increase in size"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "passage"
  },
  {
   "id": "yes-set",
@@ -9446,7 +9457,7 @@
     "why": "that asks outright for one yes at a chosen moment, with no run-up of easy items"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "passage"
  },
  {
   "id": "foot-in-the-door",
@@ -9480,7 +9491,7 @@
     "why": "that is many trivial acts to build a habit of following, not one meaningful small request before a target"
    }
   ],
-  "text_detectable": "partial"
+  "detectable_from": "passage"
  },
  {
   "id": "micro-compliance",
@@ -9515,7 +9526,7 @@
     "why": "breath focus used as the route into trance, not as a token act of following"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "passage"
  },
  {
   "id": "escalation",
@@ -9554,7 +9565,7 @@
     "why": "that persists at the same ask until refusal tires; escalation increases the ask across sections or sessions"
    }
   ],
-  "text_detectable": "partial"
+  "detectable_from": "passage"
  },
  {
   "id": "door-in-the-face",
@@ -9588,7 +9599,7 @@
     "why": "that improves one offer before any answer; this replaces a refused request with a smaller one"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "passage"
  },
  {
   "id": "low-ball",
@@ -9622,7 +9633,7 @@
     "why": "that asks for an act that is plainly an instance of what was agreed; label low-ball when the line adds a cost, duration or condition the agreement did not mention"
    }
   ],
-  "text_detectable": "partial"
+  "detectable_from": "passage"
  },
  {
   "id": "thats-not-all",
@@ -9657,7 +9668,7 @@
     "why": "contrast compares the target with something else; this compares the offer with its own earlier version"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "wording"
  },
  {
   "id": "commitment-consistency",
@@ -9696,12 +9707,12 @@
     "why": "that treats the choice to be here as proof of wanting the result; this cites a specific commitment and asks for follow-through"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "wording"
  },
  {
   "id": "public-commitment",
-  "kind": "variant",
-  "parent": "commitment-consistency",
+  "kind": "unit",
+  "parent": "compliance",
   "name": "Stated commitment",
   "aliases": [
    "public commitment",
@@ -9730,9 +9741,13 @@
    {
     "id": "symbolic-ritual",
     "why": "an imagined signing stands for a change in imagery; a stated commitment is actually spoken or written"
+   },
+   {
+    "id": "commitment-consistency",
+    "why": "Eliciting a pledge creates a commitment. Commitment and consistency requires citing an existing commitment to request matching behavior. A pledge alone completes this device."
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "wording"
  },
  {
   "id": "labeling",
@@ -9767,7 +9782,7 @@
     "why": "praise follows a response as a reward; a label precedes the request it supports"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "wording"
  },
  {
   "id": "self-perception-proof",
@@ -9802,7 +9817,7 @@
     "why": "that turns one act into a standing trait; this may conclude only a present want or readiness"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "wording"
  },
  {
   "id": "choice-as-ownership",
@@ -9812,7 +9827,6 @@
   "aliases": [
    "choice attribution",
    "chosen descent",
-   "you chose this",
    "you pressed play"
   ],
   "summary": "Point at a choice the listener made (to start, to stay, to continue) and present it as proof they want what follows.",
@@ -9837,7 +9851,7 @@
     "why": "that cites an earlier promise and asks for matching behavior; this cites a choice and infers a wish"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "wording"
  },
  {
   "id": "trait-generalization",
@@ -9870,7 +9884,7 @@
     "why": "ratification confirms the response is happening without generalizing it"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "wording"
  },
  {
   "id": "obedience-task",
@@ -9910,7 +9924,7 @@
     "why": "that prescribes re-listening or repetition of the session itself, not a separate action"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "wording"
  },
  {
   "id": "financial-ask",
@@ -9945,7 +9959,7 @@
     "why": "recruiting asks for other people; a money ask asks for money"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "wording"
  },
  {
   "id": "recruitment-ask",
@@ -9979,7 +9993,7 @@
     "why": "a money ask requests payment; recruiting requests other people"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "wording"
  },
  {
   "id": "permission-seeking",
@@ -10015,7 +10029,7 @@
     "why": "recitation of a suggestion, with nothing being requested or granted"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "wording"
  },
  {
   "id": "but-you-are-free",
@@ -10050,7 +10064,7 @@
     "why": "that promises harmful suggestions will be rejected; this affirms the choice over the present request"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "wording"
  },
  {
   "id": "disrupt-then-reframe",
@@ -10083,7 +10097,7 @@
     "why": "a new meaning given without any preceding disruption"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "wording"
  },
  {
   "id": "sunk-cost",
@@ -10118,7 +10132,7 @@
     "why": "that attaches dread to stopping; sunk cost argues only from waste"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "wording"
  },
  {
   "id": "agreement-harvest",
@@ -10126,9 +10140,7 @@
   "parent": "compliance",
   "name": "Asking for a yes",
   "aliases": [
-   "nod",
    "say yes",
-   "consent harvest",
    "explicit yes",
    "verbal agreement prompt"
   ],
@@ -10154,7 +10166,7 @@
     "why": "an ideomotor nod is suggested to happen by itself; here the listener nods or speaks on purpose"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "wording"
  },
  {
   "id": "self-persuasion",
@@ -10195,7 +10207,7 @@
     "why": "a question as suggestion is answered by having the response; this question is answered by producing reasons or content"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "wording"
  },
  {
   "id": "trial-period",
@@ -10236,7 +10248,7 @@
     "why": "the as-if frame asks the listener to imagine a hypothetical; a trial asks them to actually do the thing for a period"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "wording"
  },
  {
   "id": "social-proof",
@@ -10275,7 +10287,7 @@
     "why": "authority rests on one expert or powerful source, not on the number of peers"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "wording"
  },
  {
   "id": "testimonial",
@@ -10285,8 +10297,7 @@
   "aliases": [
    "listener stories",
    "others report",
-   "case story",
-   "review"
+   "case story"
   ],
   "summary": "Report what a particular earlier listener experienced, in enough detail that the new listener expects the same.",
   "cues": [
@@ -10314,7 +10325,7 @@
     "why": "borrowed authority cites an expert or science, not a peer's experience"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "wording"
  },
  {
   "id": "manufactured-consensus",
@@ -10322,7 +10333,6 @@
   "parent": "social-proof",
   "name": "Manufactured consensus",
   "aliases": [
-   "chorus",
    "staged agreement",
    "crowd effect",
    "astroturfing"
@@ -10349,7 +10359,7 @@
     "why": "vicarious deepening follows one person going under; this shows a unanimous group"
    }
   ],
-  "text_detectable": "partial"
+  "detectable_from": "wording"
  },
  {
   "id": "authority",
@@ -10388,12 +10398,12 @@
     "why": "a direct suggestion is the command itself; authority is the standing that makes commands acceptable"
    }
   ],
-  "text_detectable": "partial"
+  "detectable_from": "wording"
  },
  {
   "id": "borrowed-authority",
-  "kind": "variant",
-  "parent": "authority",
+  "kind": "unit",
+  "parent": "social-influence",
   "name": "Borrowed authority",
   "aliases": [
    "science says",
@@ -10424,7 +10434,7 @@
     "why": "social proof cites many ordinary peers, not an expert or a body of knowledge"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "wording"
  },
  {
   "id": "liking",
@@ -10457,10 +10467,10 @@
    },
    {
     "id": "love-bombing",
-    "why": "affection flooding is intense, sustained and out of proportion; liking is ordinary warmth"
+    "why": "love bombing is intense, sustained and out of proportion; liking is ordinary warmth"
    }
   ],
-  "text_detectable": "partial"
+  "detectable_from": "wording"
  },
  {
   "id": "parasocial-intimacy",
@@ -10493,7 +10503,7 @@
    },
    {
     "id": "love-bombing",
-    "why": "affection flooding is overwhelming approval used to bind; this is the simulated one-to-one frame at any intensity"
+    "why": "love bombing is overwhelming approval used to bind; this is the simulated one-to-one frame at any intensity"
    },
    {
     "id": "direct-address",
@@ -10504,7 +10514,7 @@
     "why": "mind reading claims to know the listener's inner state; this claims presence and relationship"
    }
   ],
-  "text_detectable": "partial"
+  "detectable_from": "wording"
  },
  {
   "id": "self-disclosure",
@@ -10539,7 +10549,7 @@
     "why": "naming the technique tells the listener what is being done to them; self-disclosure tells them something about the speaker"
    }
   ],
-  "text_detectable": "partial"
+  "detectable_from": "wording"
  },
  {
   "id": "reciprocity",
@@ -10578,7 +10588,7 @@
     "why": "that's-not-all adds extras to an offer still on the table, before any answer"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "wording"
  },
  {
   "id": "scarcity",
@@ -10613,7 +10623,7 @@
     "why": "a warning-as-lure forbids or cautions; scarcity says supply or time is short"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "wording"
  },
  {
   "id": "exclusivity",
@@ -10657,7 +10667,7 @@
     "why": "parasocial intimacy simulates a one-to-one relationship; exclusivity only says the listener was selected"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "wording"
  },
  {
   "id": "unity",
@@ -10700,7 +10710,7 @@
     "why": "pronoun shift is the change of pronoun as a device; unity is the membership claim, whatever the pronoun"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "wording"
  },
  {
   "id": "in-group-language",
@@ -10735,7 +10745,7 @@
     "why": "a trigger word is installed to produce a response; an in-group term only signals belonging"
    }
   ],
-  "text_detectable": "partial"
+  "detectable_from": "passage"
  },
  {
   "id": "modeling",
@@ -10776,7 +10786,7 @@
     "why": "a testimonial is an earlier listener's report of a finished result, offered as evidence; a model is shown in the act"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "passage"
  },
  {
   "id": "contrast-principle",
@@ -10818,7 +10828,7 @@
     "why": "that's-not-all improves an offer before the listener answers; contrast compares the target with a separate, more extreme option or experience"
    }
   ],
-  "text_detectable": "partial"
+  "detectable_from": "wording"
  },
  {
   "id": "expectation-setting",
@@ -10854,7 +10864,7 @@
     "why": "normalizing says a response is ordinary so the listener stops worrying about it; expectation setting forecasts what will be felt"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "wording"
  },
  {
   "id": "prestige-framing",
@@ -10886,12 +10896,12 @@
     "why": "authority is about the speaker's standing, not the file's strength"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "wording"
  },
  {
   "id": "warning-as-lure",
-  "kind": "variant",
-  "parent": "expectation-setting",
+  "kind": "unit",
+  "parent": "framing",
   "name": "Warning as lure",
   "aliases": [
    "do not listen unless",
@@ -10922,9 +10932,13 @@
    {
     "id": "prestige-framing",
     "why": "a plain potency claim has no prohibition or dare in it"
+   },
+   {
+    "id": "expectation-setting",
+    "why": "The warning makes listening a dare. A prediction can supply the stakes, but forecasting the experience alone does not issue the dare."
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "wording"
  },
  {
   "id": "seeding",
@@ -10958,7 +10972,7 @@
     "why": "a curiosity hook opens a question to hold attention; a seed is not meant to be noticed"
    }
   ],
-  "text_detectable": "partial"
+  "detectable_from": "passage"
  },
  {
   "id": "reframing",
@@ -10998,7 +11012,7 @@
     "why": "positive intention addresses a part and credits it with a purpose; reframing needs no part"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "wording"
  },
  {
   "id": "sensation-relabeling",
@@ -11033,7 +11047,7 @@
     "why": "complex equivalence is the general 'X means Y' form; use this label when X is a felt body sensation"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "wording"
  },
  {
   "id": "failure-reframing",
@@ -11067,7 +11081,7 @@
     "why": "covering all possibilities lists the classes of response for one suggestion"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "wording"
  },
  {
   "id": "surrender-as-freedom",
@@ -11102,7 +11116,7 @@
     "why": "not doing tells the listener effort is unneeded; it does not claim release as the meaning"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "wording"
  },
  {
   "id": "resistance-reframing",
@@ -11136,7 +11150,7 @@
     "why": "doubt-as-a-sign targets doubt, not active resistance"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "wording"
  },
  {
   "id": "doubt-reframing",
@@ -11169,7 +11183,7 @@
     "why": "the general X-means-Y form; this is the case where X is doubt"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "wording"
  },
  {
   "id": "fiction-frame",
@@ -11205,7 +11219,7 @@
     "why": "a fantasy boundary states that claims end with the session, a safety move"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "wording"
  },
  {
   "id": "meta-commentary",
@@ -11241,7 +11255,7 @@
     "why": "naming the state names the listener's experience, not the speaker's technique"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "wording"
  },
  {
   "id": "myth-correction",
@@ -11277,7 +11291,7 @@
     "why": "protected core claims suggestions against one's values will be rejected, a specific assurance that may itself be inaccurate"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "wording"
  },
  {
   "id": "objection-preemption",
@@ -11312,7 +11326,7 @@
     "why": "mind reading claims to know the listener's inner state; preemption uses that claim to raise and answer an objection"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "wording"
  },
  {
   "id": "state-labeling",
@@ -11347,13 +11361,13 @@
     "why": "labeling assigns a trait to the person, not a name to the present state"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "wording"
  },
  {
   "id": "loss-gain-framing",
   "kind": "unit",
   "parent": "framing",
-  "name": "Gain / loss framing",
+  "name": "Gain-loss framing",
   "aliases": [
    "framing effect",
    "attribute framing",
@@ -11371,25 +11385,25 @@
   "not_this": [
    {
     "id": "reframing",
-    "why": "reframing changes an experience's meaning; gain/loss framing changes only its valence description"
+    "why": "reframing changes an experience's meaning; gain-loss framing changes only its valence description"
    },
    {
     "id": "scarcity",
     "why": "scarcity claims the opportunity is limited; a loss frame need not"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "wording"
  },
  {
   "id": "anchoring-number",
   "kind": "unit",
   "parent": "framing",
-  "name": "Reference point",
+  "name": "Numeric anchoring",
   "aliases": [
-   "numeric anchoring",
    "anchoring effect",
    "reference value",
-   "anchor number"
+   "anchor number",
+   "reference point"
   ],
   "summary": "Offer a number or comparison point that the listener's later judgment of depth, time or intensity will adjust from.",
   "cues": [
@@ -11417,17 +11431,17 @@
     "why": "NLP anchoring links a state to a cue; this sets a number for judgment"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "wording"
  },
  {
   "id": "redefinition",
   "kind": "unit",
   "parent": "framing",
-  "name": "Redefinition",
+  "name": "Persuasive definition",
   "aliases": [
-   "persuasive definition",
    "what X really means",
-   "stipulative definition"
+   "stipulative definition",
+   "redefinition"
   ],
   "summary": "Give a familiar word a new definition that suits the suggestion, then keep using the word with that meaning.",
   "cues": [
@@ -11451,7 +11465,7 @@
     "why": "loaded language is a group's whole vocabulary of judgment-laden terms"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "wording"
  },
  {
   "id": "inevitability-framing",
@@ -11491,7 +11505,7 @@
     "why": "a time bind offers a choice of when; inevitability may stand without any choice"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "wording"
  },
  {
   "id": "as-if-frame",
@@ -11527,7 +11541,7 @@
     "why": "the pretend induction asks the listener to act hypnotized as the route into trance"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "wording"
  },
  {
   "id": "title-and-description-priming",
@@ -11562,11 +11576,11 @@
     "why": "a potency claim may appear in a title but asserts strength, not content"
    }
   ],
-  "text_detectable": "partial"
+  "detectable_from": "passage"
  },
  {
   "id": "convincer",
-  "kind": "unit",
+  "kind": "recipe",
   "parent": "convincers",
   "name": "Convincer",
   "aliases": [
@@ -11600,7 +11614,7 @@
     "why": "a trigger test fires an installed cue to show the cue works; a convincer checks an effect suggested just now"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "passage"
  },
  {
   "id": "eye-catalepsy",
@@ -11630,7 +11644,7 @@
     "why": "eye-roll uses the eyes as a fixation start; the lock tests them after closure"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "wording"
  },
  {
   "id": "arm-catalepsy",
@@ -11664,7 +11678,7 @@
     "why": "freeze locks the whole body, not one limb"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "wording"
  },
  {
   "id": "stuck-convincer",
@@ -11703,19 +11717,20 @@
     "why": "magnetic hands suggests the hands come together; stuck suggests they cannot come apart"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "wording"
  },
  {
   "id": "name-amnesia",
   "kind": "variant",
   "parent": "convincer",
-  "name": "Name / number amnesia",
+  "name": "Name amnesia",
   "aliases": [
    "forget your name",
    "forget a number",
    "number block",
    "missing number",
-   "lost seven"
+   "lost seven",
+   "number amnesia"
   ],
   "summary": "Suggest that one familiar item, such as a number or the listener's name, is gone, then ask them to count or say it to find it missing.",
   "cues": [
@@ -11738,7 +11753,7 @@
     "why": "speech lock blocks saying a word that is still known ('you can't say it'); here the item is suggested as unknown ('it's gone', 'you can't remember it')"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "wording"
  },
  {
   "id": "speech-inhibition",
@@ -11773,7 +11788,7 @@
     "why": "repeat-after-me asks for speech; a one-word lock forbids everything else"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "wording"
  },
  {
   "id": "freeze",
@@ -11808,7 +11823,7 @@
     "why": "a deepener uses the body to go deeper; freeze stages a test of control"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "wording"
  },
  {
   "id": "ideomotor-signal",
@@ -11849,7 +11864,7 @@
     "why": "the split is the address to 'your unconscious' as a separate listener; the signal is the channel it is asked to answer through"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "wording"
  },
  {
   "id": "suggested-sensation",
@@ -11860,7 +11875,6 @@
    "kinesthetic hallucination",
    "phantom touch",
    "tingling",
-   "warmth",
    "suggested feeling"
   ],
   "summary": "Suggest a felt sensation (warmth, tingling, pressure, touch) in a named place with no physical cause.",
@@ -11896,7 +11910,7 @@
     "why": "a sensation that belongs to an imagined scene (sand underfoot, sun on the face) is part of the scene; this entry is a feeling claimed in the listener's actual body with no scene"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "wording"
  },
  {
   "id": "suggested-anesthesia",
@@ -11931,7 +11945,7 @@
     "why": "transfer moves an established numbness; this creates it"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "wording"
  },
  {
   "id": "sensation-transfer",
@@ -11965,7 +11979,7 @@
     "why": "linkage ties a stimulus or response to going deeper; transfer moves an established sensation to a new place"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "wording"
  },
  {
   "id": "travelling-sensation",
@@ -12006,7 +12020,7 @@
     "why": "an imagined place or object outside the body; a sensation moving through the listener's own body is this entry, even when the sentence begins 'imagine'"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "wording"
  },
  {
   "id": "positive-hallucination",
@@ -12041,7 +12055,7 @@
     "why": "imagined substance is a fictional object whose effects are suggested; here the percept itself is the proof"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "wording"
  },
  {
   "id": "negative-hallucination",
@@ -12076,7 +12090,7 @@
     "why": "numbness removes body feeling, not outside percepts"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "wording"
  },
  {
   "id": "suggestibility-test",
@@ -12116,7 +12130,7 @@
     "why": "expectation-setting tells the listener what will happen; the test has them do an exercise and notice a response"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "passage"
  },
  {
   "id": "heavy-light-arms",
@@ -12154,7 +12168,7 @@
     "why": "suggestibility test is the general waking exercise before induction; use book and balloon for this named two-arm form, whether it occurs before or after induction"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "wording"
  },
  {
   "id": "body-control",
@@ -12165,7 +12179,6 @@
    "body control",
    "involuntary movement",
    "puppet",
-   "remote control",
    "puppet strings"
   ],
   "summary": "Suggest the speaker's words move parts of the listener's body without the listener choosing to move them.",
@@ -12194,19 +12207,19 @@
     "why": "levitation suggests lightness and ties trance to the hand's rise; puppeteering claims the speaker is moving the limb as a show of control"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "wording"
  },
  {
   "id": "hands-free-response",
   "kind": "unit",
   "parent": "convincers",
-  "name": "Suggested arousal / orgasm",
+  "name": "Hands-free orgasm",
   "aliases": [
    "HFO",
-   "hands-free orgasm",
    "cum command",
    "arousal on command",
-   "hands-free"
+   "hands-free",
+   "suggested arousal"
   ],
   "summary": "Suggest a build of arousal and a peak without touch, usually released on a word or count.",
   "cues": [
@@ -12233,7 +12246,7 @@
     "why": "pairing attaches pleasure to a word or idea; this produces the peak itself"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "passage"
  },
  {
   "id": "post-session-proof",
@@ -12272,7 +12285,7 @@
     "why": "that cites a voluntary act (still listening, came back) as proof of wanting; this cites after-effects of the session as proof of trance"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "passage"
  },
  {
   "id": "amnesia-suggestion",
@@ -12316,7 +12329,7 @@
     "why": "gets forgetting from how the session is arranged; no forgetting is stated in the text"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "wording"
  },
  {
   "id": "amnesia-on-waking",
@@ -12351,48 +12364,7 @@
     "why": "that gets forgetting from an abrupt topic change, with no forgetting suggestion in the text"
    }
   ],
-  "text_detectable": "yes"
- },
- {
-  "id": "source-amnesia",
-  "kind": "variant",
-  "parent": "amnesia-suggestion",
-  "name": "Forgetting where it came from",
-  "aliases": [
-   "source amnesia",
-   "it feels like your own idea",
-   "own-idea framing"
-  ],
-  "summary": "Suggest the listener keeps the idea or change but forgets that it was suggested, so it feels self-generated.",
-  "cues": [
-   "'feel like your own idea', 'your own choice', 'your own thought' said of a suggestion just given",
-   "'you won't remember where the idea came from', 'you won't remember being told it'",
-   "'as if you decided it yourself' said of a decision the script has just suggested",
-   "a prediction that the listener will later attribute the suggested thought or action to themselves rather than to the speaker"
-  ],
-  "not_this": [
-   {
-    "id": "retroactive-framing",
-    "why": "says the trait was always there; source amnesia says a newly suggested idea will lose its origin or seem self-made"
-   },
-   {
-    "id": "amnesia-suggestion",
-    "why": "removes the content itself, not only its source"
-   },
-   {
-    "id": "desire-attribution",
-    "why": "claims the listener wants the response now or already; source amnesia predicts how a suggested idea will be experienced later"
-   },
-   {
-    "id": "choice-as-ownership",
-    "why": "cites a choice the listener has already made as proof of wanting; source amnesia makes no appeal to a past choice"
-   },
-   {
-    "id": "inner-voice",
-    "why": "suggests the speaker's voice becomes the listener's thinking voice from now on; source amnesia concerns the origin of one suggested idea"
-   }
-  ],
-  "text_detectable": "yes"
+  "detectable_from": "wording"
  },
  {
   "id": "structured-amnesia",
@@ -12429,7 +12401,48 @@
     "why": "breaks a sentence off and never resumes it; here the same sentence is picked up again after emergence"
    }
   ],
-  "text_detectable": "partial"
+  "detectable_from": "passage"
+ },
+ {
+  "id": "source-amnesia",
+  "kind": "unit",
+  "parent": "memory-time",
+  "name": "Source amnesia",
+  "aliases": [
+   "it feels like your own idea",
+   "own-idea framing",
+   "forgetting where it came from"
+  ],
+  "summary": "Suggest the listener keeps the idea or change but forgets that it was suggested, so it feels self-generated.",
+  "cues": [
+   "'feel like your own idea', 'your own choice', 'your own thought' said of a suggestion just given",
+   "'you won't remember where the idea came from', 'you won't remember being told it'",
+   "'as if you decided it yourself' said of a decision the script has just suggested",
+   "a prediction that the listener will later attribute the suggested thought or action to themselves rather than to the speaker"
+  ],
+  "not_this": [
+   {
+    "id": "retroactive-framing",
+    "why": "says the trait was always there; source amnesia says a newly suggested idea will lose its origin or seem self-made"
+   },
+   {
+    "id": "amnesia-suggestion",
+    "why": "removes the content itself, not only its source"
+   },
+   {
+    "id": "desire-attribution",
+    "why": "claims the listener wants the response now or already; source amnesia predicts how a suggested idea will be experienced later"
+   },
+   {
+    "id": "choice-as-ownership",
+    "why": "cites a choice the listener has already made as proof of wanting; source amnesia makes no appeal to a past choice"
+   },
+   {
+    "id": "inner-voice",
+    "why": "suggests the speaker's voice becomes the listener's thinking voice from now on; source amnesia concerns the origin of one suggested idea"
+   }
+  ],
+  "detectable_from": "wording"
  },
  {
   "id": "amnesia-by-distraction",
@@ -12465,7 +12478,7 @@
     "why": "breaks an ongoing sequence rather than shifting away from material after it has ended"
    }
   ],
-  "text_detectable": "partial"
+  "detectable_from": "passage"
  },
  {
   "id": "age-regression",
@@ -12503,7 +12516,7 @@
     "why": "scrambles days and tenses without sending the listener to any particular time; it may lead into regression but is only the scrambling"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "wording"
  },
  {
   "id": "revivification",
@@ -12537,7 +12550,7 @@
     "why": "builds an imagined scene rather than recalling a lived one"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "wording"
  },
  {
   "id": "time-progression",
@@ -12581,7 +12594,7 @@
     "why": "presupposes finished change without moving the listener to a later time"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "wording"
  },
  {
   "id": "retroactive-framing",
@@ -12624,7 +12637,7 @@
     "why": "tells the listener their own memory or perception is wrong; retroactive framing adds a claim about the past without disputing what the listener recalls"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "wording"
  },
  {
   "id": "suggested-memory",
@@ -12667,7 +12680,7 @@
     "why": "suggests perceiving something now rather than remembering a past event"
    }
   ],
-  "text_detectable": "partial"
+  "detectable_from": "wording"
  },
  {
   "id": "dream-suggestion",
@@ -12702,7 +12715,7 @@
     "why": "a dream or dreamlike scene the listener is led through now, in the session; dream suggestion points at sleep afterwards"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "wording"
  },
  {
   "id": "hypermnesia",
@@ -12740,7 +12753,7 @@
     "why": "the opposite direction: suggests forgetting"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "wording"
  },
  {
   "id": "identity-statement",
@@ -12783,7 +12796,7 @@
     "why": "naming the state gives the present condition a name ('this is trance'); it says nothing about who the listener is"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "wording"
  },
  {
   "id": "renaming",
@@ -12817,7 +12830,7 @@
     "why": "a persona is a separate self switched in by cue, not a new name for the listener"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "wording"
  },
  {
   "id": "role-assignment",
@@ -12849,13 +12862,13 @@
     "why": "a persona is a separate named self switched in by cue"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "wording"
  },
  {
   "id": "old-self-new-self",
   "kind": "unit",
   "parent": "identity-belief",
-  "name": "Old self / new self",
+  "name": "Old self and new self",
   "aliases": [
    "before and after",
    "leaving the old you behind",
@@ -12884,7 +12897,7 @@
     "why": "antithesis is the balanced phrasing; this is the old/new identity content it may carry"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "wording"
  },
  {
   "id": "inner-voice",
@@ -12923,7 +12936,7 @@
     "why": "thought replacement swaps one thought for another; this changes whose voice thinks"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "wording"
  },
  {
   "id": "values-linking",
@@ -12956,7 +12969,7 @@
     "why": "it's-what-you-want attributes a wish for the response; this appeals to a value the response would serve"
    }
   ],
-  "text_detectable": "partial"
+  "detectable_from": "wording"
  },
  {
   "id": "desire-attribution",
@@ -12989,7 +13002,7 @@
     "why": "your-actions-prove-it points at behavior; this asserts desire without evidence"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "wording"
  },
  {
   "id": "ownership-language",
@@ -13023,19 +13036,20 @@
     "why": "a possessive pet name may count as both, but name-use is about addressing"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "wording"
  },
  {
   "id": "depersonalization-language",
   "kind": "unit",
   "parent": "identity-belief",
-  "name": "Object / it language",
+  "name": "Object language",
   "aliases": [
    "objectification",
    "dehumanization",
    "thing",
    "machine language",
-   "doll language"
+   "doll language",
+   "it language"
   ],
   "summary": "Describe the listener as an object, animal or machine instead of a person.",
   "cues": [
@@ -13062,7 +13076,7 @@
     "why": "body detachment distances the body without recasting the self"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "wording"
  },
  {
   "id": "belief-installation",
@@ -13106,7 +13120,7 @@
     "why": "a cliche is placed at a point of doubt to shut questioning down; a belief statement installs content wherever it appears"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "wording"
  },
  {
   "id": "numbered-rules",
@@ -13140,7 +13154,7 @@
     "why": "a tricolon is three parallel items, not a numbered code"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "wording"
  },
  {
   "id": "permanence-claim",
@@ -13174,7 +13188,7 @@
     "why": "sealing states what stays after waking; a permanence claim adds that it never fades"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "wording"
  },
  {
   "id": "progressive-transformation",
@@ -13213,7 +13227,7 @@
     "why": "shaping reinforces approximations to a behavior; this narrates a change spreading"
    }
   ],
-  "text_detectable": "partial"
+  "detectable_from": "passage"
  },
  {
   "id": "skill-capacity-suggestion",
@@ -13252,7 +13266,7 @@
     "why": "amnesia targets specific content; this targets an ability in general"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "wording"
  },
  {
   "id": "reverse-psychology",
@@ -13261,9 +13275,7 @@
   "name": "Reverse psychology",
   "aliases": [
    "paradoxical instruction",
-   "paradoxical intention",
-   "don't go under yet",
-   "prescribing the symptom"
+   "don't go under yet"
   ],
   "summary": "Instruct the listener to do the opposite of the wanted response, so opposing the instruction produces it.",
   "cues": [
@@ -13286,7 +13298,7 @@
     "why": "a reverse-set bind wraps the reversal in a choice"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "passage"
  },
  {
   "id": "permission-to-resist",
@@ -13319,7 +13331,7 @@
     "why": "reverse psychology instructs the opposite of the goal"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "wording"
  },
  {
   "id": "resistance-container",
@@ -13353,18 +13365,19 @@
     "why": "mind-blanking fades all thought, not doubt in particular, and promises no return"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "wording"
  },
  {
   "id": "critical-faculty-bypass",
   "kind": "unit",
   "parent": "resistance",
-  "name": "Bypassing the critic",
+  "name": "Critical faculty bypass",
   "aliases": [
    "critical factor bypass",
    "conscious mind steps aside",
    "the critical mind relaxes",
-   "bypass the conscious mind"
+   "bypass the conscious mind",
+   "bypassing the critic"
   ],
   "summary": "Suggest that the listener's analytical, judging mind relaxes, steps aside or stops checking, so suggestions go straight in.",
   "cues": [
@@ -13387,7 +13400,7 @@
     "why": "mind-blanking fades all thought; this targets evaluation only"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "wording"
  },
  {
   "id": "exhausting-resistance",
@@ -13426,7 +13439,7 @@
     "why": "monotony lowers vigilance by boredom, not by spent effort"
    }
   ],
-  "text_detectable": "partial"
+  "detectable_from": "passage"
  },
  {
   "id": "pre-agreement",
@@ -13460,7 +13473,7 @@
     "why": "you-chose-this cites a past choice to be here; advance agreement secures a forward promise"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "wording"
  },
  {
   "id": "protected-core",
@@ -13495,7 +13508,7 @@
     "why": "general safety and ease, without the claim that unwanted suggestions are filtered"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "wording"
  },
  {
   "id": "tease-and-denial",
@@ -13533,12 +13546,12 @@
     "why": "builds a suggested arousal and delivers the peak on a cue; tease and denial stops short and withholds it. A hold at the edge that ends in a cued release is that entry; one that ends in 'not yet' is this one"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "passage"
  },
  {
   "id": "reward-contingent-on-depth",
-  "kind": "variant",
-  "parent": "tease-and-denial",
+  "kind": "unit",
+  "parent": "motivation-emotion",
   "name": "Pleasure gated on compliance",
   "aliases": [
    "orgasm control",
@@ -13573,9 +13586,13 @@
    {
     "id": "hands-free-response",
     "why": "the suggested build and cued peak itself; label this variant for the sentence that states what response or permission opens the release, and a passage that states the gate and then fires the cue takes both labels"
+   },
+   {
+    "id": "tease-and-denial",
+    "why": "Release can be held once until permission. Tease and denial requires repeated approaches and withdrawals, while this device requires a condition for release."
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "wording"
  },
  {
   "id": "fear-then-relief",
@@ -13612,7 +13629,7 @@
     "why": "a single jolt with no reassurance phase and no request timed to it"
    }
   ],
-  "text_detectable": "partial"
+  "detectable_from": "wording"
  },
  {
   "id": "craving-framing",
@@ -13650,7 +13667,7 @@
     "why": "prescribes repeat listening as a plan, not as a need"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "wording"
  },
  {
   "id": "comfort-safety",
@@ -13691,7 +13708,7 @@
     "why": "permits a particular response the listener may be holding back"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "wording"
  },
  {
   "id": "emotional-peak-timing",
@@ -13728,7 +13745,7 @@
     "why": "places a request in the relief after a removed alarm, not at the height of a state"
    }
   ],
-  "text_detectable": "partial"
+  "detectable_from": "passage"
  },
  {
   "id": "humiliation",
@@ -13761,7 +13778,7 @@
     "why": "has the listener disclose; humiliation is done to them by the speaker's words"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "wording"
  },
  {
   "id": "gratitude-induction",
@@ -13795,7 +13812,7 @@
     "why": "points at an act as evidence; thanking produces the act"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "wording"
  },
  {
   "id": "anticipation-building",
@@ -13828,7 +13845,7 @@
     "why": "states what will be experienced as a plain forecast; anticipation marks and stretches the wait for it"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "wording"
  },
  {
   "id": "anaphora",
@@ -13863,7 +13880,7 @@
     "why": "identical whole lines in a block; anaphora needs lines that share an opening and then differ"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "wording"
  },
  {
   "id": "epistrophe",
@@ -13894,17 +13911,17 @@
     "why": "identical whole lines in a block; epistrophe needs lines that differ before the shared ending"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "wording"
  },
  {
   "id": "epizeuxis",
   "kind": "unit",
   "parent": "rhetoric-sound",
-  "name": "Immediate repetition",
+  "name": "Epizeuxis",
   "aliases": [
-   "epizeuxis",
    "deeper, deeper, deeper",
-   "doubling"
+   "doubling",
+   "immediate repetition"
   ],
   "summary": "Say the same word two or more times in a row with nothing between.",
   "cues": [
@@ -13930,7 +13947,7 @@
     "why": "anaphora repeats an opening across separate clauses"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "wording"
  },
  {
   "id": "parallelism",
@@ -13969,12 +13986,12 @@
     "why": "a run of one- to three-word fragments is shortening; parallelism needs full clauses, each with its own verb"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "wording"
  },
  {
   "id": "tricolon",
-  "kind": "variant",
-  "parent": "parallelism",
+  "kind": "unit",
+  "parent": "rhetoric-sound",
   "name": "Rule of three",
   "aliases": [
    "tricolon",
@@ -14001,17 +14018,17 @@
     "why": "polysyndeton is defined by a conjunction before every member, whatever the count; three members each joined by 'and' take both labels"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "wording"
  },
  {
   "id": "polysyndeton",
   "kind": "unit",
   "parent": "rhetoric-sound",
-  "name": "And... and... and",
+  "name": "Polysyndeton",
   "aliases": [
-   "polysyndeton",
    "run-on linking",
-   "and-chaining"
+   "and-chaining",
+   "and... and... and"
   ],
   "summary": "Link many clauses with repeated 'and', so the passage flows on without a stop.",
   "cues": [
@@ -14030,7 +14047,7 @@
     "why": "lengthening is a trend across the script; polysyndeton is the linking device inside one run"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "wording"
  },
  {
   "id": "gradatio",
@@ -14038,7 +14055,6 @@
   "parent": "rhetoric-sound",
   "name": "Gradatio",
   "aliases": [
-   "gradatio",
    "climax",
    "anadiplosis",
    "chain linking"
@@ -14067,7 +14083,7 @@
     "why": "parallelism repeats the clause shape with new words; gradatio needs the end word of one clause repeated at the head of the next"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "wording"
  },
  {
   "id": "antithesis",
@@ -14103,7 +14119,7 @@
     "why": "chiasmus reverses the order of repeated terms"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "wording"
  },
  {
   "id": "chiasmus",
@@ -14135,7 +14151,7 @@
     "why": "circular wordplay loops sound-alikes to confuse; chiasmus is a single clean reversal"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "wording"
  },
  {
   "id": "rhyme",
@@ -14167,7 +14183,7 @@
     "why": "a line repeated word for word is not rhyme; label rhyme only when different words rhyme"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "wording"
  },
  {
   "id": "meter",
@@ -14200,13 +14216,13 @@
     "why": "parallelism matches grammar; meter matches stress pattern"
    }
   ],
-  "text_detectable": "partial"
+  "detectable_from": "wording"
  },
  {
   "id": "alliteration",
   "kind": "unit",
   "parent": "rhetoric-sound",
-  "name": "Alliteration and sibilance",
+  "name": "Alliteration",
   "aliases": [
    "soft sounds",
    "s sounds",
@@ -14233,7 +14249,7 @@
     "why": "a line repeated word for word is not alliteration; label it only when the sounds recur inside the phrase"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "wording"
  },
  {
   "id": "rhetorical-question",
@@ -14265,17 +14281,17 @@
     "why": "a tag question is a short add-on to a statement"
    }
   ],
-  "text_detectable": "partial"
+  "detectable_from": "wording"
  },
  {
   "id": "hypophora",
   "kind": "unit",
   "parent": "rhetoric-sound",
-  "name": "Ask and answer",
+  "name": "Hypophora",
   "aliases": [
-   "hypophora",
    "anthypophora",
-   "question and answer"
+   "question and answer",
+   "ask and answer"
   ],
   "summary": "Pose a question the listener might have, then answer it yourself at once.",
   "cues": [
@@ -14293,7 +14309,7 @@
     "why": "preemption names and answers an objection; hypophora is the question-answer form, used for any content"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "wording"
  },
  {
   "id": "refrain",
@@ -14329,7 +14345,7 @@
     "why": "a listing near the end of what the session already suggested, not one line returning throughout"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "passage"
  },
  {
   "id": "ellipsis-pause",
@@ -14367,7 +14383,7 @@
     "why": "an unfinished sentence breaks off and never resumes"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "wording"
  },
  {
   "id": "sentence-lengthening",
@@ -14399,7 +14415,7 @@
     "why": "the opposite trend"
    }
   ],
-  "text_detectable": "partial"
+  "detectable_from": "passage"
  },
  {
   "id": "sentence-shortening",
@@ -14439,7 +14455,7 @@
     "why": "a short command is still a direct suggestion; shortening is one span over the whole run, on top of whatever each line says"
    }
   ],
-  "text_detectable": "partial"
+  "detectable_from": "passage"
  },
  {
   "id": "euphemism",
@@ -14478,7 +14494,7 @@
     "why": "nominalization turns a process into an abstract noun; euphemism swaps a harsh word for a soft one"
    }
   ],
-  "text_detectable": "partial"
+  "detectable_from": "passage"
  },
  {
   "id": "hyperbole",
@@ -14513,18 +14529,18 @@
     "why": "a potency claim describes the recording or technique in advance; hyperbole overstates a sensation, depth or effect"
    }
   ],
-  "text_detectable": "partial"
+  "detectable_from": "wording"
  },
  {
   "id": "synesthesia",
   "kind": "unit",
   "parent": "rhetoric-sound",
-  "name": "Sense crossing",
+  "name": "Synaesthetic metaphor",
   "aliases": [
    "synesthesia",
-   "synaesthetic metaphor",
    "feel my voice",
-   "words as touch"
+   "words as touch",
+   "sense crossing"
   ],
   "summary": "Describe something from one sense in the terms of another, such as a voice that is felt.",
   "cues": [
@@ -14536,18 +14552,18 @@
   "not_this": [
    {
     "id": "sensory-overlap",
-    "why": "sensory overlap leads the listener in steps from a sense already active into another; sense crossing is a single phrase that describes one sense in another's words"
+    "why": "sensory overlap leads the listener in steps from a sense already active into another; synaesthetic metaphor is a single phrase that describes one sense in another's words"
    },
    {
     "id": "embodied-metaphor",
-    "why": "state-as-substance turns a state (calm, blankness) into a material that moves through the body; sense crossing starts from an actual perception (a voice, a touch) and borrows another sense's vocabulary for it"
+    "why": "state-as-substance turns a state (calm, blankness) into a material that moves through the body; synaesthetic metaphor starts from an actual perception (a voice, a touch) and borrows another sense's vocabulary for it"
    },
    {
     "id": "sensory-specific-language",
     "why": "sensory language describes each sense in its own terms"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "wording"
  },
  {
   "id": "present-tense",
@@ -14585,7 +14601,7 @@
     "why": "that relies on verbs like 'continue' to presuppose the process"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "wording"
  },
  {
   "id": "countdown-structure",
@@ -14629,17 +14645,17 @@
     "why": "numbers that each name a rule or law are numbered rules; a counted passage counts through a sequence"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "passage"
  },
  {
   "id": "love-bombing",
   "kind": "unit",
   "parent": "coercive",
-  "name": "Affection flooding",
+  "name": "Love bombing",
   "aliases": [
-   "love bombing",
    "overwhelming warmth",
-   "approval flooding"
+   "approval flooding",
+   "affection flooding"
   ],
   "summary": "Pour intense affection, praise and approval on the listener early, before anything has been earned.",
   "cues": [
@@ -14666,7 +14682,7 @@
     "why": "alternates warmth and coldness; flooding is the warm phase alone"
    }
   ],
-  "text_detectable": "partial"
+  "detectable_from": "passage"
  },
  {
   "id": "gaslighting",
@@ -14700,7 +14716,7 @@
     "why": "doubt reframing keeps the doubt and calls it a good sign; gaslighting says the doubt was not real"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "wording"
  },
  {
   "id": "isolation",
@@ -14735,7 +14751,7 @@
     "why": "parasocial intimacy builds closeness to the speaker without running down anyone else"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "wording"
  },
  {
   "id": "loaded-language",
@@ -14769,7 +14785,7 @@
     "why": "euphemism softens one expression; loaded language evaluates the listener's whole experience"
    }
   ],
-  "text_detectable": "partial"
+  "detectable_from": "passage"
  },
  {
   "id": "thought-terminating-cliche",
@@ -14802,7 +14818,7 @@
     "why": "setting doubt aside asks the listener to park it for later; a stopper dismisses it"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "wording"
  },
  {
   "id": "confession",
@@ -14840,7 +14856,7 @@
     "why": "a stated commitment promises future behavior; confession discloses the past or inner life"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "wording"
  },
  {
   "id": "dependency-building",
@@ -14874,11 +14890,11 @@
     "why": "next-time-deeper invites return without claiming the listener cannot do without it"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "wording"
  },
  {
   "id": "manufactured-problem",
-  "kind": "unit",
+  "kind": "recipe",
   "parent": "coercive",
   "name": "Create the need, sell the cure",
   "aliases": [
@@ -14915,7 +14931,7 @@
     "why": "mind reading asserts a thought or feeling; this asserts a lack and pairs it with a cure"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "wording"
  },
  {
   "id": "phobia-of-leaving",
@@ -14949,7 +14965,7 @@
     "why": "a sunk-cost appeal cites what has been invested; fear of leaving attaches dread to quitting"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "wording"
  },
  {
   "id": "blame-reversal",
@@ -14983,7 +14999,7 @@
     "why": "gaslighting denies what the listener perceived; blame reversal accepts it and assigns the fault"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "wording"
  },
  {
   "id": "hot-and-cold",
@@ -15019,18 +15035,18 @@
     "why": "tease and denial withholds pleasure or release; hot and cold withholds the speaker's affection"
    }
   ],
-  "text_detectable": "partial"
+  "detectable_from": "passage"
  },
  {
   "id": "milieu-control",
   "kind": "unit",
   "parent": "coercive",
-  "name": "Controlling the inputs",
+  "name": "Milieu control",
   "aliases": [
-   "milieu control",
    "information control",
    "only listen to me",
-   "media restriction"
+   "media restriction",
+   "controlling the inputs"
   ],
   "summary": "Tell the listener to limit, avoid or distrust other information, voices or sources, so the speaker's input dominates.",
   "cues": [
@@ -15042,7 +15058,7 @@
   "not_this": [
    {
     "id": "isolation",
-    "why": "isolation targets relationships; controlling the inputs targets information sources"
+    "why": "isolation targets relationships; milieu control targets information sources"
    },
    {
     "id": "narrowing-attention",
@@ -15053,18 +15069,18 @@
     "why": "exclusivity flatters the listener's access; this forbids alternatives"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "wording"
  },
  {
   "id": "purity-demand",
   "kind": "unit",
   "parent": "coercive",
-  "name": "Impossible standard",
+  "name": "Demand for purity",
   "aliases": [
-   "demand for purity",
    "never enough",
    "perfectionism demand",
-   "moving goalposts"
+   "moving goalposts",
+   "impossible standard"
   ],
   "summary": "Set a standard the listener can keep approaching but never fully meet, so they always owe more effort and feel some guilt.",
   "cues": [
@@ -15076,18 +15092,18 @@
   "not_this": [
    {
     "id": "shaping",
-    "why": "shaping rewards reachable approximations; an impossible standard keeps the target out of reach"
+    "why": "shaping rewards reachable approximations; an demand for purity keeps the target out of reach"
    },
    {
     "id": "escalation",
-    "why": "graded escalation raises requests; an impossible standard keeps the same request unmeetable"
+    "why": "graded escalation raises requests; an demand for purity keeps the same request unmeetable"
    },
    {
     "id": "deepening-by-repetition",
     "why": "deeper and deeper invites more depth without telling the listener they fall short"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "wording"
  },
  {
   "id": "self-surveillance",
@@ -15121,7 +15137,7 @@
     "why": "parts work addresses a part for therapy or role; self-policing installs a part as monitor"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "wording"
  },
  {
   "id": "scope-limits",
@@ -15160,7 +15176,7 @@
     "why": "declares a roleplay's claims about the listener to be fiction that ends with the session; scope limits bound where responses occur"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "wording"
  },
  {
   "id": "safety-override",
@@ -15170,8 +15186,7 @@
   "aliases": [
    "safety suggestion",
    "emergency awakening",
-   "if you need to, you'll wake",
-   "safety clause"
+   "if you need to, you'll wake"
   ],
   "summary": "Tell the listener they will wake fully and at once if anything needs their attention or anything feels wrong.",
   "cues": [
@@ -15195,7 +15210,7 @@
     "why": "its opposite: restricts waking, which the emergency wake must override"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "wording"
  },
  {
   "id": "consent-check",
@@ -15230,7 +15245,7 @@
     "why": "cites the decision to continue as proof of desire; a consent check leaves the decision neutral"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "wording"
  },
  {
   "id": "content-warning",
@@ -15269,7 +15284,7 @@
     "why": "title, tags and description wording that builds expectation; label a content note only where themes, triggers or lasting effects are actually listed"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "wording"
  },
  {
   "id": "aftercare",
@@ -15311,7 +15326,7 @@
     "why": "heavy unearned warmth at the start; aftercare follows intense content and is scaled to it"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "passage"
  },
  {
   "id": "safeword",
@@ -15346,7 +15361,7 @@
     "why": "a cue that produces a response the writer wants, not an exit"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "wording"
  },
  {
   "id": "fantasy-reality-boundary",
@@ -15385,7 +15400,7 @@
     "why": "the session-scale scene itself, not the statement that bounds it"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "wording"
  },
  {
   "id": "listening-safety",
@@ -15415,7 +15430,7 @@
     "why": "bounds where suggestions apply after the session, not where to listen"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "wording"
  },
  {
   "id": "pretalk",
@@ -15451,7 +15466,7 @@
     "why": "one statement about contents, often placed in the pre-talk or the description"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "passage"
  },
  {
   "id": "induction-section",
@@ -15483,7 +15498,7 @@
     "why": "talks about trance without yet trying to produce it"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "passage"
  },
  {
   "id": "deepener-section",
@@ -15515,7 +15530,7 @@
     "why": "repeated wake-and-drop cycles as the skeleton of the whole session, not one span"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "passage"
  },
  {
   "id": "suggestion-section",
@@ -15525,7 +15540,6 @@
   "aliases": [
    "body",
    "change work",
-   "programming",
    "therapeutic section",
    "suggestion phase",
    "work section"
@@ -15551,7 +15565,7 @@
     "why": "stages proof of trance or control, not the change itself"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "passage"
  },
  {
   "id": "convincer-section",
@@ -15584,7 +15598,7 @@
     "why": "delivers the file's content rather than proof of trance"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "passage"
  },
  {
   "id": "emergence-section",
@@ -15594,8 +15608,6 @@
   "aliases": [
    "wakener",
    "awakener",
-   "exit",
-   "termination",
    "closing"
   ],
   "summary": "The closing span that ends trance or hands it off: sealing, cancelling what should not persist, waking or sending to sleep, and reorienting.",
@@ -15619,7 +15631,7 @@
     "why": "restates suggestions before the exit begins"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "passage"
  },
  {
   "id": "loop-structure",
@@ -15629,7 +15641,6 @@
   "aliases": [
    "loopable file",
    "loop file",
-   "endless loop",
    "repeat file"
   ],
   "summary": "Build the file, or a block inside it, so its end flows straight into its beginning and it can repeat without a seam.",
@@ -15654,16 +15665,15 @@
     "why": "several distinct files heard in order, not one file repeated"
    }
   ],
-  "text_detectable": "partial"
+  "detectable_from": "passage"
  },
  {
   "id": "series-structure",
   "kind": "structure",
   "parent": "structure",
-  "name": "Series / curriculum",
+  "name": "Series",
   "aliases": [
    "training program",
-   "levels",
    "curriculum",
    "multi-part series",
    "program"
@@ -15689,7 +15699,7 @@
     "why": "a single file framed as a lesson; a series may or may not be lessons"
    }
   ],
-  "text_detectable": "partial"
+  "detectable_from": "passage"
  },
  {
   "id": "story-frame-structure",
@@ -15723,7 +15733,7 @@
     "why": "the absorption device; a story frame relies on it but is a structural choice"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "passage"
  },
  {
   "id": "call-and-response-structure",
@@ -15757,7 +15767,7 @@
     "why": "practice rounds teach a skill; call and response uses recurring listener replies as the session rhythm"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "passage"
  },
  {
   "id": "countdown-finale",
@@ -15791,7 +15801,7 @@
     "why": "numbers used to pace any passage; label both when the paced passage is the end-of-session climax"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "passage"
  },
  {
   "id": "fractionated-structure",
@@ -15801,8 +15811,7 @@
   "aliases": [
    "multiple inductions",
    "fractionated session",
-   "drop cycles",
-   "wake and drop"
+   "drop cycles"
   ],
   "summary": "Build the session as several cycles of partial waking and dropping back into trance, with each drop deeper, rather than one induction and one wake.",
   "cues": [
@@ -15825,18 +15834,18 @@
     "why": "repeated firing and resetting of a specific response trains fluency; multi-drop cycles repeatedly interrupt and resume trance with a suggested increase in depth"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "passage"
  },
  {
   "id": "instructional-structure",
   "kind": "structure",
   "parent": "structure",
-  "name": "Instructional / practice session",
+  "name": "Practice session",
   "aliases": [
    "lesson",
-   "practice session",
    "training session",
-   "skill session"
+   "skill session",
+   "instructional session"
   ],
   "summary": "Frame the session as a lesson that teaches one response, then has the listener practice it in repeated rounds with feedback.",
   "cues": [
@@ -15860,7 +15869,7 @@
     "why": "recurring listener replies set the session rhythm there; this structure teaches and practices a skill"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "passage"
  },
  {
   "id": "recap-structure",
@@ -15894,7 +15903,7 @@
     "why": "a suggestion coming back where it is given or later in the body; a recap is the listing near the end and takes this label alone"
    }
   ],
-  "text_detectable": "yes"
+  "detectable_from": "passage"
  },
  {
   "id": "choose-your-own-structure",
@@ -15928,7 +15937,7 @@
     "why": "files in a fixed order, not chosen"
    }
   ],
-  "text_detectable": "partial"
+  "detectable_from": "wording"
  },
  {
   "id": "analog-marking",
@@ -15963,7 +15972,7 @@
     "why": "interspersal is the scattering of suggestion words in a narrative; marking is one way of making them stand out"
    }
   ],
-  "text_detectable": "partial"
+  "detectable_from": "wording"
  },
  {
   "id": "matching",
@@ -15975,7 +15984,6 @@
    "rapport matching",
    "breath matching",
    "matching and mirroring",
-   "predicate matching",
    "nonverbal pacing"
   ],
   "summary": "Match the listener's tempo, breathing or way of speaking, so the script moves with them before it moves them.",
@@ -16003,7 +16011,7 @@
     "why": "slowing pace is the delivery choice of getting slower through the session; matching starts at the listener's tempo, whatever it is"
    }
   ],
-  "text_detectable": "partial"
+  "detectable_from": "wording"
  },
  {
   "id": "fast-speech",
@@ -16042,7 +16050,7 @@
     "why": "overload presents multiple things to track; rapid delivery names the speed of one stream, though both may occur together"
    }
   ],
-  "text_detectable": "partial"
+  "detectable_from": "wording"
  },
  {
   "id": "slow-pacing",
@@ -16075,7 +16083,7 @@
     "why": "a written rhythm choice in the text, not the spoken rate"
    }
   ],
-  "text_detectable": "partial"
+  "detectable_from": "passage"
  },
  {
   "id": "tone-shift",
@@ -16113,7 +16121,7 @@
     "why": "slowing pace changes tempo; tone shift changes pitch, firmness or quality of the voice"
    }
   ],
-  "text_detectable": "partial"
+  "detectable_from": "passage"
  },
  {
   "id": "whisper",
@@ -16145,7 +16153,7 @@
     "why": "parasocial intimacy is a relational framing in the words; whisper is the vocal choice that often carries it"
    }
   ],
-  "text_detectable": "partial"
+  "detectable_from": "wording"
  },
  {
   "id": "layered-voices",
@@ -16180,7 +16188,7 @@
     "why": "dual task gives the listener a task; layering only presents competing input"
    }
   ],
-  "text_detectable": "partial"
+  "detectable_from": "wording"
  },
  {
   "id": "subliminal-track",
@@ -16213,13 +16221,13 @@
     "why": "marking sets words apart audibly within the main voice"
    }
   ],
-  "text_detectable": "partial"
+  "detectable_from": "wording"
  },
  {
   "id": "binaural-beats",
   "kind": "delivery",
   "parent": "delivery",
-  "name": "Binaural / isochronic tones",
+  "name": "Binaural beats",
   "aliases": [
    "binaural",
    "brainwave entrainment",
@@ -16242,7 +16250,7 @@
     "why": "a music bed is ordinary music or drone, not tuned beat frequencies"
    }
   ],
-  "text_detectable": "partial"
+  "detectable_from": "wording"
  },
  {
   "id": "stereo-panning",
@@ -16275,13 +16283,13 @@
     "why": "the split is a verbal frame; one voice per ear is one way to voice it"
    }
   ],
-  "text_detectable": "partial"
+  "detectable_from": "wording"
  },
  {
   "id": "metronome",
   "kind": "delivery",
   "parent": "delivery",
-  "name": "Metronome / steady beat",
+  "name": "Metronome",
   "aliases": [
    "ticking",
    "clock",
@@ -16312,7 +16320,7 @@
     "why": "a countdown deepens by spoken numbers; a beat runs without numbers"
    }
   ],
-  "text_detectable": "partial"
+  "detectable_from": "wording"
  },
  {
   "id": "background-music",
@@ -16346,7 +16354,7 @@
     "why": "a subliminal track hides speech; a bed carries none"
    }
   ],
-  "text_detectable": "partial"
+  "detectable_from": "wording"
  },
  {
   "id": "sound-effects",
@@ -16357,7 +16365,6 @@
    "snap",
    "bell",
    "chime",
-   "click",
    "SFX"
   ],
   "summary": "Insert short non-speech sounds, such as a snap, bell or chime, as cues at chosen moments.",
@@ -16380,7 +16387,7 @@
     "why": "music is continuous; effects are discrete"
    }
   ],
-  "text_detectable": "partial"
+  "detectable_from": "wording"
  },
  {
   "id": "echo-reverb",
@@ -16412,7 +16419,7 @@
     "why": "tone shift changes the speaker's register for a passage; echo and reverb are processing added to the recording"
    }
   ],
-  "text_detectable": "partial"
+  "detectable_from": "wording"
  },
  {
   "id": "breath-synced-delivery",
@@ -16448,7 +16455,7 @@
     "why": "pacing states the listener's experience in words; breath-sync times delivery to it"
    }
   ],
-  "text_detectable": "partial"
+  "detectable_from": "wording"
  },
  {
   "id": "visual-accompaniment",
@@ -16482,10 +16489,10 @@
    },
    {
     "id": "eye-contact-imagery",
-    "why": "gaze capture is the instruction to fix on the speaker's eyes, imagined or shown; visuals is the direction that puts anything on screen"
+    "why": "hypnotic gaze is the instruction to fix on the speaker's eyes, imagined or shown; visuals is the direction that puts anything on screen"
    }
   ],
-  "text_detectable": "partial"
+  "detectable_from": "wording"
  },
  {
   "id": "silence",
@@ -16517,6 +16524,6 @@
     "why": "slowing pace is a tempo held across many lines; silence is one discrete gap"
    }
   ],
-  "text_detectable": "partial"
+  "detectable_from": "wording"
  }
 ]

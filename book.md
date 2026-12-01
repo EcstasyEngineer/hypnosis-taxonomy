@@ -13,6 +13,8 @@ An induction is the opening procedure that marks the shift from ordinary talk to
 
 **Not to be confused with:** Deepening (deepening intensifies a trance that has already been started; induction starts it); Induction section (the section is the place in the script; the family is the devices that fill it); Suggestibility test (a test shows responsiveness before induction and does not itself claim to start trance).
 
+**Aims at:** absorbed attention.
+
 **Why it works:** Absorption (trait), Hypnotic induction, Hypnotizability, Response expectancy theory, Sociocognitive theory of hypnosis.
 
 **Consent:** An induction should be announced and agreed to; the unannounced variants need consent negotiated beforehand.
@@ -34,16 +36,18 @@ The listener stares at a single spot, usually slightly above eye level, while th
 
 **Spot it by:** 'pick a spot'; 'keep your eyes on'; 'stare at' / 'gaze at' / 'look at that point'; 'a little above eye level'; description of blurring, watering or blinking tied to continued looking.
 
-**Not to be confused with:** Eye-closure suggestion (eye-closure suggests the lids shutting; fixation is the staring that comes before); Gaze capture (gaze capture uses imagined or on-screen eyes as an attention hold, not a tiring stare at a neutral point); Narrowing attention (narrowing says everything else fades; fixation gives the eyes one physical target).
+**Not to be confused with:** Eye-closure suggestion (eye-closure suggests the lids shutting; fixation is the staring that comes before); Hypnotic gaze (hypnotic gaze uses imagined or on-screen eyes as an attention hold, not a tiring stare at a neutral point); Narrowing attention (narrowing says everything else fades; fixation gives the eyes one physical target).
 
 **Evidence:** clinical-tradition. The oldest standard induction and the opening of the Stanford scales; no good evidence it works better than other inductions, and Braid's physiological explanation is not accepted. Source: Braid, Neurypnology (1843).
 
-**Why it works:** Attentional tunneling, Habituation, Hypnotic induction, Response expectancy theory.
+**Aims at:** absorbed attention.
+
+**Why it works:** Attentional tunneling, Habituation, Hypnotic induction.
 
 
-#### Pendulum / pocket watch *(variant)*
+#### Pendulum fixation *(variant)*
 
-Also called: pocketwatch, swinging watch, pendant, pendulum induction.
+Also called: pocketwatch, swinging watch, pendant, pendulum induction, pocket watch.
 
 Eye fixation where the target moves in a slow, regular arc. Tracking the swing gives the eyes continuous work and adds a rhythm the voice can match. It is the stock image of hypnosis, so it also carries strong expectation.
 
@@ -57,9 +61,11 @@ Eye fixation where the target moves in a slow, regular arc. Tracking the swing g
 
 **Spot it by:** 'watch' / 'pendulum' / 'pendant' with 'swing'; 'back and forth'; 'follow it with your eyes'; 'side to side'; phrases split to a two-beat swing rhythm.
 
-**Not to be confused with:** Spiral fixation (a spiral is a rotating visual on a screen; a pendulum is a swinging object tracked side to side); Metronome / steady beat (a metronome is an audio beat; the pendulum is a visual target, real or imagined); Suggestibility test (the Chevreul pendulum is held by the listener to show ideomotor movement, not watched to tire the eyes).
+**Not to be confused with:** Spiral fixation (a spiral is a rotating visual on a screen; a pendulum is a swinging object tracked side to side); Metronome (a metronome is an audio beat; the pendulum is a visual target, real or imagined); Suggestibility test (the Chevreul pendulum is held by the listener to show ideomotor movement, not watched to tire the eyes).
 
 **Evidence:** practitioner-lore. A stage and popular-culture staple; no studies show a moving target works better than a still one, and its effect is probably mostly expectation.
+
+**Aims at:** absorbed attention.
 
 **Why it works:** Attentional capture, Habituation, Response expectancy theory.
 
@@ -80,14 +86,16 @@ Eye fixation on a turning or animated visual, shown on screen or imagined. The m
 
 **Spot it by:** 'spiral' / 'swirl' / 'vortex'; 'look into the centre'; 'round and round'; 'turning' / 'spinning' with 'drawn in' or 'pulled in'; stage direction for on-screen visual.
 
-**Not to be confused with:** Pendulum / pocket watch (the pendulum swings side to side and is tracked; the spiral rotates around a fixed gaze); Visuals (that entry is the production choice to show visuals; this is the instruction to fixate on one); Descent imagery (descent imagery deepens after trance starts; the spiral is the fixation target that starts it).
+**Not to be confused with:** Pendulum fixation (the pendulum swings side to side and is tracked; the spiral rotates around a fixed gaze); Visuals (that entry is the production choice to show visuals; this is the instruction to fixate on one); Descent imagery (descent imagery deepens after trance starts; the spiral is the fixation target that starts it).
 
 **Evidence:** practitioner-lore. Common in online hypnosis video; no controlled evidence that a spiral adds anything beyond any fixation target and the expectation attached to it.
 
-**Why it works:** Attentional capture, Attentional tunneling, Response expectancy theory.
+**Aims at:** absorbed attention.
+
+**Why it works:** Attentional capture, Attentional tunneling.
 
 
-#### Candle / light fixation *(variant)*
+#### Candle fixation *(variant)*
 
 Also called: flame gazing, candle induction, light fixation.
 
@@ -107,10 +115,12 @@ Eye fixation where the target is a flame or a bright point in a dim room. The li
 
 **Evidence:** practitioner-lore. A long-used fixation target, also found in meditation practice; nothing shows it outperforms any other target.
 
+**Aims at:** absorbed attention.
+
 **Why it works:** Attentional tunneling, Habituation.
 
 
-#### Eye roll *(variant)*
+### Eye roll *(unit)*
 
 Also called: Spiegel eye roll, eye-roll induction, eyes up induction.
 
@@ -130,10 +140,12 @@ A brief induction taken from the Spiegels' procedure: look up as far as possible
 
 **Evidence:** clinical-tradition. The induction is part of the Spiegels' published Hypnotic Induction Profile and is widely taught for self-hypnosis; it has not been shown to work better than other brief inductions. The separate claim that the degree of eye roll measures hypnotizability has largely failed independent replication. Source: Spiegel & Spiegel, Trance and Treatment (1978).
 
-**Why it works:** Hypnotic induction, Hypnotizability, Response expectancy theory.
+**Aims at:** relaxation.
+
+**Why it works:** Hypnotic induction, Hypnotizability.
 
 
-#### Peripheral vision *(variant)*
+### Peripheral vision *(unit)*
 
 Also called: hakalau, expanded awareness, soft focus.
 
@@ -153,7 +165,9 @@ The eyes stay on one point while attention spreads outward to take in everything
 
 **Evidence:** practitioner-lore. Taught in NLP circles as 'hakalau' with claims about the parasympathetic nervous system that have not been tested; the calming effect is plausible but unverified.
 
-**Why it works:** Attentional capture, Response expectancy theory, Working-memory interference.
+**Aims at:** quiet mind.
+
+**Why it works:** Attentional capture, Working-memory interference.
 
 
 ### Eye-closure suggestion *(unit)*
@@ -172,11 +186,13 @@ A suggestion aimed at one response: the lids become heavy and shut. The closing 
 
 **Spot it by:** 'eyelids' with 'heavy' / 'heavier'; 'let your eyes close' / 'close your eyes'; 'each blink'; 'as your eyes close' followed by a trance claim; 'so heavy they want to close'.
 
-**Not to be confused with:** Eye fixation (fixation is the staring; eye-closure is the suggestion that the lids shut); Eyelid lock (the eyelid lock says the closed eyes cannot open and tests it; eye-closure only gets them shut); Heaviness / floating (that deepener spreads heaviness through the body; this one targets the lids and ends in closing).
+**Not to be confused with:** Eye fixation (fixation is the staring; eye-closure is the suggestion that the lids shut); Eyelid lock (the eyelid lock says the closed eyes cannot open and tests it; eye-closure only gets them shut); Heaviness and floating (that deepener spreads heaviness through the body; this one targets the lids and ends in closing).
 
-**Evidence:** experimental. Eye closure is a standardized item on hypnotizability scales and most people pass it; that it marks entry to a distinct state is a convention, not a finding.
+**Evidence:** experimental. Eye closure is a standardized item on hypnotizability scales and most people pass it; that it marks entry to a distinct state is a convention, not a finding. Tested in hypnosis research. Source: Shor & Orne, Harvard Group Scale of Hypnotic Susceptibility, Form A (1962).
 
-**Why it works:** Direct verbal suggestion, Hypnotic induction, Response expectancy theory.
+**Aims at:** automatic movement or stuck muscles.
+
+**Why it works:** Direct verbal suggestion, Hypnotic induction.
 
 
 ### Progressive relaxation *(unit)*
@@ -195,11 +211,13 @@ The writer names body regions in sequence, usually feet to head or head to feet,
 
 **Spot it by:** body parts named in anatomical order; 'relax' / 'loosen' / 'let go' repeated once per region; 'starting with your feet' / 'from the top of your head'; 'moving up into' / 'spreading down through'; 'your whole body' as the closing line.
 
-**Not to be confused with:** Body scan (a body scan only notices sensation; progressive relaxation tells each part to relax); Sensation-focus induction (sensation focus stays on one sensation and lets it spread; this sweeps region by region); Heaviness / floating (that is a depth cue for the whole body, without an ordered tour).
+**Not to be confused with:** Body scan (a body scan only notices sensation; progressive relaxation tells each part to relax); Sensation-focus induction (sensation focus stays on one sensation and lets it spread; this sweeps region by region); Heaviness and floating (that is a depth cue for the whole body, without an ordered tour).
 
-**Evidence:** experimental. Muscle relaxation training is well studied for anxiety and tension; as a hypnotic induction it works about as well as others, and relaxation is not required for hypnotic responding. Source: Jacobson, Progressive Relaxation (1929).
+**Evidence:** experimental. Muscle relaxation training is well studied for anxiety and tension; as a hypnotic induction it works about as well as others, and relaxation is not required for hypnotic responding. Tested in hypnosis research. Source: Jacobson, Progressive Relaxation (1929).
 
-**Why it works:** Habituation, Hypnotic induction, Response expectancy theory.
+**Aims at:** relaxation.
+
+**Why it works:** Habituation, Hypnotic induction.
 
 
 #### Tense-and-release *(variant)*
@@ -220,12 +238,14 @@ Progressive relaxation with a deliberate contraction before each release. The li
 
 **Not to be confused with:** Progressive relaxation (the parent only suggests relaxing; this variant commands a contraction first); Small physical tasks (small tasks are used to build a habit of following; here the task is there for the physical contrast); Apposition of opposites (that pairs two suggested experiences in one sentence; this is a physical act followed by its release).
 
-**Evidence:** experimental. The tense-release form of muscle relaxation has many controlled trials for tension and anxiety; its specific value as a hypnotic induction has not been separated out. Source: Jacobson, Progressive Relaxation (1929).
+**Evidence:** experimental. The tense-release form of muscle relaxation has many controlled trials for tension and anxiety; its specific value as a hypnotic induction has not been separated out. Tested in another setting (persuasion, learning or memory research) and borrowed. Source: Jacobson, Progressive Relaxation (1929).
+
+**Aims at:** relaxation.
 
 **Why it works:** Contrast effect, Self-perception theory.
 
 
-#### Autogenic phrases *(variant)*
+### Autogenic phrases *(unit)*
 
 Also called: autogenic training, heavy and warm, autogenic formulae.
 
@@ -241,11 +261,13 @@ A fixed set of first-person, present-tense formulae ('my right arm is heavy') re
 
 **Spot it by:** first-person body statements: 'my arm is heavy', 'my legs are warm'; 'heavy and warm'; 'say to yourself' / 'repeat silently'; the same formula repeated verbatim several times; 'my heartbeat is calm' / 'my forehead is cool'.
 
-**Not to be confused with:** Affirmations (affirmations state traits or goals; autogenic phrases state present body sensations); First-person suggestion (that is the general I-form for any suggestion; this is a fixed set of body formulae used to induce); Mantra (a mantra is one phrase repeated for its own sake; these are a sequence of formulae that move through the body).
+**Not to be confused with:** Affirmations (affirmations state traits or goals; autogenic phrases state present body sensations); First-person suggestion (that is the general I-form for any suggestion; this is a fixed set of body formulae used to induce); Mantra (a mantra is one phrase repeated for its own sake; these are a sequence of formulae that move through the body); Progressive relaxation (Passively repeating a sensation formula does not instruct successive muscle groups to loosen.).
 
-**Evidence:** experimental. Autogenic training has controlled trials showing moderate effects on stress-related complaints; the studies vary in quality and concern weeks of practice, not a single use as an induction. Source: Schultz, Das autogene Training (1932).
+**Evidence:** experimental. Autogenic training has controlled trials showing moderate effects on stress-related complaints; the studies vary in quality and concern weeks of practice, not a single use as an induction. Tested in another setting (persuasion, learning or memory research) and borrowed. Source: Schultz, Das autogene Training (1932).
 
-**Why it works:** Generation effect, Response expectancy theory, Self-reference effect.
+**Aims at:** changed body sensation, relaxation.
+
+**Why it works:** Generation effect, Self-reference effect.
 
 
 ### Body scan *(unit)*
@@ -266,14 +288,16 @@ An ordered tour of the body in which the only instruction is to notice. Nothing 
 
 **Not to be confused with:** Progressive relaxation (the parent instructs each region to relax; the scan only observes); Pacing (pacing states verifiable facts in any order to build acceptance; the scan is an ordered tour of the body); Sensation-focus induction (sensation focus picks one sensation and stays with it).
 
-**Evidence:** experimental. Studied as a mindfulness exercise with modest benefits for stress; evidence for it as a hypnotic induction specifically is thin. Source: Kabat-Zinn, Full Catastrophe Living (1990).
+**Evidence:** experimental. Studied as a mindfulness exercise with modest benefits for stress; evidence for it as a hypnotic induction specifically is thin. Tested in another setting (persuasion, learning or memory research) and borrowed. Source: Kabat-Zinn, Full Catastrophe Living (1990).
+
+**Aims at:** absorbed attention.
 
 **Why it works:** Absorption (trait), Attentional tunneling.
 
 
 ### Breath-focus induction *(unit)*
 
-Also called: breathing induction, breath pacing, breath-counting induction.
+Also called: breathing induction, breath-counting induction.
 
 The breath is made the object of attention, either observed as it is or guided into a slower pattern. It is always present, rhythmic and partly voluntary, so it is easy to pace and easy to lead. As an induction it is the main route in; tying each exhale to going deeper once trance has begun is the deepener breath-deepener.
 
@@ -290,6 +314,8 @@ The breath is made the object of attention, either observed as it is or guided i
 **Not to be confused with:** Breath-linked deepening (a line that only attaches depth or release to each exhale is the deepener wherever it sits; label this entry when the text directs attention to the breath or sets its pace as the opening); Breathe in, breathe out (that gives the in-breath something to take in and the out-breath something to let go, at any stage; this entry attends to or paces the breath without loading it with content); Breath-synced pacing (that is a delivery choice about timing the voice, not a script instruction to attend to the breath); Small physical tasks ('take a breath for me' used as a small order is compliance building, not breath as the trance route).
 
 **Evidence:** clinical-tradition. Slow paced breathing has measurable calming effects; its use as a hypnotic induction is standard practice and has not been tested against other inductions in any decisive way.
+
+**Aims at:** absorbed attention, relaxation.
 
 **Why it works:** Attentional tunneling, Hypnotic induction, Pacing and leading.
 
@@ -310,9 +336,11 @@ A count is the spine of the induction: the writer announces what will happen by 
 
 **Spot it by:** 'I'm going to count from ... to ...'; descending numerals spaced through a passage; 'with each number'; 'by the time I reach one' / 'when I reach zero'; a command or state claim on the last number.
 
-**Not to be confused with:** Countdown deepener (label the deepener when the count builds depth after trance is established; label this entry when the count brings the listener from waking attention into trance, even if other opening instructions precede it); Counted passage (there the numbers pace other content without linking each number to trance depth or naming the last as arrival; here the count itself carries the induction); Losing the numbers (there the listener counts aloud and the numbers are suggested away; here the writer counts); Count-up wake (a count upward that restores alertness ends the session).
+**Not to be confused with:** Countdown deepener (label the deepener when the count builds depth after trance is established; label this entry when the count brings the listener from waking attention into trance, even if other opening instructions precede it); Counted passage (there the numbers pace other content without linking each number to trance depth or naming the last as arrival; here the count itself carries the induction); Losing the numbers (there the listener counts aloud and the numbers are suggested away; here the writer counts); Counted wake (a count upward that restores alertness ends the session).
 
 **Evidence:** clinical-tradition. Counting is part of standardized induction texts; nothing shows the numbers themselves do anything beyond pacing the passage and setting an expectation of arrival.
+
+**Aims at:** feeling deeper, expecting it to work.
 
 **Why it works:** Hypnotic induction, Response expectancy theory.
 
@@ -337,6 +365,8 @@ Guided imagery used as the entry procedure. The listener is walked into a place,
 
 **Evidence:** clinical-tradition. Imagery inductions are standard in clinical texts and perform like other inductions; response depends on the listener's imagery ability and absorption, and a minority report no visual imagery at all.
 
+**Aims at:** vivid imagery, absorbed attention.
+
 **Why it works:** Absorption (trait), Hypnotic induction, Narrative transportation.
 
 
@@ -358,11 +388,11 @@ The confusion technique used as the whole induction. The writer keeps up a run o
 
 **Not to be confused with:** Confusion technique (the general device at any stage; this entry is its use as the induction); Overload induction (overload gives too many items to track at once; confusion gives one stream that cannot be made sense of); Rapid induction (a rapid induction uses a sudden interruption of seconds, not a sustained verbal tangle).
 
-**Evidence:** practitioner-lore. Rests on Erickson's case reports; the related disrupt-then-reframe effect has experimental support for compliance, but the confusion induction itself has no controlled test. Source: Erickson, 'The confusion technique in hypnosis', American Journal of Clinical Hypnosis (1964).
+**Evidence:** practitioner-lore. Rests on Erickson's case reports; the related disrupt-then-reframe effect has experimental support for compliance, but the confusion induction itself has no controlled test. Source: Erickson, The Confusion Technique in Hypnosis, American Journal of Clinical Hypnosis (1964).
+
+**Aims at:** confusion, doing what is asked now.
 
 **Why it works:** Cognitive load, Confusion-restructuring, Distraction-induced persuasion, Ericksonian confusion technique.
-
-**Consent:** It works by wearing down the listener's evaluation, so use it only where the listener has agreed to be hypnotized.
 
 
 ### Overload induction *(unit)*
@@ -385,9 +415,9 @@ Cognitive overload used as the induction. The writer stacks simultaneous demands
 
 **Evidence:** practitioner-lore. Working-memory limits are well established and distraction can reduce counter-arguing, but the claim that overflowing '7 plus or minus 2' items produces trance is an NLP teaching, not a tested result.
 
-**Why it works:** Cognitive load, Distraction-induced persuasion, Working-memory interference.
+**Aims at:** confusion, doing what is asked now.
 
-**Consent:** It works by crowding out evaluation, so use it only where the listener has agreed to be hypnotized.
+**Why it works:** Cognitive load, Distraction-induced persuasion, Working-memory interference.
 
 
 ### Rapid induction *(unit)*
@@ -406,18 +436,20 @@ An induction that takes a few seconds. It has three parts: a setup that fixes at
 
 **Spot it by:** 'sleep!' / 'drop' as a one-word command; stage direction for a snap, pull, drop or interrupted gesture; sentence broken off before the command; immediate 'deeper' language after the command; 'in a moment I will...' setup followed by a sudden cue.
 
-**Not to be confused with:** Re-induction trigger (a re-induction trigger fires a cue installed earlier; a rapid induction needs no earlier installation); Pattern interrupt (the interrupt is the single break in an automatic sequence; rapid induction is the interrupt plus a trance command); Shock / surprise (a startle alone is that unit; here it is used to open a moment for 'sleep').
+**Not to be confused with:** Re-induction trigger (a re-induction trigger fires a cue installed earlier; a rapid induction needs no earlier installation); Pattern interrupt (the interrupt is the single break in an automatic sequence; rapid induction is the interrupt plus a trance command); Surprise (a startle alone is that unit; here it is used to open a moment for 'sleep').
 
 **Evidence:** practitioner-lore. Widely used in stage and street hypnosis; a few small studies suggest brief inductions do about as well as long ones on suggestibility scores, but the startle-gap explanation is untested and subjects are usually preselected.
 
-**Why it works:** Demand characteristics, Expectation violation, Orienting response, Pattern interruption, Response expectancy theory, Task-set inertia.
+**Aims at:** doing what is asked now.
+
+**Why it works:** Demand characteristics, Expectation violation, Orienting response, Pattern interruption, Task-set inertia.
 
 **Consent:** Involves surprise and usually touch; get agreement to both beforehand and screen for injury risk.
 
 
-#### Handshake interrupt *(variant)*
+#### Handshake induction *(variant)*
 
-Also called: Erickson handshake, Bandler handshake, handshake induction.
+Also called: Erickson handshake, Bandler handshake, handshake interrupt.
 
 A rapid induction built on the handshake, which runs automatically once begun. The operator starts the shake and then does something else: lets go slowly with ambiguous touches (Erickson's form) or lifts the hand in front of the listener's face and tells them to look at it (the NLP form). The hand is left suspended and suggestions are given during the pause.
 
@@ -432,6 +464,8 @@ A rapid induction built on the handshake, which runs automatically once begun. T
 **Not to be confused with:** Arm levitation (levitation suggests the hand rising by itself over minutes; here the operator places it and it stays); Rigid arm (the rigid-arm convincer is a tested proof; the suspended hand here is a by-product of the interrupt); Hand drop (the hand drop removes a support the listener is pressing on; the handshake breaks a social routine).
 
 **Evidence:** practitioner-lore. Known from Erickson's own descriptions and NLP demonstrations; no controlled study, and reports come from settings where the subject expected hypnosis. Source: Erickson, Rossi & Rossi, Hypnotic Realities (1976).
+
+**Aims at:** absorbed attention, doing what is asked now.
 
 **Why it works:** Automaticity, Demand characteristics, Expectation violation, Pattern interruption, Task-set inertia.
 
@@ -452,11 +486,13 @@ A rapid induction in which the listener pushes down on the operator's upturned p
 
 **Spot it by:** 'press down on my hand'; 'press harder'; stage direction to remove or drop the hand; 'sleep' straight after a pressing instruction; 'let your hand fall' paired with 'and go down with it'.
 
-**Not to be confused with:** Physical drop deepener (the arm-drop deepener lifts and drops a limp limb in trance; this drop starts the trance); Arm pull (the arm pull is a tug toward the operator; the hand drop is a support taken away); Handshake interrupt (the handshake leaves the hand suspended; here it falls).
+**Not to be confused with:** Physical drop deepener (the arm-drop deepener lifts and drops a limp limb in trance; this drop starts the trance); Arm pull (the arm pull is a tug toward the operator; the hand drop is a support taken away); Handshake induction (the handshake leaves the hand suspended; here it falls).
 
 **Evidence:** practitioner-lore. A stage and street-hypnosis standard with no controlled testing; it is usually shown on volunteers already selected for responsiveness.
 
-**Why it works:** Demand characteristics, Expectation violation, Orienting response, Pattern interruption, Response expectancy theory.
+**Aims at:** doing what is asked now.
+
+**Why it works:** Demand characteristics, Expectation violation, Orienting response, Pattern interruption.
 
 **Consent:** Involves touch, startle and a risk of slumping; agree it beforehand and support the listener.
 
@@ -475,11 +511,13 @@ A rapid induction in which the operator holds the listener's hand or wrist, fixe
 
 **Spot it by:** stage direction with 'tug' / 'pull' / 'jerk' on the arm or wrist; 'sleep' simultaneous with a pull; 'loose and limp' immediately after; instruction to support head or shoulder.
 
-**Not to be confused with:** Hand drop (the hand drop removes a support; the arm pull adds a tug); Handshake interrupt (the handshake interrupt breaks a social routine without any pull); Physical drop deepener (the deepener drops a relaxed limb; the pull is the inducing startle).
+**Not to be confused with:** Hand drop (the hand drop removes a support; the arm pull adds a tug); Handshake induction (the handshake induction breaks a social routine without any pull); Physical drop deepener (the deepener drops a relaxed limb; the pull is the inducing startle).
 
 **Evidence:** practitioner-lore. Stage practice with no controlled testing; hypnosis trainers themselves warn about neck and shoulder injury.
 
-**Why it works:** Demand characteristics, Expectation violation, Orienting response, Pattern interruption, Response expectancy theory.
+**Aims at:** doing what is asked now.
+
+**Why it works:** Demand characteristics, Expectation violation, Orienting response, Pattern interruption.
 
 **Consent:** Physical risk and surprise touch: explicit prior agreement and injury screening are required.
 
@@ -505,18 +543,20 @@ There is no 'close your eyes' and no count. The writer talks, apparently about s
 
 **Spot it by:** no announced induction, count or 'close your eyes' before trance language appears; run of pacing statements about the present moment; 'you've probably had the experience of'; 'I wonder' / 'I don't know whether' followed by a trance response; anecdote about someone else relaxing or drifting; gradual shift from chat register to slow permissive suggestions.
 
-**Not to be confused with:** Unannounced induction (covert means the listener has not been told an induction is happening; conversational is about the form and can be fully announced); Pacing and leading (that is one building block; the conversational induction is a whole opening made from several); Indirect suggestion (an indirect suggestion is a single phrasing; this is an induction built from many).
+**Not to be confused with:** Covert induction (covert means the listener has not been told an induction is happening; conversational is about the form and can be fully announced); Pacing and leading (that is one building block; the conversational induction is a whole opening made from several); Indirect suggestion (an indirect suggestion is a single phrasing; this is an induction built from many).
 
 **Evidence:** practitioner-lore. Central to Ericksonian practice, but controlled studies have not found indirect or naturalistic approaches more effective than direct ones, and what counts as trance here is poorly defined. Source: Erickson, Rossi & Rossi, Hypnotic Realities (1976).
+
+**Aims at:** absorbed attention.
 
 **Why it works:** Absorption (trait), Conversational hypnosis, Indirect suggestion, Nonhypnotic suggestibility, Pacing and leading, Persuasion Knowledge Model, Utilization.
 
 **Consent:** Because nothing marks the start, make sure the listener has agreed to hypnosis before the conversation begins.
 
 
-### Unannounced induction *(unit)*
+### Covert induction *(unit)*
 
-Also called: covert induction, disguised induction, stealth induction.
+Also called: disguised induction, stealth induction, unannounced induction.
 
 The listener is not told that an induction is taking place. The procedure is given a different label ('a quick focus exercise', 'let me tell you a story') and trance language is introduced under that cover. What separates it from its parent is the false or missing frame, not the technique.
 
@@ -533,6 +573,8 @@ The listener is not told that an induction is taking place. The procedure is giv
 **Not to be confused with:** Conversational induction (the parent may be openly agreed hypnosis; this variant hides or mislabels it); Fiction frame (a fiction frame openly says the content is a story or play; covert induction hides what the procedure is); My friend John (that delivers suggestions through a described third person, with or without concealment).
 
 **Evidence:** practitioner-lore. Claims that people can be hypnotized without knowing are sold widely and supported poorly; hypnotic responding depends heavily on the listener expecting and accepting hypnosis.
+
+**Aims at:** absorbed attention.
 
 **Why it works:** Conversational hypnosis, Epistemic vigilance, Forewarning effect, Narrative transportation, Nonhypnotic suggestibility, Persuasion Knowledge Model.
 
@@ -559,12 +601,14 @@ Revivification used to induce. The listener is asked to remember the last time t
 
 **Evidence:** practitioner-lore. Taught in Ericksonian and NLP training; recalling a state does partly reinstate it, but this induction has not been tested against others.
 
-**Why it works:** Absorption (trait), Familiarity heuristic, Response expectancy theory, State-dependent memory.
+**Aims at:** absorbed attention.
+
+**Why it works:** Absorption (trait), Familiarity heuristic, State-dependent memory.
 
 
-### Pretend / as-if induction *(unit)*
+### Pretend induction *(unit)*
 
-Also called: act as if, fake it till you make it induction, pretend game.
+Also called: fake it till you make it induction, pretend game, as-if induction.
 
 The listener is asked to behave as a deeply hypnotized person would: go limp, close the eyes, pretend the eyes will not open. Because nothing is claimed, there is nothing to resist or fail. Sustained pretending produces the same behaviour and often the same experience. Elman's instruction to pretend the eyelids will not work is the best-known use.
 
@@ -580,9 +624,11 @@ The listener is asked to behave as a deeply hypnotized person would: go limp, cl
 
 **Not to be confused with:** As-if frame (the as-if frame explores any imagined outcome; this applies pretending to being hypnotized, to induce); Fiction frame (a fiction frame labels the whole content as play; here only the listener's own trance behaviour is pretended); Eyelid lock (the eyelid lock is the tested convincer; pretending is one way of setting it up).
 
-**Evidence:** experimental. Task-motivated and imagination instructions produce much of the response that hypnotic inductions do, which supports the method; whether pretending 'becomes' real trance depends on what trance is taken to be.
+**Evidence:** experimental. Task-motivated and imagination instructions produce much of the response that hypnotic inductions do, which supports the method; whether pretending 'becomes' real trance depends on what trance is taken to be. Tested in hypnosis research. Source: Barber, Spanos & Chaves, Hypnosis, Imagination, and Human Potentialities (1974).
 
-**Why it works:** Cognitive decoupling, Demand characteristics, Response expectancy theory, Self-perception theory, Sociocognitive theory of hypnosis, Suspension of disbelief.
+**Aims at:** feeling it happen by itself.
+
+**Why it works:** Cognitive decoupling, Demand characteristics, Self-perception theory, Sociocognitive theory of hypnosis, Suspension of disbelief.
 
 
 ### Repetition induction *(unit)*
@@ -605,6 +651,8 @@ The induction is sustained repetition and little else. One line, or a loop of th
 
 **Evidence:** practitioner-lore. Repetitive focus is common to meditation and hypnosis and plausibly reduces vigilance through habituation; as a named induction it has not been tested.
 
+**Aims at:** absorbed attention.
+
 **Why it works:** Attentional tunneling, Habituation, Mere-exposure effect, Orienting response, Processing fluency.
 
 
@@ -626,9 +674,11 @@ The listener holds a posture and attends to it while the writer suggests a movem
 
 **Not to be confused with:** Ideomotor signal (a signal is a small movement used as a yes/no answer, not as the route into trance); Suggestibility test (the same movements used before induction as a demonstration, without a trance claim, are a test); Puppeteering (puppeteering says the speaker moves the body as proof of control; here the movement is the entry procedure).
 
-**Evidence:** experimental. The ideomotor effect is well demonstrated and motor suggestions are the easiest items on hypnotizability scales; their advantage as an induction over other methods is not established.
+**Evidence:** experimental. The ideomotor effect is well demonstrated and motor suggestions are the easiest items on hypnotizability scales; their advantage as an induction over other methods is not established. The effect is established; this way of producing it has not been tested. Source: Carpenter, On the influence of suggestion in modifying and directing muscular movement, independently of volition (1852).
 
-**Why it works:** Automaticity, Cold control theory, Ideomotor effect, Response expectancy theory.
+**Aims at:** automatic movement or stuck muscles, feeling it happen by itself.
+
+**Why it works:** Automaticity, Cold control theory, Ideomotor effect.
 
 
 #### Arm levitation *(variant)*
@@ -651,7 +701,9 @@ An ideomotor induction in which one hand, resting on the thigh, is suggested to 
 
 **Evidence:** clinical-tradition. A standard clinical induction and a scale item; a substantial minority do not respond, and no study shows it gives a better trance than simpler methods. Source: Milton H. Erickson, Historical Note on the Hand Levitation and Other Ideomotor Techniques, American Journal of Clinical Hypnosis (1961).
 
-**Why it works:** Cold control theory, Ideomotor effect, Response expectancy theory.
+**Aims at:** automatic movement or stuck muscles, feeling it happen by itself.
+
+**Why it works:** Cold control theory, Ideomotor effect.
 
 
 #### Magnetic hands *(variant)*
@@ -674,7 +726,9 @@ An ideomotor induction in which the listener holds the palms a little apart, or 
 
 **Evidence:** practitioner-lore. The movement itself is a reliable ideomotor and fatigue effect; its use as an induction is stage and street practice without controlled testing.
 
-**Why it works:** Ideomotor effect, Response expectancy theory, Self-perception theory.
+**Aims at:** automatic movement or stuck muscles, feeling it happen by itself.
+
+**Why it works:** Ideomotor effect, Self-perception theory.
 
 
 ### Elman induction *(recipe)*
@@ -704,7 +758,9 @@ A fixed sequence of about three to four minutes devised by Dave Elman for medica
 
 **Evidence:** clinical-tradition. Among the most widely taught inductions in lay and clinical training; Elman's claims about reaching defined depths such as 'somnambulism' are his own framework and are not validated. Source: Elman, Hypnotherapy (1964).
 
-**Why it works:** Critical faculty (Elman), Hypnotic induction, Response expectancy theory, Self-perception theory.
+**Aims at:** feeling deeper.
+
+**Why it works:** Critical faculty (Elman), Hypnotic induction, Self-perception theory.
 
 
 ### Betty Erickson 5-4-3-2-1 *(recipe)*
@@ -732,6 +788,8 @@ A self-hypnosis induction attributed to Elizabeth (Betty) Erickson. The listener
 **Not to be confused with:** Counting induction (there the writer counts down with suggestions; here the listener lists sense items in shrinking sets); Overload induction (overload stacks tasks simultaneously; this is one orderly task done in rounds); Pacing (pacing is any verifiable statement; this is a fixed pattern of them used as a whole induction).
 
 **Evidence:** practitioner-lore. Passed down through NLP and Ericksonian teaching and credited to Betty Erickson; no controlled study, though a similar 5-4-3-2-1 exercise is widely used informally as an anxiety grounding technique.
+
+**Aims at:** absorbed attention.
 
 **Why it works:** Attentional tunneling, Pacing and leading, Working-memory interference.
 
@@ -762,6 +820,8 @@ Two speakers, or two recorded tracks, deliver different induction text simultane
 
 **Evidence:** practitioner-lore. Listeners cannot follow two speech streams at once, which is well established; claims that the unattended voice 'reaches the unconscious' or that the two ears address separate brain hemispheres are not supported.
 
+**Aims at:** confusion.
+
 **Why it works:** Cognitive load, Distraction-induced persuasion, Working-memory interference.
 
 **Consent:** The listener cannot fully monitor either track, so describe the content of both in the file description.
@@ -787,7 +847,9 @@ One real sensation is chosen: the weight of a hand, warmth in the palms, a tingl
 
 **Evidence:** clinical-tradition. Focusing on a body sensation is a common element of clinical inductions and of autogenic and mindfulness practice; it has not been evaluated as a distinct induction.
 
-**Why it works:** Absorption (trait), Attentional tunneling, Response expectancy theory.
+**Aims at:** absorbed attention, changed body sensation.
+
+**Why it works:** Absorption (trait), Attentional tunneling.
 
 
 #### Arousal-focus induction *(variant)*
@@ -809,6 +871,8 @@ A sensation-focus induction in which the chosen sensation is arousal. The writer
 **Not to be confused with:** Pleasure as deepener (the deepener ties pleasure to depth once trance exists; this uses arousal to start it); The more... the more (leverage uses arousal to get a suggestion accepted; this uses it as the fixation for induction); Sensation-focus induction (same method with a neutral sensation such as warmth or weight).
 
 **Evidence:** practitioner-lore. Common in erotic hypnosis recordings with no formal study; sexual arousal is known to narrow attention and weaken risk judgement, which fits the practice and is also the reason for care.
+
+**Aims at:** absorbed attention, arousal or pleasure.
 
 **Why it works:** Absorption (trait), Attentional tunneling, Misattribution of arousal.
 
@@ -835,7 +899,9 @@ The firing, as an induction, of a posthypnotic cue for trance: a word, phrase, s
 
 **Evidence:** clinical-tradition. Cued re-induction is a standard clinical convenience and responsive subjects do respond quickly; this is best explained by expectation and practice, and there is no evidence a cue can force trance on an unwilling person.
 
-**Why it works:** Automaticity, Classical conditioning, Posthypnotic suggestion, Response expectancy theory, State-dependent memory.
+**Aims at:** a cue firing.
+
+**Why it works:** Automaticity, Classical conditioning, Posthypnotic suggestion, State-dependent memory.
 
 **Consent:** The cue persists after the session; agree who may use it and under what conditions, and never fire it on someone who has not agreed in the present moment.
 
@@ -862,6 +928,8 @@ A little harder to look away from.
 
 **Evidence:** practitioner-lore. A convention of online text hypnosis with no formal study; absorption in reading is real and well described, but whether it amounts to hypnosis has not been tested.
 
+**Aims at:** absorbed attention.
+
 **Why it works:** Absorption (trait), Narrative transportation, Pacing and leading, Self-reference effect.
 
 
@@ -883,22 +951,24 @@ An induction that narrows attention and builds responsiveness while the listener
 
 **Not to be confused with:** Partial wake (that opens the eyes after a conventional trance and declares it ongoing; waking hypnosis starts eyes-open and never suggests sleep or depth); Conversational induction (that is defined by sounding like ordinary talk with no announced procedure; waking hypnosis is announced and usually direct); Suggestibility test (a test before the induction claims no trance; here the same exercises are the induction and are followed by working suggestions).
 
-**Evidence:** experimental. Controlled comparisons, beginning with Banyai and Hilgard's active-alert induction in 1976, find alert eyes-open inductions raise suggestibility about as much as relaxation inductions, so relaxation is not required; whether 'waking hypnosis' is a state or simply suggestion given to an attentive person is unsettled. Source: Wesley R. Wells, Experiments in Waking Suggestion for Instructional Purposes, Journal of Abnormal and Social Psychology (1924).
+**Evidence:** experimental. Controlled comparisons, beginning with Banyai and Hilgard's active-alert induction in 1976, find alert eyes-open inductions raise suggestibility about as much as relaxation inductions, so relaxation is not required; whether 'waking hypnosis' is a state or simply suggestion given to an attentive person is unsettled. Tested in hypnosis research. Source: Wesley R. Wells, Experiments in Waking Suggestion for Instructional Purposes, Journal of Abnormal and Social Psychology (1924).
 
-**Why it works:** Attentional tunneling, Conversational hypnosis, Hypnotic induction, Nonhypnotic suggestibility, Response expectancy theory, Sociocognitive theory of hypnosis.
+**Aims at:** absorbed attention.
+
+**Why it works:** Attentional tunneling, Conversational hypnosis, Hypnotic induction, Nonhypnotic suggestibility, Sociocognitive theory of hypnosis.
 
 **Consent:** Nothing looks or feels like the usual trance, so the listener can miss that hypnosis has begun; announce it, and cancel tested suggestions before ending.
 
 
 ### Gateway induction *(recipe)*
 
-Also called: Monroe Gateway, Gateway Experience, Gateway Process, Focus 10, Hemi-Sync induction.
+Also called: Monroe Gateway, Gateway Experience, Gateway Process, Hemi-Sync induction.
 
 A fixed opening used in the Monroe Institute's Gateway audio course. The listener puts their concerns in an imagined box, does several rounds of deep breathing with a vocal hum, recites a set statement of purpose, and is then counted from one to ten while the body is relaxed region by region. The target, called Focus 10, is a state described as body asleep and mind awake. Binaural tones play under the whole sequence. What makes it this recipe is the fixed order and the eyes-closed, alert target state; the tones alone are binaural beats, and the target state alone is body detachment.
 
 **How:** Keep the four preparatory steps in order and keep them short; the same wording is used every session so that it becomes routine. Make the box concrete (heavy lid, placed out of reach) and say the contents can be collected afterwards. Write the count so each number names a body region going to sleep, and state at ten that the mind is clear and awake. Tell the listener that counting to ten will bring the state back in later sessions. It is a headphone format: specify the tone bed in the production notes, and do not rely on it to do work the wording has not done.
 
-1. Start the tone bed; it runs under everything that follows. (Binaural / isochronic tones)
+1. Start the tone bed; it runs under everything that follows. (Binaural beats)
 1. Imagine a box, put all current concerns and distractions in it, close the lid and move away. (Container imagery)
 1. Several slow breaths in, each breathed out with a sustained hum that is felt through the body. (Breath-focus induction)
 1. Recite a set first-person statement of what the listener is and what they intend to explore. (Affirmations)
@@ -914,11 +984,13 @@ A fixed opening used in the Monroe Institute's Gateway audio course. The listene
 
 **Spot it by:** 'box', 'chest' or 'container' for worries at the very start, before any relaxation; breathing with humming or toning: 'hum', 'tone', 'resonant', 'let the sound vibrate'; a set first-person statement of purpose recited before the relaxation; 'body asleep, mind awake' / 'mind awake, body asleep'; a count from one up to ten with a body region put to sleep at each number; 'Focus 10' or other numbered focus levels; production note calling for binaural or Hemi-Sync tones.
 
-**Not to be confused with:** Binaural / isochronic tones (that is the tone bed alone, under any script; the recipe is the spoken sequence that runs over it); Body detachment (that is the single suggestion that the body is asleep or distant; here it is the end point of a fixed sequence); Progressive relaxation (that is a region-by-region relaxation used alone; here it is one counted step after three preparatory ones).
+**Not to be confused with:** Binaural beats (that is the tone bed alone, under any script; the recipe is the spoken sequence that runs over it); Body detachment (that is the single suggestion that the body is asleep or distant; here it is the end point of a fixed sequence); Progressive relaxation (that is a region-by-region relaxation used alone; here it is one counted step after three preparatory ones).
 
 **Evidence:** practitioner-lore. The relaxation and breathing steps are ordinary and reliable; studies of the Hemi-Sync tones are mixed, and the program's claims about expanded or out-of-body states are not supported by controlled evidence. Source: The Monroe Institute, The Gateway Experience: Wave I—Discovery, audio course (1989).
 
-**Why it works:** Absorption (trait), Hypnotic induction, Placebo effect, Response expectancy theory.
+**Aims at:** relaxation, dissociation.
+
+**Why it works:** Absorption (trait), Hypnotic induction, Placebo effect.
 
 
 ## Deepening
@@ -930,6 +1002,8 @@ Deepening is anything said after the first signs of trance that asks the listene
 **Choosing:** Choose by what the listener can already do and by the medium. For a first-time or analytical listener use something with a clear task (countdown-deepener, losing-numbers, depth-scale). For audio with unknown surroundings add deepening-by-linkage and breath-deepener, because they turn whatever happens into depth. For a strong step change use fractionation; for a long slow slide use staircase-deepener, heaviness-lightness or cognitive-quieting. Use two or three different deepeners in a row instead of one long one, and stop when the script has what it needs: the suggestions do the work, not the depth.
 
 **Not to be confused with:** Induction (induction starts trance from ordinary attention; deepening presupposes it has started); Deepener section (that is the section of the script; this family is the devices used inside it); Convincers and tests (a convincer proves the state to the listener; a deepener asks for more of it).
+
+**Aims at:** feeling deeper.
 
 **Why it works:** Absorption (trait), Hypnotic induction, Response expectancy theory, Sociocognitive theory of hypnosis.
 
@@ -954,6 +1028,8 @@ A count in which every number is tied to an increase in depth, with a stated end
 
 **Evidence:** clinical-tradition. Found in nearly every clinical and stage script; no controlled study shows counting deepens more than any other credible instruction, and its effect is best explained by expectancy.
 
+**Aims at:** feeling deeper.
+
 **Why it works:** Demand characteristics, Response expectancy theory.
 
 
@@ -973,14 +1049,16 @@ An imagined downward movement in which distance travelled stands for depth of tr
 
 **Spot it by:** 'staircase', 'steps leading down', 'elevator', 'escalator', 'lift'; 'down, and down', 'sinking', 'drifting down', 'descending'; 'each step takes you deeper', 'floor by floor'; 'at the bottom you find', 'when you reach the bottom'; a count paired with steps or floors.
 
-**Not to be confused with:** Countdown deepener (a bare count with no imagined movement; a counted staircase takes both labels); Visualization induction (a scene used to start trance, not built on descent); Heaviness / floating (a body sensation of weight, with no journey or scene); Contingent suggestion (that is the sentence form 'with each X, Y'; a sentence tying each step to depth takes both labels).
+**Not to be confused with:** Countdown deepener (a bare count with no imagined movement; a counted staircase takes both labels); Visualization induction (a scene used to start trance, not built on descent); Heaviness and floating (a body sensation of weight, with no journey or scene); Contingent suggestion (that is the sentence form 'with each X, Y'; a sentence tying each step to depth takes both labels).
 
 **Evidence:** clinical-tradition. A stock deepener in clinical texts; imagery raises reported depth in people who absorb easily, but nothing shows descent imagery beats other deepeners.
 
-**Why it works:** Absorption (trait), Event segmentation theory, Narrative transportation, Response expectancy theory, Situation-model updating.
+**Aims at:** feeling deeper.
+
+**Why it works:** Absorption (trait), Event segmentation theory, Narrative transportation, Situation-model updating.
 
 
-#### False bottom *(variant)*
+### False bottom *(unit)*
 
 Also called: bottomless descent, deeper than the bottom, trapdoor deepener, another level below.
 
@@ -1000,7 +1078,9 @@ A turn applied to descent imagery or a countdown: the end point the listener was
 
 **Evidence:** practitioner-lore. A stock move in stage, recorded and erotic hypnosis scripts with no controlled test; that judgments of depth shift against a just-set reference point is plausible from contrast research, but untested here.
 
-**Why it works:** Anchoring effect (judgment), Contrast effect, Expectation violation, Response expectancy theory.
+**Aims at:** feeling deeper.
+
+**Why it works:** Anchoring effect (judgment), Contrast effect, Expectation violation.
 
 **Consent:** It works by breaking a stated end point, so it should not be used on a limit the listener agreed to in advance (session length, how far the content goes); keep it to the depth image.
 
@@ -1025,7 +1105,9 @@ Repeated interruption and resumption of trance, with each re-entry suggested to 
 
 **Evidence:** clinical-tradition. Taught as one of the most reliable deepeners. No controlled study isolates fractionation as raising suggestibility more than the same time spent on another deepener; quicker re-entry with repeated cycles is a practitioner observation.
 
-**Why it works:** Classical conditioning, Contrast effect, Response expectancy theory, Self-perception theory.
+**Aims at:** feeling deeper.
+
+**Why it works:** Classical conditioning, Contrast effect, Self-perception theory.
 
 
 ### Breath-linked deepening *(unit)*
@@ -1048,7 +1130,9 @@ A contingent suggestion whose trigger is the breath: each exhale, which is certa
 
 **Evidence:** clinical-tradition. Slow exhalation does lower arousal, which is well studied; that tying 'deeper' to it increases hypnotic responding has not been tested separately.
 
-**Why it works:** Classical conditioning, Pacing and leading, Response expectancy theory.
+**Aims at:** feeling deeper.
+
+**Why it works:** Classical conditioning, Pacing and leading.
 
 
 ### Everything deepens *(unit)*
@@ -1071,12 +1155,14 @@ A blanket contingent suggestion: an open class of stimuli (the voice, each word,
 
 **Evidence:** clinical-tradition. Standard practice with a clear rationale (it removes reasons to judge the session as failing); its separate effect has not been measured.
 
-**Why it works:** Classical conditioning, Response expectancy theory, Utilization.
+**Aims at:** feeling deeper.
+
+**Why it works:** Classical conditioning, Utilization.
 
 **Consent:** Exclude genuine emergencies from 'everything': a listener told that every sound deepens should also be told that anything needing attention will rouse them.
 
 
-### Silence / pause deepener *(unit)*
+### Silence deepener *(unit)*
 
 Also called: deepening by silence, quiet time, pause deepener, moment of silence.
 
@@ -1095,6 +1181,8 @@ A marked gap in the speech, framed in advance as time in which the listener goes
 **Not to be confused with:** Silence (the delivery choice of leaving gaps; this entry needs the spoken frame that gives the gap a job); Written pause (short written pauses for rhythm, not a framed stretch of silence); Trance time expansion (also uses a gap, but suggests the gap feels far longer than it is).
 
 **Evidence:** clinical-tradition. Common in clinical and recorded work; no controlled comparison exists, and unframed silence is known to bring some listeners up.
+
+**Aims at:** feeling deeper.
 
 **Why it works:** Absorption (trait), Response expectancy theory.
 
@@ -1115,11 +1203,13 @@ The listener does the counting, aloud in person or inwardly on a recording, and 
 
 **Spot it by:** 'count backward from one hundred' given as a task to the listener; 'deeper relaxed' after each number; 'let the numbers fade', 'relax them away', 'push them out'; 'are they all gone?', 'when the numbers are gone'; 'double your relaxation' with each number.
 
-**Not to be confused with:** Countdown deepener (the writer counts and the numbers stay; here the listener counts and the numbers vanish); Name / number amnesia (a convincer staged to prove trance by forgetting an item; here the forgetting is the route to depth); Concurrent task (gives the mind a counting job to occupy it; here the job is suggested away).
+**Not to be confused with:** Countdown deepener (the writer counts and the numbers stay; here the listener counts and the numbers vanish); Name amnesia (a convincer staged to prove trance by forgetting an item; here the forgetting is the route to depth); Concurrent task (gives the mind a counting job to occupy it; here the job is suggested away).
 
 **Evidence:** practitioner-lore. Central to the Elman method and widely taught; suggested amnesia is real and studied, but the claim that losing the numbers marks 'somnambulism' has no independent support. Source: Elman, Hypnotherapy (1964).
 
-**Why it works:** Cold control theory, Critical faculty (Elman), Hypnotic amnesia, Response expectancy theory, Working-memory interference.
+**Aims at:** forgetting, feeling deeper.
+
+**Why it works:** Cold control theory, Critical faculty (Elman), Hypnotic amnesia, Working-memory interference.
 
 
 ### Depth scale *(unit)*
@@ -1138,18 +1228,20 @@ Depth is turned into a quantity on a named scale: one to ten, zero to a hundred,
 
 **Spot it by:** 'on a scale of', 'from one to ten' applied to depth or relaxation; 'dial', 'meter', 'gauge', 'needle', 'level' with a number; 'you are at a six', 'level three', 'down to a four'; 'turn it down', 'watch the number fall'; 'what number are you at?' (interactive scripts).
 
-**Not to be confused with:** Countdown deepener (numbers there are steps in a spoken series, not readings of a position); Reference point (offers a value before asking the listener to estimate a quantity; this entry names a depth scale and moves its current reading, whoever moves it); Dial / switch imagery (the general imagined dial or switch for any quantity; label both when the dial sets depth).
+**Not to be confused with:** Countdown deepener (numbers there are steps in a spoken series, not readings of a position); Numeric anchoring (offers a value before asking the listener to estimate a quantity; this entry names a depth scale and moves its current reading, whoever moves it); Dial imagery (the general imagined dial or switch for any quantity; label both when the dial sets depth).
 
 **Evidence:** clinical-tradition. Self-reported depth numbers were studied as a measure and track responsiveness moderately; using the scale as a control that the listener turns is clinical practice without controlled tests. Source: Charles T. Tart, Self-report scales of hypnotic depth, International Journal of Clinical and Experimental Hypnosis (1970).
 
-**Why it works:** Anchoring effect (judgment), Construct validity, Demand characteristics, Response expectancy theory, Self-perception theory.
+**Aims at:** feeling deeper.
+
+**Why it works:** Anchoring effect (judgment), Construct validity, Demand characteristics, Self-perception theory.
 
 
 ### Mind-blanking *(unit)*
 
 Also called: blank mind, thoughts fading, empty mind, cognitive quieting, mental relaxation, quiet mind.
 
-A suggestion aimed at thinking itself: inner talk gets slower, fainter, further away, or switches off. Body relaxation is its usual precursor and this is the matching step for the mind. It differs from occupying the mind with a task (which adds content) and from bypassing the critic (which names the judging faculty); here the content is simply reduced.
+A suggestion aimed at thinking itself: inner talk gets slower, fainter, further away, or switches off. Body relaxation is its usual precursor and this is the matching step for the mind. It differs from occupying the mind with a task (which adds content) and from critical faculty bypass (which names the judging faculty); here the content is simply reduced.
 
 **How:** Do not command 'stop thinking'; trying to suppress a thought brings it back. Let thoughts go by instead: give them an image to leave on (clouds, leaves on water, words dissolving) or describe them slowing and thinning. Say that any thought that does come is fine and passes. Put it after the body is settled. In scripts with later instructions, say that the listener still hears and understands, or a literal-minded listener will worry about missing them.
 
@@ -1161,16 +1253,18 @@ A suggestion aimed at thinking itself: inner talk gets slower, fainter, further 
 
 **Spot it by:** 'thoughts slowing', 'thoughts fading', 'thoughts drifting away'; 'blank', 'empty', 'quiet mind', 'mind goes still'; 'nothing to think', 'no need to think', 'thinking is too much effort'; 'let it drift past', thought-as-cloud or thought-as-leaf images; 'switch off', 'turn down the chatter'.
 
-**Not to be confused with:** Bypassing the critic (says the analytical or judging part steps aside; this reduces all thought); Occupying the conscious mind (gives the mind a job to do; this takes jobs away); Capacity suggestion (a lasting change in the ability to think; this is a passing quiet inside the session).
+**Not to be confused with:** Critical faculty bypass (says the analytical or judging part steps aside; this reduces all thought); Occupying the conscious mind (gives the mind a job to do; this takes jobs away); Capacity suggestion (a lasting change in the ability to think; this is a passing quiet inside the session).
 
 **Evidence:** clinical-tradition. Reduced spontaneous thought is a commonly reported feature of hypnosis in responsive people; direct commands to suppress thoughts are experimentally shown to backfire, so phrasing matters.
 
-**Why it works:** Absorption (trait), Ironic process theory, Metacognitive monitoring, Response expectancy theory.
+**Aims at:** quiet mind.
+
+**Why it works:** Absorption (trait), Ironic process theory, Metacognitive monitoring.
 
 **Consent:** State that the blankness lasts only for the session unless the listener has agreed to more, and restore clear thinking at emergence.
 
 
-### Heaviness / floating *(unit)*
+### Heaviness and floating *(unit)*
 
 Also called: sinking into the bed, floating away, heavy limbs, heavy and limp, weightless.
 
@@ -1190,7 +1284,9 @@ A suggested change in felt body weight, used as both a deepener and a marker. He
 
 **Evidence:** clinical-tradition. Limb heaviness is a standard item in autogenic training and suggestibility scales and most people can produce it; its value as a deepener rests on practice, not controlled tests.
 
-**Why it works:** Ideomotor effect, Response expectancy theory, Self-perception theory.
+**Aims at:** changed body sensation, feeling deeper.
+
+**Why it works:** Ideomotor effect, Self-perception theory.
 
 
 ### Physical drop deepener *(unit)*
@@ -1212,6 +1308,8 @@ A deepener in which a real physical event, a limb falling limp into the lap, is 
 **Not to be confused with:** Hand drop (a rapid induction from waking, using surprise; this is an announced drop inside trance); Fractionation (repeated up-and-down cycles of the trance itself; this is one physical event); Rigid arm (the arm is made rigid as proof; here it is made limp and falls).
 
 **Evidence:** practitioner-lore. A staple of stage and Elman-style practice; no controlled work, and the effect is plausibly the same expectancy and timing as any contingent suggestion.
+
+**Aims at:** feeling deeper.
 
 **Why it works:** Classical conditioning, Response expectancy theory.
 
@@ -1238,7 +1336,9 @@ A deepener in which pleasure, comfort, or in erotic scripts arousal, is linked t
 
 **Evidence:** practitioner-lore. Near-universal in recreational and erotic scripts and consistent with reinforcement principles; never tested as a deepener.
 
-**Why it works:** Classical conditioning, Misattribution of arousal, Operant conditioning, Response expectancy theory.
+**Aims at:** feeling deeper, arousal or pleasure.
+
+**Why it works:** Classical conditioning, Misattribution of arousal, Operant conditioning.
 
 **Consent:** It makes trance itself rewarding and so encourages repeat listening; erotic versions need the listener's agreement to that content beforehand.
 
@@ -1263,7 +1363,9 @@ The trance signs and deepening suggestions are attached to a third party: a char
 
 **Evidence:** practitioner-lore. Watching a responsive model does raise hypnotic responding in controlled studies; the scripted, narrated version in recordings has not been tested.
 
-**Why it works:** Character identification, Indirect suggestion, Informational social influence, Moral exemplification, Narrative transportation, Response expectancy theory, Social learning theory, Social proof.
+**Aims at:** feeling deeper.
+
+**Why it works:** Character identification, Indirect suggestion, Informational social influence, Moral exemplification, Narrative transportation, Social learning theory, Social proof.
 
 **Consent:** The listener is deepened without being addressed, so they may not notice it happening; when the passage sits inside a story, say in the description that the piece is hypnotic.
 
@@ -1288,7 +1390,9 @@ A second induction carried out within the imagery of the first: the imagined sel
 
 **Evidence:** practitioner-lore. Used by clinicians and popular in recreational scripts, with good subjective reports from people who absorb easily; no controlled evidence that layers add depth.
 
-**Why it works:** Absorption (trait), Cognitive decoupling, Narrative transportation, Response expectancy theory.
+**Aims at:** feeling deeper.
+
+**Why it works:** Absorption (trait), Cognitive decoupling, Narrative transportation.
 
 **Consent:** Bring the listener out through every layer and finish with a full reorientation; a skipped layer can leave them feeling not quite awake.
 
@@ -1313,6 +1417,8 @@ A deepener in which the listener stays still and something else moves toward the
 
 **Evidence:** practitioner-lore. Common in recorded and erotic hypnosis scripts and absent as a named technique from clinical texts; nothing shows it deepens more than any other credible instruction, and its effect is best explained by expectancy and absorption in the image.
 
+**Aims at:** feeling deeper.
+
 **Why it works:** Absorption (trait), Attentional capture, Narrative closure, Response expectancy theory.
 
 
@@ -1320,20 +1426,22 @@ A deepener in which the listener stays still and something else moves toward the
 
 Also called: wake-up, awakening, dehypnosis, termination, exit.
 
-Emergence groups devices that end a session or govern its ending. Its exits include count-up wake, self-paced wake, reorientation check, drift into sleep, loop back and partial wake. Conditional wake sets a condition for ending trance and may be stated earlier in the session. Sealing states what carries over after waking, and next-time-deeper suggests how future sessions will go; the latter may also be stated before the exit. Amnesia on waking is placed at the exit but filed as a variant of amnesia suggestion in the memory family. The emergence section is the place in a script where the ending occurs, rather than a family of devices.
+Emergence groups devices that end a session or govern its ending. Its exits include counted wake, self-paced wake, reorientation check, drift into sleep, loop back and partial wake. Conditional wake sets a condition for ending trance and may be stated earlier in the session. Sealing states what carries over after waking, and next-time-deeper suggests how future sessions will go; the latter may also be stated before the exit. Amnesia on waking is placed at the exit but filed as a variant of amnesia suggestion in the memory family. The emergence section is the place in a script where the ending occurs, rather than a family of devices.
 
-**Choosing:** First choose the exit by how the file will be used: a count-up wake or self-paced wake for daytime listening, drift into sleep for bedtime files, loop back only for files built to repeat. Add a reorientation check whenever the session suggested heaviness, numbness, immobility, time distortion or strong emotion; a count alone does not cancel those. Place sealing and next-time-deeper just before the exit, not inside it, so the wake itself stays clean. Treat partial wake, amnesia on waking, drift into sleep and loop back as choices that leave something open, and say so in the file description. A complete default ending is: seal, cancel what should not persist, count up, check orientation.
+**Choosing:** First choose the exit by how the file will be used: a counted wake or self-paced wake for daytime listening, drift into sleep for bedtime files, loop back only for files built to repeat. Add a reorientation check whenever the session suggested heaviness, numbness, immobility, time distortion or strong emotion; a count alone does not cancel those. Place sealing and next-time-deeper just before the exit, not inside it, so the wake itself stays clean. Treat partial wake, amnesia on waking, drift into sleep and loop back as choices that leave something open, and say so in the file description. A complete default ending is: seal, cancel what should not persist, count up, check orientation.
 
 **Not to be confused with:** Emergence section (the section is the place in the script; the family is the set of devices used there); Fractionation (a wake that exists only to be followed by another drop is deepening, not an ending); Emergency wake (an emergency wake is a standing instruction given early, not the planned exit).
+
+**Aims at:** waking alert.
 
 **Why it works:** Event segmentation theory, Response expectancy theory, Sociocognitive theory of hypnosis.
 
 **Consent:** The ending decides what the listener leaves with; any exit that leaves trance, suggestions or forgetting in place should be disclosed before the session starts.
 
 
-### Count-up wake *(unit)*
+### Counted wake *(unit)*
 
-Also called: count-up, one to five, counting out, wake-up count.
+Also called: count-up, one to five, counting out, wake-up count, count-up wake.
 
 A counted exit in which each number is tied to a named piece of waking: energy returning, breath deepening, eyes opening. The count usually runs upward, opposite to the script's induction or deepener count, but some scripts and the standard research scales wake on a downward count; what defines the device is numbers tied to returning alertness, not their direction. It differs from a self-paced wake in that the writer sets the timing, and from a reorientation check in that it restores alertness without itemizing what must be cancelled.
 
@@ -1351,12 +1459,14 @@ A counted exit in which each number is tied to a named piece of waking: energy r
 
 **Evidence:** clinical-tradition. Counted termination is standard in clinical scripts and research scales; no studies show a count wakes better than a plain instruction to wake, and the direction of the count is convention.
 
+**Aims at:** waking alert.
+
 **Why it works:** Response expectancy theory, Sociocognitive theory of hypnosis.
 
 
-### Sealing suggestions before waking *(unit)*
+### Suggestion sealing *(unit)*
 
-Also called: locking in, carry this with you, sealing, lock it in, everything stays.
+Also called: locking in, carry this with you, sealing, lock it in, everything stays, sealing suggestions before waking.
 
 A closing statement about the session's suggestions as a set: they remain, they are locked in, they go with the listener. It adds no new content; it asserts the persistence of what was already given. That separates it from a recap, which restates the suggestions, from a posthypnotic suggestion, which specifies one later response, and from a permanence claim, which asserts that a change can never be undone.
 
@@ -1373,6 +1483,8 @@ A closing statement about the session's suggestions as a set: they remain, they 
 **Not to be confused with:** Recap (a recap restates the suggestions; sealing only says they persist); Posthypnotic suggestion (that specifies a particular later response, usually on a cue; sealing is a blanket persistence statement); Permanence claim (that asserts irreversibility of a change; sealing says the suggestions carry past the wake).
 
 **Evidence:** practitioner-lore. Posthypnotic suggestions can persist without it; no study has tested whether a sealing statement adds durability beyond the suggestions themselves.
+
+**Aims at:** remembering the suggestion, acting on it later.
 
 **Why it works:** Posthypnotic suggestion, Response expectancy theory.
 
@@ -1399,7 +1511,9 @@ A wake that is explicitly incomplete: some faculties are restored (eyes open, ab
 
 **Evidence:** clinical-tradition. Hypnotized subjects respond to suggestion with eyes open and moving about, and waking suggestion without any induction also works; whether a declared 'continuing trance' is a distinct state is not established.
 
-**Why it works:** Nonhypnotic suggestibility, Posthypnotic suggestion, Response expectancy theory, Sociocognitive theory of hypnosis.
+**Aims at:** absorbed attention.
+
+**Why it works:** Nonhypnotic suggestibility, Posthypnotic suggestion, Sociocognitive theory of hypnosis.
 
 **Consent:** The listener goes on acting while told they are still suggestible, so this needs prior agreement, a stated end condition, and a full wake available on demand.
 
@@ -1424,7 +1538,9 @@ An ending for bedtime files in which the script hands the listener to natural sl
 
 **Evidence:** clinical-tradition. Hypnosis and relaxation recordings for sleep have some controlled support; whether unterminated suggestions behave differently after sleep than after a formal wake has not been tested.
 
-**Why it works:** Hypnotic induction, Response expectancy theory.
+**Aims at:** relaxation.
+
+**Why it works:** Hypnotic induction.
 
 **Consent:** The session is never formally closed, so nothing that should be cancelled may be left running, and the description must say the file ends in sleep.
 
@@ -1448,6 +1564,8 @@ An ending that is a join: the final passage matches the opening in wording, stat
 **Not to be confused with:** Loop (the structure is the whole file built to repeat; this is the join at its end); Refrain (a refrain recurs inside one pass; a loop back restarts the whole script); Repetition induction (that repeats a short phrase to induce; this repeats the entire file).
 
 **Evidence:** practitioner-lore. Repetition increases familiarity and recall of the repeated lines; no study has compared looped files with terminated ones, and nothing shows looping adds effect beyond the extra exposure.
+
+**Aims at:** remembering the suggestion, going along further.
 
 **Why it works:** Habituation, Illusory truth effect, Mere-exposure effect.
 
@@ -1474,6 +1592,8 @@ A posthypnotic suggestion about future trance itself: its speed, depth and ease.
 
 **Evidence:** clinical-tradition. Routine in clinical scripts, and practitioners report that returning subjects go under more quickly; this has not been measured with the suggestion separated from simple familiarity, and hypnotizability scores are fairly stable, so the promise of ever-greater depth outruns the evidence.
 
+**Aims at:** expecting it to work, feeling deeper.
+
 **Why it works:** Hypnotizability, Posthypnotic suggestion, Response expectancy theory.
 
 **Consent:** It shapes future sessions, so it should be limited to occasions the listener chooses and to the intended voice or series.
@@ -1483,7 +1603,7 @@ A posthypnotic suggestion about future trance itself: its speed, depth and ease.
 
 Also called: wake when ready, in your own time, permissive emergence, self-timed wake.
 
-A permissive exit in which the writer gives the instruction to return and leaves the timing to the listener. It may be bare ('when you are ready, open your eyes') or conditional, tying the return to the listener's own sense that the work is done. It differs from a count-up wake in who sets the pace, and from drift into sleep in that waking is still the stated outcome.
+A permissive exit in which the writer gives the instruction to return and leaves the timing to the listener. It may be bare ('when you are ready, open your eyes') or conditional, tying the return to the listener's own sense that the work is done. It differs from a counted wake in who sets the pace, and from drift into sleep in that waking is still the stated outcome.
 
 **How:** Use it after gentle or emotionally heavy sessions, in live work where you can watch the listener, and in recordings that can end in silence or music. Say what 'ready' looks like and give the last step concretely: a deeper breath, a stretch, eyes opening. In a recording, leave real time after the instruction and do not talk over it. If the session included heaviness, numbness or immobility, cancel those explicitly first, because a self-paced wake has no built-in steps to do it. A good fallback is to offer both: 'come back in your own time, or on my count if you prefer'.
 
@@ -1495,18 +1615,20 @@ A permissive exit in which the writer gives the instruction to return and leaves
 
 **Spot it by:** 'when you are ready', 'in your own time', 'at your own pace', 'take all the time you need'; 'whenever you like', 'no hurry', 'not before' governing eye opening or return; wake instruction with no count attached; 'only as quickly as', 'as soon as your mind has' followed by a return; long pause, silence or music-only stage direction after the instruction.
 
-**Not to be confused with:** Count-up wake (the writer sets the timing there with numbers); Conditional wake (there the speaker's command or a set condition must be met and waking is stated as unavailable until then; here the only condition is the listener's own readiness); Drift into sleep (that replaces waking with sleep; here the listener still wakes, on their own clock); Implied directive (label the exit as self-paced wake; add implied directive only when the sentence has all three parts (time clause, inner task, outward signal such as the eyes opening)).
+**Not to be confused with:** Counted wake (the writer sets the timing there with numbers); Conditional wake (there the speaker's command or a set condition must be met and waking is stated as unavailable until then; here the only condition is the listener's own readiness); Drift into sleep (that replaces waking with sleep; here the listener still wakes, on their own clock); Implied directive (label the exit as self-paced wake; add implied directive only when the sentence has all three parts (time clause, inner task, outward signal such as the eyes opening)).
 
 **Evidence:** clinical-tradition. Common in permissive and Ericksonian practice; no controlled comparison with counted wakes exists, and claims that it integrates the work better are untested.
 
-**Why it works:** Psychological reactance, Response expectancy theory, Self-determination theory.
+**Aims at:** waking alert.
+
+**Why it works:** Psychological reactance, Self-determination theory.
 
 
 ### Reorientation check *(unit)*
 
 Also called: grounding, orienting to the room, reorientation, dehypnotizing, cancelling session effects, returning to normal.
 
-An itemized return to baseline: the script names what goes back to normal (weight and feeling in the limbs, movement, sense of time, awareness of the room, a clear head) and removes whatever was suggested only for the session. Its mark is the list of restored functions and the cancelling language. A count-up wake restores alertness in general; the reorientation check says what is restored and makes sure nothing unwanted is left.
+An itemized return to baseline: the script names what goes back to normal (weight and feeling in the limbs, movement, sense of time, awareness of the room, a clear head) and removes whatever was suggested only for the session. Its mark is the list of restored functions and the cancelling language. A counted wake restores alertness in general; the reorientation check says what is restored and makes sure nothing unwanted is left.
 
 **How:** Go back through the session and list every suggested alteration: heaviness, lightness, numbness, immobility, time distortion, altered perception, roles, strong emotion. Reverse each one by name, in plain direct wording, before or during the wake. Then orient outward: the surface under the body, sounds in the room, the day and time. Finish with a check the listener can act on (move fingers and toes, look around, wait a few minutes before driving). Keep the tone matter-of-fact; this is housekeeping, and vague wording defeats its purpose.
 
@@ -1518,18 +1640,20 @@ An itemized return to baseline: the script names what goes back to normal (weigh
 
 **Spot it by:** 'back to normal', 'return to normal', 'in every way' applied to body, mind or sensation; 'any heaviness / numbness / stiffness is gone', 'all feeling returns'; outward orientation ('the room around you', 'the surface beneath you', 'here and now', 'what day it is'); movement checks ('wiggle your fingers and toes', 'stretch', 'look around'); 'clear-headed', 'fully present', 'fully back'; post-wake cautions ('take a moment before you stand', 'before driving').
 
-**Not to be confused with:** Count-up wake (a count restores alertness by steps; the check itemizes what is restored and cancels leftovers); Aftercare (aftercare is emotional settling and reassurance after waking; this is restoring function and orientation); Trigger removal (that cancels something meant to act after the session, a trigger or posthypnotic suggestion, by name; this returns in-session alterations (heaviness, numbness, immobility, time sense) to normal); Fantasy boundary (that declares the scene's claims and roles fiction that ends with the session; this restores body, senses and orientation).
+**Not to be confused with:** Counted wake (a count restores alertness by steps; the check itemizes what is restored and cancels leftovers); Aftercare (aftercare is emotional settling and reassurance after waking; this is restoring function and orientation); Trigger removal (that cancels something meant to act after the session, a trigger or posthypnotic suggestion, by name; this returns in-session alterations (heaviness, numbness, immobility, time sense) to normal); Fantasy boundary (that declares the scene's claims and roles fiction that ends with the session; this restores body, senses and orientation).
 
 **Evidence:** clinical-tradition. Clinical texts require cancelling suggested effects before ending, and surveys report transient after-effects such as drowsiness or headache in a minority of subjects; whether explicit reorientation reduces them has not been tested directly.
 
-**Why it works:** Abreaction, Posthypnotic suggestion, Response expectancy theory.
+**Aims at:** waking alert.
+
+**Why it works:** Abreaction, Posthypnotic suggestion.
 
 
-### Wellbeing suggestions *(unit)*
+### Ego strengthening *(unit)*
 
-Also called: ego strengthening, ego-strengthening suggestions, feel good, general wellbeing suggestions.
+Also called: ego-strengthening suggestions, feel good, general wellbeing suggestions, wellbeing suggestions.
 
-Wellbeing suggestions are general, non-specific positive suggestions for rest, calm, self-regard and coping, added so the listener leaves better than they arrived. In clinical hypnosis they are called ego strengthening. They differ from suggestion sealing, which locks in the session's specific suggestions, and from aftercare, which settles the immediate reaction to intense content.
+Ego strengthening are general, non-specific positive suggestions for rest, calm, self-regard and coping, added so the listener leaves better than they arrived. In clinical hypnosis they are called ego strengthening. They differ from suggestion sealing, which locks in the session's specific suggestions, and from aftercare, which settles the immediate reaction to intense content.
 
 **How:** Place them near the end, after the main work and before the count-up. Keep them broad and kind: sleep well, feel calm, think clearly, like yourself. Avoid tying them to the speaker or to relistening, which turns them into dependency. A short set of three or four lines is enough.
 
@@ -1541,11 +1665,13 @@ Wellbeing suggestions are general, non-specific positive suggestions for rest, c
 
 **Spot it by:** 'you'll sleep deeply'; 'feel calm / confident / refreshed'; 'each day ... more'; general positive suggestions just before waking; 'carry this calm with you'.
 
-**Not to be confused with:** Posthypnotic suggestion (specifies a particular response to occur after the session, with or without a cue; wellbeing suggestions give general wishes for calm, rest or confidence after waking); Sealing suggestions before waking (says the session's own suggestions stay, and adds no new content); Aftercare (settles the reaction to intense content now, not lasting wellbeing); Next-time-deeper suggestion (a closing suggestion about the next session (faster, deeper), not about the listener's day).
+**Not to be confused with:** Posthypnotic suggestion (specifies a particular response to occur after the session, with or without a cue; ego strengthening give general wishes for calm, rest or confidence after waking); Suggestion sealing (says the session's own suggestions stay, and adds no new content); Aftercare (settles the reaction to intense content now, not lasting wellbeing); Next-time-deeper suggestion (a closing suggestion about the next session (faster, deeper), not about the listener's day).
 
 **Evidence:** clinical-tradition. Ego strengthening is standard in clinical texts; its specific added benefit over the rest of a session has little controlled evidence. Source: John Hartland, The Value of ‘Ego-Strengthening’ Procedures Prior to Direct Symptom-Removal under Hypnosis, American Journal of Clinical Hypnosis (1965).
 
-**Why it works:** Placebo effect, Response expectancy theory.
+**Aims at:** a feeling, acting on it later.
+
+**Why it works:** Placebo effect.
 
 **Consent:** These suggestions are meant to last past the session, so the content note should say the file includes them. Keep them general; tying the good feeling to the speaker or to listening again turns them into dependency.
 
@@ -1570,7 +1696,9 @@ A suggestion about the exit, given before the exit: waking is made to depend on 
 
 **Evidence:** practitioner-lore. Common in recreational and stage scripts; there is no evidence that anyone can be held in hypnosis against their wish, and in research where the hypnotist stopped without ending the session, subjects came out on their own within minutes.
 
-**Why it works:** Cold control theory, Demand characteristics, Response expectancy theory, Sociocognitive theory of hypnosis.
+**Aims at:** feeling it happen by itself, a cue firing.
+
+**Why it works:** Cold control theory, Demand characteristics, Sociocognitive theory of hypnosis.
 
 **Consent:** It tells the listener they cannot stop, so it needs agreement beforehand, an emergency wake that overrides it, and a condition the script actually delivers; never leave it unresolved at the end of a file.
 
@@ -1584,6 +1712,8 @@ This family covers the sentence-level shape of one suggestion, independent of wh
 **Choosing:** Pick the form from three things: how much authority the listener has agreed to, how likely the response is, and how deep they are. Use direct suggestion when the listener wants to be told and the response is easy; use permissive, open-ended or contingent forms early, with analytical listeners, or when a failed response would cost credibility. Link forms (contingent, compound, the more the more, implied directive) carry a suggestion on something already happening. Question forms prompt an inner search. Follow any response with ratification, and use repetition and compounding to hold what has been accepted. Mix forms; a script written in one form only goes flat.
 
 **Not to be confused with:** Presupposition and implication (nested family for claims carried in a sentence's background, not its main assertion); Artful vagueness (nested family for patterns that work by leaving content unspecified); Rhetoric, rhythm and sound (figures of repetition and sound shape the texture of a passage, not the form of one suggestion).
+
+**Aims at:** accepting without arguing, doing what is asked now.
 
 **Why it works:** Direct verbal suggestion, Hypnotic suggestibility, Indirect suggestion, Response expectancy theory.
 
@@ -1606,9 +1736,11 @@ A direct suggestion names the response openly and tells the listener to produce 
 
 **Not to be confused with:** Permissive suggestion (permissive wording offers the response ('you may'); direct wording tells); Indirect suggestion (indirect suggestion never states the wanted response as an instruction); Embedded command (an embedded command is an imperative hidden inside a sentence about something else); Shortening sentences (shortening is about the length of a run of lines, not what they say; a run of short commands takes both labels); Suggestion repetition (repetition is about a suggestion coming back; direct suggestion is how the sentence is built. A repeated command takes both labels); Countdown deepener (the deepener is what the count does; a command or flat statement inside the count is still a direct suggestion and takes both labels).
 
-**Evidence:** experimental. Direct verbal suggestions are the items on the standard hypnotizability scales and reliably produce responses in a proportion of people; response depends far more on the listener's suggestibility and expectancy than on wording.
+**Evidence:** experimental. Direct verbal suggestions are the items on the standard hypnotizability scales and reliably produce responses in a proportion of people; response depends far more on the listener's suggestibility and expectancy than on wording. Tested in hypnosis research. Source: Weitzenhoffer & Hilgard, Stanford Hypnotic Susceptibility Scale, Form C (1962).
 
-**Why it works:** Authority principle, Direct verbal suggestion, Hypnotic suggestibility, Illocutionary force, Indirect suggestion, Response expectancy theory.
+**Aims at:** doing what is asked now.
+
+**Why it works:** Authority principle, Direct verbal suggestion, Hypnotic suggestibility, Illocutionary force, Indirect suggestion.
 
 
 ### Indirect suggestion *(unit)*
@@ -1630,6 +1762,8 @@ An indirect suggestion points at the response without commanding it and often wi
 **Not to be confused with:** Permissive suggestion (permissive wording still names the listener's response openly; it only softens the demand); Implication (implication is the specific case where the listener must infer an unstated claim from what is said); Metaphor (metaphor carries the suggestion in a parallel story or image; label that when a story is present).
 
 **Evidence:** contested. The claim that indirect wording works better or gets past resistance is not supported; controlled comparisons generally find direct and indirect suggestions about equally effective, though indirect ones may feel less effortful. Source: Erickson, Rossi & Rossi, Hypnotic Realities (1976).
+
+**Aims at:** accepting without arguing.
 
 **Why it works:** Conversational implicature, Counterarguing, Illocutionary force, Indirect suggestion, Milton Model, Pragmatic enrichment, Psychological reactance.
 
@@ -1656,7 +1790,9 @@ A permissive suggestion names the response openly but frames it as an ability or
 
 **Evidence:** clinical-tradition. Standard in clinical texts; studies comparing permissive and authoritarian wording find little overall difference in response, with some listeners preferring one style.
 
-**Why it works:** Illocutionary force, Indirect suggestion, Psychological reactance, Response expectancy theory, Self-determination theory.
+**Aims at:** doing what is asked now.
+
+**Why it works:** Illocutionary force, Indirect suggestion, Psychological reactance, Self-determination theory.
 
 
 ### Contingent suggestion *(unit)*
@@ -1679,7 +1815,9 @@ A contingent suggestion makes the response depend on an ongoing or inevitable ev
 
 **Evidence:** clinical-tradition. A standard clinical form; the linking has not been tested in isolation, though tying a response to a cue is well supported in other fields. Source: Erickson & Rossi, Hypnotherapy: An Exploratory Casebook (1979).
 
-**Why it works:** Classical conditioning, Implementation intentions, Pacing and leading, Response expectancy theory.
+**Aims at:** a cue firing, expecting it to work.
+
+**Why it works:** Classical conditioning, Implementation intentions, Pacing and leading.
 
 
 #### Stepwise doubling *(variant)*
@@ -1698,9 +1836,11 @@ A contingent suggestion whose second half is a quantified increase of a state th
 
 **Spot it by:** 'twice as', 'double', 'doubling', 'ten times', 'a hundred times' applied to a felt state; 'ten percent more', 'one notch more', 'another level' as a fixed increment; the multiplier joined to a recurring event: 'with each number', 'every breath', 'each time I say'; the same multiplier phrase repeated at successive counts or beats; 'twice as deep as before', 'again', 'and double that' - each step measured from the previous one.
 
-**Not to be confused with:** Reference point (a reference point is a single stated value that judgment adjusts from; this is a multiplier re-applied at every step of a recurring event); The more... the more (that yokes two continuous quantities with comparatives and no numbers; this ties a numbered increase to discrete events); Countdown deepener (the countdown is the count with depth attached; label this as well only when a multiplier or increment is stated at the steps); Trigger strengthening (that says an installed cue grows stronger with each use; this multiplies the present state, not the strength of a cue).
+**Not to be confused with:** Numeric anchoring (a reference point is a single stated value that judgment adjusts from; this is a multiplier re-applied at every step of a recurring event); The more... the more (that yokes two continuous quantities with comparatives and no numbers; this ties a numbered increase to discrete events); Countdown deepener (the countdown is the count with depth attached; label this as well only when a multiplier or increment is stated at the steps); Trigger strengthening (that says an installed cue grows stronger with each use; this multiplies the present state, not the strength of a cue).
 
 **Evidence:** practitioner-lore. Standard wording in stage and Elman-style scripts; no study tests the multiplier, listeners cannot verify a doubling, and any effect is best explained by expectancy and by numeric anchoring of reported depth.
+
+**Aims at:** feeling deeper.
 
 **Why it works:** Anchoring effect (judgment), Contrast effect, Demand characteristics, Response expectancy theory, Scope neglect.
 
@@ -1721,9 +1861,11 @@ A compound suggestion is one sentence with two halves joined by a plain conjunct
 
 **Spot it by:** single sentence: verifiable clause + 'and' + suggested clause; first clause describes present posture, hearing, breathing or position; 'and' (or 'and so', 'and now') with no 'as', 'because' or 'when'; the second clause could not be checked the way the first can.
 
-**Not to be confused with:** Contingent suggestion (contingent wording states that the response happens as or when the first event does); Pacing and leading (pacing and leading runs several verifiable statements across sentences before the lead; this is one of each inside a sentence); Compounding (compounding is a claim that suggestions strengthen each other, not a sentence shape); And... and... and (polysyndeton is a long run of 'and' clauses for rhythm, without the true-then-suggested pairing).
+**Not to be confused with:** Contingent suggestion (contingent wording states that the response happens as or when the first event does); Pacing and leading (pacing and leading runs several verifiable statements across sentences before the lead; this is one of each inside a sentence); Compounding (compounding is a claim that suggestions strengthen each other, not a sentence shape); Polysyndeton (polysyndeton is a long run of 'and' clauses for rhythm, without the true-then-suggested pairing).
 
 **Evidence:** clinical-tradition. Described in Ericksonian texts; whether the conjunction itself transfers acceptance has not been tested. Source: Erickson & Rossi, Hypnotherapy: An Exploratory Casebook (1979).
+
+**Aims at:** accepting without arguing.
 
 **Why it works:** Mere-agreement effect / acquiescence, Pacing and leading, Processing fluency.
 
@@ -1748,6 +1890,8 @@ A truism is a general statement the listener cannot reasonably dispute: about ho
 
 **Evidence:** clinical-tradition. Standard in Ericksonian texts; acquiescence after agreement has some experimental support, but truisms as a hypnotic form have not been tested alone. Source: Erickson & Rossi, Hypnotherapy: An Exploratory Casebook (1979).
 
+**Aims at:** accepting without arguing.
+
 **Why it works:** Cognitive ease, Common ground, Counter-attitudinal processing, Counterarguing, Epistemic vigilance, Familiarity heuristic, Mere-agreement effect / acquiescence, Pacing and leading, Priming, Processing fluency, Trust calibration.
 
 
@@ -1769,7 +1913,9 @@ An embedded command is a string of words that would be an imperative if lifted o
 
 **Not to be confused with:** Analog marking (analog marking is the vocal or typographic setting-apart; the embedded command is the wording being set apart); Interspersal (interspersal scatters single words or phrases across a narrative; an embedded command is a whole imperative inside one sentence); Embedded question (an embedded question folds a question into a statement; an embedded command contains a phrase that reads as an imperative when lifted out, and a question carrier can contain both only when that separate imperative phrase is present); Direct suggestion (a direct suggestion is an imperative standing as its own sentence).
 
-**Evidence:** practitioner-lore. Widely taught, but there is no controlled evidence that an embedded phrase is processed as a separate command or works outside awareness. Source: Bandler & Grinder, Patterns of the Hypnotic Techniques of Milton H. Erickson, M.D., Vol. 1 (1975).
+**Evidence:** practitioner-lore. Widely taught, but there is no controlled evidence that an embedded phrase is processed as a separate command or works outside awareness. Source: Bandler & Grinder, Patterns of the Hypnotic Techniques of Milton H. Erickson, M.D., Volume 1 (1975).
+
+**Aims at:** doing what is asked now.
 
 **Why it works:** Analog marking, Embedded commands, Illocutionary force, Indirect suggestion, Interspersal technique, Milton Model, Priming.
 
@@ -1792,9 +1938,11 @@ Interspersal threads suggestion words (comfort, ease, resting, letting go) at in
 
 **Spot it by:** narrative about an unrelated subject (plant, river, house, journey) with no 'you' instructions; recurring state vocabulary (comfort, rest, ease, calm, deep, let go) at a rate the topic does not need; non-human subjects given verbs of resting, relaxing or feeling; target words italicized or marked for emphasis across a passage; the same handful of words recurring every one to two sentences.
 
-**Not to be confused with:** Embedded command (an embedded command is one full imperative in one sentence; interspersal is words spread over a passage); Seeding (seeding mentions an idea early so it is familiar later; interspersal is the delivery of the suggestion itself); Metaphor (metaphor relies on the story's structure matching the change; interspersal relies on the scattered words and the story can be arbitrary); Attributing feeling to things (that labels one sentence giving a thing a human feeling; interspersal is the pattern across the passage).
+**Not to be confused with:** Embedded command (an embedded command is one full imperative in one sentence; interspersal is words spread over a passage); Seeding (seeding mentions an idea early so it is familiar later; interspersal is the delivery of the suggestion itself); Metaphor (metaphor relies on the story's structure matching the change; interspersal relies on the scattered words and the story can be arbitrary); Selectional restriction violation (that labels one sentence giving a thing a human feeling; interspersal is the pattern across the passage).
 
 **Evidence:** clinical-tradition. Rests on Erickson's case reports; semantic priming is real but small and short-lived, and interspersal has not been shown in controlled work to produce the clinical effects claimed. Source: Erickson, 'The interspersal hypnotic technique for symptom correction and pain control', American Journal of Clinical Hypnosis (1966).
+
+**Aims at:** accepting without arguing.
 
 **Why it works:** Analog marking, Distraction-induced persuasion, Embedded commands, Extended Elaboration Likelihood Model, Interspersal technique, Narrative transportation, Priming, Spreading activation, Transportation-induced counterarguing reduction.
 
@@ -1821,6 +1969,8 @@ An embedded question is grammatically a statement ('I wonder how soon your eyes 
 
 **Evidence:** practitioner-lore. Indirect questions do carry their presuppositions, which is well studied; that the embedded form prompts a stronger or less guarded inner search than a plain question is untested. Source: Richard Bandler and John Grinder, Patterns of the Hypnotic Techniques of Milton H. Erickson, M.D., Volume I, Meta Publications (1975).
 
+**Aims at:** expecting it to work.
+
 **Why it works:** Conversational implicature, Enthymematic persuasion, Generation effect, Illocutionary force, Milton Model, Presupposition, Presupposition accommodation.
 
 
@@ -1843,6 +1993,8 @@ A conversational postulate is a question that literally asks whether the listene
 **Not to be confused with:** Tag question (a tag question is a short question fixed to the end of a statement, seeking agreement); Question as suggestion (that asks a real question whose consideration produces an experience; this is a request to act dressed as a question); Permissive suggestion ('you can' as a statement offers; 'can you' as a question requests); Asking for a yes (agreement harvest wants a stated yes; this wants the action).
 
 **Evidence:** practitioner-lore. Indirect requests are thoroughly studied in pragmatics and are simply understood as polite requests; no evidence shows they get more compliance in hypnosis than a plain instruction. Source: Richard Bandler and John Grinder, Patterns of the Hypnotic Techniques of Milton H. Erickson, M.D., Volume I, Meta Publications (1975).
+
+**Aims at:** doing what is asked now.
 
 **Why it works:** Conversational implicature, Illocutionary force, Psychological reactance, Speech-act theory.
 
@@ -1867,6 +2019,8 @@ A tag question is a two- or three-word question appended to a statement, usually
 
 **Evidence:** practitioner-lore. The hypnotic claim (it displaces resistance) is untested; persuasion research on tag questions is mixed, and they can make a speaker sound less certain. Source: Richard Bandler and John Grinder, Patterns of the Hypnotic Techniques of Milton H. Erickson, M.D., Volume I, Meta Publications (1975).
 
+**Aims at:** accepting without arguing.
+
 **Why it works:** Common ground, Mere-agreement effect / acquiescence, Milton Model, Psychological reactance.
 
 
@@ -1886,16 +2040,18 @@ A negative suggestion states the wanted response under 'don't', 'not', 'no need 
 
 **Spot it by:** 'don't', 'do not', 'no need to', 'you needn't' + the target response; limiters: 'yet', 'too quickly', 'too soon', 'until', 'before you're ready'; 'try not to' + response; 'I'm not going to tell you to' + response; the surrounding script goes on to assume the negated response happened.
 
-**Not to be confused with:** Not doing / not knowing (that releases the listener from effort or understanding; this names the target response itself under a negation); Reverse psychology (reverse psychology is the strategy of instructing the opposite to exploit opposition; negative suggestion is a sentence form that may or may not serve it); Stacked negation (stacked negation aims at confusion by piling negatives up; this uses a single clear negation); Implication (when the target response itself sits under a negation, with or without 'yet', label it here; keep implication for inferences carried some other way (a limit, a remark about other people, a permission)).
+**Not to be confused with:** Not knowing, not doing (that releases the listener from effort or understanding; this names the target response itself under a negation); Reverse psychology (reverse psychology is the strategy of instructing the opposite to exploit opposition; negative suggestion is a sentence form that may or may not serve it); Stacked negation (stacked negation aims at confusion by piling negatives up; this uses a single clear negation); Implication (when the target response itself sits under a negation, with or without 'yet', label it here; keep implication for inferences carried some other way (a limit, a remark about other people, a permission)).
 
 **Evidence:** contested. Trying to suppress a thought can make it more frequent (ironic process research), but the popular claim that the unconscious cannot process negatives is false, and no study shows 'don't X' works as a suggestion to X.
+
+**Aims at:** expecting it to work.
 
 **Why it works:** Embedded commands, Ironic process theory, Presupposition, Psychological reactance.
 
 **Consent:** It asks for one thing while seeming to ask for its opposite, so the listener should know the session uses indirect wording.
 
 
-### Not doing / not knowing *(unit)*
+### Not knowing, not doing *(unit)*
 
 Also called: you don't need to, without knowing how, not doing, not knowing, effortlessness suggestion.
 
@@ -1915,7 +2071,9 @@ This form removes the listener's job: they do not have to make anything happen, 
 
 **Evidence:** clinical-tradition. Standard clinical form; research supports that hypnotic responses are experienced as involuntary and that expectancy shapes this, but the wording itself has not been tested alone. Source: Erickson & Rossi, Hypnotherapy: An Exploratory Casebook (1979).
 
-**Why it works:** Automaticity, Cold control theory, Dissociated control theory, Response expectancy theory.
+**Aims at:** feeling it happen by itself.
+
+**Why it works:** Automaticity, Cold control theory, Dissociated control theory.
 
 
 ### Open-ended suggestion *(unit)*
@@ -1938,10 +2096,12 @@ An open-ended suggestion leaves the content of the response to the listener: som
 
 **Evidence:** clinical-tradition. Standard Ericksonian form; its value is avoiding visible failure, and it has not been tested against specific suggestions for effect. Source: Erickson & Rossi, Hypnotherapy: An Exploratory Casebook (1979).
 
-**Why it works:** Hypnotizability, Indirect suggestion, Milton Model, Pragmatic enrichment, Response expectancy theory.
+**Aims at:** expecting it to work.
+
+**Why it works:** Hypnotizability, Indirect suggestion, Milton Model, Pragmatic enrichment.
 
 
-#### Covering all possibilities *(variant)*
+### Covering all possibilities *(unit)*
 
 Also called: all classes of response, covering all possibilities of a class of responses, all-options suggestion.
 
@@ -1957,20 +2117,26 @@ The writer names the full range of responses within one class (lift, press down,
 
 **Spot it by:** three or more alternatives joined by 'or' within one response class; a null option: 'or not at all', 'or nothing yet', 'or stay just as it is'; 'may ... or ... or ... or'; paired opposites in the list (left/right, faster/slower, lighter/heavier); closing phrase: 'whichever happens', 'any of these is fine'.
 
-**Not to be confused with:** Double bind (a bind's alternatives all lead to the one wanted outcome; here the alternatives are different outcomes, all accepted); Double bind (that offers a choice only of manner, with the response presupposed; this includes the response not happening); No-fail framing (no-fail framing is a blanket statement that anything is right, without listing the possibilities).
+**Not to be confused with:** Double bind (a bind's alternatives all lead to the one wanted outcome; here the alternatives are different outcomes, all accepted); Double bind (that offers a choice only of manner, with the response presupposed; this includes the response not happening); No-fail framing (no-fail framing is a blanket statement that anything is right, without listing the possibilities); Open-ended suggestion (Open-ended suggestion leaves the response unnamed. This device names the alternatives exhaustively, including no response.).
 
 **Evidence:** clinical-tradition. Described in Ericksonian texts as a way to make any response count; not tested separately. Source: Erickson & Rossi, Hypnotherapy: An Exploratory Casebook (1979).
 
-**Why it works:** Confirmation bias, Hypnotizability, Indirect suggestion, Response expectancy theory.
+**Aims at:** expecting it to work.
+
+**Why it works:** Confirmation bias, Hypnotizability, Indirect suggestion.
 
 
-### Implied directive *(unit)*
+### Implied directive *(recipe)*
 
-Also called: as soon as... then, when your unconscious is ready, your finger will lift, signal-contingent directive.
+Also called: as soon as... then, signal-contingent directive.
 
 The implied directive has three parts: a time-binding opening ('as soon as', 'when'), an internal response the listener is to carry out, and a behavioral signal that it is done. The internal task is never commanded; it is implied by being placed in the 'when' clause. The signal gives the operator, or the listener, evidence that something internal happened.
 
 **How:** Build it in order: 'As soon as' + the inner work ('your mind has found a calmer way to see this') + the signal ('one finger will lift', 'you'll take a deeper breath', 'your eyes will open'). Choose a signal that is small, visible and plausible as automatic. Then stop talking and wait; the form needs silence. In a recording, give a generous pause and a fallback line that accepts the signal having come or still being on its way.
+
+1. Open with a time clause that takes the inner response for granted ('as soon as...'). (Time-clause presupposition)
+1. Name the inner task that is left to the unconscious.
+1. Say what small outward sign will show it is done. (Ideomotor signal)
 
 > As soon as your mind has settled on a place to rest, your head will nod, just slightly.
 
@@ -1984,12 +2150,14 @@ The implied directive has three parts: a time-binding opening ('as soon as', 'wh
 
 **Evidence:** clinical-tradition. A named Ericksonian form; ideomotor movement is real, but a signal shows only that the listener responded, not that the inner work described took place. Source: Erickson & Rossi, Hypnotherapy: An Exploratory Casebook (1979).
 
-**Why it works:** Conversational implicature, Demand characteristics, Ideomotor effect, Illocutionary force, Presupposition, Response expectancy theory.
+**Aims at:** automatic movement or stuck muscles, feeling it happen by itself.
+
+**Why it works:** Conversational implicature, Demand characteristics, Ideomotor effect, Illocutionary force, Presupposition.
 
 
 ### Posthypnotic suggestion *(unit)*
 
-Also called: post-hypnotic, PHS, post-hypnotic suggestion, posthypnotic cue.
+Also called: post-hypnotic, PHS, post-hypnotic suggestion.
 
 A posthypnotic suggestion is defined by timing: it is given in trance and aimed at a later moment. It normally has two parts, a cue (a time, place, event or signal) and the response the cue will bring. Any content can be posthypnotic; this entry labels the after-the-session reach, while the installing of a cue as such is covered by trigger installation.
 
@@ -2003,11 +2171,13 @@ A posthypnotic suggestion is defined by timing: it is given in trance and aimed 
 
 **Spot it by:** 'after you wake', 'when you open your eyes', 'once this session is over'; 'later today', 'tonight', 'tomorrow', 'from now on' + a response; 'whenever you', 'each time you', 'the next time you' + everyday cue + response; future tense reaching past the end of the session; placed shortly before the wake-up count.
 
-**Not to be confused with:** Trigger installation (trigger installation is the setting-up of a cue-response pair, which can be tested in session; posthypnotic labels any suggestion aimed at after the session); Future pacing (future pacing is the imagined walk-through of the later moment, used to rehearse the suggestion); Sealing suggestions before waking (sealing is the closing statement that suggestions stay; it does not specify a later cue and response); Habit stacking (habit stacking attaches a deliberate behavior to a daily cue as a plan; the posthypnotic response is suggested as automatic).
+**Not to be confused with:** Trigger installation (trigger installation is the setting-up of a cue-response pair, which can be tested in session; posthypnotic labels any suggestion aimed at after the session); Future pacing (future pacing is the imagined walk-through of the later moment, used to rehearse the suggestion); Suggestion sealing (sealing is the closing statement that suggestions stay; it does not specify a later cue and response); Implementation intention (implementation intention attaches a deliberate behavior to a daily cue as a plan; the posthypnotic response is suggested as automatic).
 
-**Evidence:** experimental. Posthypnotic responding is documented in the laboratory, mainly in highly hypnotizable people; it depends on context and expectation, usually fades over days to weeks, and is not irresistible.
+**Evidence:** experimental. Posthypnotic responding is documented in the laboratory, mainly in highly hypnotizable people; it depends on context and expectation, usually fades over days to weeks, and is not irresistible. Tested in hypnosis research. Source: Orne, Sheehan & Evans, Occurrence of posthypnotic behavior outside the experimental setting (1968).
 
-**Why it works:** Automaticity, Hypnotizability, Implementation intentions, Posthypnotic suggestion, Response expectancy theory.
+**Aims at:** acting on it later, a cue firing.
+
+**Why it works:** Automaticity, Hypnotizability, Implementation intentions, Posthypnotic suggestion.
 
 **Consent:** The effect is meant to persist after the session, so the listener must know before starting what is being set, and the script should state its limits and how it ends.
 
@@ -2030,7 +2200,9 @@ The suggestion sits inside quotation: the speaker reports what someone else said
 
 **Not to be confused with:** My friend John (the variant describes or addresses a third person receiving and responding to suggestions; the base form only reports someone's words); Embedded command (an embedded command hides the imperative in the grammar of the speaker's own sentence; a quote attributes it to someone else); Testimonial (a testimonial reports what others experienced as evidence; a quote carries a suggestion aimed at the listener); Borrowed authority (citing an expert lends weight to a claim; the quotes pattern uses the citation as cover for a direct suggestion).
 
-**Evidence:** practitioner-lore. An NLP pattern without controlled tests; narrative research shows that content met inside a story draws less counterarguing, which is consistent with it but does not establish it. Source: Bandler & Grinder, Patterns of the Hypnotic Techniques of Milton H. Erickson, M.D., Vol. 1 (1975).
+**Evidence:** practitioner-lore. An NLP pattern without controlled tests; narrative research shows that content met inside a story draws less counterarguing, which is consistent with it but does not establish it. Source: Bandler & Grinder, Patterns of the Hypnotic Techniques of Milton H. Erickson, M.D., Volume 1 (1975).
+
+**Aims at:** accepting without arguing.
 
 **Why it works:** Cognitive decoupling, Counterarguing, Milton Model, Narrative persuasion, Sleeper effect, Source-monitoring error.
 
@@ -2053,11 +2225,13 @@ The speaker directs a full induction or set of suggestions at someone else: an i
 
 **Spot it by:** a named third person addressed with induction or suggestion language; 'I say to him/her', 'I told him' + quoted suggestion, repeated across a passage; description of the third person's responses in sequence (eyes closing, hand lifting, shoulders dropping); setup line: 'imagine someone sitting in that chair', 'let me tell you how I'd hypnotize someone'; present tense narration of a session that is not, on its face, the listener's.
 
-**Not to be confused with:** Extended quotes (the parent is any suggestion placed in a quote; this is a whole induction or sequence run on a stand-in); Vicarious deepening (vicarious deepening uses a described person going under to deepen an existing trance; this uses the stand-in as the route for the suggestions themselves, often from a cold start); Character identification (there the listener is asked to be the character; here the listener only watches someone else); Unannounced induction (covert induction is any induction framed as something else; this is one specific way of doing it).
+**Not to be confused with:** Extended quotes (the parent is any suggestion placed in a quote; this is a whole induction or sequence run on a stand-in); Vicarious deepening (vicarious deepening uses a described person going under to deepen an existing trance; this uses the stand-in as the route for the suggestions themselves, often from a cold start); Character identification (there the listener is asked to be the character; here the listener only watches someone else); Covert induction (covert induction is any induction framed as something else; this is one specific way of doing it).
 
 **Evidence:** clinical-tradition. Rests on Erickson's own demonstrations and case descriptions; observational learning and modeling are well supported, but the technique has not been tested in controlled work. Source: Milton H. Erickson, The ‘Surprise’ and ‘My-Friend-John’ Techniques of Hypnosis: Minimal Cues and Natural Field Experimentation, American Journal of Clinical Hypnosis (1964).
 
-**Why it works:** Character identification, Entertainment Overcoming Resistance Model, Ideomotor effect, Moral exemplification, Narrative persuasion, Narrative transportation, Response expectancy theory, Social learning theory, Social proof.
+**Aims at:** doing what is asked now.
+
+**Why it works:** Character identification, Entertainment Overcoming Resistance Model, Ideomotor effect, Moral exemplification, Narrative persuasion, Narrative transportation, Social learning theory, Social proof.
 
 **Consent:** The listener may not realize the session is aimed at them, so agree beforehand that hypnosis is what is taking place.
 
@@ -2080,16 +2254,18 @@ A challenge suggestion pairs a suggested inability (eyes will not open, arm will
 
 **Not to be confused with:** Convincer (convincer is any staged proof of trance; a challenge is the specific try-and-fail wording, which most but not all convincers use); Eyelid lock (eyelid lock and the other convincer variants name the phenomenon; label the variant on the whole passage (install, test, release) and this entry on the try-and-fail sentence inside it); The harder you resist (that claims resisting the whole process strengthens it; a challenge sets a single concrete test); Reverse psychology (reverse psychology instructs the opposite of what is wanted; here the speaker wants the attempt to fail and says so); The more... the more (a 'the harder you try, the...' line with no invitation to test a named inability is the comparative yoke, not a challenge).
 
-**Evidence:** experimental. Challenge items are part of the standard hypnotizability scales and are passed by a minority to about half of people depending on the item; the 'law of reversed effect' is a slogan, not an established law.
+**Evidence:** experimental. Challenge items are part of the standard hypnotizability scales and are passed by a minority to about half of people depending on the item; the 'law of reversed effect' is a slogan, not an established law. Tested in hypnosis research. Source: Weitzenhoffer & Hilgard, Stanford Hypnotic Susceptibility Scale, Form C (1962).
 
-**Why it works:** Cold control theory, Hypnotic suggestibility, Ironic process theory, Response expectancy theory, Self-perception theory.
+**Aims at:** feeling it happen by itself, automatic movement or stuck muscles.
+
+**Why it works:** Cold control theory, Hypnotic suggestibility, Ironic process theory, Self-perception theory.
 
 **Consent:** It stages a loss of control, so the listener should have agreed to that kind of demonstration and the effect must be released explicitly.
 
 
 ### The more... the more *(unit)*
 
-Also called: comparative linkage, yoked suggestion, the more the more, the more... the less, correlative suggestion, Arousal as leverage, horny is suggestible, the more aroused the more you agree, arousal lowers resistance.
+Also called: comparative linkage, yoked suggestion, the more the more, the more... the less, correlative suggestion.
 
 This form yokes two quantities with a correlative comparative: 'the more you listen, the calmer you feel'. The first term is usually something already happening or under the listener's control, and the second is the suggested response. It differs from a contingent suggestion in being a matter of degree, not of occurrence, so it keeps working for as long as the first term continues.
 
@@ -2107,7 +2283,9 @@ This form yokes two quantities with a correlative comparative: 'the more you lis
 
 **Evidence:** practitioner-lore. A common form in Ericksonian and NLP scripts; not tested as a form.
 
-**Why it works:** Elaboration likelihood model, Milton Model, Misattribution of arousal, Pacing and leading, Response expectancy theory.
+**Aims at:** expecting it to work.
+
+**Why it works:** Elaboration likelihood model, Milton Model, Misattribution of arousal, Pacing and leading.
 
 
 #### Self-reinforcing loop *(variant)*
@@ -2130,14 +2308,16 @@ Two the-more-the-more links joined end to end so the second term feeds back into
 
 **Evidence:** practitioner-lore. A common pattern with an obvious logic; no study tests whether a stated loop keeps deepening going after it is said.
 
-**Why it works:** Milton Model, Processing fluency, Response expectancy theory.
+**Aims at:** feeling deeper.
+
+**Why it works:** Milton Model, Processing fluency.
 
 **Consent:** Harmless for relaxation; when the looped terms are need, arousal or obedience, the loop is meant to be hard to exit and should be disclosed and bounded.
 
 
 #### The harder you resist *(variant)*
 
-Also called: resistance loses, struggling makes it stronger, the more you fight it, law of reversed effort.
+Also called: resistance loses, struggling makes it stronger, the more you fight it.
 
 A claim that links resisting to the opposite of its aim: the more you fight, the deeper you go. It is a the-more-the-more statement with resistance as the first term. It differs from inevitability, which says the outcome is certain without tying it to effort, and from resistance as participation, which calls resistance helpful without saying it backfires.
 
@@ -2155,7 +2335,9 @@ A claim that links resisting to the opposite of its aim: the more you fight, the
 
 **Evidence:** practitioner-lore. Echoes Coue's 'law of reversed effort' and fits ironic-process findings on suppression, but the stated claim that resisting deepens trance is untested.
 
-**Why it works:** Ironic process theory, Response expectancy theory.
+**Aims at:** feeling deeper.
+
+**Why it works:** Ironic process theory.
 
 
 ### Ratification *(unit)*
@@ -2178,10 +2360,12 @@ Ratification is a short acknowledgment placed directly after a response: 'that's
 
 **Evidence:** clinical-tradition. Standard practice; consistent with research on expectancy and on feedback raising response to later suggestions, but not tested as a wording. Source: Erickson, Rossi & Rossi, Hypnotic Realities (1976).
 
-**Why it works:** Epistemic vigilance, Metacognitive monitoring, Misinformation effect, Operant conditioning, Response expectancy theory, Self-perception theory, Speech-act theory, Utilization.
+**Aims at:** expecting it to work.
+
+**Why it works:** Epistemic vigilance, Metacognitive monitoring, Misinformation effect, Operant conditioning, Self-perception theory, Speech-act theory, Utilization.
 
 
-#### Pacing trance signs *(variant)*
+### Pacing trance signs *(unit)*
 
 Also called: ratifying trance, naming trance indicators, trance ratification, feeding back trance signs.
 
@@ -2201,7 +2385,9 @@ The writer names small bodily changes that occur whenever someone sits quietly w
 
 **Evidence:** clinical-tradition. Standard in clinical texts; the signs named are those of ordinary relaxation and are not specific markers of hypnosis, though telling people they are responding does raise expectancy, which predicts response. Source: Erickson, Rossi & Rossi, Hypnotic Realities (1976).
 
-**Why it works:** Demand characteristics, Diagnosticity, Metacognitive monitoring, Pacing and leading, Response expectancy theory, Self-perception theory, Sociocognitive theory of hypnosis.
+**Aims at:** expecting it to work.
+
+**Why it works:** Demand characteristics, Diagnosticity, Metacognitive monitoring, Pacing and leading, Self-perception theory, Sociocognitive theory of hypnosis.
 
 **Consent:** It presents normal relaxation as proof of trance; this is fair inside an agreed session, but should not be used to persuade someone they are more affected than they are.
 
@@ -2226,7 +2412,9 @@ Two opposed states are suggested together and tied to each other: one hand light
 
 **Evidence:** clinical-tradition. A named Ericksonian form; perceptual contrast is well established, but this use of it has not been tested. Source: Erickson & Rossi, Hypnotherapy: An Exploratory Casebook (1979).
 
-**Why it works:** Contrast effect, Indirect suggestion, Response expectancy theory.
+**Aims at:** changed body sensation.
+
+**Why it works:** Contrast effect, Indirect suggestion.
 
 
 ### Question as suggestion *(unit)*
@@ -2245,9 +2433,11 @@ A question is put to the listener whose answer requires turning attention to the
 
 **Spot it by:** direct question with a question mark addressed to 'you'; wh-words about experience: 'which', 'where', 'how much', 'how soon', 'what do you notice'; the question presupposes the response and asks only about a detail; followed by a pause, not by the speaker's own answer; the listener is not expected to reply aloud.
 
-**Not to be confused with:** Embedded question (the embedded question is wrapped in a statement ('I wonder which') and has no question mark); Rhetorical question (a rhetorical question makes a point and expects no inner search; this one needs the listener to check their experience); Loaded question (a loaded question forces a contested assumption about facts or character; this directs attention to a sensation or response); Conversational postulate (that is a request to act phrased as 'can you'; this is a question about experience); Ask and answer (ask-and-answer has the speaker answer at once; here the answer is left to the listener).
+**Not to be confused with:** Embedded question (the embedded question is wrapped in a statement ('I wonder which') and has no question mark); Rhetorical question (a rhetorical question makes a point and expects no inner search; this one needs the listener to check their experience); Loaded question (a loaded question forces a contested assumption about facts or character; this directs attention to a sensation or response); Conversational postulate (that is a request to act phrased as 'can you'; this is a question about experience); Hypophora (ask-and-answer has the speaker answer at once; here the answer is left to the listener).
 
 **Evidence:** clinical-tradition. Clinical use is standard; research on leading questions shows that question wording can shape reports and memory, but effects on hypnotic response specifically are not measured. Source: Erickson & Rossi, Hypnotherapy: An Exploratory Casebook (1979).
+
+**Aims at:** changed body sensation.
 
 **Why it works:** Attentional capture, Indirect suggestion, Loaded question, Misinformation effect, Presupposition, Presupposition accommodation.
 
@@ -2268,16 +2458,18 @@ The writer returns to one suggestion more than once within the session, either v
 
 **Spot it by:** the same suggestion content appearing three or more times in a script; the same words two to four times, not as a block and not at regular points; paraphrase runs: 'in other words', 'again', 'once more'; restatement immediately after a pause or a ratification.
 
-**Not to be confused with:** Deeper and deeper (that repeats depth words to deepen trance; this repeats a content suggestion); Mantra (one fixed line, or a fixed set of two to four, repeated five or more times as a block; that block is a mantra and does not take this label as well); Refrain (one fixed line returning three or more times with other text between; label the refrain alone); Immediate repetition (epizeuxis is a single word repeated with nothing between); Drill (rounds of cue, response and reset; that is a drill, whatever words are repeated); Recap (a listing near the end of what the session already suggested); Anaphora (consecutive lines sharing only their opening words; this entry is for a suggestion's content coming back).
+**Not to be confused with:** Deeper and deeper (that repeats depth words to deepen trance; this repeats a content suggestion); Mantra (one fixed line, or a fixed set of two to four, repeated five or more times as a block; that block is a mantra and does not take this label as well); Refrain (one fixed line returning three or more times with other text between; label the refrain alone); Epizeuxis (epizeuxis is a single word repeated with nothing between); Drill (rounds of cue, response and reset; that is a drill, whatever words are repeated); Recap (a listing near the end of what the session already suggested); Anaphora (consecutive lines sharing only their opening words; this entry is for a suggestion's content coming back).
 
-**Evidence:** experimental. Repeated statements are judged more true and more familiar (illusory truth, mere exposure), and practice strengthens responses; the 'law of concentrated attention' is a teaching slogan, and how many repeats a hypnotic suggestion needs is not established.
+**Evidence:** experimental. Repeated statements are judged more true and more familiar (illusory truth, mere exposure), and practice strengthens responses; the 'law of concentrated attention' is a teaching slogan, and how many repeats a hypnotic suggestion needs is not established. Tested in another setting (persuasion, learning or memory research) and borrowed. Source: Hasher, Goldstein & Toppino, Frequency and the conference of referential validity (1977).
+
+**Aims at:** remembering the suggestion, changed belief.
 
 **Why it works:** Agenda-setting, Cognitive ease, Cognitive fluency of rhyme (rhyme-as-reason), Elaboration likelihood model, Familiarity heuristic, Illusory truth effect, Manufactured consensus, Mere-exposure effect, Processing fluency.
 
 
-#### Deeper and deeper *(variant)*
+### Deeper and deeper *(unit)*
 
-Also called: repetition deepener, deeper and deeper, down and down.
+Also called: repetition deepener, down and down.
 
 Deepening by saturation: the direct suggestion 'deeper' is restated over and over, plainly, often as the tail of otherwise unrelated sentences. No count, image or contingency is involved. It is the base layer most other deepeners sit on, and by itself it is what makes a passage read as a deepener at all.
 
@@ -2291,11 +2483,13 @@ Deepening by saturation: the direct suggestion 'deeper' is restated over and ove
 
 **Spot it by:** 'deeper and deeper', 'down and down', 'further and further'; high density of depth words (deeper, down, sink, drop, further) with no count or scene; 'deeper still', 'even deeper', 'deeper now'; short sentences or fragments ending in a depth word.
 
-**Not to be confused with:** Suggestion repetition (the general device of repeating any suggestion; this is its depth-word case, so label this one alone); Comparative deletion (labels 'deeper' when its comparison standard is omitted, even once; use this entry when depth words recur across a passage with no count, scene or contingency carrying them); Immediate repetition (a word repeated back to back as a figure; this is repetition spread across a passage); Repetition induction (a repeated phrase or loop used to start trance).
+**Not to be confused with:** Suggestion repetition (the general device of repeating any suggestion; this is its depth-word case, so label this one alone); Comparative deletion (labels 'deeper' when its comparison standard is omitted, even once; use this entry when depth words recur across a passage with no count, scene or contingency carrying them); Epizeuxis (a word repeated back to back as a figure; this is repetition spread across a passage); Repetition induction (a repeated phrase or loop used to start trance).
 
 **Evidence:** clinical-tradition. Repetition of suggestions is standard and repeated statements are experimentally rated as more true; whether repeating 'deeper' changes responsiveness has not been tested.
 
-**Why it works:** Direct verbal suggestion, Illusory truth effect, Processing fluency, Response expectancy theory.
+**Aims at:** feeling deeper.
+
+**Why it works:** Direct verbal suggestion, Illusory truth effect, Processing fluency.
 
 
 ### Compounding *(unit)*
@@ -2318,6 +2512,8 @@ Compounding is a stated rule about the suggestions themselves: every one that ta
 
 **Evidence:** practitioner-lore. Elman's principle is taught widely; success on early suggestions does raise expectancy and later responding, but the stated rule has not been tested as a suggestion. Source: Dave Elman, Findings in Hypnosis, Westwood Publishing (1964).
 
+**Aims at:** expecting it to work, going along further.
+
 **Why it works:** Commitment and consistency, Critical faculty (Elman), Response expectancy theory, Self-perception theory.
 
 
@@ -2339,7 +2535,9 @@ The suggestion is followed, or preceded, by a stated reason. The form of a justi
 
 **Not to be confused with:** Cause-effect link (if the 'because' clause explains why a response happens ('because you are sitting still, calm comes'), it is cause-effect; if it justifies an instruction, request or offer ('close your eyes, because there is nothing to look at'), it is reason-giving); Linking to values (values-linking ties the suggestion to something the listener cares about; label that when the reason is specifically their value); Borrowed authority (there the support is a cited source, not a 'because' clause); Contingent suggestion (contingent wording links by time ('as', 'when'), not by justification).
 
-**Evidence:** experimental. In the original study an empty reason raised compliance only for a small request; with a larger request only a real reason helped, so the popular claim that 'because' works on anything overstates the finding. Source: Langer, Blank & Chanowitz, 'The mindlessness of ostensibly thoughtful action', Journal of Personality and Social Psychology (1978).
+**Evidence:** experimental. In the original study an empty reason raised compliance only for a small request; with a larger request only a real reason helped, so the popular claim that 'because' works on anything overstates the finding. Tested in another setting (persuasion, learning or memory research) and borrowed. Source: Langer, Blank & Chanowitz, 'The mindlessness of ostensibly thoughtful action', Journal of Personality and Social Psychology (1978).
+
+**Aims at:** doing what is asked now.
 
 **Why it works:** Automaticity, Begging the question, Dual-process theory, Elaboration likelihood model, Processing fluency.
 
@@ -2348,7 +2546,7 @@ The suggestion is followed, or preceded, by a stated reason. The form of a justi
 
 Also called: VAKOG, sensory-rich description, representational systems, sensory predicates, concrete sensory wording.
 
-The suggestion is phrased in specific sensory terms instead of abstract ones: 'a slow warmth spreading across your shoulders' in place of 'relaxation'. The listener has something definite to imagine and so to feel. As a suggestion form it concerns the wording of a single suggestion; sustained multi-sense description of a scene is sensory immersion.
+The suggestion is phrased in specific sensory terms instead of abstract ones: 'a slow warmth spreading across your shoulders' in place of 'relaxation'. The listener has something definite to imagine and so to feel. As a suggestion form it concerns the wording of a single suggestion; sustained multi-sense description of a scene is multi-sensory description.
 
 **How:** Take the abstract word and ask what it would look, sound and feel like, then write that. Give location, temperature, weight, texture, direction of movement. Cover more than one sense across a passage, since listeners differ in which they imagine easily, and lead with body sensation for trance work. Do not try to diagnose and match a listener's 'preferred system'; that idea has not held up. Too much detail contradicts what the listener is imagining, so leave some gaps.
 
@@ -2360,9 +2558,11 @@ The suggestion is phrased in specific sensory terms instead of abstract ones: 'a
 
 **Spot it by:** concrete sense words: warm, heavy, soft, bright, dim, hum, smooth, cool; sensory similes: 'like warm water', 'like sun through a window'; verbs of perceiving: see, hear, feel, smell, taste; abstract state nouns are absent or immediately given a physical form.
 
-**Not to be confused with:** Sensory immersion (immersion is a passage with three or more senses within a few sentences, written to hold attention; with fewer senses, or inside a single suggestion, label this entry); Nominalization (nominalization is the opposite choice: an abstract noun the listener fills in); Guided imagery (guided imagery leads through a scene step by step and is already written in sense words; a scene takes that label and not this one as well); Sense crossing (sense crossing describes one sense in terms of another; this stays within each sense); Suggested sensation (there the listener is told they feel something in a named part of their own body now, and it takes that label alone; this entry is sense wording given to a suggestion about something else); Heaviness / floating (weight or floating words about the whole body take that label alone); Travelling sensation (a sensation described moving through the body takes that label alone).
+**Not to be confused with:** Multi-sensory description (immersion is a passage with three or more senses within a few sentences, written to hold attention; with fewer senses, or inside a single suggestion, label this entry); Nominalization (nominalization is the opposite choice: an abstract noun the listener fills in); Guided imagery (guided imagery leads through a scene step by step and is already written in sense words; a scene takes that label and not this one as well); Synaesthetic metaphor (synaesthetic metaphor describes one sense in terms of another; this stays within each sense); Suggested sensation (there the listener is told they feel something in a named part of their own body now, and it takes that label alone; this entry is sense wording given to a suggestion about something else); Heaviness and floating (weight or floating words about the whole body take that label alone); Travelling sensation (a sensation described moving through the body takes that label alone).
 
 **Evidence:** clinical-tradition. Imagery-rich suggestions are standard and concrete language is easier to imagine and remember; the NLP claim that people have a preferred representational system to be matched has failed controlled tests.
+
+**Aims at:** vivid imagery, changed body sensation.
 
 **Why it works:** Absorption (trait), Availability heuristic, Imagination inflation, Narrative transportation, Processing fluency.
 
@@ -2386,6 +2586,8 @@ The suggestion is phrased in the listener's own grammatical person: 'I am calm',
 **Not to be confused with:** Affirmations (affirmations are first-person positive statements repeated as a practice; this is the pronoun choice wherever it occurs, repeated or not); Repeat after me (repeat-after-me is the instruction to say the line; first-person wording is the form of the line said); Inner-voice suggestion (inner-voice suggestion claims in the second person that the speaker's words become the listener's thoughts; this writes the thoughts directly); Pronoun shift (pronoun shift is the change of pronoun partway through as a device; this is sustained first-person wording); Autogenic phrases (autogenic phrases are the specific heavy-and-warm formulae used as an induction).
 
 **Evidence:** practitioner-lore. Self-generated and self-referent material is better remembered, but studies of positive self-statements show mixed results, and they can backfire in people who do not believe them.
+
+**Aims at:** accepting without arguing.
 
 **Why it works:** Cognitive dissonance, Generation effect, Self-perception theory, Self-reference effect, Source-monitoring error.
 
@@ -2412,7 +2614,9 @@ Affirmations are first-person statements the listener is asked to repeat, or tha
 
 **Evidence:** contested. Popular claims outrun the evidence: studies of repeating positive self-statements show mixed results, including worse mood in people with low self-esteem, and the better-supported 'self-affirmation' research concerns writing about one's values, which is a different procedure. Source: Coue, Self Mastery Through Conscious Autosuggestion (1922).
 
-**Why it works:** Counterarguing, Generation effect, Illusory truth effect, Response expectancy theory, Self-reference effect.
+**Aims at:** changed self-image, changed belief.
+
+**Why it works:** Counterarguing, Generation effect, Illusory truth effect, Self-reference effect.
 
 
 ### Breathe in, breathe out *(unit)*
@@ -2435,7 +2639,9 @@ A two-part suggestion laid over one breath cycle: the inhale brings in a wanted 
 
 **Evidence:** clinical-tradition. Routine in relaxation, meditation and clinical hypnosis scripts; slow breathing itself lowers arousal, but whether attaching paired contents to the two halves of the breath adds anything has not been tested.
 
-**Why it works:** Classical conditioning, Pacing and leading, Response expectancy theory.
+**Aims at:** a feeling, relaxation.
+
+**Why it works:** Classical conditioning, Pacing and leading.
 
 
 ### Presupposition and implication
@@ -2447,6 +2653,8 @@ Every sentence has a main point and things it takes for granted. Listeners weigh
 **Choosing:** Choose by where the claim hides. If a grammatical trigger carries it and it survives negation, use Presupposition and pick the variant by trigger: time clause, ordinal, awareness verb, adverb, change-of-state verb, already-happened framing, or 'or'. If the carrier is a question the listener must answer, use Loaded question. If the listener has to work the claim out and could be told 'I never said that', use Implication, or If-then implication when a voluntary act is made to stand for agreement. If an argument is missing a step, use Unstated premise. If the claim is flagged as shared knowledge ('of course', 'as you know'), use Assumed common ground. Presuppose only what is plausible or about to be true; a presupposition the listener can plainly see is false gets noticed and costs trust.
 
 **Not to be confused with:** Direct suggestion (asserts the response as the main point instead of taking it for granted); Artful vagueness (leaves content unspecified for the listener to fill; this family slips specific content in); Binds and choices (binds are about the choice offered; the presupposition is the grammar that makes every option assume the outcome).
+
+**Aims at:** accepting without arguing.
 
 **Why it works:** Common ground, Conversational implicature, Counterarguing, Milton Model, Presupposition, Presupposition accommodation, Projective content.
 
@@ -2471,11 +2679,11 @@ A presupposition is what a sentence takes for granted in order to mean anything.
 
 **Not to be confused with:** Implication (an implication is inferred and can be denied; a presupposition is required by the grammar and survives negation); Direct suggestion (direct suggestion states the response as the main point); Loaded question (when the assumption rides on a direct question the listener is expected to answer, label loaded question; this unit covers statements); Embedded question ('I wonder how/when/which' is the embedded question; add a presupposition label only for the trigger inside it, by variant); Double bind (a bind is the offer of options; presupposition is the mechanism that makes each option assume the outcome); Contingent suggestion (a clause holding something already true or checkable assumes nothing new; label a presupposition only when what is assumed is a response the script wants and has not shown to be there).
 
-**Evidence:** experimental. Experiments on question wording and memory show presupposed content is accepted and later recalled as fact; no controlled work shows it raises hypnotic responding over plain suggestion. Source: Bandler & Grinder, Patterns of the Hypnotic Techniques of Milton H. Erickson, M.D., Volume 1 (1975).
+**Evidence:** experimental. Experiments on question wording and memory show presupposed content is accepted and later recalled as fact; no controlled work shows it raises hypnotic responding over plain suggestion. Tested in another setting (persuasion, learning or memory research) and borrowed. Source: Bandler & Grinder, Patterns of the Hypnotic Techniques of Milton H. Erickson, M.D., Volume 1 (1975).
+
+**Aims at:** accepting without arguing.
 
 **Why it works:** Common ground, Common-ground manipulation, Conventional implicature, Counterarguing, Factive presupposition, Loaded question, Misinformation effect, Presupposition, Presupposition accommodation, Presuppositional framing, Projective content.
-
-**Consent:** It works because the listener does not stop to evaluate the assumed claim, so presuppose only responses the listener has agreed to.
 
 
 ##### Time-clause presupposition *(variant)*
@@ -2498,9 +2706,9 @@ A time clause locates one event relative to another and takes the event in the c
 
 **Evidence:** clinical-tradition. Time clauses are established presupposition triggers in linguistics and standard in Ericksonian texts; their specific effect on hypnotic response has not been tested on its own. Source: Bandler & Grinder, Patterns of the Hypnotic Techniques of Milton H. Erickson, M.D., Volume 1 (1975).
 
-**Why it works:** Presupposition, Presupposition accommodation, Projective content.
+**Aims at:** accepting without arguing.
 
-**Consent:** The assumed response passes without being offered for agreement, so keep it within what the listener signed up for.
+**Why it works:** Presupposition, Presupposition accommodation, Projective content.
 
 
 ##### Ordinal presupposition *(variant)*
@@ -2519,13 +2727,13 @@ An ordinal or repetition word places an item in a sequence and takes the rest of
 
 **Spot it by:** 'the first thing you'll notice'; 'which ... first' in a question or 'I wonder' clause; 'next', 'the next time', 'second', 'last'; 'another', 'again', 'once more', 'one more'; 'also', 'too', 'as well' adding a response to one already named.
 
-**Not to be confused with:** Adverb / adjective presupposition ('still', 'already' and 'even more' comment on one response in progress; 'first', 'another' and 'again' count it as one of a series); Double bind ('which first, left or right' adds listed alternatives; label both when alternatives are named); Suggested memory ('again' alone stays here; label suggested memory when the script goes on to describe an earlier occasion that did not happen).
+**Not to be confused with:** Adverb presupposition ('still', 'already' and 'even more' comment on one response in progress; 'first', 'another' and 'again' count it as one of a series); Double bind ('which first, left or right' adds listed alternatives; label both when alternatives are named); Suggested memory ('again' alone stays here; label suggested memory when the script goes on to describe an earlier occasion that did not happen).
 
 **Evidence:** practitioner-lore. Ordinals and repetition words are recognized presupposition triggers in linguistics; the claim that they increase hypnotic response comes from NLP teaching and is untested. Source: Bandler & Grinder, Patterns of the Hypnotic Techniques of Milton H. Erickson, M.D., Volume 1 (1975).
 
-**Why it works:** Presupposition, Presupposition accommodation.
+**Aims at:** accepting without arguing, expecting it to work.
 
-**Consent:** It works by the listener not questioning the assumed series, so use it only for responses the listener has agreed to.
+**Why it works:** Presupposition, Presupposition accommodation.
 
 
 ##### Awareness predicate *(variant)*
@@ -2544,18 +2752,18 @@ Awareness verbs such as notice, realize, discover and be aware are factive: they
 
 **Spot it by:** 'notice how/that ...'; 'realize', 'discover', 'find that', 'recognize'; 'be aware of', 'become aware that', 'are you aware'; 'you may not have noticed yet ...'; 'know that', 'remember that', 'it's nice to know that' followed by the target claim; awareness verb in the main clause, target response in its object clause.
 
-**Not to be confused with:** Pacing trance signs (that names an observable sign and calls it evidence; this assumes the response and asks only for attention); Mind reading (mind reading claims knowledge of the listener's thoughts; this directs their attention to an assumed fact); Embedded question ('I wonder whether you notice' is an embedded question; label both when the object is an assumed response); Adverb / adjective presupposition ('notice how easily' has both triggers; the awareness verb governs, so the sentence takes this label alone).
+**Not to be confused with:** Pacing trance signs (that names an observable sign and calls it evidence; this assumes the response and asks only for attention); Mind reading (mind reading claims knowledge of the listener's thoughts; this directs their attention to an assumed fact); Embedded question ('I wonder whether you notice' is an embedded question; label both when the object is an assumed response); Adverb presupposition ('notice how easily' has both triggers; the awareness verb governs, so the sentence takes this label alone).
 
 **Evidence:** clinical-tradition. Factive presupposition is well established in linguistics and the pattern is standard in clinical scripts; its effect on hypnotic response has not been isolated experimentally. Source: Bandler & Grinder, Patterns of the Hypnotic Techniques of Milton H. Erickson, M.D., Volume 1 (1975).
 
-**Why it works:** Confirmation bias, Factive presupposition, Presupposition, Presupposition accommodation, Projective content, Response expectancy theory.
+**Aims at:** accepting without arguing.
 
-**Consent:** The listener is led to search for and confirm a state without being asked whether it exists, so use it for agreed outcomes only.
+**Why it works:** Confirmation bias, Factive presupposition, Presupposition, Presupposition accommodation, Projective content.
 
 
-##### Adverb / adjective presupposition *(variant)*
+##### Adverb presupposition *(variant)*
 
-Also called: commentary adverb, commentary adjective, adverbial presupposition, easily/deeply/already/still.
+Also called: commentary adverb, commentary adjective, adverbial presupposition, easily/deeply/already/still, adjective presupposition.
 
 A sentence that asks or comments on how a response happens takes for granted that it happens. 'How easily you relax' assumes relaxing and leaves only its ease open; 'fortunately, you don't need to try' assumes the not-needing and comments on its luck. Three groups do this work: manner and degree words when they are the open element of a question or 'how' clause (how easily, how deeply), phase words (already, still, yet, even more), and commentary words that give the speaker's attitude to a clause taken as fact (fortunately, luckily, curiously). A manner adverb in a plain statement ('you relax easily') asserts the response and is not this variant.
 
@@ -2573,9 +2781,9 @@ A sentence that asks or comments on how a response happens takes for granted tha
 
 **Evidence:** practitioner-lore. Phase words (already, still) and commentary adverbs are recognized triggers in linguistics. Manner and degree adverbs background the verb only when they are the open element of a question or 'how' clause; in a plain statement the verb is asserted. The claim that any of these improves hypnotic response is NLP teaching without independent tests. Source: Bandler & Grinder, Patterns of the Hypnotic Techniques of Milton H. Erickson, M.D., Volume 1 (1975).
 
-**Why it works:** Conventional implicature, Presupposition, Presupposition accommodation.
+**Aims at:** accepting without arguing.
 
-**Consent:** The response is assumed while attention goes to its quality, so use it only for responses the listener has agreed to.
+**Why it works:** Conventional implicature, Presupposition, Presupposition accommodation.
 
 
 ##### Change-of-state verb *(variant)*
@@ -2598,9 +2806,9 @@ Verbs of starting, continuing and stopping take a prior state for granted. 'Cont
 
 **Evidence:** clinical-tradition. Phase verbs are textbook presupposition triggers and routine in clinical scripts; no study isolates their effect on hypnotic response. Source: Bandler & Grinder, Patterns of the Hypnotic Techniques of Milton H. Erickson, M.D., Volume 1 (1975).
 
-**Why it works:** Conventional implicature, Presupposition, Presupposition accommodation, Projective content.
+**Aims at:** accepting without arguing.
 
-**Consent:** The prior state is assumed, not offered for agreement, so keep it to responses the listener has consented to.
+**Why it works:** Conventional implicature, Presupposition, Presupposition accommodation, Projective content.
 
 
 #### Already-happened framing *(unit)*
@@ -2619,11 +2827,13 @@ The writer uses past or perfect tense, 'already', or a result state to report th
 
 **Spot it by:** 'already' with perfect or past tense: 'has already begun', 'you've already'; 'it's done', 'that's settled', 'the decision is made', 'that change is made'; 'all that's left is to ...', 'the only thing left is ...'; past or perfect tense for a response the script never requested; 'somewhere back there', 'at some point', 'in the last few breaths' locating the effect in the session's past; 'by the time you notice, it has ...'.
 
-**Not to be confused with:** Direct suggestion (direct suggestion states the response in the present or future ('your eyes are closing', 'you will relax'); this reports it in the past or perfect and leaves only noticing it); Change-of-state verb ('continue' assumes a prior state; this states the effect itself as accomplished); Inevitability (inevitability says it will happen; this says it has); It was always so (retroactive framing says the trait was always true, across the listener's life; this covers the session's recent past); Future progression (future progression moves the listener to a later date to look back; this stays in the present); Adverb / adjective presupposition ('already' with a present verb ('you are already relaxing') comments on a response in progress; with a past or perfect verb it is this entry alone).
+**Not to be confused with:** Direct suggestion (direct suggestion states the response in the present or future ('your eyes are closing', 'you will relax'); this reports it in the past or perfect and leaves only noticing it); Change-of-state verb ('continue' assumes a prior state; this states the effect itself as accomplished); Inevitability (inevitability says it will happen; this says it has); It was always so (retroactive framing says the trait was always true, across the listener's life; this covers the session's recent past); Future progression (future progression moves the listener to a later date to look back; this stays in the present); Adverb presupposition ('already' with a present verb ('you are already relaxing') comments on a response in progress; with a past or perfect verb it is this entry alone).
 
 **Evidence:** clinical-tradition. Common in Ericksonian and clinical scripts and consistent with expectancy research, but not tested as a separate technique.
 
-**Why it works:** Confirmation bias, Factive presupposition, Imagination inflation, Presupposition, Presupposition accommodation, Presuppositional framing, Response expectancy theory, Self-perception theory.
+**Aims at:** changed belief.
+
+**Why it works:** Confirmation bias, Factive presupposition, Imagination inflation, Presupposition, Presupposition accommodation, Presuppositional framing, Self-perception theory.
 
 **Consent:** It removes the moment at which the listener could decline, so use it only for effects agreed before the session.
 
@@ -2646,7 +2856,9 @@ A loaded question carries a claim the listener has not agreed to, and every dire
 
 **Not to be confused with:** Question as suggestion (label that when the question directs attention to a present sensation or response ('which hand feels warmer?'); label this when it assumes a wish, motive, history or trait); Presupposition (the same assumption in a statement is presupposition; loaded question needs a direct question the listener is expected to answer); Embedded question ('I wonder how long you've wanted this' owes no answer; label embedded question, with the presupposition variant for its trigger); Double bind (a direct 'X or Y?' that offers two versions of the response is a bind, or a time bind when only timing differs; the or-presupposition variant covers alternatives inside a statement); Tag question (a tag asks for agreement with a stated claim; a loaded question leaves the assumed claim unstated); Rhetorical question (a rhetorical question makes a point without seeking an answer; a loaded question solicits an answer that concedes its assumption).
 
-**Evidence:** experimental. Studies of leading questions show that wording which presupposes a detail changes answers and later memory; whether an inward answer during trance commits the listener the same way is untested.
+**Evidence:** experimental. Studies of leading questions show that wording which presupposes a detail changes answers and later memory; whether an inward answer during trance commits the listener the same way is untested. Tested in another setting (persuasion, learning or memory research) and borrowed. Source: Loftus, Leading questions and the eyewitness report (1975).
+
+**Aims at:** accepting without arguing.
 
 **Why it works:** Begging the question, Commitment and consistency, Loaded question, Misinformation effect, Presupposition, Presupposition accommodation, Projective content.
 
@@ -2673,12 +2885,14 @@ An implication is content a sentence does not state or grammatically require, bu
 
 **Evidence:** clinical-tradition. Memory research shows listeners often recall pragmatic inferences as if they had been stated; studies comparing indirect with direct hypnotic suggestion have found no reliable advantage for indirect wording. Source: Erickson, Rossi & Rossi, Hypnotic Realities (1976).
 
+**Aims at:** accepting without arguing.
+
 **Why it works:** Conversational implicature, Enthymematic persuasion, Enthymeme, Generation effect, Indirect suggestion, Pragmatic enrichment, Psychological reactance.
 
 **Consent:** The listener experiences the conclusion as their own and the writer keeps deniability, so imply only what you would be willing to say outright.
 
 
-##### If-then implication *(variant)*
+#### If-then implication *(unit)*
 
 Also called: conditional implication, if-then suggestion, conditional contingency.
 
@@ -2694,11 +2908,13 @@ The writer ties a response to a simple voluntary act with 'if ... then'. The con
 
 **Spot it by:** 'if you [simple voluntary act], (then) you will / can [response]'; the 'if' clause names something the listener does on purpose, not something happening to them; the act has not been done yet; the sentence comes before it; the act is one the listener is about to do anyway: sit back, close the eyes, take a breath; ratification ('that's right', 'good') in the lines right after.
 
-**Not to be confused with:** Contingent suggestion (its first half is already true or inevitable ('as you breathe out'); here the first half is a choice whose taking signals agreement); Implied directive (an implied directive has the internal response first and a behavioral signal after; here the act comes first and the response follows); Complex equivalence ('X means Y' asserts the meaning outright; label both when a conditional also says what the act means); Your actions prove it (that points back at something already done; this sets the meaning before the act).
+**Not to be confused with:** Contingent suggestion (its first half is already true or inevitable ('as you breathe out'); here the first half is a choice whose taking signals agreement); Implied directive (an implied directive has the internal response first and a behavioral signal after; here the act comes first and the response follows); Complex equivalence ('X means Y' asserts the meaning outright; label both when a conditional also says what the act means); Your actions prove it (that points back at something already done; this sets the meaning before the act); Implication (The conditional can explicitly say that closing one’s eyes signals readiness. The assigned meaning works even when the listener has nothing to infer.).
 
 **Evidence:** clinical-tradition. Described in Ericksonian texts and consistent with commitment research, but not tested as a distinct technique. Source: Erickson, Rossi & Rossi, Hypnotic Realities (1976).
 
-**Why it works:** Commitment and consistency, Conversational implicature, Enthymeme, Response expectancy theory, Self-perception theory.
+**Aims at:** going along further.
+
+**Why it works:** Commitment and consistency, Conversational implicature, Enthymeme, Self-perception theory.
 
 **Consent:** It converts an ordinary act into consent without asking for consent, so do not treat the act as agreement to anything the listener has not been told about.
 
@@ -2722,6 +2938,8 @@ An enthymeme is an argument in which a premise or the conclusion is not stated. 
 **Not to be confused with:** Giving a reason (when the reason and the claim are both on the page, label giving a reason; label this only when a step, usually the conclusion, is visibly left for the listener); Implication (implication is one statement with an inference left open; this needs two stated parts of an argument with a step missing); Your actions prove it (when the stated fact is the listener's own act and the point is what they want or are, label your-actions-prove-it; add this label only if the conclusion is left unsaid); Unfinished sentence (an unfinished sentence breaks off the grammar; here the sentences are whole and the logic has the gap); Cause-effect link (a cause-effect link asserts that X causes Y; this argues from X to Y through an unspoken rule).
 
 **Evidence:** rhetorical-tradition. A classical figure. Persuasion studies comparing stated and unstated conclusions do not establish an advantage for leaving the conclusion unsaid; the result varies with the message and audience. Source: Aristotle, Rhetoric.
+
+**Aims at:** changed belief, accepting without arguing.
 
 **Why it works:** Conversational implicature, Enthymematic persuasion, Enthymeme, Generation effect, Pragmatic enrichment.
 
@@ -2748,6 +2966,8 @@ The writer attaches a marker of shared knowledge ('of course', 'as you know', 'w
 
 **Evidence:** rhetorical-tradition. Common ground and accommodation are well described in pragmatics, and discourse studies document these markers in persuasive talk; their effect on acceptance has little direct experimental testing.
 
+**Aims at:** accepting without arguing.
+
 **Why it works:** Common ground, Common-ground manipulation, Epistemic vigilance, Familiarity heuristic, Illusory truth effect, Presupposition, Presupposition accommodation, Presuppositional framing.
 
 **Consent:** It tells the listener they already agreed to something they did not, which shades into rewriting their history; use it only for things actually established with them.
@@ -2762,6 +2982,8 @@ A group of sentence-level patterns, catalogued by Bandler and Grinder from Erick
 **Choosing:** Use deletions (nominalization, unspecified verb, unspecified referent, comparative deletion, simple deletion, lost performative) when you write for many listeners and cannot know their details; they keep statements unfalsifiable. Use the linking patterns (cause-effect link, complex equivalence, mind reading) when you need to connect something observable to the response you want. Use universal quantifiers and modal operators to set how certain or how permitted a response is. Use the ambiguities (sound-alike, syntactic, scope, run-on, double meaning) sparingly, as a light second channel; they are the weakest-supported members. Vagueness suits induction and general suggestion; switch to specific wording for triggers, safety statements and anything the listener must carry out exactly. Presupposition patterns are a separate nested family (presupposition), and the remaining Milton-model items live elsewhere: tag-question, conversational-postulate, embedded-command, embedded-question, quoted-suggestion, double-bind, pacing, utilization.
 
 **Not to be confused with:** Presupposition and implication (presupposition builds in a specific claim; vagueness leaves the content open for the listener to fill); Indirect suggestion (indirect suggestion is the broader stance of not commanding; these are the specific wording patterns often used to do it); Confusion technique (confusion makes the sentence hard to process on purpose; vague language is easy to process and simply under-specified).
+
+**Aims at:** accepting without arguing.
 
 **Why it works:** Conversational hypnosis, Generation effect, Meta Model, Milton Model, Pragmatic enrichment, Self-reference effect.
 
@@ -2788,6 +3010,8 @@ A verb or adjective turned into a noun: relaxing becomes relaxation, learning be
 
 **Evidence:** practitioner-lore. Nominalization is a standard linguistic category, but no controlled study shows that abstract nouns produce stronger hypnotic response than concrete wording. Source: Bandler & Grinder, Patterns of the Hypnotic Techniques of Milton H. Erickson, M.D., Volume 1 (1975).
 
+**Aims at:** accepting without arguing.
+
 **Why it works:** Meta Model, Milton Model, Pragmatic enrichment, Self-reference effect.
 
 
@@ -2807,9 +3031,11 @@ A verb that names an internal process but gives no manner or mechanism: change, 
 
 **Spot it by:** process verbs with no manner or means: change, learn, experience, discover, understand, sense, become, allow, let go, drift, shift, settle; 'in your own way', 'however it happens', 'somehow' following the verb; 'begin to ...', 'allow yourself to ...', 'let yourself ...' plus a vague verb; no 'by ...' or 'with ...' phrase saying how the action is done.
 
-**Not to be confused with:** Nominalization (that turns the process into a noun; this keeps the verb and omits the manner); Not doing / not knowing (that states outright that the listener need not know how; this just leaves the how unsaid); Deletion (deletion removes an object or topic from the sentence; here the verb itself is under-specified).
+**Not to be confused with:** Nominalization (that turns the process into a noun; this keeps the verb and omits the manner); Not knowing, not doing (that states outright that the listener need not know how; this just leaves the how unsaid); Deletion (deletion removes an object or topic from the sentence; here the verb itself is under-specified).
 
 **Evidence:** practitioner-lore. Listed in every Milton-model catalogue; its specific contribution to response has not been tested apart from permissive wording in general. Source: Bandler & Grinder, Patterns of the Hypnotic Techniques of Milton H. Erickson, M.D., Volume 1 (1975).
+
+**Aims at:** doing what is asked now.
 
 **Why it works:** Meta Model, Milton Model, Pragmatic enrichment.
 
@@ -2834,6 +3060,8 @@ A noun phrase that does not pick out a specific person or thing: people, someone
 
 **Evidence:** practitioner-lore. That listeners apply generic statements to themselves is plausible and consistent with self-reference research, but the pattern itself has not been tested as a hypnotic device. Source: Bandler & Grinder, Patterns of the Hypnotic Techniques of Milton H. Erickson, M.D., Volume 1 (1975).
 
+**Aims at:** accepting without arguing.
+
 **Why it works:** Indirect suggestion, Milton Model, Pragmatic enrichment, Self-reference effect.
 
 
@@ -2853,9 +3081,11 @@ A comparative or superlative word with no stated standard. 'Deeper' does not say
 
 **Spot it by:** comparatives with no 'than' clause: deeper, more relaxed, easier, heavier, calmer, better, further; 'more and more', 'even more', 'more deeply', 'less and less'; superlatives with no stated set: 'the best way', 'the deepest level'; 'more' or '-er' adjective directly after become, feel, grow, get, go.
 
-**Not to be confused with:** The more... the more (that yokes two increases to each other; this is a single comparison with the standard missing); Deeper and deeper (that is depth words restated across a passage; this is one comparative with no standard, on any quality. A run of 'deeper... deeper and deeper' takes the passage-level label, and a lone 'more comfortable' takes this one); Adverb / adjective presupposition ('even more' and 'still deeper' also presuppose a prior amount; label that when the point is the assumed earlier state, this when the point is the open standard).
+**Not to be confused with:** The more... the more (that yokes two increases to each other; this is a single comparison with the standard missing); Deeper and deeper (that is depth words restated across a passage; this is one comparative with no standard, on any quality. A run of 'deeper... deeper and deeper' takes the passage-level label, and a lone 'more comfortable' takes this one); Adverb presupposition ('even more' and 'still deeper' also presuppose a prior amount; label that when the point is the assumed earlier state, this when the point is the open standard).
 
 **Evidence:** practitioner-lore. Ubiquitous in hypnotic scripts and plainly unfalsifiable by design; no study isolates its effect. Source: Bandler & Grinder, The Structure of Magic, Volume 1 (1975).
+
+**Aims at:** accepting without arguing, feeling deeper.
 
 **Why it works:** Meta Model, Milton Model, Pragmatic enrichment.
 
@@ -2879,6 +3109,8 @@ An evaluation with the evaluator removed: 'it's good to let go' instead of 'I th
 **Not to be confused with:** Permission ('it's okay / all right / fine to' says the response is allowed and is permission-giving; label lost performative when the adjective asserts worth or correctness (good, right, best, important, wrong)); Ratification (a free-standing 'that's right' or 'good' after a response confirms that it happened; a lost performative is a full sentence judging a response or attitude in general); Truism (a truism can be checked and is undeniable; this is an opinion presented as fact); Normalizing (normalizing says the response is common; this says it is good or right).
 
 **Evidence:** practitioner-lore. The pattern is a real grammatical form; whether dropping the judge makes a value more readily accepted has not been tested in hypnosis. Source: Bandler & Grinder, The Structure of Magic, Volume 1 (1975).
+
+**Aims at:** accepting without arguing.
 
 **Why it works:** Authority principle, Common ground, Common-ground manipulation, Meta Model, Milton Model.
 
@@ -2905,7 +3137,9 @@ A claim about the listener's inner experience with no stated basis: 'I know you'
 
 **Evidence:** practitioner-lore. People do rate general statements about themselves as accurate, which explains why it seems to work, but its effect on hypnotic response is untested. Source: Bandler & Grinder, Patterns of the Hypnotic Techniques of Milton H. Erickson, M.D., Volume 1 (1975).
 
-**Why it works:** Common-ground manipulation, Meta Model, Milton Model, Rapport matching, Response expectancy theory.
+**Aims at:** attachment to the speaker.
+
+**Why it works:** Common-ground manipulation, Meta Model, Milton Model, Rapport matching.
 
 **Consent:** Telling a listener what they think or want can replace their own report of it; do not use it to override a stated limit or doubt.
 
@@ -2930,6 +3164,8 @@ An unsupported assertion that X produces Y: 'the sound of my voice makes you rel
 
 **Evidence:** practitioner-lore. Stated causal expectations do shape response (expectancy research), but the specific NLP grading of weak to strong linkage is untested. Source: Bandler & Grinder, Patterns of the Hypnotic Techniques of Milton H. Erickson, M.D., Volume 1 (1975).
 
+**Aims at:** feeling it happen by itself.
+
 **Why it works:** Begging the question, Confounding variable, Enthymeme, Meta Model, Milton Model, Narrative coherence, Response expectancy theory.
 
 
@@ -2953,14 +3189,16 @@ An assertion that two different things are the same or that one is evidence of t
 
 **Evidence:** practitioner-lore. Interpreting ambiguous sensations as evidence of hypnosis is consistent with expectancy and misattribution research; the NLP pattern as such has no direct tests.
 
-**Why it works:** Begging the question, Diagnosticity, Meta Model, Metalinguistic negotiation, Milton Model, Misattribution of arousal, Response expectancy theory, Self-perception theory.
+**Aims at:** changed belief.
+
+**Why it works:** Begging the question, Diagnosticity, Meta Model, Metalinguistic negotiation, Milton Model, Misattribution of arousal, Self-perception theory.
 
 **Consent:** The listener is handed a meaning for their own reactions; avoid equivalences that turn hesitation or discomfort into agreement.
 
 
 #### Universal quantifier *(unit)*
 
-Also called: always, every, all, never, generalization.
+Also called: always, every, all, never.
 
 A word that generalizes a statement to all instances, times or things: every breath, all of your attention, always, never, nothing, everyone. It removes exceptions, so a suggestion applies each time and to the whole of the listener. It differs from inevitability framing, which claims an outcome is certain, and from hyperbole, which exaggerates for effect and is not meant literally.
 
@@ -2977,6 +3215,8 @@ A word that generalizes a statement to all instances, times or things: every bre
 **Not to be confused with:** Contingent suggestion ('with every breath, ...' and 'each time ..., ...' are contingent suggestions (breath-deepener when tied to depth); label the quantifier separately only where no such linking form already covers it); Inevitability (that asserts the outcome cannot be avoided; a quantifier only removes exceptions from a statement); Hyperbole (hyperbole is overstatement not meant literally; the quantifier is meant to hold in every case); Truism (a truism with 'everyone' is offered as plain fact to be agreed with; the quantifier label is for a suggestion made exceptionless); Everything deepens (that specifically says any stimulus deepens trance; label that narrower device when the quantifier ranges over stimuli linked to deepening).
 
 **Evidence:** practitioner-lore. A basic feature of language used throughout hypnotic scripts; no study isolates the effect of universal wording on response. Source: Bandler & Grinder, The Structure of Magic, Volume 1 (1975).
+
+**Aims at:** accepting without arguing.
 
 **Why it works:** Argument from consensus, Meta Model, Milton Model.
 
@@ -3003,6 +3243,8 @@ A modal verb or equivalent that sets the status of an action: possibility (can, 
 
 **Evidence:** contested. Permissive versus authoritarian wording has been compared in controlled studies with generally small or no differences in response; the NLP claims for particular modals go beyond that. Source: Bandler & Grinder, The Structure of Magic, Volume 1 (1975).
 
+**Aims at:** doing what is asked now.
+
 **Why it works:** Illocutionary force, Meta Model, Milton Model, Psychological reactance.
 
 
@@ -3026,12 +3268,14 @@ A sentence with a required piece of information missing, usually the object of a
 
 **Evidence:** practitioner-lore. Listeners routinely fill missing arguments from context (a well-studied pragmatic fact); no evidence shows the deletion itself increases suggestibility. Source: Bandler & Grinder, Patterns of the Hypnotic Techniques of Milton H. Erickson, M.D., Volume 1 (1975).
 
+**Aims at:** accepting without arguing.
+
 **Why it works:** Generation effect, Meta Model, Milton Model, Pragmatic enrichment.
 
 
-#### Sound-alike ambiguity *(unit)*
+#### Phonological ambiguity *(unit)*
 
-Also called: phonological ambiguity, homophone, your/you're, by now/buy now, here/hear.
+Also called: homophone, your/you're, by now/buy now, here/hear, sound-alike ambiguity.
 
 A homophone or near-homophone placed so that the spoken sentence carries a second reading: here/hear, know/no, your/you're, two/too/to, by now/buy now. The written sentence makes ordinary sense; the alternate reading exists only in sound. It differs from double meaning, where one word has two senses under the same spelling, and from circular wordplay, which piles sound-alikes up to confuse.
 
@@ -3049,6 +3293,8 @@ A homophone or near-homophone placed so that the spoken sentence carries a secon
 
 **Evidence:** practitioner-lore. Both senses of an ambiguous word are briefly activated in comprehension, but there is no evidence that the unintended sense acts as an instruction. Source: Bandler & Grinder, Patterns of the Hypnotic Techniques of Milton H. Erickson, M.D., Volume 1 (1975).
 
+**Aims at:** accepting without arguing.
+
 **Why it works:** Equivocation, Milton Model, Priming, Spreading activation.
 
 **Consent:** It is meant to pass unnoticed; the hidden reading should say nothing the listener has not agreed to hear openly.
@@ -3056,7 +3302,7 @@ A homophone or near-homophone placed so that the spoken sentence carries a secon
 
 #### Syntactic ambiguity *(unit)*
 
-Also called: structural ambiguity, hypnotizing hypnotists.
+Also called: structural ambiguity.
 
 A phrase with two possible grammatical structures, classically an -ing word plus a noun: 'relaxing voices' can be voices that relax you or the act of relaxing them. The words are unambiguous; the roles are not. It differs from scope ambiguity, where the structure is clear but the reach of one modifier is not, and from double meaning, which rests on one word's two senses.
 
@@ -3070,9 +3316,11 @@ A phrase with two possible grammatical structures, classically an -ing word plus
 
 **Spot it by:** transitive verb in -ing form directly before a plural noun ('relaxing muscles', 'calming thoughts', 'deepening feelings'); '-ing noun can be ...' as sentence subject; a phrase that could attach to either the subject or the object ('watching you relax with ease'); sentence gives two sensible answers to 'who is doing the -ing?'.
 
-**Not to be confused with:** Scope ambiguity (there the parse is clear and only the reach of a modifier is open; here the grammatical roles themselves are open); Run-on ambiguity (that fuses two sentences on a shared word; this is one well-formed phrase with two parses); Double meaning (that depends on one word's two senses, not on grammar).
+**Not to be confused with:** Scope ambiguity (there the parse is clear and only the reach of a modifier is open; here the grammatical roles themselves are open); Punctuation ambiguity (that fuses two sentences on a shared word; this is one well-formed phrase with two parses); Double meaning (that depends on one word's two senses, not on grammar).
 
 **Evidence:** practitioner-lore. Structural ambiguity is well studied in psycholinguistics as a processing cost; no evidence supports a hypnotic effect. Source: Bandler & Grinder, Patterns of the Hypnotic Techniques of Milton H. Erickson, M.D., Volume 1 (1975).
+
+**Aims at:** confusion.
 
 **Why it works:** Cognitive load, Equivocation, Milton Model.
 
@@ -3097,12 +3345,14 @@ A sentence in which an adjective, adverb or verb could apply to only the next it
 
 **Evidence:** practitioner-lore. A recognized linguistic phenomenon; its use as a hypnotic device is untested and it is the least used of the Milton-model ambiguities. Source: Richard Bandler and John Grinder, Patterns of the Hypnotic Techniques of Milton H. Erickson, M.D., Volume I, Meta Publications (1975).
 
+**Aims at:** accepting without arguing.
+
 **Why it works:** Equivocation, Milton Model.
 
 
-#### Run-on ambiguity *(unit)*
+#### Punctuation ambiguity *(unit)*
 
-Also called: punctuation ambiguity, overlapping sentences, pivot word, run-on sentence ambiguity.
+Also called: overlapping sentences, pivot word, run-on sentence ambiguity, run-on ambiguity.
 
 Two sentences fused on a shared word or phrase with no break between them: 'you can feel your hand me the glass', 'notice how you can relax now is the time'. The pivot word belongs to both, so the listener cannot tell where one sentence ended. It differs from an unfinished sentence, which stops and leaves a gap, and from polysyndeton, which links complete clauses with conjunctions.
 
@@ -3116,16 +3366,18 @@ Two sentences fused on a shared word or phrase with no break between them: 'you 
 
 **Spot it by:** a sentence that is ungrammatical as a whole but splits into two good sentences sharing one word; 'now', 'here', 'deeply', 'relax', 'down' sitting at a join with no punctuation; missing full stop or comma where a sentence boundary is expected; a noun that immediately serves as a verb (watch, hand, rest, feel, sink); script note such as 'no pause' at a sentence boundary.
 
-**Not to be confused with:** Unfinished sentence (that breaks off and leaves the thought hanging; this continues straight into a second sentence); And... and... and (that joins whole clauses with repeated conjunctions; here a shared word belongs to both sentences); Non sequitur (that drops in an irrelevant statement; here the join, not the content, is what is odd).
+**Not to be confused with:** Unfinished sentence (that breaks off and leaves the thought hanging; this continues straight into a second sentence); Polysyndeton (that joins whole clauses with repeated conjunctions; here a shared word belongs to both sentences); Non sequitur (that drops in an irrelevant statement; here the join, not the content, is what is odd).
 
 **Evidence:** practitioner-lore. Bandler and Grinder describe this overlapping-sentence technique in Erickson's speech; evidence that it makes the second clause more acceptable is lacking. Source: Richard Bandler and John Grinder, Patterns of the Hypnotic Techniques of Milton H. Erickson, M.D., Volume I, Meta Publications (1975).
+
+**Aims at:** confusion.
 
 **Why it works:** Cognitive load, Expectation violation, Milton Model, Prediction error.
 
 
-#### Attributing feeling to things *(unit)*
+#### Selectional restriction violation *(unit)*
 
-Also called: selectional restriction violation, the chair can relax, displaced referent.
+Also called: the chair can relax, displaced referent, attributing feeling to things.
 
 A sentence that gives an inanimate thing a human experience: 'the chair can relax', 'the room is growing sleepy'. Since objects cannot feel, the listener makes sense of the sentence by moving the feeling to the only available feeler, themselves. It is a single displaced predicate, not a sustained image; a thing given its own will or voice over a passage is personification, and a full parallel story is metaphor.
 
@@ -3143,6 +3395,8 @@ A sentence that gives an inanimate thing a human experience: 'the chair can rela
 
 **Evidence:** practitioner-lore. Derived from Erickson's indirect work (for example speaking about a plant's comfort); the claimed mapping onto the self is plausible but untested. Source: Bandler & Grinder, Patterns of the Hypnotic Techniques of Milton H. Erickson, M.D., Volume 1 (1975).
 
+**Aims at:** accepting without arguing.
+
 **Why it works:** Indirect suggestion, Metaphorical suggestion, Milton Model, Pragmatic enrichment.
 
 
@@ -3150,7 +3404,7 @@ A sentence that gives an inanimate thing a human experience: 'the chair can rela
 
 Also called: pun, double entendre, semantic ambiguity, lexical ambiguity.
 
-A single word or phrase that has two established meanings, placed so each fits: 'going down', 'let it sink in', 'falling' asleep, 'light'. One sense belongs to the surface topic and the other to the trance or the suggestion. It differs from sound-alike ambiguity (two different words) and from metaphor (a developed comparison); the work is done by one word.
+A single word or phrase that has two established meanings, placed so each fits: 'going down', 'let it sink in', 'falling' asleep, 'light'. One sense belongs to the surface topic and the other to the trance or the suggestion. It differs from phonological ambiguity (two different words) and from metaphor (a developed comparison); the work is done by one word.
 
 **How:** Look for ordinary words that have both a literal and a state meaning: down, deep, drop, sink, fall, under, light, open, follow, absorbed. Put them in a sentence about the surface topic (stairs, water, a story) so the state meaning rides along. Works in text and audio. Too obvious a pun pulls the listener out to appreciate the joke.
 
@@ -3162,9 +3416,11 @@ A single word or phrase that has two established meanings, placed so each fits: 
 
 **Spot it by:** words with a literal and a trance sense: down, deep, under, drop, sink, fall, light, open, absorbed, follow, lost, blank; the same word used twice in one sentence in two senses; an idiom whose literal reading also fits the scene ('sink in', 'let go', 'drift off', 'fall for'); a direction or position word in a scene that matches a depth word in the trance.
 
-**Not to be confused with:** Sound-alike ambiguity (that uses two different words that sound the same; this uses one word with two senses); Metaphor (metaphor develops a parallel image or story; a double meaning rests on a single word); Interspersal (interspersal scatters suggestion words through unrelated narrative; label double meaning when one word is doing two jobs at once).
+**Not to be confused with:** Phonological ambiguity (that uses two different words that sound the same; this uses one word with two senses); Metaphor (metaphor develops a parallel image or story; a double meaning rests on a single word); Interspersal (interspersal scatters suggestion words through unrelated narrative; label double meaning when one word is doing two jobs at once).
 
 **Evidence:** rhetorical-tradition. Both senses of an ambiguous word are briefly active during comprehension, which is well established; that the second sense works as a suggestion is not.
+
+**Aims at:** accepting without arguing.
 
 **Why it works:** Equivocation, Motte-and-bailey, Priming, Spreading activation.
 
@@ -3173,13 +3429,15 @@ A single word or phrase that has two established meanings, placed so each fits: 
 
 ## Pacing and utilization
 
-Also called: pacing and utilisation, meeting the listener where they are, accept and use.
+Also called: pacing and utilisation, meeting the listener where they are.
 
 This family groups devices that work by agreement with the listener's present reality instead of by instruction against it. Pacing devices describe what is already so (pacing, pacing trance signs, matching, normalizing, permission). Utilization devices take what the listener brings or what the setting throws up and assign it a role (utilization, incorporation of distractions, using the listener's own material). Pacing and leading is the bridge: it spends the credit that pacing earns. The family has no nested families; its nearest neighbours are the suggestion forms (truism, ratification, contingent suggestion) and resistance handling.
 
 **Choosing:** Use pacing when you need agreement before you have earned it: the opening of a pretalk or induction. Use pacing and leading when you are ready to move the listener somewhere new. Use utilization and its variants when something could compete with the script: noise, restlessness, doubt, a wandering mind, the listener's own habits. Use normalizing and permission when the obstacle is worry about doing it wrong or shame about responding. Use pacing trance signs once the listener has had time to settle, so the signs you name are probably there. In a recording you cannot see the listener, so pace only what is true for nearly everyone, and write utilization as incorporation in advance.
 
 **Not to be confused with:** Suggestion forms (that family is about how one suggestion is phrased; this one is about anchoring the script to the listener's actual situation); Resistance handling (resistance handling deals with opposition specifically; utilization takes anything the listener brings, opposition included).
+
+**Aims at:** going along further.
 
 **Why it works:** Common ground, Pacing and leading, Psychological reactance, Response expectancy theory, Utilization.
 
@@ -3202,18 +3460,23 @@ Pacing is describing the listener's present experience in terms they can check a
 
 **Not to be confused with:** Truism (a truism is a general undeniable fact ('everyone has drifted off in a lecture'); pacing describes this listener's experience right now); Mind reading (mind reading claims what the listener is thinking, wondering or wanting, which they cannot check against the senses; pacing names only what they can verify (sitting, hearing, breathing, reading)); Pacing and leading (pacing and leading adds a suggested statement after the verifiable ones; pacing alone suggests nothing); Pacing trance signs (that entry paces specific signs and claims they mean trance; plain pacing attaches no meaning).
 
-**Evidence:** clinical-tradition. Taught in most clinical and Ericksonian texts; that accurate statements build agreement is plausible and consistent with acquiescence research, but pacing as a hypnotic device has not been isolated in controlled studies. Source: Bandler & Grinder, Patterns of the Hypnotic Techniques of Milton H. Erickson, M.D., Vol. 1 (1975).
+**Evidence:** clinical-tradition. Taught in most clinical and Ericksonian texts; that accurate statements build agreement is plausible and consistent with acquiescence research, but pacing as a hypnotic device has not been isolated in controlled studies. Source: Bandler & Grinder, Patterns of the Hypnotic Techniques of Milton H. Erickson, M.D., Volume 1 (1975).
+
+**Aims at:** attachment to the speaker.
 
 **Why it works:** Attitude bolstering, Cognitive ease, Common ground, Counter-attitudinal processing, Epistemic trust, Epistemic vigilance, Familiarity heuristic, Mere-agreement effect / acquiescence, Pacing and leading, Processing fluency, Rapport matching, Trust calibration.
 
 
-### Pacing and leading *(unit)*
+### Pacing and leading *(recipe)*
 
 Also called: pace and lead, pace pace lead, pacing and leading statements, pace-lead.
 
 A run of pacing statements is followed, in the same tone and grammar, by a statement that is not yet verifiable: the lead. The lead is delivered as if it were one more observation, so it tends to be accepted along with the rest. What marks it from plain pacing is the shift from fact to suggestion; what marks it from a yes set is that it is built from statements about present experience, not questions seeking an answer.
 
 **How:** Start with more paces than leads (three to one is the usual teaching ratio) and reverse the ratio as the session goes on. Join pace to lead with 'and', 'as' or 'which means' so there is no seam. Keep the first leads small and close to what is likely anyway (a slower breath, a little more comfort) so they come true and become paces for the next round. It fails when a pace is false for the listener or when the lead jumps too far from the paces.
+
+1. State two or three things the listener can verify right now. (Pacing)
+1. Add the suggested change in the same tone, as one more observation.
 
 > You're sitting there, hearing my voice, feeling the chair beneath you, and you can begin to feel a little more settled.
 
@@ -3225,7 +3488,9 @@ A run of pacing statements is followed, in the same tone and grammar, by a state
 
 **Not to be confused with:** Yes set (a yes set seeks explicit or inner yes answers, often to questions and on any topic; pace and lead uses statements about present experience); Compound suggestion (compound suggestion is the single 'fact and suggestion' sentence form; pace and lead is the wider pattern of several paces and a shifting ratio); Contingent suggestion (contingent suggestion makes the response depend on a specific event ('as X, then Y'); here the paces only lend credibility).
 
-**Evidence:** practitioner-lore. The pattern is taught everywhere and is plausible on acquiescence and fluency grounds, but the specific claims (ratios, that accepted paces transfer to the lead) have not been tested in controlled hypnosis studies. Source: Bandler & Grinder, Patterns of the Hypnotic Techniques of Milton H. Erickson, M.D., Vol. 1 (1975).
+**Evidence:** practitioner-lore. The pattern is taught everywhere and is plausible on acquiescence and fluency grounds, but the specific claims (ratios, that accepted paces transfer to the lead) have not been tested in controlled hypnosis studies. Source: Bandler & Grinder, Patterns of the Hypnotic Techniques of Milton H. Erickson, M.D., Volume 1 (1975).
+
+**Aims at:** accepting without arguing.
 
 **Why it works:** Common ground, Counter-attitudinal processing, Counterarguing, Mere-agreement effect / acquiescence, Moral reframing, Pacing and leading, Processing fluency, Trust calibration.
 
@@ -3252,7 +3517,9 @@ Utilization treats any behavior, feeling, belief or event as usable: it is accep
 
 **Evidence:** clinical-tradition. A core principle of Ericksonian practice supported by case reports; there are no controlled comparisons showing that utilization raises responsiveness beyond standard procedures. Source: Erickson, Further clinical techniques of hypnosis: Utilization techniques (1959).
 
-**Why it works:** Psychological reactance, Reframing, Response expectancy theory, Sociocognitive theory of hypnosis, Utilization.
+**Aims at:** going along further.
+
+**Why it works:** Psychological reactance, Reframing, Sociocognitive theory of hypnosis, Utilization.
 
 
 #### Incorporation of distractions *(variant)*
@@ -3275,7 +3542,9 @@ Incorporation is utilization applied to events in the environment: traffic, voic
 
 **Evidence:** clinical-tradition. Routine in clinical and recorded scripts; no controlled study isolates whether naming distractions in advance protects the state better than saying nothing.
 
-**Why it works:** Habituation, Orienting response, Response expectancy theory, Utilization.
+**Aims at:** absorbed attention.
+
+**Why it works:** Habituation, Orienting response, Utilization.
 
 
 #### Using the listener's own material *(variant)*
@@ -3298,12 +3567,14 @@ This is utilization applied to content the listener supplied: their vocabulary f
 
 **Evidence:** clinical-tradition. Rests on Erickson's case reports and later clinical teaching; tailored messages and self-relevant material are better remembered in general research, but this hypnotic use has not been tested directly. Source: Erickson & Rossi, Hypnotherapy: An Exploratory Casebook (1979).
 
+**Aims at:** accepting without arguing.
+
 **Why it works:** Generation effect, Processing fluency, Rapport matching, Self-reference effect, Utilization.
 
 
 #### Using resistance *(variant)*
 
-Also called: utilizing resistance, polarity response, resistance utilization.
+Also called: utilizing resistance, resistance utilization.
 
 The writer accepts the resistance and assigns it a role whose performance is the wanted response: hold the eyes open (so they tire), keep the hand down (so the effort becomes the focus), stay alert (so the alertness is watched). It differs from reverse psychology, which instructs the opposite of what is wanted, and from resistance as participation, which only re-describes resistance without giving it work to do.
 
@@ -3321,12 +3592,14 @@ The writer accepts the resistance and assigns it a role whose performance is the
 
 **Evidence:** clinical-tradition. Standard in Ericksonian clinical teaching; there are no controlled studies of resistance utilization as a separate technique. Source: Erickson & Rossi, Hypnotherapy: An Exploratory Casebook (1979).
 
+**Aims at:** doing what is asked now.
+
 **Why it works:** Ironic process theory, Persuasion resistance, Psychological reactance, Therapeutic double bind, Utilization.
 
 
 ### Normalizing *(unit)*
 
-Also called: everyone does, it's natural, natural-state framing, normalization, it's perfectly normal.
+Also called: it's natural, natural-state framing, normalization, it's perfectly normal.
 
 Normalizing tells the listener that what they are experiencing, or are about to experience, is common and unremarkable. It removes the worry that a response is strange, a failure or a loss of control. It differs from social proof in that it describes the response as natural to people in general without citing what specific others did, and from myth correction in that it reassures without arguing against a stated false belief.
 
@@ -3344,7 +3617,9 @@ Normalizing tells the listener that what they are experiencing, or are about to 
 
 **Evidence:** clinical-tradition. Standard in clinical pretalks; reducing fear and raising positive expectancy are known to improve response, and descriptive norms influence behavior, but normalizing phrases themselves have not been tested alone.
 
-**Why it works:** Argument from consensus, Demand characteristics, Descriptive norms, Informational social influence, Metacognitive monitoring, Response expectancy theory, Social proof, Sociocognitive theory of hypnosis.
+**Aims at:** a feeling, changed belief.
+
+**Why it works:** Argument from consensus, Demand characteristics, Descriptive norms, Informational social influence, Metacognitive monitoring, Social proof, Sociocognitive theory of hypnosis.
 
 
 #### Everyday trance *(variant)*
@@ -3367,7 +3642,9 @@ The writer names familiar absorbed states (driving a known route without remembe
 
 **Evidence:** clinical-tradition. A standard pretalk move; trait absorption correlates modestly with hypnotizability, but whether everyday absorption is the same state as hypnosis is disputed, and the comparison works mainly by lowering fear and raising expectancy. Source: Erickson, Rossi & Rossi, Hypnotic Realities (1976).
 
-**Why it works:** Absorption (trait), Descriptive norms, Familiarity heuristic, Response expectancy theory, Sociocognitive theory of hypnosis.
+**Aims at:** expecting it to work.
+
+**Why it works:** Absorption (trait), Descriptive norms, Familiarity heuristic, Sociocognitive theory of hypnosis.
 
 
 ### Permission *(unit)*
@@ -3386,11 +3663,13 @@ Permission addresses a response that is already available but inhibited by polit
 
 **Spot it by:** 'it's okay to', 'it's all right to', 'it's fine to'; 'you're allowed to', 'you have permission to', 'I give you permission', 'give yourself permission'; an explicit option to release, rest, feel, move, or stop listening without disapproval; 'you don't have to' when it grants a specific choice ('you don't have to keep your eyes closed; you can open them'); generic instructions to stop trying or doing belong to not-doing-not-knowing; often follows a normalizing statement.
 
-**Not to be confused with:** Permissive suggestion (permissive suggestion is the 'you may / you can' phrasing used to offer any response; permission lifts a restraint on a response the listener is holding back); Not doing / not knowing (that form says no effort or knowledge is needed so the response feels automatic; permission says the response is allowed); Asking permission (there the listener asks the speaker for permission; here the speaker grants it unasked).
+**Not to be confused with:** Permissive suggestion (permissive suggestion is the 'you may / you can' phrasing used to offer any response; permission lifts a restraint on a response the listener is holding back); Not knowing, not doing (that form says no effort or knowledge is needed so the response feels automatic; permission says the response is allowed); Asking permission (there the listener asks the speaker for permission; here the speaker grants it unasked).
 
 **Evidence:** clinical-tradition. Common in clinical and permissive-style scripts; it fits findings that autonomy-supportive wording reduces reactance, but explicit permission statements have not been tested as a separate hypnotic device.
 
-**Why it works:** Illocutionary force, Psychological reactance, Response expectancy theory, Self-determination theory.
+**Aims at:** doing what is asked now.
+
+**Why it works:** Illocutionary force, Psychological reactance, Self-determination theory.
 
 **Consent:** Permission can release things the listener was holding back for good reason; permit only what falls inside what they agreed to.
 
@@ -3405,6 +3684,8 @@ Devices in this family work on the listener's sense of choosing. Either the writ
 
 **Not to be confused with:** Presupposition and implication (presupposition builds a claim into any sentence; binds do it specifically through an offered or cited choice); Compliance and commitment (compliance devices build agreement over a series of steps; a bind works within one offer).
 
+**Aims at:** doing what is asked now, accepting without arguing.
+
 **Why it works:** Presupposition, Psychological reactance, Self-determination theory, Therapeutic double bind.
 
 **Consent:** Binds give the feeling of choice without the substance, so the real choice (to take part at all, and to stop) must be offered plainly somewhere outside the bind.
@@ -3412,7 +3693,7 @@ Devices in this family work on the listener's sense of choosing. Either the writ
 
 ### Double bind *(unit)*
 
-Also called: therapeutic double bind, Ericksonian double bind, no-lose bind, bind, Or presupposition, whether-or, either-or presupposition, alternative question, disjunctive presupposition.
+Also called: therapeutic double bind, Ericksonian double bind, no-lose bind, bind.
 
 A double bind is an offer of alternatives in which the target response is common to every option. The listener's attention goes to choosing between the options, and the shared outcome is not put up for decision. Erickson and Rossi separated the bind (a choice between comparable alternatives that the listener makes consciously) from the double bind proper (where the response is assigned to something outside conscious choice); in common practitioner use, and here, the unit covers both and the variants carry the distinctions. It differs from an or-presupposition in that the alternatives are a real offer the listener is expected to take up, not just a clause in passing.
 
@@ -3429,6 +3710,8 @@ A double bind is an offer of alternatives in which the target response is common
 **Not to be confused with:** False dilemma (a false dilemma offers two different outcomes and hides the others; a double bind offers alternatives that share the target outcome); Covering all possibilities (that lists every possible response including none; a bind offers a short set that all include the target); Forced choice (forced choice requires a pick from substantively different options; a double bind offers alternatives that share the target outcome, whether or not the listener is asked to pick one).
 
 **Evidence:** clinical-tradition. Standard in Ericksonian clinical texts; the presupposition it rests on is well studied, but the claim that binds outperform direct suggestion has no controlled support. Source: Erickson & Rossi, Varieties of Double Bind (1975).
+
+**Aims at:** accepting without arguing, doing what is asked now.
 
 **Why it works:** False dilemma, Indirect suggestion, Loaded question, Milton Model, Presupposition, Presupposition accommodation, Psychological reactance, Therapeutic double bind.
 
@@ -3455,6 +3738,8 @@ The plainest bind: the listener really does choose, and can say which they chose
 
 **Evidence:** clinical-tradition. Providing even trivial choice raises motivation and lowers reactance in experiments; that the hypnotic form increases response to the underlying suggestion is untested. Source: Erickson & Rossi, Varieties of Double Bind (1975).
 
+**Aims at:** doing what is asked now.
+
 **Why it works:** Commitment and consistency, False dilemma, Presupposition accommodation, Psychological reactance, Self-determination theory, Therapeutic double bind.
 
 **Consent:** The choice offered is real but small; it does not stand in for asking whether the listener wants the session.
@@ -3476,11 +3761,13 @@ A double bind whose alternatives are assigned to two parts of the mind. Whatever
 
 **Spot it by:** two or more options for the conscious mind joined by 'or' ('can listen, or wander') followed by a fixed statement about what the unconscious does; 'whether or not you consciously ...' followed by a response assigned to the unconscious in either case; 'you may or may not consciously notice/remember' followed by what the unconscious does regardless; paired 'if' branches in which the unconscious produces or directs a response in both branches; 'it doesn't matter whether your conscious mind X or Y' followed by a fixed unconscious response.
 
-**Not to be confused with:** Conscious / unconscious split (the split addresses the unconscious as a separate listener and offers no alternatives; label the bind only when the span states alternatives ('or', 'whether or not', paired 'if' branches) and the response is assigned to the unconscious in all of them. A plain 'your conscious mind can wander while your unconscious listens' is the split); Not doing / not knowing (that only releases the listener from effort; the bind also assigns the response to the unconscious); Implied directive (an implied directive adds a time clause and a signal that the inner response has happened; it can contain this bind).
+**Not to be confused with:** Conscious-unconscious split (the split addresses the unconscious as a separate listener and offers no alternatives; label the bind only when the span states alternatives ('or', 'whether or not', paired 'if' branches) and the response is assigned to the unconscious in all of them. A plain 'your conscious mind can wander while your unconscious listens' is the split); Not knowing, not doing (that only releases the listener from effort; the bind also assigns the response to the unconscious); Implied directive (an implied directive adds a time clause and a signal that the inner response has happened; it can contain this bind).
 
 **Evidence:** clinical-tradition. A staple of Ericksonian texts; the 'unconscious mind' it addresses is a working metaphor, and no controlled study shows the bind itself adds to response beyond the expectancy it sets. Source: Erickson & Rossi, Varieties of Double Bind (1975).
 
-**Why it works:** Automaticity, Cold control theory, Neodissociation theory, Response expectancy theory, Therapeutic double bind.
+**Aims at:** feeling it happen by itself.
+
+**Why it works:** Automaticity, Cold control theory, Neodissociation theory, Therapeutic double bind.
 
 **Consent:** It tells the listener the response is outside their conscious say, so pair it with a clear statement elsewhere that they can stop at any time.
 
@@ -3505,7 +3792,9 @@ A double bind whose alternatives are points or spans of time. Every option is a 
 
 **Evidence:** clinical-tradition. Described in Ericksonian texts and widely used; no controlled comparison with a plain timed suggestion exists. Source: Milton H. Erickson and Ernest L. Rossi, Varieties of Double Bind, American Journal of Clinical Hypnosis (1975).
 
-**Why it works:** Presupposition accommodation, Response expectancy theory, Therapeutic double bind.
+**Aims at:** expecting it to work.
+
+**Why it works:** Presupposition accommodation, Therapeutic double bind.
 
 **Consent:** When the response is one that lasts past the session, the bind removes 'never' as an option, so the listener should have agreed to that response beforehand.
 
@@ -3529,6 +3818,8 @@ A double bind in which the options sound alike in content but do not follow from
 **Not to be confused with:** Non sequitur (a non sequitur is any irrelevant statement used to confuse; label the bind only when it is framed as alternatives that share an outcome); Confusion technique (confusion technique is sustained disorientation over a passage; this is a single choice-shaped sentence); Chiasmus (chiasmus is the ABBA word order as style; here the reversal is offered as a choice between two things).
 
 **Evidence:** practitioner-lore. Named and illustrated by Erickson and Rossi from case material; it has not been studied on its own, and its effect cannot be separated from ordinary confusion. Source: Milton H. Erickson and Ernest L. Rossi, Varieties of Double Bind, American Journal of Clinical Hypnosis (1975).
+
+**Aims at:** confusion.
 
 **Why it works:** Cognitive load, Ericksonian confusion technique, Expectation violation, Therapeutic double bind.
 
@@ -3555,6 +3846,8 @@ A double bind built for a listener who is in the habit of opposing. The writer f
 
 **Evidence:** practitioner-lore. Rests on Erickson's case reports; reactance, the tendency it exploits, is well established, but the bind itself has not been tested and depends on correctly judging that the listener is opposing. Source: Milton H. Erickson and Ernest L. Rossi, Varieties of Double Bind, American Journal of Clinical Hypnosis (1975).
 
+**Aims at:** doing what is asked now.
+
 **Why it works:** Ironic process theory, Psychological reactance, Therapeutic double bind, Utilization.
 
 **Consent:** It turns the listener's refusal into the response, so it must not be used to override an actual wish to stop; a real 'no' ends the session.
@@ -3580,6 +3873,8 @@ A false dilemma narrows a situation to two outcomes that really are different, a
 
 **Evidence:** rhetorical-tradition. A long-catalogued informal fallacy; framing research shows that restricting the options offered shapes choices, but the figure as such is described, not measured.
 
+**Aims at:** accepting without arguing.
+
 **Why it works:** Agenda-setting, Contrast effect, False dilemma, Framing effect, Therapeutic double bind.
 
 **Consent:** It works by the listener not noticing the omitted options; do not use it to frame stopping or leaving as one of two bad choices.
@@ -3603,7 +3898,9 @@ A forced choice is a demand to select one of a closed set of options, with a pau
 
 **Not to be confused with:** Illusion of choice (there the options are equivalent ways to do the same thing; here they differ in substance and the listener is required to select one); You chose this (that is the later reference back to a choice as proof of wanting ('you chose this'); forced choice covers only the options and the demand to pick); Asking for a yes (that asks for a yes to one proposal; forced choice asks for a selection among several); Consent check (a consent check offers stopping as a real, unpenalized option; a forced choice restricts the listener to the writer's list).
 
-**Evidence:** experimental. Choosing among options reliably raises liking for and commitment to the chosen one in laboratory studies; whether a silent choice made while listening to a script has the same effect has not been tested.
+**Evidence:** experimental. Choosing among options reliably raises liking for and commitment to the chosen one in laboratory studies; whether a silent choice made while listening to a script has the same effect has not been tested. Tested in another setting (persuasion, learning or memory research) and borrowed. Source: Brehm, Postdecision changes in the desirability of alternatives (1956).
+
+**Aims at:** doing what is asked now.
 
 **Why it works:** Agenda-setting, Cognitive dissonance, Commitment and consistency, False dilemma, Generation effect, Self-perception theory.
 
@@ -3619,6 +3916,8 @@ A family of devices that interfere with the listener's running evaluation of wha
 **Choosing:** Choose by what you want to disturb. To break meaning, use confusion-technique or one of its variants, paradox for a single contradiction, or semantic-satiation to wear one word down to sound; to break an expected sequence, use pattern-interrupt, shock-surprise or incomplete-sentence; to exceed or divert capacity, use cognitive-overload, dual-task, distraction-of-conscious-mind or fast-speech; to let vigilance run down, use boredom-monotony. Write the clear instruction that follows, and keep the disruption short enough that the listener can still follow it. The induction family holds the full-induction forms (confusion-induction, overload-induction, rapid-induction, double-induction); disrupt-then-reframe in the compliance family is the sales-research version.
 
 **Not to be confused with:** Artful vagueness (vagueness leaves content open for the listener to fill in; this family blocks or overworks the filling-in); Resistance handling (resistance handling addresses doubt by naming or using it; this family goes around evaluation without addressing it); Attention and absorption (absorption narrows attention onto one thing; this family splits, jams or drains it).
+
+**Aims at:** confusion, accepting without arguing.
 
 **Why it works:** Cognitive load, Counterarguing, Distraction-induced persuasion, Ericksonian confusion technique, Pattern interruption, Working-memory interference.
 
@@ -3643,11 +3942,11 @@ Wording that sounds as if it should make sense but resists being worked out, fol
 
 **Not to be confused with:** Cognitive overload (overload is too much to track; confusion is content that will not resolve); Confusion induction (that is a whole induction built on this device; this is the device wherever it appears); Disrupt then reframe (that is one odd phrase plus a reframe in a request; this is a sustained passage plus a suggestion).
 
-**Evidence:** clinical-tradition. Standard in Ericksonian texts and supported by case reports; controlled comparisons with plain inductions are few and do not show an advantage. Source: Erickson, 'The Confusion Technique in Hypnosis', American Journal of Clinical Hypnosis (1964).
+**Evidence:** clinical-tradition. Standard in Ericksonian texts and supported by case reports; controlled comparisons with plain inductions are few and do not show an advantage. Source: Erickson, The Confusion Technique in Hypnosis, American Journal of Clinical Hypnosis (1964).
+
+**Aims at:** confusion.
 
 **Why it works:** Cognitive load, Confusion-restructuring, Counterarguing, Critical faculty (Elman), Ericksonian confusion technique, Expectation violation, Processing fluency.
-
-**Consent:** It works by making the following suggestion harder to weigh, so use it only to deliver what the listener came for.
 
 
 #### Time confusion *(variant)*
@@ -3668,7 +3967,9 @@ A confusion passage built from time words: days, tenses and before/after relatio
 
 **Not to be confused with:** Time distortion (that states that time stretches or shrinks; this scrambles time references without claiming anything); Time-clause presupposition (one clear time clause that presupposes; nothing is tangled); Age regression (regression sends the listener to a specific earlier time; time confusion may precede it but is only the scrambling).
 
-**Evidence:** clinical-tradition. Described by Erickson as a lead-in to regression; known from case reports, not controlled tests. Source: Milton H. Erickson, The Confusion Technique in Hypnosis, American Journal of Clinical Hypnosis (1964).
+**Evidence:** clinical-tradition. Described by Erickson as a lead-in to regression; known from case reports, not controlled tests. Source: Erickson, The Confusion Technique in Hypnosis, American Journal of Clinical Hypnosis (1964).
+
+**Aims at:** confusion.
 
 **Why it works:** Cognitive load, Ericksonian confusion technique, Working-memory interference.
 
@@ -3693,6 +3994,8 @@ A confusion passage built from direction and pointing words. It leans on the two
 
 **Evidence:** clinical-tradition. A common worked example in Ericksonian and NLP training; no controlled tests of the variant itself.
 
+**Aims at:** confusion.
+
 **Why it works:** Cognitive load, Equivocation, Ericksonian confusion technique, Working-memory interference.
 
 
@@ -3712,9 +4015,11 @@ A sentence with two, three or more negatives whose net meaning takes effort to c
 
 **Spot it by:** 'can't not', 'won't not', 'don't not'; three or more of not / n't / never / no / nothing / un- in one sentence; negated failure verbs: 'never fail to', 'not unable to', 'can't avoid not'; 'no reason you shouldn't', 'nothing you need to not do'; plain positive restatement in the next sentence.
 
-**Not to be confused with:** Negative suggestion (one negation that names the response; meaning is clear); Reverse psychology (a clear instruction to do the opposite, not a meaning that must be computed); Not doing / not knowing (a clear statement that no effort is needed; negation is not stacked).
+**Not to be confused with:** Negative suggestion (one negation that names the response; meaning is clear); Reverse psychology (a clear instruction to do the opposite, not a meaning that must be computed); Not knowing, not doing (a clear statement that no effort is needed; negation is not stacked).
 
 **Evidence:** clinical-tradition. Negated sentences are reliably slower to process and more error-prone; that this helps a suggestion land is practitioner claim.
+
+**Aims at:** confusion.
 
 **Why it works:** Cognitive load, Ericksonian confusion technique, Ironic process theory, Processing fluency.
 
@@ -3735,9 +4040,11 @@ A statement that has no connection to what came before, or that draws a conclusi
 
 **Spot it by:** sentence with no topical link to its neighbours; 'so', 'because', 'which means' joining unrelated clauses; concrete everyday fact (weather, furniture, weekdays) inside a trance passage; imperative or suggestion directly after the odd sentence; no acknowledgement that anything odd was said.
 
-**Not to be confused with:** Non-sequitur double bind (a bind offers two unlinked alternatives as a choice; this is a statement, not a choice); Cause-effect link (a causal link the listener can accept as plausible; a non sequitur is meant not to connect); Shock / surprise (shock relies on suddenness or intensity; a non sequitur is flat and only fails to follow).
+**Not to be confused with:** Non-sequitur double bind (a bind offers two unlinked alternatives as a choice; this is a statement, not a choice); Cause-effect link (a causal link the listener can accept as plausible; a non sequitur is meant not to connect); Surprise (shock relies on suddenness or intensity; a non sequitur is flat and only fails to follow).
 
-**Evidence:** clinical-tradition. Erickson described out-of-context remarks as a core of his confusion method; the nearest controlled work is on disrupt-then-reframe, a sales setting. Source: Milton H. Erickson, The Confusion Technique in Hypnosis, American Journal of Clinical Hypnosis (1964).
+**Evidence:** clinical-tradition. Erickson described out-of-context remarks as a core of his confusion method; the nearest controlled work is on disrupt-then-reframe, a sales setting. Source: Erickson, The Confusion Technique in Hypnosis, American Journal of Clinical Hypnosis (1964).
+
+**Aims at:** confusion.
 
 **Why it works:** Confusion-restructuring, Ericksonian confusion technique, Expectation violation, Narrative coherence, Prediction error, Task-set inertia.
 
@@ -3746,7 +4053,7 @@ A statement that has no connection to what came before, or that draws a conclusi
 
 Also called: know/no, mind your mind, homophone loop, looping wordplay.
 
-A confusion passage built by repeating one word, its other senses and its homophones (know/no, here/hear, mind as noun and verb, right/write) in a circular sentence. The device is the pile-up: each use alone is clear. It differs from a single sound-alike ambiguity or pun, which carries a second meaning without trying to confuse.
+A confusion passage built by repeating one word, its other senses and its homophones (know/no, here/hear, mind as noun and verb, right/write) in a circular sentence. The device is the pile-up: each use alone is clear. It differs from a single phonological ambiguity or pun, which carries a second meaning without trying to confuse.
 
 **How:** Pick a word that has a homophone or works as both noun and verb, and that suits the suggestion (know, mind, hear, feel, right). Write one or two sentences that return to it five or more times, changing sense each time. It is strongest heard, since spelling disambiguates homophones on the page. End on a short clear line.
 
@@ -3758,9 +4065,11 @@ A confusion passage built by repeating one word, its other senses and its homoph
 
 **Spot it by:** one word or homophone pair five or more times in one or two sentences; know/no, here/hear, right/write, mind (noun)/mind (verb), there/their; sentence that ends on the word it began with; same word as noun and verb in one clause; release line after the loop ('let it go', 'never mind').
 
-**Not to be confused with:** Left-right confusion (when the looped words are direction or pointing words (right, left, here, there, this, that) used about the body or the room, label left-right confusion; label this for any other looped word); Semantic satiation (the same word in the same sense repeated back to back until it is only sound; here the word changes sense or spelling at each return and sits in a grammatical sentence); Sound-alike ambiguity (one sound-alike carrying a hidden instruction, not a loop built to confuse); Double meaning (a single pun where both senses serve the suggestion).
+**Not to be confused with:** Left-right confusion (when the looped words are direction or pointing words (right, left, here, there, this, that) used about the body or the room, label left-right confusion; label this for any other looped word); Semantic satiation (the same word in the same sense repeated back to back until it is only sound; here the word changes sense or spelling at each return and sits in a grammatical sentence); Phonological ambiguity (one sound-alike carrying a hidden instruction, not a loop built to confuse); Double meaning (a single pun where both senses serve the suggestion).
 
 **Evidence:** practitioner-lore. Widely taught in Ericksonian and NLP training; no independent test of its effect.
+
+**Aims at:** confusion.
 
 **Why it works:** Cognitive load, Equivocation, Ericksonian confusion technique.
 
@@ -3781,20 +4090,20 @@ A familiar, automatic sequence (a handshake, a count, a stock phrase, a breathin
 
 **Spot it by:** a count, list or alphabet that stops before its end; a repeated frame or refrain broken on its fourth or later repetition; 'sleep', 'drop', 'stop', 'now' at the break point; a stock saying cut off and replaced by an instruction; stage direction for a sudden stop or change mid-sequence.
 
-**Not to be confused with:** Shock / surprise (shock needs no prior pattern; an interrupt depends on one being under way); Unfinished sentence (that leaves the gap open for the listener; here the gap is filled with an instruction); Rapid induction (that is an induction that uses an interrupt plus a sleep command; this is the interrupt wherever it occurs).
+**Not to be confused with:** Surprise (shock needs no prior pattern; an interrupt depends on one being under way); Unfinished sentence (that leaves the gap open for the listener; here the gap is filled with an instruction); Rapid induction (that is an induction that uses an interrupt plus a sleep command; this is the interrupt wherever it occurs).
 
 **Evidence:** practitioner-lore. Unexpected events do capture attention and briefly halt ongoing action; that this opens a window of raised suggestibility is practitioner claim, not an established finding.
 
-**Why it works:** Automaticity, Event segmentation theory, Expectation violation, Orienting response, Pattern interruption, Prediction error, Task-set inertia.
+**Aims at:** doing what is asked now.
 
-**Consent:** It is built to land an instruction before the listener can weigh it, so the instruction should be one they have already agreed to receive.
+**Why it works:** Automaticity, Event segmentation theory, Expectation violation, Orienting response, Pattern interruption, Prediction error, Task-set inertia.
 
 
 ### Cognitive overload *(unit)*
 
 Also called: overload, working-memory overload, attention overload.
 
-Several simultaneous demands on attention: multiple sensations to monitor, a task to perform, more than one voice or stream. Each item is clear by itself; the quantity is what defeats tracking. It differs from the confusion technique, where a single stream will not make sense, and from sensory immersion, where many details build one coherent scene.
+Several simultaneous demands on attention: multiple sensations to monitor, a task to perform, more than one voice or stream. Each item is clear by itself; the quantity is what defeats tracking. It differs from the confusion technique, where a single stream will not make sense, and from multi-sensory description, where many details build one coherent scene.
 
 **How:** Add items one at a time and tell the listener to keep all of them going: this breath, that hand, a sound, a count. Four or five concurrent items is usually past what people hold. Then offer the release, either by giving one simple thing to do or by permitting them to let everything go. Unlike confusion, this works on listeners who would dismiss nonsense, because every instruction is reasonable.
 
@@ -3806,18 +4115,18 @@ Several simultaneous demands on attention: multiple sensations to monitor, a tas
 
 **Spot it by:** 'at the same time', 'all at once', 'while also', 'and keep ...'; list of four or more concurrent objects of attention; 'keep track of', 'hold in mind', 'don't lose'; release line: 'let it all go', 'too much to follow', 'stop keeping track'; stage direction for two voices or streams at once.
 
-**Not to be confused with:** Confusion technique (confusion is one stream that will not resolve; overload is many clear streams); Overload induction (that is a full induction built on overload; this is the device at any point in a script); Sensory immersion (dense detail that builds one scene to absorb the listener, not competing items to track).
+**Not to be confused with:** Confusion technique (confusion is one stream that will not resolve; overload is many clear streams); Overload induction (that is a full induction built on overload; this is the device at any point in a script); Multi-sensory description (dense detail that builds one scene to absorb the listener, not competing items to track).
 
 **Evidence:** practitioner-lore. Working-memory limits and reduced counterarguing under load are well established; overload as a way to produce hypnotic response has not been independently tested, and Miller's 'seven plus or minus two' is routinely over-applied.
 
+**Aims at:** confusion, doing what is asked now.
+
 **Why it works:** Cognitive load, Counterarguing, Distraction-induced persuasion, Dual-process theory, Elaboration likelihood model, Working-memory interference.
 
-**Consent:** Suggestions given under load are harder for the listener to assess, so keep them within what was agreed.
 
+### Surprise *(unit)*
 
-### Shock / surprise *(unit)*
-
-Also called: startle, unexpected statement, surprise technique, shock technique.
+Also called: startle, unexpected statement, surprise technique, shock technique, shock.
 
 A single unexpected event: a sharp sound, a sudden change of volume, or a statement the listener did not see coming. It needs no pattern set up beforehand, which separates it from the pattern interrupt. It is brief and intense, which separates it from the non sequitur, whose oddness is flat.
 
@@ -3834,6 +4143,8 @@ A single unexpected event: a sharp sound, a sudden change of volume, or a statem
 **Not to be confused with:** Pattern interrupt (an interrupt breaks an established sequence before its next step; shock needs no sequence under way); Attention call (an orienting cue pulls attention back before the script continues; shock places a suggestion immediately after the unexpected word, sound or claim); Non sequitur (a non sequitur is an irrelevant or illogical statement in the flow; label shock when its sudden delivery is marked and a suggestion follows immediately); Fear then relief (that raises and then removes alarm as a two-step emotional move).
 
 **Evidence:** clinical-tradition. Startle and orienting responses are well documented; the claim that the moment after a surprise is more suggestible comes from clinical and stage practice. Source: Erickson, Rossi & Rossi, Hypnotic Realities (1976).
+
+**Aims at:** doing what is asked now.
 
 **Why it works:** Attentional capture, Expectation violation, Habituation, Orienting response, Pattern interruption, Prediction error.
 
@@ -3860,6 +4171,8 @@ A single statement or instruction that contradicts itself, or cannot be obeyed w
 
 **Evidence:** clinical-tradition. Paradoxical interventions are an established therapy tradition with some outcome research; a paradoxical sentence as a trance device is untested.
 
+**Aims at:** confusion.
+
 **Why it works:** Cognitive load, Ericksonian confusion technique, Processing fluency, Trance logic.
 
 
@@ -3882,6 +4195,8 @@ A sentence that stops before its expected final word or clause. If the missing p
 **Not to be confused with:** Written pause (a pause inside a sentence that then continues to its end); Pattern interrupt (the break is filled at once with an instruction); Unstated premise (an argument with a missing premise; the sentences themselves are complete); Curiosity hook (a complete promise or question whose answer is delayed for minutes, not a broken sentence).
 
 **Evidence:** rhetorical-tradition. A classical figure; self-generated material is better remembered than supplied material, but the hypnotic use is untested and the Zeigarnik effect it is often credited to has a mixed replication record.
+
+**Aims at:** absorbed attention.
 
 **Why it works:** Generation effect, Narrative closure, Prediction error, Zeigarnik effect.
 
@@ -3906,6 +4221,8 @@ A sustained stretch in which nothing new happens: same rhythm, same sentence sha
 
 **Evidence:** clinical-tradition. Monotonous stimulation reliably lowers alertness and induces drowsiness; drowsiness is not the same as hypnotic responsiveness, and research finds relaxation is not required for hypnosis.
 
+**Aims at:** quiet mind, relaxation.
+
 **Why it works:** Cognitive ease, Epistemic vigilance, Habituation, Orienting response, Processing fluency.
 
 
@@ -3925,16 +4242,16 @@ An explicit assignment of something for the 'conscious mind' to attend to or thi
 
 **Spot it by:** 'your conscious mind can ...', 'let your thinking mind ...' followed by a named activity; 'keep busy with', 'give it a job', 'occupy itself', 'something to do'; the assigned activity is open-ended attending or wondering (follow the sounds, watch the breath, work out how this is done); 'while the rest of you ...' directly after the assignment; the assigned focus is not mentioned again in the suggestions that follow.
 
-**Not to be confused with:** Concurrent task (if the job is a procedure that can be done right or wrong (count by threes, spell backward, tap on a word), label the concurrent task; label this when the job is open-ended attending or thinking); Conscious / unconscious split (label the split wherever the unconscious is addressed as a second listener; add this label only when the conscious mind is also given a named job, not merely told it may drift or need not attend); Conscious-unconscious double bind (the bind offers the conscious mind alternatives ('listen or wander') and says the response happens either way; here one job is assigned and no alternatives are offered); Bypassing the critic (suggests the critic relaxes or steps aside; here it is kept busy).
+**Not to be confused with:** Concurrent task (if the job is a procedure that can be done right or wrong (count by threes, spell backward, tap on a word), label the concurrent task; label this when the job is open-ended attending or thinking); Conscious-unconscious split (label the split wherever the unconscious is addressed as a second listener; add this label only when the conscious mind is also given a named job, not merely told it may drift or need not attend); Conscious-unconscious double bind (the bind offers the conscious mind alternatives ('listen or wander') and says the response happens either way; here one job is assigned and no alternatives are offered); Critical faculty bypass (suggests the critic relaxes or steps aside; here it is kept busy).
 
 **Evidence:** clinical-tradition. Distraction reduces counterarguing in persuasion experiments; the picture of a conscious mind kept busy while an unconscious mind receives suggestions is a clinical metaphor, not a demonstrated mechanism. Source: Erickson, Rossi & Rossi, Hypnotic Realities (1976).
 
+**Aims at:** accepting without arguing.
+
 **Why it works:** Cognitive load, Counterarguing, Critical faculty (Elman), Distraction-induced persuasion, Elaboration likelihood model, Metacognitive monitoring, Transportation-induced counterarguing reduction.
 
-**Consent:** Its stated aim is that the listener stops monitoring what is suggested, so the content of the session should be disclosed and agreed before it starts.
 
-
-#### Concurrent task *(variant)*
+### Concurrent task *(unit)*
 
 Also called: count while listening, distraction task, dual task, secondary task.
 
@@ -3952,11 +4269,11 @@ Overload with exactly two streams: one explicit task the listener performs (coun
 
 **Not to be confused with:** Occupying the conscious mind (that names the purpose and may assign any occupation; this is a specific procedural task running under suggestions); Losing the numbers (there the counting is the target and is suggested away; here it is a side task that keeps attention busy); Counting induction (the writer counts and ties each number to depth; the listener is not given a competing task).
 
-**Evidence:** experimental. A secondary task reduces counterarguing and raises acceptance of weak arguments in persuasion studies; whether it raises response to hypnotic suggestions is not established, and it lowers acceptance of strong arguments. Source: Festinger & Maccoby, 'On resistance to persuasive communications', Journal of Abnormal and Social Psychology (1964).
+**Evidence:** experimental. A secondary task reduces counterarguing and raises acceptance of weak arguments in persuasion studies; whether it raises response to hypnotic suggestions is not established, and it lowers acceptance of strong arguments. Tested in another setting (persuasion, learning or memory research) and borrowed. Source: Festinger & Maccoby, 'On resistance to persuasive communications', Journal of Abnormal and Social Psychology (1964).
+
+**Aims at:** accepting without arguing.
 
 **Why it works:** Cognitive load, Counterarguing, Distraction-induced persuasion, Elaboration likelihood model, Working-memory interference.
-
-**Consent:** The task exists so that suggestions get less scrutiny; tell the listener beforehand what kind of suggestions the session contains.
 
 
 ### Semantic satiation *(unit)*
@@ -3975,9 +4292,11 @@ A single word is said, or given to the listener to say, in an unbroken run long 
 
 **Spot it by:** one word repeated ten or more times consecutively with no other words between; 'over and over', 'again and again', 'keep repeating the word' followed by a single quoted word; 'until it loses its meaning', 'until it stops making sense', 'no longer sounds like a word'; 'just a sound', 'only a noise', 'an empty sound' said of a word; a plain suggestion or a new definition of the same word directly after the run.
 
-**Not to be confused with:** Immediate repetition (a few repeats for emphasis, with the meaning kept and strengthened); Mantra (a phrase repeated so its content is absorbed; satiation repeats to empty the content out); Circular wordplay (that loops one word through different senses and sound-alikes; this holds one word in one sense until the sense fades).
+**Not to be confused with:** Epizeuxis (a few repeats for emphasis, with the meaning kept and strengthened); Mantra (a phrase repeated so its content is absorbed; satiation repeats to empty the content out); Circular wordplay (that loops one word through different senses and sound-alikes; this holds one word in one sense until the sense fades).
 
-**Evidence:** experimental. The brief loss of a word's felt meaning after rapid repetition is a replicated laboratory effect that fades within seconds to minutes; its use to open a gap for suggestion or to weaken a troubling word for good is practitioner claim with little direct testing. Source: Wallace E. Lambert and Leon A. Jakobovits, Verbal Satiation and Changes in the Intensity of Meaning, Journal of Experimental Psychology (1960).
+**Evidence:** experimental. The brief loss of a word's felt meaning after rapid repetition is a replicated laboratory effect that fades within seconds to minutes; its use to open a gap for suggestion or to weaken a troubling word for good is practitioner claim with little direct testing. Tested in another setting (persuasion, learning or memory research) and borrowed. Source: Wallace E. Lambert and Leon A. Jakobovits, Verbal Satiation and Changes in the Intensity of Meaning, Journal of Experimental Psychology (1960).
+
+**Aims at:** quiet mind.
 
 **Why it works:** Cognitive load, Habituation, Processing fluency, Spreading activation.
 
@@ -3991,6 +4310,8 @@ This family covers the moves that select an object of attention (a voice, a sens
 **Choosing:** Choose by what you want attention to rest on. Use voice-focus or narrowing-attention to shut out the room; inward-focus to move from outside to inside; sensory-detail-immersion to hold attention inside a scene; curiosity-hook to hold it across time; direct-address and name-use to keep the listener personally engaged. Use novelty-orienting to recover attention that has drifted, and time-distortion once absorption is established, as a consequence and proof of it. Eye-contact-imagery is a fixation point for scripts with a strong speaker persona or a visual track. One or two of these at a time is enough; stacking all of them reads as noise.
 
 **Not to be confused with:** Induction (inductions are procedures that start trance; these are single attention moves usable at any stage); Confusion and overload (that family disrupts attention to create a gap; this one gathers and holds it); Deepening (deepeners intensify an existing trance; these devices direct where attention goes).
+
+**Aims at:** absorbed attention.
 
 **Why it works:** Absorption (trait), Attentional capture, Attentional tunneling, Hypnotic induction.
 
@@ -4015,6 +4336,8 @@ The speaker names their own voice as the object of attention. The voice becomes 
 
 **Evidence:** clinical-tradition. A standard element of scripted inductions, including research scales; its separate contribution has not been isolated.
 
+**Aims at:** absorbed attention.
+
 **Why it works:** Absorption (trait), Attentional capture, Attentional tunneling, Hypnotic induction.
 
 
@@ -4038,7 +4361,9 @@ The writer describes the field of awareness shrinking: the room, sounds, thought
 
 **Evidence:** clinical-tradition. Narrowed attention is part of standard definitions of hypnosis, but suggesting the narrowing has not been tested as a separate ingredient.
 
-**Why it works:** Absorption (trait), Attentional capture, Attentional tunneling, Response expectancy theory.
+**Aims at:** absorbed attention.
+
+**Why it works:** Absorption (trait), Attentional capture, Attentional tunneling.
 
 
 ### Turning attention inward *(unit)*
@@ -4057,16 +4382,18 @@ A change of direction: from what is seen and heard in the room to what is felt, 
 
 **Spot it by:** 'inside', 'inward', 'within' as the destination of attention, awareness, focus or mind; 'go inside', 'turn inward', 'drift inside', 'look inside'; an explicit contrast between outside or the room and inside or within; 'away from' an outer thing paired with 'toward' or 'to' an inner one; 'inner world', 'inner space' introduced as where attention now goes.
 
-**Not to be confused with:** Sensation-focus induction (that entry stays on one sensation and lets it spread as the induction; this is only the outward-to-inward turn); Body scan (a body scan moves attention region by region; this is a single change of direction); Dissociation (dissociation places the listener outside their experience watching it; inward focus places them inside it).
+**Not to be confused with:** Sensation-focus induction (that entry stays on one sensation and lets it spread as the induction; this is only the outward-to-inward turn); Body scan (a body scan moves attention region by region; this is a single change of direction); Watching from outside (dissociation places the listener outside their experience watching it; inward focus places them inside it).
 
 **Evidence:** clinical-tradition. Standard in clinical and Ericksonian texts as a step in induction; no controlled test of the turn as a separate device.
+
+**Aims at:** absorbed attention.
 
 **Why it works:** Absorption (trait), Attentional capture, Attentional tunneling, Hypnotic induction.
 
 
-### Sensory immersion *(unit)*
+### Multi-sensory description *(unit)*
 
-Also called: immersive description, multi-sensory description, sensory saturation.
+Also called: immersive description, sensory saturation, sensory immersion.
 
 A passage of concentrated description that engages sight, sound, touch and often temperature, smell or taste in close succession. What makes it this entry is density and spread: several senses, several details each, in one stretch, with the purpose of displacing awareness of the real surroundings. A single sensory adjective is sensory language, not immersion.
 
@@ -4080,9 +4407,11 @@ A passage of concentrated description that engages sight, sound, touch and often
 
 **Spot it by:** three or more sensory modalities within a few sentences; runs of perception verbs: see, hear, feel, smell, taste; concrete nouns with texture, temperature, colour, weight or sound modifiers; second person, present tense description with little or no instruction; 'notice the', 'feel the', 'hear the' repeated with different objects.
 
-**Not to be confused with:** Sensory language (sensory language is a concrete phrasing choice within a suggestion; immersion is a dense passage engaging several senses); Sensory overlap (sensory overlap leads from an active sense into another through a shared feature; immersion is a dense multi-sense passage, which may also contain that transition); Guided imagery (guided imagery leads through an imagined scene step by step; immersion is the density of sensory description, with or without movement); Story absorption (story absorption depends on story events and characters; immersion needs no plot).
+**Not to be confused with:** Sensory language (sensory language is a concrete phrasing choice within a suggestion; immersion is a dense passage engaging several senses); Sensory overlap (sensory overlap leads from an active sense into another through a shared feature; immersion is a dense multi-sense passage, which may also contain that transition); Guided imagery (guided imagery leads through an imagined scene step by step; immersion is the density of sensory description, with or without movement); Immersive story (immersive story depends on story events and characters; immersion needs no plot).
 
 **Evidence:** clinical-tradition. Vivid multi-sense imagery is standard in clinical scripts and imagery vividness relates to absorption; the claim that more detail is always better is not supported, and over-specified detail can clash with the listener's own image.
+
+**Aims at:** vivid imagery, absorbed attention.
 
 **Why it works:** Absorption (trait), Attentional capture, Cognitive load, Narrative transportation, Situation-model updating.
 
@@ -4105,7 +4434,9 @@ The writer points at a piece of information the listener does not yet have and w
 
 **Not to be confused with:** Nested loops (nested loops is a structure of several stories opened and closed in reverse; a hook is one opened gap); Anticipation (anticipation announces an experience or event and delays it; a hook withholds information); Unfinished sentence (that breaks off inside a sentence; a hook is a complete statement that defers its content).
 
-**Evidence:** experimental. Information gaps reliably raise the wish to know and the effort spent to find out; the claim that unfinished items are remembered better (Zeigarnik) has a mixed replication record, and nothing shows a hook raises suggestibility. Source: Loewenstein, The Psychology of Curiosity: A Review and Reinterpretation (1994).
+**Evidence:** experimental. Information gaps reliably raise the wish to know and the effort spent to find out; the claim that unfinished items are remembered better (Zeigarnik) has a mixed replication record, and nothing shows a hook raises suggestibility. Tested in another setting (persuasion, learning or memory research) and borrowed. Source: Loewenstein, The Psychology of Curiosity: A Review and Reinterpretation (1994).
+
+**Aims at:** absorbed attention.
 
 **Why it works:** Attentional capture, Narrative closure, Prediction error, Zeigarnik effect.
 
@@ -4128,14 +4459,16 @@ The speaker addresses the listener as 'you' and makes a point of it. Second pers
 
 **Not to be confused with:** Second-person narration (that puts 'you' inside a story as its protagonist; direct address is the speaker talking to the listener); First-person suggestion (that is written in the listener's own voice as 'I'); Parasocial intimacy (that simulates a personal relationship; direct address is only the grammatical choice it is built on).
 
-**Evidence:** experimental. Self-relevant and second-person wording improves attention and recall in memory and message research; whether it adds anything to hypnotic response is untested, since almost every script uses it.
+**Evidence:** experimental. Self-relevant and second-person wording improves attention and recall in memory and message research; whether it adds anything to hypnotic response is untested, since almost every script uses it. Tested in another setting (persuasion, learning or memory research) and borrowed. Source: Symons & Johnson, The self-reference effect in memory: A meta-analysis (1997).
+
+**Aims at:** absorbed attention.
 
 **Why it works:** Attentional capture, Epistemic trust, Parasocial interaction, Self-reference effect.
 
 
-#### Using the listener's name *(variant)*
+#### Term of address *(variant)*
 
-Also called: pet name, term of address, vocative, endearment.
+Also called: pet name, vocative, endearment, using the listener's name.
 
 A vocative: a name or term of address inserted into the sentence. In live work it is the listener's own name; in recordings it is a pet name, a role title or a generic stand-in. It is a variant of direct address because it does the same job of singling the listener out, with a stronger pull on attention. It uses a term of address; giving the listener a new name is a different entry.
 
@@ -4151,7 +4484,9 @@ A vocative: a name or term of address inserted into the sentence. In live work i
 
 **Not to be confused with:** Renaming (renaming gives the listener a new name or identity; name-use addresses them by a term); Praise ('good girl' or 'good boy' evaluates a response when offered as approval; it is name-use when used as a vocative to call or address the listener, regardless of punctuation); Role assignment (a title that comes with expected behavior assigns a role; a term of address alone does not).
 
-**Evidence:** experimental. In an early dichotic-listening experiment, about a third of listeners noticed their own name in an unattended channel. This does not establish that using a name increases hypnotic suggestibility or that pet names and titles have the same effect.
+**Evidence:** experimental. In an early dichotic-listening experiment, about a third of listeners noticed their own name in an unattended channel. This does not establish that using a name increases hypnotic suggestibility or that pet names and titles have the same effect. Tested in another setting (persuasion, learning or memory research) and borrowed. Source: Moray, Attention in dichotic listening: Affective cues and the influence of instructions (1959).
+
+**Aims at:** absorbed attention.
 
 **Why it works:** Attentional capture, Epistemic trust, Liking principle, Orienting response, Parasocial interaction, Self-reference effect.
 
@@ -4176,9 +4511,11 @@ A suggestion about the felt passage of time: minutes that feel like hours, an ho
 
 **Not to be confused with:** Trance time expansion (trance time expansion gives a stated clock interval, a longer suggested felt interval and a use for it; time distortion is the broader suggestion that time feels different); After-the-fact proof (after-the-fact proof asks the listener to check elapsed time after waking as evidence, even if the instruction is given before emergence; time distortion suggests a change in felt time); Time confusion (time confusion tangles tense and date words; time distortion makes a plain claim about how time feels); Future progression (future progression moves the listener to a future point; time distortion changes felt duration or the sense of time passing).
 
-**Evidence:** experimental. People commonly misjudge, usually underestimate, how long a hypnosis session lasted; whether suggested time expansion gives real extra thinking or practice time, as early reports claimed, is not established. Source: Cooper & Erickson, Time Distortion in Hypnosis (1954).
+**Evidence:** experimental. People commonly misjudge, usually underestimate, how long a hypnosis session lasted; whether suggested time expansion gives real extra thinking or practice time, as early reports claimed, is not established. Tested in hypnosis research. Source: Cooper & Erickson, Time Distortion in Hypnosis (1954).
 
-**Why it works:** Absorption (trait), Anchoring effect (judgment), Attentional tunneling, Hypnotic suggestibility, Response expectancy theory.
+**Aims at:** changed perception.
+
+**Why it works:** Absorption (trait), Anchoring effect (judgment), Attentional tunneling, Hypnotic suggestibility.
 
 **Consent:** Altered time sense can outlast the session briefly; restore normal time orientation before the listener returns to anything time-critical.
 
@@ -4199,16 +4536,18 @@ A specific application of time distortion: a stated clock interval (a minute, th
 
 **Spot it by:** a clock interval set against a longer felt one: 'one minute ... like an hour'; 'clock time', 'trance time', 'world time'; 'all the time you need', 'plenty of time'; 'beginning now' followed by a marked gap, then 'that's all the time needed'; 'as if you had slept for hours'.
 
-**Not to be confused with:** Time distortion (the general suggestion that time stretches or stops mattering, with no stated interval or task); Silence / pause deepener (a framed gap for deepening with no claim about how long it feels; they often occur together); After-the-fact proof (points at elapsed time after waking as evidence, a different moment and purpose).
+**Not to be confused with:** Time distortion (the general suggestion that time stretches or stops mattering, with no stated interval or task); Silence deepener (a framed gap for deepening with no claim about how long it feels; they often occur together); After-the-fact proof (points at elapsed time after waking as evidence, a different moment and purpose).
 
 **Evidence:** contested. People in hypnosis do misjudge elapsed time and suggestions can shift the estimate, but the original claim that useful extra mental work gets done in the expanded time was not supported by later controlled studies. Source: Cooper & Erickson, Time Distortion in Hypnosis (1954).
 
-**Why it works:** Absorption (trait), Demand characteristics, Response expectancy theory.
+**Aims at:** changed perception.
+
+**Why it works:** Absorption (trait), Demand characteristics.
 
 
-### Gaze capture *(unit)*
+### Hypnotic gaze *(unit)*
 
-Also called: look into my eyes, glowing eyes, eye contact, hypnotic gaze, held gaze.
+Also called: look into my eyes, glowing eyes, eye contact, held gaze, gaze capture.
 
 The fixation object is another person's gaze. In audio and text it is imagined; in video it is on screen; in person it is real eye contact. It differs from other fixation points in that eyes look back: the device carries a relationship, and usually a claim of authority, along with the fixation. The listener's own eyes may stay closed throughout.
 
@@ -4222,16 +4561,18 @@ The fixation object is another person's gaze. In audio and text it is imagined; 
 
 **Spot it by:** 'look into my eyes', 'meet my eyes', 'my gaze'; 'my eyes' with hold, draw, pull, capture, fix; 'can't look away', 'nowhere else to look'; descriptions of the speaker's eyes: deep, bright, glowing, steady; 'imagine my eyes', 'picture my eyes' in audio or text.
 
-**Not to be confused with:** Eye fixation (label by the target: a spot, light or object is eye fixation; a person's eyes, real, on screen or imagined, are gaze capture, even when tired eyes and closure follow); Spiral fixation (that fixes on an abstract moving visual with no person behind it); Authority (authority is the claim of entitlement to direct; gaze capture is the fixation move that often carries it).
+**Not to be confused with:** Eye fixation (label by the target: a spot, light or object is eye fixation; a person's eyes, real, on screen or imagined, are hypnotic gaze, even when tired eyes and closure follow); Spiral fixation (that fixes on an abstract moving visual with no person behind it); Authority (authority is the claim of entitlement to direct; hypnotic gaze is the fixation move that often carries it).
 
 **Evidence:** practitioner-lore. Direct gaze does capture attention in perception research, and gaze methods are old in stage and mesmeric practice; no evidence shows an imagined gaze induces better than any other fixation point.
 
-**Why it works:** Attentional capture, Authority principle, Observer effect, Parasocial interaction, Response expectancy theory.
+**Aims at:** absorbed attention.
+
+**Why it works:** Attentional capture, Authority principle, Observer effect, Parasocial interaction.
 
 
 ### Attention call *(unit)*
 
-Also called: attention reset, sudden change, attention call, re-engagement cue, wake-up line.
+Also called: attention reset, sudden change, re-engagement cue, wake-up line.
 
 A deliberate change in the stream (a new sound, a shift of voice or topic, a pause, a call such as 'now, listen') placed to trigger the automatic turn of attention toward anything new. Its purpose is recovery and emphasis: attention habituates to a steady voice, and this resets it just before something that matters. It is mild and brief. It does not aim to startle or to leave the listener without a next step.
 
@@ -4245,9 +4586,11 @@ A deliberate change in the stream (a new sound, a shift of voice or topic, a pau
 
 **Spot it by:** a one-word or two-word attention call set as its own sentence: 'Now.', 'Listen.', 'Listen closely.'; announcements of importance: 'this is important', 'pay attention to this', 'here is the part that matters'; stage directions for a change placed just before a key line: [pause], [tone shift], [bell], [closer]; an abrupt change of topic or sentence length followed at once by a key suggestion; 'stay with me', 'are you still with me' with no object of attention named.
 
-**Not to be confused with:** Shock / surprise (shock or surprise presents a startling sound, word or claim; an orienting cue makes a mild change or explicitly calls for attention to the next line, though a startling cue can do both); Pattern interrupt (a pattern interrupt breaks an automatic sequence midway; an orienting cue changes a steady stream to regain attention); Tone shift (tone shift is the marked delivery change; an orienting cue uses a change to draw attention back to the script); Voice focus (voice focus makes the speaker's voice the object of attention; an orienting cue calls attention to what follows without making the voice itself the focus).
+**Not to be confused with:** Surprise (shock or surprise presents a startling sound, word or claim; an orienting cue makes a mild change or explicitly calls for attention to the next line, though a startling cue can do both); Pattern interrupt (a pattern interrupt breaks an automatic sequence midway; an orienting cue changes a steady stream to regain attention); Tone shift (tone shift is the marked delivery change; an orienting cue uses a change to draw attention back to the script); Voice focus (voice focus makes the speaker's voice the object of attention; an orienting cue calls attention to what follows without making the voice itself the focus).
 
-**Evidence:** experimental. The orienting response to novel or changed stimuli, and its habituation with repetition, are well established; its use to strengthen the suggestion that follows is practitioner practice without direct tests.
+**Evidence:** experimental. The orienting response to novel or changed stimuli, and its habituation with repetition, are well established; its use to strengthen the suggestion that follows is practitioner practice without direct tests. The effect is established; this way of producing it has not been tested. Source: Sokolov, Perception and the Conditioned Reflex (1963).
+
+**Aims at:** absorbed attention.
 
 **Why it works:** Attentional capture, Expectation violation, Habituation, Orienting response, Prediction error.
 
@@ -4258,9 +4601,11 @@ Also called: imagery and narrative, metaphor work, storytelling devices.
 
 This family groups the ways a script makes the listener simulate something: a scene to walk through, an image that stands for a state, a story to be absorbed in, a character to be, a future moment to rehearse. What they share is that the listener builds the experience themselves from the writer's description, and the suggestion rides on that experience. They differ in what is imagined (a place, a substance, a plot, a future act) and in whether the suggestion is stated openly or left to be inferred from the parallel. The family has no nested families.
 
-**Choosing:** Pick by what the suggestion needs. To produce a state now, use guided imagery, or give the state a shape (state-as-substance, a container, a dial) or a cause (an imagined substance taken in). To deliver a change indirectly, use metaphor; to explain a response by likeness, analogy; to hide where the suggestion sits, nested loops. To make the listener live an event, use story absorption with character identification, usually in second person. To make a response show up later, use mental rehearsal or future pacing. To mark a change as done, use an imagined ritual. To make a response feel as if it comes by itself, personify the thing that responds. Always offer more than one sense and keep imagery permissive: vividness varies widely between listeners, and a few form no mental pictures at all.
+**Choosing:** Pick by what the suggestion needs. To produce a state now, use guided imagery, or give the state a shape (state-as-substance, a container, a dial) or a cause (an imagined substance taken in). To deliver a change indirectly, use metaphor; to explain a response by likeness, analogy; to hide where the suggestion sits, nested loops. To make the listener live an event, use immersive story with character identification, usually in second person. To make a response show up later, use mental rehearsal or future pacing. To mark a change as done, use an imagined ritual. To make a response feel as if it comes by itself, personify the thing that responds. Always offer more than one sense and keep imagery permissive: vividness varies widely between listeners, and a few form no mental pictures at all.
 
-**Not to be confused with:** Visualization induction (that is imagery used specifically to start trance; this family covers imagery wherever it appears); Sensory immersion (that is density of description used to hold attention, not a picture or story carrying a suggestion); Story frame (that is the session-scale choice to set the whole script inside a scene, not a device within it).
+**Not to be confused with:** Visualization induction (that is imagery used specifically to start trance; this family covers imagery wherever it appears); Multi-sensory description (that is density of description used to hold attention, not a picture or story carrying a suggestion); Story frame (that is the session-scale choice to set the whole script inside a scene, not a device within it).
+
+**Aims at:** vivid imagery.
 
 **Why it works:** Absorption (trait), Metaphorical suggestion, Narrative persuasion, Narrative transportation, Response expectancy theory.
 
@@ -4269,7 +4614,7 @@ This family groups the ways a script makes the listener simulate something: a sc
 
 Also called: guided visualization, guided fantasy, directed imagery, imagine.
 
-The writer narrates a scene in the second person and the listener builds it in imagination as it is described. The scene unfolds in order, one detail or movement at a time, and the wanted response is attached to features of the scene. It differs from metaphor in that nothing needs decoding: the listener is simply in the place, and the place does the work. It differs from story absorption in having no plot; things are there to be noticed, not events to be followed.
+The writer narrates a scene in the second person and the listener builds it in imagination as it is described. The scene unfolds in order, one detail or movement at a time, and the wanted response is attached to features of the scene. It differs from metaphor in that nothing needs decoding: the listener is simply in the place, and the place does the work. It differs from immersive story in having no plot; things are there to be noticed, not events to be followed.
 
 **How:** Open with an invitation ('imagine', 'picture', 'find yourself') and then drop the invitation and narrate in present tense. Give one detail per sentence and move through at least two senses, starting with whichever is easiest to verify (temperature, weight, sound). Leave slots for the listener to fill ('a place you like', 'whatever colour seems right') so their own image is not contradicted. Tie each feature to the response you want ('the warmer the sand, the looser your legs'). It fails when it is too specific, too fast, or purely visual.
 
@@ -4281,11 +4626,13 @@ The writer narrates a scene in the second person and the listener builds it in i
 
 **Spot it by:** 'imagine', 'picture', 'see yourself', 'find yourself', 'in your mind's eye'; second-person present-tense description of a place the listener is not in; sequential movement words: 'as you walk', 'ahead of you', 'now you come to'; sense verbs applied to imagined things: 'feel the', 'hear the', 'notice the colour'; open slots: 'a place of your choosing', 'whatever it looks like to you'.
 
-**Not to be confused with:** Visualization induction (same technique; label that only when the scene is the script's first trance-producing passage, with no completed induction before it, and guided-imagery for any later scene); Second-person narration (that has events, other characters or a goal for 'you'; guided imagery has a place and things to notice, and nothing happens that changes the situation); Metaphor (a metaphor's scene stands for something else; guided imagery is taken at face value); Story absorption (story absorption needs events and stakes, not just a place to be in); Sensory language (sense words are what a scene is made of; do not add that label to a scene); Suggested sensation (a feeling claimed in the listener's actual body with no imagined place or object; a sensation inside the scene stays with the scene); Travelling sensation (a sensation moving through the listener's own body is not a scene, even when the sentence begins 'imagine'); Sensory immersion (add that label to a scene only when three or more senses come within a few sentences).
+**Not to be confused with:** Visualization induction (same technique; label that only when the scene is the script's first trance-producing passage, with no completed induction before it, and guided-imagery for any later scene); Second-person narration (that has events, other characters or a goal for 'you'; guided imagery has a place and things to notice, and nothing happens that changes the situation); Metaphor (a metaphor's scene stands for something else; guided imagery is taken at face value); Immersive story (immersive story needs events and stakes, not just a place to be in); Sensory language (sense words are what a scene is made of; do not add that label to a scene); Suggested sensation (a feeling claimed in the listener's actual body with no imagined place or object; a sensation inside the scene stays with the scene); Travelling sensation (a sensation moving through the listener's own body is not a scene, even when the sentence begins 'imagine'); Multi-sensory description (add that label to a scene only when three or more senses come within a few sentences).
 
-**Evidence:** experimental. Guided imagery has controlled trials for relaxation, pain and anxiety, with modest effects and variable study quality; vividness of imagery differs a great deal between people.
+**Evidence:** experimental. Guided imagery has controlled trials for relaxation, pain and anxiety, with modest effects and variable study quality; vividness of imagery differs a great deal between people. Tested in another setting (persuasion, learning or memory research) and borrowed. Source: Van Kuiken, A meta-analysis of the effect of guided imagery practice on outcomes (2004).
 
-**Why it works:** Absorption (trait), Attentional tunneling, Availability heuristic, Hypnotic suggestibility, Narrative transportation, Response expectancy theory, Situation-model updating.
+**Aims at:** vivid imagery.
+
+**Why it works:** Absorption (trait), Attentional tunneling, Availability heuristic, Hypnotic suggestibility, Narrative transportation, Situation-model updating.
 
 
 #### Safe place *(variant)*
@@ -4308,7 +4655,9 @@ A guided-imagery scene whose defining feature is safety and whose content is cho
 
 **Evidence:** clinical-tradition. A standard stabilisation exercise in clinical hypnosis and trauma therapy; evidence comes mostly from treatment packages that include it, not from tests of it alone.
 
-**Why it works:** Absorption (trait), Attachment theory, Epistemic trust, Response expectancy theory.
+**Aims at:** a feeling, relaxation.
+
+**Why it works:** Absorption (trait), Attachment theory, Epistemic trust.
 
 **Consent:** The way back in is a cue that outlasts the session. It should be the listener's own to use, and a later script should not bring anyone or anything into the place without their invitation.
 
@@ -4332,6 +4681,8 @@ A metaphor describes something other than the listener (a garden, a river, a per
 **Not to be confused with:** Analogy (analogy states the comparison and its point; metaphor leaves the mapping to the listener); Modeling (that shows a person performing the target response itself and what it earned them; a metaphor's subject does something else whose shape matches the change); My friend John (that reports another person responding to hypnotic suggestions; a metaphor's story is about a different subject altogether); Guided imagery (the listener is placed in the scene and it is not a stand-in for anything).
 
 **Evidence:** clinical-tradition. Standard in Ericksonian and clinical hypnosis texts; controlled comparisons have not shown metaphorical suggestions to outperform direct ones, and the claim that the unconscious decodes them is untested. Source: Gordon, Therapeutic Metaphors (1978).
+
+**Aims at:** accepting without arguing.
 
 **Why it works:** Counterarguing, Extended Elaboration Likelihood Model, Generation effect, Indirect suggestion, Metaphorical suggestion, Narrative coherence, Narrative persuasion, Pragmatic enrichment, Spreading activation.
 
@@ -4358,6 +4709,8 @@ A single metaphor is set up near the start and then carried through the whole sc
 
 **Evidence:** rhetorical-tradition. The extended metaphor or conceit is a classical figure and a common way to organize a hypnosis script; no study tests whether one sustained image works better than several separate ones.
 
+**Aims at:** accepting without arguing.
+
 **Why it works:** Metaphorical suggestion, Narrative coherence, Priming, Processing fluency.
 
 
@@ -4381,7 +4734,9 @@ An abstract state (relaxation, blankness, calm, focus) is described as a materia
 
 **Evidence:** clinical-tradition. Common in clinical relaxation and pain scripts; no studies isolate the substance image from the relaxation suggestion it accompanies.
 
-**Why it works:** Absorption (trait), Metaphorical suggestion, Processing fluency, Response expectancy theory, Spreading activation.
+**Aims at:** changed body sensation.
+
+**Why it works:** Absorption (trait), Metaphorical suggestion, Processing fluency, Spreading activation.
 
 
 ### Container imagery *(unit)*
@@ -4404,14 +4759,16 @@ A mental item is treated as an object that can be picked up and placed in an ima
 
 **Evidence:** clinical-tradition. Containment imagery is a routine stabilisation exercise in clinical hypnosis and trauma therapy; it has little controlled testing as a separate component.
 
-**Why it works:** Cognitive decoupling, Response expectancy theory.
+**Aims at:** quiet mind.
+
+**Why it works:** Cognitive decoupling.
 
 **Consent:** If the container is used to lock away memories, objections or the listener's own judgment beyond the session, say so beforehand and leave the key with the listener.
 
 
-### Dial / switch imagery *(unit)*
+### Dial imagery *(unit)*
 
-Also called: control room, control panel, volume dial, off switch, thermostat, lever, remote control.
+Also called: control room, control panel, volume dial, off switch, thermostat, lever, remote control, switch imagery.
 
 An inner quantity (discomfort, mental chatter, energy, confidence) is given an imagined control with settings, and changing the setting changes the quantity. It differs from other imagery in being an instrument with a current reading and a direction of adjustment. Who operates it matters: a listener-operated control is a self-regulation tool, a speaker-operated one is a statement of who is in charge.
 
@@ -4425,11 +4782,13 @@ An inner quantity (discomfort, mental chatter, energy, confidence) is given an i
 
 **Spot it by:** control nouns: 'dial', 'switch', 'knob', 'lever', 'slider', 'thermostat', 'control room', 'control panel', 'remote'; operation verbs: 'turn down', 'turn up', 'flick off', 'slide', 'set it to'; a numbered range tied to a feeling or sensation; 'notice where it is set now'; a named operator: 'you turn', 'I turn', 'my hand on the dial'.
 
-**Not to be confused with:** Depth scale (that is a number or scale put on trance depth, with or without a control to operate; when an imagined dial sets depth, label both); Trigger installation (a trigger is a cue that fires a set response; a dial is operated by degrees within imagery); Reference point (that offers a number as a reference point for judgment, with no control to operate).
+**Not to be confused with:** Depth scale (that is a number or scale put on trance depth, with or without a control to operate; when an imagined dial sets depth, label both); Trigger installation (a trigger is a cue that fires a set response; a dial is operated by degrees within imagery); Numeric anchoring (that offers a number as a reference point for judgment, with no control to operate).
 
 **Evidence:** clinical-tradition. Dial and control-room imagery is common in clinical pain and anxiety scripts, and hypnotic analgesia itself is well supported; the dial image has not been tested against plain suggestion.
 
-**Why it works:** Cold control theory, Dissociated control theory, Response expectancy theory.
+**Aims at:** changed body sensation, quiet mind, a feeling.
+
+**Why it works:** Cold control theory, Dissociated control theory.
 
 **Consent:** When the speaker is given the controls, or a control is left in place after the session, that should be agreed beforehand and a way to reset it stated.
 
@@ -4460,14 +4819,16 @@ Story A is begun and broken off, story B is begun and broken off, sometimes a th
 
 **Evidence:** practitioner-lore. Taught in Ericksonian and NLP training as multiple embedded metaphor; the claims of amnesia for the centre and of heightened suggestibility there have no independent tests.
 
+**Aims at:** absorbed attention, forgetting.
+
 **Why it works:** Metaphorical suggestion, Narrative closure, Narrative persuasion, Transportation-induced counterarguing reduction, Working-memory interference, Zeigarnik effect.
 
 **Consent:** The form is meant to make the central suggestions hard to notice or recall; use it only for goals the listener has already agreed to.
 
 
-### Story absorption *(unit)*
+### Immersive story *(unit)*
 
-Also called: narrative transportation, immersive story, narrative absorption, getting lost in a story.
+Also called: narrative transportation, narrative absorption, getting lost in a story, story absorption.
 
 The writer uses narrative craft (a character who wants something, a sequence of events, sensory detail, uninterrupted flow) to pull attention fully into the story world. Transported listeners counter-argue less and shift their beliefs toward those the story implies. It differs from guided imagery in having events and stakes, and from metaphor in that the story need not stand for anything; the absorption itself is the tool.
 
@@ -4481,9 +4842,11 @@ The writer uses narrative craft (a character who wants something, a sequence of 
 
 **Spot it by:** sustained narration across many sentences with characters, events and a setting; plot markers: a goal, an obstacle, 'then', 'until', 'suddenly', a turning point; scene-level sensory detail and dialogue; absence of direct instruction to the listener for the length of the passage; one point of view held throughout, with no asides or comment from the narrator.
 
-**Not to be confused with:** Metaphor (that is labelled for the parallel between a story and the wanted change, at any length; this is labelled for sustained in-scene narration with events, whether or not it stands for anything. A long story with a parallel takes both); Second-person narration (that marks the point of view ('you' as protagonist); this marks sustained plotted narration in any person. A long second-person story takes both); Story frame (that is the session-level choice to set everything inside a scene; this is the absorbing narration itself); Sensory immersion (that is dense description without plot; it supports transportation but is not a story).
+**Not to be confused with:** Metaphor (that is labelled for the parallel between a story and the wanted change, at any length; this is labelled for sustained in-scene narration with events, whether or not it stands for anything. A long story with a parallel takes both); Second-person narration (that marks the point of view ('you' as protagonist); this marks sustained plotted narration in any person. A long second-person story takes both); Story frame (that is the session-level choice to set everything inside a scene; this is the absorbing narration itself); Multi-sensory description (that is dense description without plot; it supports transportation but is not a story).
 
 **Evidence:** experimental. Transportation reliably predicts story-consistent belief change in experiments and meta-analyses; effects are modest, and it has not been studied as a hypnotic procedure. Source: Green & Brock, The role of transportation in the persuasiveness of public narratives (2000).
+
+**Aims at:** absorbed attention, accepting without arguing, changed belief.
 
 **Why it works:** Absorption (trait), Entertainment Overcoming Resistance Model, Extended Elaboration Likelihood Model, Metaphorical suggestion, Narrative persuasion, Narrative transportation, Suspension of disbelief, Transportation-induced counterarguing reduction.
 
@@ -4506,16 +4869,18 @@ The script supplies a character and invites the listener to take that character'
 
 **Spot it by:** explicit invitations: 'be', 'become', 'step into', 'see through their eyes', 'you are playing', 'for now you are'; merge lines that yoke the character's experience to the listener's: 'what she feels, you feel', 'his hands are your hands'; a third-person story that switches to 'you' for the same character partway through; interior narration of a character's sensations and thoughts following one of the invitations above.
 
-**Not to be confused with:** My friend John (that describes a third person being hypnotised for the listener to follow; no invitation to be that person); Vicarious deepening (there the listener watches someone go under and follows from outside; label this entry only when the script invites the listener to take the character's viewpoint or merges the two); Modeling (a model is watched performing the response and being rewarded; the listener is not asked to be them); Role assignment (that states the listener's role directly, outside any story); Persona / alter (that installs a named alternate self to be switched in by cue after the story ends).
+**Not to be confused with:** My friend John (that describes a third person being hypnotised for the listener to follow; no invitation to be that person); Vicarious deepening (there the listener watches someone go under and follows from outside; label this entry only when the script invites the listener to take the character's viewpoint or merges the two); Modeling (a model is watched performing the response and being rewarded; the listener is not asked to be them); Role assignment (that states the listener's role directly, outside any story); Persona (that installs a named alternate self to be switched in by cue after the story ends).
 
 **Evidence:** experimental. Identification with story characters predicts attitude and self-concept shifts in media experiments; its use as a carrier for hypnotic suggestion is practice, not tested. Source: Cohen, Defining identification: a theoretical look at the identification of audiences with media characters (2001).
+
+**Aims at:** a feeling, absorbed attention.
 
 **Why it works:** Character identification, Entertainment Overcoming Resistance Model, Extended Elaboration Likelihood Model, Narrative persuasion, Narrative transportation, Self-reference effect, Social learning theory.
 
 **Consent:** Responses given to the character are meant to transfer to the listener; say so, and do not use the character to carry suggestions the listener would refuse if asked directly.
 
 
-#### Second-person narration *(variant)*
+### Second-person narration *(unit)*
 
 Also called: you are the protagonist, second-person POV, you-narration.
 
@@ -4531,9 +4896,11 @@ The story's main character is addressed as 'you', so there is no separate charac
 
 **Spot it by:** 'you' as subject of narrative action verbs in a fictional setting: 'you walk', 'you open', 'you turn'; other characters speaking to or acting on 'you'; events that change the situation: 'the door opens', 'then', 'suddenly', 'when you turn back'; a role, errand or goal given to 'you' inside the story: 'you have come to', 'you are the new apprentice'; decisions and reactions narrated as story facts: 'you decide', 'you find yourself answering'.
 
-**Not to be confused with:** Direct address (that is any use of 'you'; this needs a story in which 'you' is the protagonist); Guided imagery (that places 'you' in a scene to notice things; this has plot, other characters and events happening to 'you'); Story absorption (that marks sustained plotted narration in any person; this marks the point of view, and a long second-person story takes both); Direct suggestion (that tells the real listener what to do or feel now, outside any story world).
+**Not to be confused with:** Direct address (that is any use of 'you'; this needs a story in which 'you' is the protagonist); Guided imagery (that places 'you' in a scene to notice things; this has plot, other characters and events happening to 'you'); Immersive story (that marks sustained plotted narration in any person; this marks the point of view, and a long second-person story takes both); Direct suggestion (that tells the real listener what to do or feel now, outside any story world); Character identification (A story can assign actions to 'you' without offering another character's viewpoint or inviting the listener to share that character's experience.).
 
 **Evidence:** practitioner-lore. Self-referent wording aids memory and second-person text can raise reported immersion in reading studies, but results are mixed and nothing tests it against third-person stories in hypnosis.
+
+**Aims at:** absorbed attention.
 
 **Why it works:** Character identification, Narrative transportation, Presupposition accommodation, Self-reference effect.
 
@@ -4558,6 +4925,8 @@ The listener imagines a discrete act with a clear before and after (signing a pa
 
 **Evidence:** clinical-tradition. Symbolic letting-go and commitment imagery is common in clinical scripts, and real commitments and rituals have experimental support; imagined ones have little direct testing.
 
+**Aims at:** changed belief.
+
 **Why it works:** Commitment and consistency, Event segmentation theory, Imagination inflation, Self-perception theory.
 
 **Consent:** An imagined vow or signing is meant to feel binding after the session; state its scope, and do not treat it as consent to anything not agreed while awake.
@@ -4579,16 +4948,18 @@ The listener runs through the actual future behaviour in imagination: the settin
 
 **Spot it by:** 'imagine yourself doing', 'picture yourself', 'see yourself' followed by a real-world task; stepwise description of a task the listener will really perform: 'your hand on the door', 'the first words you say'; repetition markers: 'run through it again', 'once more', 'rehearse', 'practise it now'; the task named as the thing being practised: 'the presentation', 'the conversation', 'saying no'; inclusion of the difficult moment and its handling.
 
-**Not to be confused with:** Future pacing (label that when one named future occasion is imagined and an installed cue and response fire in it; rehearsal walks through the steps of a task the listener carries out deliberately); Dissociation (that has the listener observe their present self or body from outside; rehearsal runs a future task, whatever the viewpoint); Future progression (that places the listener after the change, looking back on it as done); Drill (that fires and resets a real response repeatedly in session, not an imagined one).
+**Not to be confused with:** Future pacing (label that when one named future occasion is imagined and an installed cue and response fire in it; rehearsal walks through the steps of a task the listener carries out deliberately); Watching from outside (that has the listener observe their present self or body from outside; rehearsal runs a future task, whatever the viewpoint); Future progression (that places the listener after the change, looking back on it as done); Drill (that fires and resets a real response repeatedly in session, not an imagined one).
 
-**Evidence:** experimental. Mental practice improves performance in meta-analyses, more for cognitive than for strength tasks and less than physical practice; imagining the process helps more than imagining only the outcome.
+**Evidence:** experimental. Mental practice improves performance in meta-analyses, more for cognitive than for strength tasks and less than physical practice; imagining the process helps more than imagining only the outcome. Tested in another setting (persuasion, learning or memory research) and borrowed. Source: Driskell, Copper & Moran, Does mental practice enhance performance? (1994).
 
-**Why it works:** Availability heuristic, Imagination inflation, Implementation intentions, Priming, Response expectancy theory.
+**Aims at:** acting on it later.
+
+**Why it works:** Availability heuristic, Imagination inflation, Implementation intentions, Priming.
 
 **Consent:** It is meant to change behaviour after the session; rehearse only behaviour the listener has asked for.
 
 
-#### Future pacing *(variant)*
+### Future pacing *(unit)*
 
 Also called: future pace, future rehearsal, bridging to the future.
 
@@ -4604,11 +4975,13 @@ A short rehearsal aimed at one named future situation: the listener imagines the
 
 **Spot it by:** specific future time markers: 'tomorrow', 'next time', 'later this week', 'the next time you'; an imagined future scene narrated in present tense; cue-then-response order: 'as you see ..., you feel ...'; reference to a trigger, anchor or suggestion installed earlier in the script; two or more future contexts run in succession.
 
-**Not to be confused with:** Posthypnotic suggestion (that states the future response; future pacing has the listener imagine living it); Future progression (that orients the listener to a future where the change is already past and looks back); Trigger test (that fires the trigger for real in session; future pacing fires it in an imagined later scene).
+**Not to be confused with:** Posthypnotic suggestion (that states the future response; future pacing has the listener imagine living it); Future progression (that orients the listener to a future where the change is already past and looks back); Trigger test (that fires the trigger for real in session; future pacing fires it in an imagined later scene); Mental rehearsal (Imagining a cue bringing on calm requires no deliberate action. Mental rehearsal requires practising the steps of a behaviour the listener will perform.).
 
 **Evidence:** practitioner-lore. The NLP procedure itself is untested, but it resembles mental simulation and implementation intentions, both of which have experimental support for cue-linked behaviour. Source: Bandler & Grinder, Frogs into Princes (1979).
 
-**Why it works:** Anchoring (NLP), Availability heuristic, Imagination inflation, Implementation intentions, Posthypnotic suggestion, Response expectancy theory.
+**Aims at:** a cue firing, acting on it later.
+
+**Why it works:** Anchoring (NLP), Availability heuristic, Imagination inflation, Implementation intentions, Posthypnotic suggestion.
 
 **Consent:** It exists to make a response occur after the session; the listener should know which situations it has been attached to.
 
@@ -4631,9 +5004,11 @@ An explicit comparison between the target experience and a familiar one, with a 
 
 **Not to be confused with:** Metaphor (metaphor leaves the mapping unstated and is usually longer; analogy says 'this is like that'); Everyday trance (label that when the familiar case is an absorbed state (a film, a long drive, the edge of sleep) and the point is that trance is ordinary; analogy covers any other stated likeness); State-as-substance (there the compared material goes on to move through the body and act on it; an analogy names the familiar case and leaves it); As-if frame (that asks the listener to suppose something is true and explore it, not to compare two things).
 
-**Evidence:** experimental. Analogies aid comprehension and can shift judgments in learning and persuasion experiments; whether they strengthen hypnotic response beyond aiding understanding is not established. Source: Aristotle, Rhetoric.
+**Evidence:** experimental. Analogies aid comprehension and can shift judgments in learning and persuasion experiments; whether they strengthen hypnotic response beyond aiding understanding is not established. Tested in another setting (persuasion, learning or memory research) and borrowed. Source: Aristotle, Rhetoric.
 
-**Why it works:** Familiarity heuristic, Metaphorical suggestion, Processing fluency, Response expectancy theory, Spreading activation.
+**Aims at:** expecting it to work.
+
+**Why it works:** Familiarity heuristic, Metaphorical suggestion, Processing fluency, Spreading activation.
 
 
 ### Personification *(unit)*
@@ -4652,11 +5027,13 @@ A non-person (the eyelids, the breath, sleep, the chair, the trance itself) is m
 
 **Spot it by:** body part, state or object as subject of mental verbs: 'wants', 'knows', 'decides', 'remembers', 'chooses', 'waits'; direct address to a non-person: 'hands, you can let go'; a state or object that speaks, whispers, calls or invites; 'let your ... decide', 'your ... already knows how'; abstract nouns acting on the listener: 'trance takes your hand', 'calm finds you'.
 
-**Not to be confused with:** Attributing feeling to things (that gives an outside object the target feeling itself in a sentence or two ('the chair can relax') for the listener to take on; personification gives a thing will, knowledge or a voice and lets it act ('the chair wants to hold you', 'your eyelids know')); Conscious / unconscious split (when the thing that knows or decides is 'your unconscious' or 'your deeper mind', label that entry; personification covers body parts, states and objects); Parts (that addresses or negotiates with a psychological part of the listener, as procedure and not as figure of speech); It happens by itself (that says the response happens by itself, without giving the thing a will or voice).
+**Not to be confused with:** Selectional restriction violation (that gives an outside object the target feeling itself in a sentence or two ('the chair can relax') for the listener to take on; personification gives a thing will, knowledge or a voice and lets it act ('the chair wants to hold you', 'your eyelids know')); Conscious-unconscious split (when the thing that knows or decides is 'your unconscious' or 'your deeper mind', label that entry; personification covers body parts, states and objects); Parts work (that addresses or negotiates with a psychological part of the listener, as procedure and not as figure of speech); It happens by itself (that says the response happens by itself, without giving the thing a will or voice).
 
 **Evidence:** rhetorical-tradition. A classical figure; its use to make responses feel involuntary is standard practice but has not been tested on its own.
 
-**Why it works:** Automaticity, Cold control theory, Dissociated control theory, Response expectancy theory.
+**Aims at:** feeling it happen by itself.
+
+**Why it works:** Automaticity, Cold control theory, Dissociated control theory.
 
 
 ### Imagined substance *(unit)*
@@ -4679,6 +5056,8 @@ The writer has the listener imagine taking in an agent: swallowing a drink, brea
 
 **Evidence:** clinical-tradition. Imagined anaesthetic and imagined medicine are long-standing clinical suggestions, and expectancy and placebo effects on felt states are well established; no study isolates the imagined substance from the plain suggestion it carries.
 
+**Aims at:** changed body sensation.
+
 **Why it works:** Absorption (trait), Classical conditioning, Placebo effect, Predictive processing, Response expectancy theory.
 
 **Consent:** Say that the substance is imaginary and that its effect ends with the session; do not use drug or intoxication imagery with listeners in recovery from substance use unless they have asked for it.
@@ -4688,7 +5067,7 @@ The writer has the listener imagine taking in an agent: swallowing a drink, brea
 
 Also called: overlapping representational systems, overlap, cross-modal lead, leading between senses.
 
-The writer describes the scene first in the sense that comes easily to the listener, then names a feature that belongs to two senses at once (movement that can be seen and felt, a rhythm that can be heard and felt) and uses it to cross into the second sense. It is a lead with a direction: sense A, a bridge, sense B. That separates it from sense crossing, which describes one sense in the words of another inside a single phrase, and from plain sensory language, which simply uses each sense in turn.
+The writer describes the scene first in the sense that comes easily to the listener, then names a feature that belongs to two senses at once (movement that can be seen and felt, a rhythm that can be heard and felt) and uses it to cross into the second sense. It is a lead with a direction: sense A, a bridge, sense B. That separates it from synaesthetic metaphor, which describes one sense in the words of another inside a single phrase, and from plain sensory language, which simply uses each sense in turn.
 
 **How:** Find out, or guess from the listener's own words, which sense is easiest for them, and build the scene there first with two or three details. Then pick a bridge that naturally involves both senses: wind seen in the leaves and felt on the skin, waves seen and heard, footsteps heard and felt. Cross on the bridge and stay in the new sense for a few lines before crossing again. It is most used to give feeling or pictures to listeners who say they cannot get them. Do not jump senses with no bridge; that is just a list.
 
@@ -4700,9 +5079,11 @@ The writer describes the scene first in the sense that comes easily to the liste
 
 **Spot it by:** a run of predicates in one sense followed by a switch to another within one passage (see... see... feel); bridge clauses: 'as you watch X move, you can feel...', 'and as you hear it, notice how it looks'; one object given properties in two senses in sequence (waves heard, then felt; fire seen, then warm); 'the same breeze', 'that same rhythm' carrying across the switch; 'you may not see it yet, but you can feel...' followed by a lead back toward seeing.
 
-**Not to be confused with:** Sense crossing (sense crossing describes one sense in terms of another in a single figure; overlap leads step by step from one sense to the next); Sensory language (sensory language uses sight, sound and feeling words in any order; overlap needs a start sense, a bridge and a destination); Pacing and leading (pace-and-lead moves from verifiable statements to any suggestion; overlap is a lead between senses inside imagery); Sensory immersion (immersion is density of description across senses to crowd out the room, with no directed crossing).
+**Not to be confused with:** Synaesthetic metaphor (synaesthetic metaphor describes one sense in terms of another in a single figure; overlap leads step by step from one sense to the next); Sensory language (sensory language uses sight, sound and feeling words in any order; overlap needs a start sense, a bridge and a destination); Pacing and leading (pace-and-lead moves from verifiable statements to any suggestion; overlap is a lead between senses inside imagery); Multi-sensory description (immersion is density of description across senses to crowd out the room, with no directed crossing).
 
 **Evidence:** practitioner-lore. Taught in NLP as overlapping representational systems; the claim that people have a preferred sense system has failed controlled tests, and the lead itself has not been studied, though people do differ in how vivid their imagery is in each sense.
+
+**Aims at:** vivid imagery.
 
 **Why it works:** Absorption (trait), Pacing and leading, Spreading activation.
 
@@ -4717,14 +5098,16 @@ This family covers suggestions that split experience: the watcher from the watch
 
 **Not to be confused with:** Imagery, metaphor and story (imagery adds a scene; this family divides the listener's own experience); Identity and belief (identity entries rename or redefine the whole self; these split it); Conscious-unconscious double bind (the bind uses the split to make every option succeed; it is filed under binds).
 
+**Aims at:** dissociation.
+
 **Why it works:** Cold control theory, Dissociated control theory, Neodissociation theory, Sociocognitive theory of hypnosis.
 
 **Consent:** Splits can outlast the session; close them explicitly, and avoid them with listeners who report unwanted dissociation in daily life.
 
 
-### Dissociation *(unit)*
+### Watching from outside *(unit)*
 
-Also called: watch yourself, floating above, detached, stepping outside yourself, third-person view.
+Also called: watch yourself, floating above, detached, stepping outside yourself, third-person view, watching from a distance.
 
 The writer moves the listener's point of view away from what they are experiencing, so the experience continues but is observed instead of lived. The split is between viewpoint and content. It differs from body detachment, which changes how the body feels, and from externalization, which moves the content out and leaves the viewpoint where it was.
 
@@ -4742,14 +5125,16 @@ The writer moves the listener's point of view away from what they are experienci
 
 **Evidence:** clinical-tradition. Standard in clinical hypnosis for pain and distress; distancing from a feeling has experimental support outside hypnosis, but the specific out-of-body wording has not been tested against alternatives.
 
-**Why it works:** Cognitive decoupling, Dissociated control theory, Neodissociation theory, Response expectancy theory.
+**Aims at:** dissociation.
+
+**Why it works:** Cognitive decoupling, Dissociated control theory, Neodissociation theory.
 
 **Consent:** Can be unpleasant for listeners prone to depersonalization; state the content in advance and return the listener to the body before the end.
 
 
-#### Observer self *(variant)*
+### Observer self *(unit)*
 
-Also called: hidden observer, watching from a distance, the witness, the part that watches.
+Also called: hidden observer, the witness, the part that watches.
 
 A form of dissociation in which the outside view is given to a lasting part: a watcher that stays aware, safe and uninvolved. The rest of the listener is then free to respond fully. It differs from the parent in that the watcher is named and kept, not just a momentary viewpoint, and from general parts work in that this part's only job is to observe.
 
@@ -4763,9 +5148,11 @@ A form of dissociation in which the outside view is given to a lasting part: a w
 
 **Spot it by:** 'observer', 'watcher', 'witness' as a noun for part of the listener; 'a part of you that just watches', 'simply observing'; 'at the back of your mind', 'from the edge', 'from a safe distance'; 'while the rest of you ...' paired with a watching part; 'without interfering', 'without judging', 'only noticing'.
 
-**Not to be confused with:** Protected core (there a part filters or rejects unwanted suggestions; the observer only watches, and both labels apply when it also filters); Parts (parts-work can address or negotiate with any functional part; observer-self specifically keeps a watching part aware while the rest responds); Conscious / unconscious split (there the unconscious is addressed as a separate listener; here a watcher remains aware); Occupying the conscious mind (that gives the analytical mind a decoy task so it stops monitoring; the observer continues to watch).
+**Not to be confused with:** Protected core (there a part filters or rejects unwanted suggestions; the observer only watches, and both labels apply when it also filters); Parts work (parts-work can address or negotiate with any functional part; observer-self specifically keeps a watching part aware while the rest responds); Conscious-unconscious split (there the unconscious is addressed as a separate listener; here a watcher remains aware); Occupying the conscious mind (that gives the analytical mind a decoy task so it stops monitoring; the observer continues to watch); Watching from outside (The listener can stay fully involved while one part watches. Dissociation moves the listener's own viewpoint away from the experience.).
 
 **Evidence:** contested. Hilgard's hidden-observer reports were replicated, but later work showed their content follows the instructions given, so the observer may be a product of the suggestion and not a pre-existing part. Source: Hilgard, Divided Consciousness (1977).
+
+**Aims at:** dissociation.
 
 **Why it works:** Demand characteristics, Metacognitive monitoring, Neodissociation theory, Sociocognitive theory of hypnosis.
 
@@ -4774,9 +5161,9 @@ A form of dissociation in which the outside view is given to a lasting part: a w
 
 ### It happens by itself *(unit)*
 
-Also called: involuntariness, classic suggestion effect, automatic, all by itself, non-volitional framing.
+Also called: automatic, all by itself, non-volitional framing.
 
-The writer words a response so that the listener is not its agent: the hand lifts, the eyes close, the thought fades. The feeling that a suggested response is involuntary is what hypnosis researchers call the classic suggestion effect, and this wording invites that feeling. It differs from not doing / not knowing, which removes effort and understanding, and from puppeteering, which names the speaker as the agent; here no agent is named.
+The writer words a response so that the listener is not its agent: the hand lifts, the eyes close, the thought fades. The feeling that a suggested response is involuntary is what hypnosis researchers call the classic suggestion effect, and this wording invites that feeling. It differs from not knowing, not doing, which removes effort and understanding, and from puppeteering, which names the speaker as the agent; here no agent is named.
 
 **How:** Make the body part or the state the grammatical subject, not 'you': 'the arm grows light', not 'lift your arm'. Add 'by itself', 'on its own' or 'without you doing anything', and invite the listener to watch with curiosity. It fails when the response is one the listener plainly has to perform, or when a direct command a line later contradicts it. Follow each visible response with ratification.
 
@@ -4788,20 +5175,22 @@ The writer words a response so that the listener is not its agent: the hand lift
 
 **Spot it by:** 'by itself', 'all on its own', 'automatically', 'of its own accord'; 'without you doing anything', 'you are not doing it', 'without any help from you'; 'it just happens', 'it is happening'; body part or state as subject of a verb of movement or change, with no command: 'the arm lifts', 'the eyes close'; 'that hand', 'the eyelids' in place of 'your' as the subject of such a verb (with distance or ownership words and no movement, it is body-dissociation); 'just watch it happen', 'notice it happening' said of a response in progress.
 
-**Not to be confused with:** Not doing / not knowing (that tells the listener they need not try or know; this frames a particular response as happening without their effort); Puppeteering (puppeteering presents the speaker or the speaker's device as moving the body, even when a later sentence leaves that agent unstated; automaticity-framing presents the response as happening on its own); Personification (personification gives a body part or state wants, knowledge or a voice; here it moves or changes without a will of its own); Ideomotor induction (that uses a movement as the route into trance; this is wording that presents a response as unwilled).
+**Not to be confused with:** Not knowing, not doing (that tells the listener they need not try or know; this frames a particular response as happening without their effort); Puppeteering (puppeteering presents the speaker or the speaker's device as moving the body, even when a later sentence leaves that agent unstated; automaticity-framing presents the response as happening on its own); Personification (personification gives a body part or state wants, knowledge or a voice; here it moves or changes without a will of its own); Ideomotor induction (that uses a movement as the route into trance; this is wording that presents a response as unwilled).
 
-**Evidence:** experimental. Felt involuntariness is a measured feature of hypnotic responding, and passive wording has been shown to raise involuntariness ratings; whether control is really altered or only its report is disputed.
+**Evidence:** experimental. Felt involuntariness is a measured feature of hypnotic responding, and passive wording has been shown to raise involuntariness ratings; whether control is really altered or only its report is disputed. Tested in hypnosis research. Source: Spanos & Gorassini, Structure of hypnotic test suggestions and attributions of responding involuntarily (1984).
 
-**Why it works:** Automaticity, Cold control theory, Direct verbal suggestion, Dissociated control theory, Higher-order thought theory, Ideomotor effect, Metacognitive monitoring, Neodissociation theory, Response expectancy theory, Sociocognitive theory of hypnosis.
+**Aims at:** feeling it happen by itself.
+
+**Why it works:** Automaticity, Cold control theory, Direct verbal suggestion, Dissociated control theory, Higher-order thought theory, Ideomotor effect, Metacognitive monitoring, Neodissociation theory, Sociocognitive theory of hypnosis.
 
 **Consent:** It lowers the listener's sense of authorship over what they do; it should not be used to carry responses the listener has not agreed to.
 
 
-### Conscious / unconscious split *(unit)*
+### Conscious-unconscious split *(unit)*
 
 Also called: subconscious mind, unconscious address, conscious-unconscious dissociation, two minds, talking to the unconscious.
 
-The writer treats 'your unconscious' (or 'subconscious') as a second listener with its own hearing, knowledge and abilities, distinct from the conscious mind, and addresses it or credits it directly. The device is that claim and that address: a statement about what the unconscious hears, knows or will do. What is done with the conscious mind in the same passage is a different entry. If it is offered free alternatives so that the response follows whatever it does, that is the conscious-unconscious bind; if it is given a decoy job, that is occupying the conscious mind; if it is told to stand down, that is bypassing the critic.
+The writer treats 'your unconscious' (or 'subconscious') as a second listener with its own hearing, knowledge and abilities, distinct from the conscious mind, and addresses it or credits it directly. The device is that claim and that address: a statement about what the unconscious hears, knows or will do. What is done with the conscious mind in the same passage is a different entry. If it is offered free alternatives so that the response follows whatever it does, that is the conscious-unconscious bind; if it is given a decoy job, that is occupying the conscious mind; if it is told to stand down, that is critical faculty bypass.
 
 **How:** Introduce the two minds early, in the pre-talk or the induction, as a plain fact. Give each a different job in the same sentence: the conscious mind wanders, doubts or listens; the unconscious learns, hears or responds. After that, address the unconscious directly for anything the conscious mind might argue with. Use one term throughout; switching between 'unconscious', 'subconscious' and 'deeper mind' weakens the picture. It fails with listeners who reject the model, so keep the claims modest.
 
@@ -4813,20 +5202,22 @@ The writer treats 'your unconscious' (or 'subconscious') as a second listener wi
 
 **Spot it by:** 'your unconscious', 'your subconscious', 'your deeper mind' as the subject of a verb of hearing, knowing, learning or doing; 'I am speaking to your unconscious now', 'your unconscious can hear me'; 'your unconscious knows', 'already knows how', 'can learn', 'will take care of'; 'unconscious mind' or 'subconscious mind' named as one of two minds, with no alternatives offered to the conscious one; the same term for the second mind repeated across the passage as the addressee.
 
-**Not to be confused with:** Conscious-unconscious double bind (label the bind when the conscious mind is given free rein or alternatives ('can listen or wander', 'whether or not you consciously ...') and the response is assigned to the unconscious either way; a sentence that only addresses or credits the unconscious is the split, and where both readings fit, the bind takes the label); Occupying the conscious mind (that assigns the conscious mind a decoy job; the split assigns it nothing and speaks to the other mind); Bypassing the critic (that tells the analytical part to rest or step aside; the split says nothing about the critic standing down); Parts (a part is picked out by a function ('the part of you that worries') and can be one of many; the unconscious is the one generic second mind, called by that name).
+**Not to be confused with:** Conscious-unconscious double bind (label the bind when the conscious mind is given free rein or alternatives ('can listen or wander', 'whether or not you consciously ...') and the response is assigned to the unconscious either way; a sentence that only addresses or credits the unconscious is the split, and where both readings fit, the bind takes the label); Occupying the conscious mind (that assigns the conscious mind a decoy job; the split assigns it nothing and speaks to the other mind); Critical faculty bypass (that tells the analytical part to rest or step aside; the split says nothing about the critic standing down); Parts work (a part is picked out by a function ('the part of you that worries') and can be one of many; the unconscious is the one generic second mind, called by that name).
 
 **Evidence:** clinical-tradition. A standard Ericksonian teaching device; there is no evidence for an unconscious mind that hears and acts as a separate listener, and the wording has not been shown to beat direct suggestion. Source: Erickson, Rossi & Rossi, Hypnotic Realities (1976).
 
-**Why it works:** Dissociated control theory, Higher-order thought theory, Milton Model, Neodissociation theory, Response expectancy theory, Sociocognitive theory of hypnosis.
+**Aims at:** accepting without arguing.
+
+**Why it works:** Dissociated control theory, Higher-order thought theory, Milton Model, Neodissociation theory, Sociocognitive theory of hypnosis.
 
 **Consent:** It tells the listener their conscious attention is not needed, so say beforehand what the suggestions will cover.
 
 
-### Parts *(unit)*
+### Parts work *(unit)*
 
-Also called: parts work, ego states, the part of you that, parts therapy, parts negotiation.
+Also called: ego states, the part of you that, parts therapy, parts negotiation.
 
-The writer picks out one function, wish or habit and speaks of it as a part with its own aims, then talks to it, thanks it, gives it a job or sets it against another part. The part is defined by what it does and has no name or personality of its own. It differs from the conscious / unconscious split, which has one fixed pair, and from a persona, which is a whole alternate self.
+The writer picks out one function, wish or habit and speaks of it as a part with its own aims, then talks to it, thanks it, gives it a job or sets it against another part. The part is defined by what it does and has no name or personality of its own. It differs from the conscious-unconscious split, which has one fixed pair, and from a persona, which is a whole alternate self.
 
 **How:** Name the part by its function in the listener's terms, and grant it a good intention before asking anything of it. Then address it directly, or have the listener address it. Use parts to hold two attitudes at once: one part may doubt while another responds. Keep to one or two parts in a recorded script, since the listener cannot answer back, and end by stating that the parts belong to one person.
 
@@ -4838,9 +5229,11 @@ The writer picks out one function, wish or habit and speaks of it as a part with
 
 **Spot it by:** 'part of you', 'a part of you that', 'that part'; 'one part ... another part'; direct address to a part: 'I am speaking to the part that'; 'thank that part', 'that part can rest', 'give that part a new job'; 'come forward', 'step back' said of a part; 'the side of you', 'the voice in you that' with a function attached.
 
-**Not to be confused with:** Conscious / unconscious split (that addresses the unconscious as the one generic second mind; parts are picked out by specific functions and can be numerous); Persona / alter (a persona has a name and traits of its own; a part is picked out by its function); Bypassing the critic (when an analysing or checking part is only told to rest or step aside, label the bypass; parts-work addresses or negotiates with a functional part); Occupying the conscious mind (that assigns the analytical mind a decoy task to occupy it; parts-work addresses or negotiates with a function-specific part); Personification (personification gives a body part, state or object a will; a part is a division of the self).
+**Not to be confused with:** Conscious-unconscious split (that addresses the unconscious as the one generic second mind; parts are picked out by specific functions and can be numerous); Persona (a persona has a name and traits of its own; a part is picked out by its function); Critical faculty bypass (when an analysing or checking part is only told to rest or step aside, label the bypass; parts-work addresses or negotiates with a functional part); Occupying the conscious mind (that assigns the analytical mind a decoy task to occupy it; parts-work addresses or negotiates with a function-specific part); Personification (personification gives a body part, state or object a will; a part is a division of the self).
 
 **Evidence:** clinical-tradition. Ego-state and related parts therapies are widely practised and have some outcome studies; the claim that parts are real separate entities is not established, and the wording itself is untested. Source: Watkins & Watkins, Ego States: Theory and Therapy (1997).
+
+**Aims at:** dissociation.
 
 **Why it works:** Neodissociation theory, Psychological reactance, Sociocognitive theory of hypnosis.
 
@@ -4867,6 +5260,8 @@ A way of addressing a part: the writer separates what the part does (the worry, 
 
 **Evidence:** practitioner-lore. A core NLP presupposition, shared in different words by ego-state and other parts therapies; the claim that every behaviour has a positive intention is an operating assumption, not a finding, and the wording has not been tested by itself. Source: Bandler & Grinder, Reframing: Neuro-Linguistic Programming and the Transformation of Meaning (1982).
 
+**Aims at:** changed belief.
+
 **Why it works:** Neodissociation theory, Psychological reactance, Reframing, Self-determination theory.
 
 **Consent:** An objecting part may be right; do not use the good-intention framing to argue the listener past a real reservation about the session.
@@ -4888,18 +5283,20 @@ The writer separates awareness from the body: the body sleeps while the mind sta
 
 **Spot it by:** 'body asleep', 'the body sleeps while the mind'; 'that arm', 'the body', 'those legs' replacing 'your', with a word of distance or ownership and no movement verb or outside vantage point; 'far away', 'distant', 'as if it belonged to someone else', 'not yours'; 'the body can rest without you', 'the body takes care of itself down there'; 'you can no longer feel where your hands are', 'hard to tell where your legs end'; 'only your mind remains', 'just a mind, just awareness'.
 
-**Not to be confused with:** Numbness (that removes sensation from an area, usually to be tested; this removes ownership or nearness); Dissociation (that moves the viewpoint outside to watch; here the body recedes and the viewpoint stays); Heaviness / floating (heavy or floating is still the listener's own body).
+**Not to be confused with:** Numbness (that removes sensation from an area, usually to be tested; this removes ownership or nearness); Watching from outside (that moves the viewpoint outside to watch; here the body recedes and the viewpoint stays); Heaviness and floating (heavy or floating is still the listener's own body).
 
 **Evidence:** clinical-tradition. Hypnotic analgesia has good controlled evidence and dissociative wording is one standard way to suggest it; 'body asleep, mind awake' as a distinct state is practitioner usage and unverified.
 
-**Why it works:** Absorption (trait), Dissociated control theory, Neodissociation theory, Response expectancy theory.
+**Aims at:** dissociation, changed body sensation.
+
+**Why it works:** Absorption (trait), Dissociated control theory, Neodissociation theory.
 
 **Consent:** Lingering numbness or unreality is an unwanted after-effect; restore normal feeling explicitly, and do not mask pain that needs attention.
 
 
-### Persona / alter *(unit)*
+### Persona *(unit)*
 
-Also called: named alter, character install, tulpa, alternate self, hypnotic persona.
+Also called: named alter, character install, tulpa, alternate self, hypnotic persona, alter.
 
 The writer defines a second self: a name and a short list of traits and behaviours, presented as someone other than the everyday self, who steps aside while the persona is present. That presentation is the device. The cues that bring the persona forward and send it back are trigger installation and are labeled as that alongside this entry; a persona with no switch cue is still a persona. It differs from a part, which is one function with no name, and from role assignment, which gives the same self a role to play.
 
@@ -4913,9 +5310,11 @@ The writer defines a second self: a name and a short list of traits and behaviou
 
 **Spot it by:** a proper name assigned to a self other than the listener's own; 'steps forward', 'comes out', 'takes over', 'switches in'; 'you step back', 'you rest behind', 'you watch from inside'; trait list attached to the name: 'X is ..., X always ...'; paired switch cues: 'when you hear ...' and 'when I say ... you return'; third-person talk about the persona, then direct address to it by name.
 
-**Not to be confused with:** Role assignment (a role is played by the same self; a persona is presented as a separate self that replaces it); Renaming (renaming gives the one self a new name; here two selves each have a name); Parts (a part is a function without name, traits or switch cue).
+**Not to be confused with:** Role assignment (a role is played by the same self; a persona is presented as a separate self that replaces it); Renaming (renaming gives the one self a new name; here two selves each have a name); Parts work (a part is a function without name, traits or switch cue).
 
 **Evidence:** practitioner-lore. Suggested alternate identities can be role-enacted on cue, as sociocognitive studies of hypnosis show; durable separate personas are claimed by the community without independent validation.
+
+**Aims at:** changed self-image.
 
 **Why it works:** Character identification, Labeling effect, Neodissociation theory, Posthypnotic suggestion, Sociocognitive theory of hypnosis.
 
@@ -4938,11 +5337,13 @@ The writer turns an inner thing into an outer one: a worry becomes a stone in th
 
 **Spot it by:** 'outside you', 'out of you', 'in front of you' said of a thought or feeling; 'give it a shape', 'a colour', 'a weight' followed by a location outside the listener; 'set it down', 'put it down', 'hand it over', 'leave it there' said of an inner thing given physical form; 'it is not you', 'something you have been carrying' when followed by placing it outside; an inner noun (worry, doubt, control) made into a physical object and placed outside the listener; 'watch it drift away', 'watch it shrink' said of the object once it has a form outside the listener.
 
-**Not to be confused with:** Container imagery (that supplies the box or vault; externalization is the step of making the inner thing an outer object); State-as-substance (there the state is a substance that fills, coats or drains through the body; label externalization when one discrete thing ends up outside the body and is set down, handed over or left); Dissociation (there the listener steps away from the experience; here the experience is taken out of the listener); Personification (personification gives a thing wants, knowledge or a voice; externalization is the move outside, and an externalized thing that then wants or speaks takes both labels).
+**Not to be confused with:** Container imagery (that supplies the box or vault; externalization is the step of making the inner thing an outer object); State-as-substance (there the state is a substance that fills, coats or drains through the body; label externalization when one discrete thing ends up outside the body and is set down, handed over or left); Watching from outside (there the listener steps away from the experience; here the experience is taken out of the listener); Personification (personification gives a thing wants, knowledge or a voice; externalization is the move outside, and an externalized thing that then wants or speaks takes both labels).
 
 **Evidence:** clinical-tradition. Externalizing a problem is a core narrative-therapy practice and common in hypnotic imagery; outcome evidence is for the therapies as a whole, not for this wording alone. Source: White & Epston, Narrative Means to Therapeutic Ends (1990).
 
-**Why it works:** Cognitive decoupling, Neodissociation theory, Response expectancy theory.
+**Aims at:** dissociation.
+
+**Why it works:** Cognitive decoupling, Neodissociation theory.
 
 **Consent:** When the thing handed over is the listener's will, judgment or control, state that it is returned at the end of the session.
 
@@ -4955,10 +5356,10 @@ A fixed NLP procedure for an unwanted habit or symptom. The behavior is attribut
 
 **How:** Name the behavior neutrally and speak to the part with respect; it is treated as an ally doing a job badly, not as an enemy. Establish a signal the listener cannot easily fake, such as a change in a sensation, and calibrate it for yes and no before asking anything that matters. Ask for at least three alternatives, each as quick and reliable as the old behavior. Never skip the objection check: if another part objects, go back to generating alternatives with that part included. In a recording there is no one to read the signals, so write pauses and let the listener note their own.
 
-1. Name the unwanted behavior and attribute it to a part of the listener, which is then addressed directly. (Parts)
+1. Name the unwanted behavior and attribute it to a part of the listener, which is then addressed directly. (Parts work)
 1. Ask the part to communicate, and settle on an involuntary signal for yes and for no. (Ideomotor signal)
 1. Separate the behavior from its purpose: ask the part what it is trying to do for the listener, with or without telling the conscious mind. (Positive intention)
-1. Ask a creative part to produce new behaviors that serve the same purpose, and have the original part choose at least three it accepts, signalling yes for each. (Parts)
+1. Ask a creative part to produce new behaviors that serve the same purpose, and have the original part choose at least three it accepts, signalling yes for each. (Parts work)
 1. Ask the part to take responsibility for using the new choices, and have the listener imagine the next occasion with one of them in place. (Future pacing)
 1. Ask whether any other part objects; if a signal comes, return to generating alternatives with that part. (Ideomotor signal)
 
@@ -4970,11 +5371,13 @@ A fixed NLP procedure for an unwanted habit or symptom. The behavior is attribut
 
 **Spot it by:** 'the part of you that...' or 'the part responsible for X' addressed directly; a signal being set up and calibrated: 'let that signal get stronger for yes, weaker for no'; 'what is it trying to do for you' / 'positive intention' / 'separate the behavior from the purpose'; 'your creative part' asked for 'three new ways' or 'other choices'; 'does any other part object?' / 'ecology check'; an imagined next occasion at the end, with the new behavior in place.
 
-**Not to be confused with:** Parts (that is any address to or negotiation with a part; this is the whole fixed sequence ending in an objection check); Positive intention (that is the single move of crediting a part with a good purpose, which is step three here); Reframing (a reframe gives an experience a new meaning in a sentence or two; this is a procedure that changes the behavior, not a statement).
+**Not to be confused with:** Parts work (that is any address to or negotiation with a part; this is the whole fixed sequence ending in an objection check); Positive intention (that is the single move of crediting a part with a good purpose, which is step three here); Reframing (a reframe gives an experience a new meaning in a sentence or two; this is a procedure that changes the behavior, not a statement).
 
 **Evidence:** practitioner-lore. Widely taught in NLP training with no controlled trials of the procedure; the signals are real ideomotor or attentional effects, but nothing shows they report the views of separate inner parts. Source: Richard Bandler and John Grinder, Frogs into Princes: Neuro Linguistic Programming, Real People Press (1979).
 
-**Why it works:** Ideomotor effect, Neodissociation theory, Reframing, Response expectancy theory.
+**Aims at:** acting on it later.
+
+**Why it works:** Ideomotor effect, Neodissociation theory, Reframing.
 
 **Consent:** The change is meant to persist after the session and may be negotiated without the listener consciously knowing its content, so agree beforehand which behavior is being worked on.
 
@@ -4995,16 +5398,18 @@ A deliberate change in how the listener is referred to inside the script: from '
 
 **Spot it by:** second-person passage followed by the same content in first person; 'you' replaced by 'we' mid-passage; listener referred to as 'it' after earlier 'you'; announced switch: 'now say it as I'.
 
-**Not to be confused with:** Object / it language (object language is the content; a shift to 'it' is one way of delivering it); Second-person narration (second-person narration keeps 'you' as protagonist without a switch); First-person suggestion (first-person suggestion uses 'I' throughout, including an 'I' voice running at the same time as a 'you' lead; a pronoun shift needs a switch point).
+**Not to be confused with:** Object language (object language is the content; a shift to 'it' is one way of delivering it); Second-person narration (second-person narration keeps 'you' as protagonist without a switch); First-person suggestion (first-person suggestion uses 'I' throughout, including an 'I' voice running at the same time as a 'you' lead; a pronoun shift needs a switch point).
 
 **Evidence:** practitioner-lore. Widely used in community scripts; pronoun effects on self-reference are studied in psychology but not this device in hypnosis.
+
+**Aims at:** dissociation.
 
 **Why it works:** Self-reference effect, Source-monitoring error.
 
 **Consent:** A shift to 'it' or a merged 'we' works below notice for many listeners and should be within what they agreed to.
 
 
-#### Third-person self-reference *(variant)*
+### Third-person self-reference *(unit)*
 
 Also called: illeism, no more I, speaking in third person.
 
@@ -5020,9 +5425,11 @@ A pronoun shift carried into the listener's own speech: they say 'this one is ca
 
 **Spot it by:** 'no more I' / 'don't say I'; 'say it as ...' + third-person sentence; listener speech lines using a name or 'this one' instead of 'I'; correction of 'I' to an assigned term.
 
-**Not to be confused with:** Renaming (renaming assigns the term; this requires the listener to use it for themselves); First-person suggestion (first-person suggestion has the listener say 'I'; this removes 'I').
+**Not to be confused with:** Renaming (renaming assigns the term; this requires the listener to use it for themselves); First-person suggestion (first-person suggestion has the listener say 'I'; this removes 'I'); Pronoun shift (The listener can be prompted to speak in the third person while the writer addresses them as 'you' throughout. Pronoun shift's switch need never occur.).
 
 **Evidence:** practitioner-lore. Third-person self-talk is studied as a self-distancing tool that lowers emotional reactivity, but its community use for identity change is untested.
+
+**Aims at:** changed self-image.
 
 **Why it works:** Labeling effect, Self-reference effect.
 
@@ -5033,11 +5440,13 @@ A pronoun shift carried into the listener's own speech: they say 'this one is ca
 
 Also called: training, programming, associative learning.
 
-Conditioning covers every device that works by learning over repetitions, not by a single accepted suggestion. It has three nested families: classical conditioning (pairing a cue with a state), operant conditioning (following behavior with reward or cost), and triggers and anchors (installing, testing, bounding and removing cues). The rows that sit directly in this family are the practice devices that supply the repetitions: repeat listening, habit stacking, drill, mantra, affirmations and repeat after me. What separates the family from plain suggestion is that the text arranges repeated trials or schedules them.
+Conditioning covers every device that works by learning over repetitions, not by a single accepted suggestion. It has three nested families: classical conditioning (pairing a cue with a state), operant conditioning (following behavior with reward or cost), and triggers and anchors (installing, testing, bounding and removing cues). The rows that sit directly in this family are the practice devices that supply the repetitions: repeat listening, implementation intention, drill, mantra, affirmations and repeat after me. What separates the family from plain suggestion is that the text arranges repeated trials or schedules them.
 
-**Choosing:** Decide first what must be learned. If a cue should evoke a feeling or state, use the classical conditioning children. If a behavior should become more or less frequent, use the operant children. If the cue must be named, tested, limited or removed, use triggers and anchors. Then add a practice device from this level to supply repetitions: drill inside the session, repeat listening across days, habit stacking to place the behavior in daily life, and mantra or repeat after me when the listener should produce the words themselves. State scope and a way to undo anything meant to last.
+**Choosing:** Decide first what must be learned. If a cue should evoke a feeling or state, use the classical conditioning children. If a behavior should become more or less frequent, use the operant children. If the cue must be named, tested, limited or removed, use triggers and anchors. Then add a practice device from this level to supply repetitions: drill inside the session, repeat listening across days, implementation intention to place the behavior in daily life, and mantra or repeat after me when the listener should produce the words themselves. State scope and a way to undo anything meant to last.
 
 **Not to be confused with:** Posthypnotic suggestion (a single suggestion for a later response; conditioning is the repeated pairing or practice that builds it); Suggestion repetition (repeating a suggestion's wording for emphasis, with no cue-response trials or schedule); Compliance ladder (works by commitment and consistency across escalating asks, not by association or consequence).
+
+**Aims at:** a cue firing, acting on it later.
 
 **Why it works:** Automaticity, Classical conditioning, Operant conditioning, Response expectancy theory.
 
@@ -5064,16 +5473,18 @@ The script, or its description, prescribes repetition across sessions: a frequen
 
 **Evidence:** clinical-tradition. Daily self-hypnosis or recording practice is standard clinical advice and the spacing effect on learning is well replicated, but the best schedule for hypnotic suggestions has not been established.
 
-**Why it works:** Automaticity, Illusory truth effect, Mere-exposure effect, Response expectancy theory, Spacing effect.
+**Aims at:** acting on it later.
+
+**Why it works:** Automaticity, Illusory truth effect, Mere-exposure effect, Spacing effect.
 
 **Consent:** A schedule multiplies exposure to everything else in the file, so say what repeated listening is expected to do and give an end point or review point.
 
 
-### Habit stacking *(unit)*
+### Implementation intention *(unit)*
 
-Also called: implementation intention, if-then plan, when-then plan, habit anchor, piggybacking.
+Also called: if-then plan, when-then plan, habit anchor, piggybacking, habit stacking.
 
-The writer names a specific existing routine or situation and binds the new behavior to it: when X happens, you do Y. The plan is stated openly and the listener is expected to hold it deliberately; that is what separates it from an installed trigger, which is framed as automatic. Habit stacking in the strict sense uses an existing habit as the cue; the broader implementation intention accepts any specified situation.
+The writer names a specific existing routine or situation and binds the new behavior to it: when X happens, you do Y. The plan is stated openly and the listener is expected to hold it deliberately; that is what separates it from an installed trigger, which is framed as automatic. Implementation intention in the strict sense uses an existing habit as the cue; the broader implementation intention accepts any specified situation.
 
 **How:** Pick a cue that already happens daily, has a clear end point, and occurs where the new behavior is possible. Write one cue and one small, concrete behavior in a single when-then sentence, then have the listener rehearse it in imagination once or twice. Having the listener say the plan in the first person helps. It fails with vague cues ('when you have time'), cues that vary from day to day, or behaviors too large to do on the spot.
 
@@ -5085,9 +5496,11 @@ The writer names a specific existing routine or situation and binds the new beha
 
 **Spot it by:** 'whenever you [daily routine], you [behavior]'; 'right after you ...', 'as soon as you ...', 'every time you finish ...'; first-person plan form: 'when I ..., I will ...', 'if ..., then I ...'; the cue is an ordinary routine: brushing teeth, pouring coffee, sitting down, getting into bed; the response is a deliberate action the listener performs, not a state that arrives by itself.
 
-**Not to be confused with:** Everyday-cue trigger (also uses an everyday cue, but the response is framed as automatic and installed, not a plan the listener carries out); Posthypnotic suggestion (any suggestion for a later response; habit stacking is specifically an openly stated plan tied to an existing routine); Contingent suggestion (links a response to something happening now in the session, not to a recurring cue in daily life).
+**Not to be confused with:** Everyday-cue trigger (also uses an everyday cue, but the response is framed as automatic and installed, not a plan the listener carries out); Posthypnotic suggestion (any suggestion for a later response; implementation intention is specifically an openly stated plan tied to an existing routine); Contingent suggestion (links a response to something happening now in the session, not to a recurring cue in daily life).
 
-**Evidence:** experimental. If-then plans have a large experimental literature showing better goal follow-through; 'habit stacking' is a self-help name for the special case of using an existing habit as the cue, and delivery under hypnosis has not been shown to add to the effect. Source: James Clear, Atomic Habits: An Easy & Proven Way to Build Good Habits & Break Bad Ones, Avery (2018).
+**Evidence:** experimental. If-then plans have a large experimental literature showing better goal follow-through; 'implementation intention' is a self-help name for the special case of using an existing habit as the cue, and delivery under hypnosis has not been shown to add to the effect. Tested in another setting (persuasion, learning or memory research) and borrowed. Source: James Clear, Atomic Habits: An Easy & Proven Way to Build Good Habits & Break Bad Ones, Avery (2018).
+
+**Aims at:** acting on it later.
 
 **Why it works:** Automaticity, Implementation intentions.
 
@@ -5112,11 +5525,11 @@ A drill is a block of repeated cue-response-reset cycles inside a single session
 
 **Not to be confused with:** Trigger test (fires a cue once or twice as proof ('let's test that'); a drill is an extended block of cue-response-reset practice, often with counted rounds or 'again'); Fractionation (cycles between partial waking and renewed trance; a drill repeatedly fires and resets a named cue-response link. If both patterns are present, both labels can apply); Suggestion repetition (repeats the suggestion's wording without firing and resetting the response each time); Mantra (repeats a fixed line with no cue fired and no reset between; a drill is rounds of cue, response and reset, and takes this label alone even when the wording of each round is identical).
 
-**Evidence:** experimental. Practice continued past first success improves retention and speed in skill and verbal learning, with gains that fade without later practice; drilling hypnotic triggers specifically has not been tested in controlled studies.
+**Evidence:** experimental. Practice continued past first success improves retention and speed in skill and verbal learning, with gains that fade without later practice; drilling hypnotic triggers specifically has not been tested in controlled studies. Tested in another setting (persuasion, learning or memory research) and borrowed. Source: Driskell, Willis & Copper, Effect of overlearning on retention (1992).
 
-**Why it works:** Automaticity, Classical conditioning, Operant conditioning, Response expectancy theory, Spacing effect.
+**Aims at:** a cue firing.
 
-**Consent:** A drilled response is built to fire quickly and to last, so pair the drill with stated trigger conditions and a way to remove the response.
+**Why it works:** Automaticity, Classical conditioning, Operant conditioning, Spacing effect.
 
 
 ### Mantra *(unit)*
@@ -5135,16 +5548,18 @@ A mantra is a short phrase with fixed wording, or a fixed set of two to four sho
 
 **Spot it by:** the same short fixed phrase, or the same few short lines in the same order, repeated as a sustained block, typically five or more times; one identical line recurring densely within a passage; 'your mantra', 'chant', 'keep repeating', 'over and over'; repeated lines set as their own block or list; stage directions such as [mantra loops under voice] or [x10].
 
-**Not to be confused with:** Repetition induction (uses sustained repetition to lead into trance; label mantra as well when the same short fixed phrase forms a sustained repeated block); Immediate repetition (one word or short phrase said back to back inside ordinary prose; a mantra is a whole line, or a fixed set of two to four, repeated five or more times as a block. A passage takes one of the two); Refrain (one fixed line that comes back three or more times with other text between; a mantra is a dense block with nothing between); Suggestion repetition (the same idea in different words, or the same words only two to four times; a block of five or more identical lines is a mantra and does not take that label as well); Repeat after me (instructs the listener to say supplied words, even once; a mantra is the repeated phrase, whoever voices it, and both labels can apply); Drill (a drill fires a cue, gets the response and resets, round after round; when the repeated lines are those rounds, label the drill and not a mantra); Anaphora (lines that share an opening and then differ; identical whole lines are a mantra); Rhyme (a line repeated word for word is not rhyme, alliteration or meter; label a sound device only when it is inside the phrase itself).
+**Not to be confused with:** Repetition induction (uses sustained repetition to lead into trance; label mantra as well when the same short fixed phrase forms a sustained repeated block); Epizeuxis (one word or short phrase said back to back inside ordinary prose; a mantra is a whole line, or a fixed set of two to four, repeated five or more times as a block. A passage takes one of the two); Refrain (one fixed line that comes back three or more times with other text between; a mantra is a dense block with nothing between); Suggestion repetition (the same idea in different words, or the same words only two to four times; a block of five or more identical lines is a mantra and does not take that label as well); Repeat after me (instructs the listener to say supplied words, even once; a mantra is the repeated phrase, whoever voices it, and both labels can apply); Drill (a drill fires a cue, gets the response and resets, round after round; when the repeated lines are those rounds, label the drill and not a mantra); Anaphora (lines that share an opening and then differ; identical whole lines are a mantra); Rhyme (a line repeated word for word is not rhyme, alliteration or meter; label a sound device only when it is inside the phrase itself).
 
 **Evidence:** practitioner-lore. Repetition reliably raises familiarity and judged truth of a statement, and repeated-phrase meditation has relaxation studies, but lasting change in belief or behavior from a mantra inside a hypnosis script has not been shown.
+
+**Aims at:** absorbed attention, remembering the suggestion.
 
 **Why it works:** Cognitive fluency of rhyme (rhyme-as-reason), Cognitive load, Habituation, Illusory truth effect, Mere-exposure effect, Processing fluency.
 
 
 ### Repeat after me *(unit)*
 
-Also called: self-voiced avowal, say it, call and response, say it with me, echo instruction.
+Also called: say it, say it with me, echo instruction.
 
 The writer gives the exact words and instructs the listener to produce them, so the listener becomes the speaker of the suggestion. The defining feature is the instruction to voice it; the words can be said once or many times. It differs from first-person scripting, where the text is in the listener's voice but nobody tells them to say it, and from asking for a yes, where the listener only assents to the writer's statement.
 
@@ -5162,6 +5577,8 @@ The writer gives the exact words and instructs the listener to produce them, so 
 
 **Evidence:** practitioner-lore. Laboratory work shows that self-generated material is remembered better and that stating a position can shift attitude toward it, but the script device itself has no controlled studies and the size of any lasting effect is unknown.
 
+**Aims at:** doing what is asked now.
+
 **Why it works:** Cognitive dissonance, Commitment and consistency, Generation effect, Illusory truth effect, Self-perception theory, Self-reference effect.
 
 **Consent:** Words the listener says can later be cited back as their own commitment, so do not treat a line repeated on instruction as consent to anything.
@@ -5176,6 +5593,8 @@ Classical conditioning is learning by association between a cue and a response t
 **Choosing:** Start with pairing: decide the cue, decide the state, and make sure the state is actually present each time the cue appears. Use pleasure pairing or evaluative conditioning when the aim is how something feels or is valued, not a discrete response. Once a cue works, use second-order conditioning to hand it to a new cue, generalization to carry it into new settings, and discrimination to fence it in. Use counterconditioning to replace an unwanted reaction and extinction to retire a cue. If the script announces a cue word and its effect in so many words, label the announcement under triggers and anchors and the repeated cue-state passes under pairing.
 
 **Not to be confused with:** Operant conditioning (there the listener does something and a consequence follows; here a cue and a state simply occur together); Triggers and anchors (that family holds the explicit install, test and removal procedures; this one holds the pairing operations underneath them).
+
+**Aims at:** a cue firing.
 
 **Why it works:** Classical conditioning, Response expectancy theory.
 
@@ -5200,16 +5619,16 @@ Pairing is the basic operation of classical conditioning: a neutral cue (a word,
 
 **Not to be confused with:** Trigger installation (that states the rule ('when I say X you will Y', 'each time you hear X'); pairing just makes cue and state co-occur repeatedly and never says what the cue does); Anchoring (anchoring is an explicit capture step: the script builds or recalls one state and tells the listener to apply a cue 'as it peaks' or 'at its strongest'; label pairing when the speaker simply delivers the cue beside state descriptions, pass after pass, with no capture instruction); Positive reinforcement (there the pleasant event follows something the listener did; here nothing is required of the listener).
 
-**Evidence:** experimental. Cue-outcome pairing is well established in animals and humans, but it is strongest when the cue comes just before the outcome; the usual script order, state first and cue delivered into it, is simultaneous or backward pairing, which conditions weakly in the laboratory. Whether pairing a word with a suggested (not physically produced) state yields a true conditioned response, as opposed to an expectancy-driven one, has not been separated in controlled work. Source: Pavlov, Conditioned Reflexes (1927).
+**Evidence:** experimental. Cue-outcome pairing is well established in animals and humans, but it is strongest when the cue comes just before the outcome; the usual script order, state first and cue delivered into it, is simultaneous or backward pairing, which conditions weakly in the laboratory. Whether pairing a word with a suggested (not physically produced) state yields a true conditioned response, as opposed to an expectancy-driven one, has not been separated in controlled work. Tested in another setting (persuasion, learning or memory research) and borrowed. Source: Pavlov, Conditioned Reflexes (1927).
 
-**Why it works:** Anchoring (NLP), Automaticity, Classical conditioning, Evaluative conditioning, Prediction error, Response expectancy theory.
+**Aims at:** a cue firing.
 
-**Consent:** The association is meant to persist after the session; tell the listener which cue is being paired with what.
+**Why it works:** Anchoring (NLP), Automaticity, Classical conditioning, Evaluative conditioning, Prediction error.
 
 
 ##### Pleasure pairing *(variant)*
 
-Also called: arousal pairing, eroticized association, pleasure association, obedience is pleasure, pleasure linking.
+Also called: arousal pairing, eroticized association, pleasure association, pleasure linking.
 
 Pleasure pairing is pairing in which the state is pleasure, comfort or arousal and the cue is the thing the writer wants the listener to like or seek: a word, a behavior, an idea, the voice. The pleasure is present at the same time as the target, not handed out afterwards. That timing is what separates it from pleasure as reward, where pleasure is delivered because the listener complied.
 
@@ -5227,12 +5646,14 @@ Pleasure pairing is pairing in which the state is pleasure, comfort or arousal a
 
 **Evidence:** practitioner-lore. Appetitive and sexual conditioning are shown in laboratory studies with real stimuli, but the script practice of pairing a concept with suggested pleasure has no independent validation; community claims of durable rewiring outrun the evidence.
 
-**Why it works:** Affective priming, Classical conditioning, Evaluative conditioning, Misattribution of arousal, Response expectancy theory.
+**Aims at:** a cue firing, arousal or pleasure.
+
+**Why it works:** Affective priming, Classical conditioning, Evaluative conditioning, Misattribution of arousal.
 
 **Consent:** It aims to change what the listener finds pleasant beyond the session; name the target in the description and avoid pairing pleasure with things the listener has not agreed to want.
 
 
-##### Evaluative conditioning *(variant)*
+#### Evaluative conditioning *(unit)*
 
 Also called: liking by association, affective conditioning, valence transfer, association transfer.
 
@@ -5248,9 +5669,11 @@ Evaluative conditioning changes how much something is liked by pairing it with p
 
 **Spot it by:** a target term repeatedly placed beside strongly valenced words or images without any argument linking them; lists that alternate the target with liked (or disliked) items; the target described in the company of warmth, home, safety, success, or of staleness, grey, cold; no causal or reward language ('because', 'when you do', 'earn'); the same target with a different valued companion each time.
 
-**Not to be confused with:** Pleasure pairing (that pairs the target with a pleasure state felt in the moment; this pairs it with valued things and changes liking); Counterconditioning (that takes a cue with a definite existing reaction and holds a felt state against it to replace the reaction; label this when the target is only placed among liked or disliked things, with no state built or maintained and no old reaction named); Reframing (reframing states a new meaning outright; evaluative conditioning never asserts anything, it only places things side by side); Seeding (seeding makes an idea familiar for later use; this changes its value by its company).
+**Not to be confused with:** Pleasure pairing (that pairs the target with a pleasure state felt in the moment; this pairs it with valued things and changes liking); Counterconditioning (that takes a cue with a definite existing reaction and holds a felt state against it to replace the reaction; label this when the target is only placed among liked or disliked things, with no state built or maintained and no old reaction named); Reframing (reframing states a new meaning outright; evaluative conditioning never asserts anything, it only places things side by side); Seeding (seeding makes an idea familiar for later use; this changes its value by its company); Pairing (Pairing requires a state the listener already feels. Here, pairing the target with valued words or images suffices.).
 
-**Evidence:** experimental. The Hofmann et al. (2010) meta-analysis finds a reliable medium-sized effect on liking, larger when people notice the pairing; effects without awareness of the pairing are disputed, and durability outside the laboratory is less certain. Source: Levey & Martin, Classical conditioning of human 'evaluative' responses (1975).
+**Evidence:** experimental. The Hofmann et al. (2010) meta-analysis finds a reliable medium-sized effect on liking, larger when people notice the pairing; effects without awareness of the pairing are disputed, and durability outside the laboratory is less certain. Tested in another setting (persuasion, learning or memory research) and borrowed. Source: Levey & Martin, Classical conditioning of human 'evaluative' responses (1975).
+
+**Aims at:** a feeling.
 
 **Why it works:** Affective priming, Classical conditioning, Evaluative conditioning, Mere-exposure effect.
 
@@ -5275,16 +5698,18 @@ Second-order conditioning builds a new cue from an old one. The established cue 
 
 **Not to be confused with:** Pairing (pairing joins a cue to the state itself; this joins a cue to another cue); Trigger installation (installation states what the new cue does, even when it says 'Y now works like X'; label this only when X is actually fired in the passage and Y is presented with its response); Chaining anchors (chaining makes one trigger's response fire a different trigger; here one response is copied onto a second cue); Stacking anchors (stacking adds more responses to one cue; this adds more cues to one response).
 
-**Evidence:** experimental. Second-order conditioning is established in the laboratory but is weaker and less durable than first-order conditioning; its use to transfer hypnotic triggers is practitioner practice without direct study. Source: Pavlov, Conditioned Reflexes (1927).
+**Evidence:** experimental. Second-order conditioning is established in the laboratory but is weaker and less durable than first-order conditioning; its use to transfer hypnotic triggers is practitioner practice without direct study. Tested in another setting (persuasion, learning or memory research) and borrowed. Source: Pavlov, Conditioned Reflexes (1927).
 
-**Why it works:** Classical conditioning, Evaluative conditioning, Response expectancy theory.
+**Aims at:** a cue firing.
+
+**Why it works:** Classical conditioning, Evaluative conditioning.
 
 **Consent:** It adds cues that work after the session, sometimes everyday ones; state the new cue plainly and give it the same limits and removal as the original.
 
 
 #### Counterconditioning *(unit)*
 
-Also called: reciprocal inhibition, systematic desensitization, response replacement, desensitization.
+Also called: reciprocal inhibition, response replacement.
 
 Counterconditioning pairs a cue that already evokes one response, usually anxiety or aversion, with a state that cannot coexist with it, usually deep relaxation. With repetition the cue comes to evoke the new state. It differs from extinction, which presents the cue with nothing, and from collapsing anchors, which fires two installed anchors at once instead of meeting the real cue.
 
@@ -5300,9 +5725,11 @@ Counterconditioning pairs a cue that already evokes one response, usually anxiet
 
 **Not to be confused with:** Extinction (extinction shows the cue with no outcome and waits for fading; counterconditioning supplies an opposing response); Collapsing anchors (that fires two installed anchors together; this brings the real problem cue into a prepared state); Mental rehearsal (rehearsal has the listener imagine performing the future behavior; here the listener only holds the difficult image while a stated calm is kept, and the image is dropped when the calm slips); Evaluative conditioning (that only places a target among liked or disliked things; label counterconditioning when the cue has a named existing reaction and a felt state or sensation is held against it).
 
-**Evidence:** experimental. Systematic desensitization has controlled trials for phobias and anxiety; later work suggests graded exposure does much of the work and that the relaxation component is not always necessary. Aversive counterconditioning has a poorer record and a history of harmful use. Source: Wolpe, Psychotherapy by Reciprocal Inhibition (1958).
+**Evidence:** experimental. Systematic desensitization has controlled trials for phobias and anxiety; later work suggests graded exposure does much of the work and that the relaxation component is not always necessary. Aversive counterconditioning has a poorer record and a history of harmful use. Tested in another setting (persuasion, learning or memory research) and borrowed. Source: Wolpe, Psychotherapy by Reciprocal Inhibition (1958).
 
-**Why it works:** Classical conditioning, Evaluative conditioning, Habituation, Response expectancy theory.
+**Aims at:** a cue firing.
+
+**Why it works:** Classical conditioning, Evaluative conditioning, Habituation.
 
 **Consent:** It deliberately evokes distressing material and aims at lasting change; the listener should have chosen the target, be able to stop at any step, and aversive forms need explicit agreement.
 
@@ -5325,9 +5752,11 @@ Generalization is the spread of a conditioned response from the trained cue to c
 
 **Not to be confused with:** Discrimination (discrimination narrows which cue fires the response; generalization widens it); Second-order conditioning (that deliberately pairs one specific new cue with the old one; generalization extends to a class of similar cues or settings); Shareable trigger (a stated grant that a partner or other named people may fire a trigger is the shareable trigger; label generalization when the widening is over cue forms (heard, read, thought) or settings); Future pacing (future pacing rehearses one specific future moment; generalization asserts the range of cues and contexts); Universal quantifier (a bare 'always' or 'everywhere' is the quantifier; label generalization when it extends a conditioned response to new cues or settings).
 
-**Evidence:** experimental. Generalization gradients are well established: the response weakens as the cue departs from the trained one. A newly conditioned response usually survives a change of setting fairly well, and it is extinction, not acquisition, that is strongly tied to context; practice in varied conditions helps transfer in skill learning. Whether telling a listener a response generalizes makes it do so has not been tested apart from expectancy. Source: Pavlov, Conditioned Reflexes (1927).
+**Evidence:** experimental. Generalization gradients are well established: the response weakens as the cue departs from the trained one. A newly conditioned response usually survives a change of setting fairly well, and it is extinction, not acquisition, that is strongly tied to context; practice in varied conditions helps transfer in skill learning. Whether telling a listener a response generalizes makes it do so has not been tested apart from expectancy. The effect is established; this way of producing it has not been tested. Source: Pavlov, Conditioned Reflexes (1927).
 
-**Why it works:** Classical conditioning, Response expectancy theory, State-dependent memory.
+**Aims at:** a cue firing.
+
+**Why it works:** Classical conditioning, State-dependent memory.
 
 **Consent:** It extends effects into daily life and to cues the listener does not control; say how far the response is meant to reach and exclude unsafe settings such as driving.
 
@@ -5350,9 +5779,11 @@ Discrimination trains a response to occur to one cue and not to others that rese
 
 **Not to be confused with:** Trigger conditions (a condition that is only stated for a named trigger ('only in my voice', 'in conversation it is just a word') is trigger conditions; label discrimination when the look-alike is actually presented with no response and the true cue then fired); Scope limits (a stated limit on where the session's suggestions apply is scope limits; discrimination is the contrast presentation of cues, whatever its motive); Extinction (extinction presents the trained cue itself with nothing following until it fades; here a look-alike gets nothing and the trained cue still gets its response); Generalization (generalization widens the range of cues and settings; discrimination narrows it).
 
-**Evidence:** experimental. Discrimination learning through differential pairing is well established; in scripts the boundary is usually only stated, and how well a stated boundary holds has not been tested. Source: Pavlov, Conditioned Reflexes (1927).
+**Evidence:** experimental. Discrimination learning through differential pairing is well established; in scripts the boundary is usually only stated, and how well a stated boundary holds has not been tested. Tested in another setting (persuasion, learning or memory research) and borrowed. Source: Pavlov, Conditioned Reflexes (1927).
 
-**Why it works:** Classical conditioning, Response expectancy theory, State-dependent memory.
+**Aims at:** a cue firing.
+
+**Why it works:** Classical conditioning, State-dependent memory.
 
 **Consent:** Usually protective, since it keeps a persistent response from firing on everyday look-alikes; tell the listener which cue is being kept and which are being trained out, and do not rely on it alone to keep a response out of unsafe settings.
 
@@ -5375,9 +5806,9 @@ Extinction weakens a conditioned response by presenting its cue without the stat
 
 **Not to be confused with:** Trigger removal (removal cancels the cue by declaration, and one later demonstration of non-response is still removal; label extinction when repeated presentations of the cue without its old response do the work); Counterconditioning (that pairs the cue with a new incompatible response; extinction presents it without its old outcome); Semantic satiation (satiation repeats a word until its meaning blurs; extinction repeatedly presents a previously effective cue without its old response); Expiry clause (expiry sets an end time in advance; extinction is the repeated unpaired presentation itself).
 
-**Evidence:** experimental. Extinction is well established, as are spontaneous recovery, renewal in the original context and rapid reacquisition, so a faded response should not be assumed gone; its use to retire hypnotic triggers has not been studied directly. Source: Pavlov, Conditioned Reflexes (1927).
+**Evidence:** experimental. Extinction is well established, as are spontaneous recovery, renewal in the original context and rapid reacquisition, so a faded response should not be assumed gone; its use to retire hypnotic triggers has not been studied directly. Tested in another setting (persuasion, learning or memory research) and borrowed. Source: Pavlov, Conditioned Reflexes (1927).
 
-**Why it works:** Classical conditioning, Habituation, Prediction error, Response expectancy theory.
+**Why it works:** Classical conditioning, Habituation, Prediction error.
 
 **Consent:** Tell the listener an extinguished response can return after a break or a new pairing, so they do not treat it as permanently removed.
 
@@ -5388,9 +5819,11 @@ Also called: instrumental conditioning, Skinnerian conditioning, learning by con
 
 The operant family covers every device built on a contingency: if the listener does X, Y follows. It differs from classical conditioning, where a cue is paired with a state regardless of what the listener does. Here the listener's own response comes first and the consequence comes after. The family also holds the two operations that change how much a consequence is worth (deprivation and satiation) and the ways of arranging consequences over time (shaping, schedules, chains, tokens).
 
-**Choosing:** First name the response you want and make sure the script can tell when it happens; in a recording you cannot see the listener, so reward responses you have just instructed or that are near-certain. To build a new response, use shaping with positive reinforcement and praise, a marker signal for precise timing, then thin to intermittent reinforcement so it lasts. To set up an exchange, use the earn-it contingency or points and tokens. To change how much a reward is worth, use deprivation and avoid satiation. Use negative reinforcement, punishment and response cost sparingly and only inside agreed limits. Pairing a cue with a state without any contingency belongs to classical-conditioning, and installed cues belong to triggers-anchors.
+**Choosing:** First name the response you want and make sure the script can tell when it happens; in a recording you cannot see the listener, so reward responses you have just instructed or that are near-certain. To build a new response, use shaping with positive reinforcement and praise, a marker signal for precise timing, then thin to intermittent reinforcement so it lasts. To set up an exchange, use the Premack principle or token economy. To change how much a reward is worth, use deprivation and avoid satiation. Use negative reinforcement, punishment and response cost sparingly and only inside agreed limits. Pairing a cue with a state without any contingency belongs to classical-conditioning, and installed cues belong to triggers-anchors.
 
 **Not to be confused with:** Classical conditioning (pairs a cue with a state regardless of what the listener does; no if-you-do-X contingency); Triggers and anchors (installs a cue that evokes a response; the operant family manages what follows the response); Compliance and commitment (builds agreement through commitment and consistency, not through consequences).
+
+**Aims at:** going along further, doing what is asked now.
 
 **Why it works:** Motivating operations, Operant conditioning, Variable-ratio schedules.
 
@@ -5415,9 +5848,11 @@ Positive reinforcement is adding something wanted immediately after a response, 
 
 **Not to be confused with:** Pairing (pairing presents the good feeling alongside a cue whatever the listener does; reinforcement gives it only after a response); Contingent suggestion (a contingent suggestion hangs the wanted response on something that is happening anyway ('as you breathe out, you relax'); in reinforcement the listener's own act is the condition and what follows is a payoff for it); Ratification (ratification confirms that a response is happening and real; reinforcement adds a wanted consequence for it); Negative reinforcement (negative reinforcement removes something unpleasant; positive reinforcement adds something wanted).
 
-**Evidence:** experimental. Reinforcement of observed behavior is very well established; a recorded reward that cannot be made contingent on what the listener actually did is an approximation that has not been tested. Source: Skinner, Science and Human Behavior (1953).
+**Evidence:** experimental. Reinforcement of observed behavior is very well established; a recorded reward that cannot be made contingent on what the listener actually did is an approximation that has not been tested. Tested in another setting (persuasion, learning or memory research) and borrowed. Source: Skinner, Science and Human Behavior (1953).
 
-**Why it works:** Conditional regard, Intermittent reinforcement, Operant conditioning, Prediction error, Response expectancy theory, Variable-ratio schedules.
+**Aims at:** going along further.
+
+**Why it works:** Conditional regard, Intermittent reinforcement, Operant conditioning, Prediction error, Variable-ratio schedules.
 
 
 ##### Praise *(variant)*
@@ -5436,9 +5871,11 @@ Praise is positive reinforcement delivered as verbal approval immediately after 
 
 **Spot it by:** evaluation of a completed response: 'well done', 'you did that perfectly', 'you're doing so well'; approval of the listener: 'good boy/girl', 'I'm proud of you', 'I'm pleased'; 'good' or 'very good' extended with what was done well: 'good, just like that breath'; approval placed immediately after the wanted response.
 
-**Not to be confused with:** Ratification (ratification confirms the response is happening; praise judges the listener as having done well); Labeling (labeling assigns a standing trait to get matching behavior later; praise rewards one response just made); Affection flooding (affection flooding is heavy approval given up front, not contingent on any response).
+**Not to be confused with:** Ratification (ratification confirms the response is happening; praise judges the listener as having done well); Labeling (labeling assigns a standing trait to get matching behavior later; praise rewards one response just made); Love bombing (love bombing is heavy approval given up front, not contingent on any response).
 
-**Evidence:** experimental. Contingent praise raises rates of praised behavior in classroom and clinical studies; its effect depends on the listener valuing the source, and recorded praise for unobserved responses is untested.
+**Evidence:** experimental. Contingent praise raises rates of praised behavior in classroom and clinical studies; its effect depends on the listener valuing the source, and recorded praise for unobserved responses is untested. Tested in another setting (persuasion, learning or memory research) and borrowed. Source: Hall, Lund & Jackson, Effects of teacher attention on study behavior (1968).
+
+**Aims at:** going along further.
 
 **Why it works:** Conditional regard, Injunctive norms, Liking principle, Normative social influence, Operant conditioning.
 
@@ -5463,7 +5900,9 @@ Pleasure as reward is positive reinforcement where the reward is a suggested bod
 
 **Evidence:** practitioner-lore. Suggested sensations are a documented hypnotic response, but no controlled work shows that a suggested pleasure acts as a reinforcer for the behavior it follows.
 
-**Why it works:** Evaluative conditioning, Operant conditioning, Response expectancy theory.
+**Aims at:** going along further, arousal or pleasure.
+
+**Why it works:** Evaluative conditioning, Operant conditioning.
 
 **Consent:** When the reward is attached to obedience in general and suggested to continue after the session, say so in the description and give it a scope.
 
@@ -5486,7 +5925,9 @@ A marker is a short, unmistakable signal that has first been paired with reward 
 
 **Not to be confused with:** Sound trigger (a sound trigger comes before the response and evokes it; a marker comes after the response and rewards it); Praise (praise carries approval in its meaning and varies in wording; a marker is one fixed signal whose value comes from pairing); Ratification (ratification confirms a response in ordinary words; a marker is a trained signal backed by reward).
 
-**Evidence:** experimental. Conditioned reinforcement is well established; animal studies comparing a clicker with prompt primary reward alone are mixed, and marker use in recorded hypnosis is practitioner lore. Source: Karen Pryor, Don't Shoot the Dog!: The Art of Teaching and Training, Sunshine Books (1984).
+**Evidence:** experimental. Conditioned reinforcement is well established; animal studies comparing a clicker with prompt primary reward alone are mixed, and marker use in recorded hypnosis is practitioner lore. Tested in another setting (persuasion, learning or memory research) and borrowed. Source: Karen Pryor, Don't Shoot the Dog!: The Art of Teaching and Training, Sunshine Books (1984).
+
+**Aims at:** going along further.
 
 **Why it works:** Classical conditioning, Operant conditioning.
 
@@ -5509,7 +5950,9 @@ Negative reinforcement strengthens a response by removing or preventing somethin
 
 **Not to be confused with:** Punishment (punishment adds something unpleasant after an unwanted response to reduce it; negative reinforcement removes something unpleasant to increase a wanted one); Fear then relief (fear-then-relief uses the relieved moment to slip in a request; here relief is the consequence of the response itself); Tense-and-release (tense-and-release is a relaxation method using muscle contrast, with no contingency on compliance).
 
-**Evidence:** experimental. Escape and avoidance learning are well established; relief that is only suggested in a recording has not been studied as a reinforcer. Source: Skinner, Science and Human Behavior (1953).
+**Evidence:** experimental. Escape and avoidance learning are well established; relief that is only suggested in a recording has not been studied as a reinforcer. Tested in another setting (persuasion, learning or memory research) and borrowed. Source: Skinner, Science and Human Behavior (1953).
+
+**Aims at:** going along further, doing what is asked now.
 
 **Why it works:** Contrast effect, Motivating operations, Operant conditioning.
 
@@ -5534,7 +5977,9 @@ Punishment is a consequence that reduces the response it follows. In its plain f
 
 **Not to be confused with:** Negative reinforcement (negative reinforcement increases a response by ending something unpleasant; punishment decreases a response by adding it); Differential reinforcement (there the unwanted response only goes unrewarded; punishment adds something unpleasant for it); Humiliation (humiliation uses shame as emotional charge and need not be contingent on any lapse); Fear of leaving (fear of leaving attaches dread to stopping the relationship or practice, not to one specified response).
 
-**Evidence:** experimental. Punishment suppresses behavior in controlled studies, but with known side effects (avoidance, emotional responding, recovery when it stops); suggested or self-applied punishment from a script is unstudied. Source: Azrin & Holz, Punishment, in Honig (ed.), Operant Behavior: Areas of Research and Application (1966).
+**Evidence:** experimental. Punishment suppresses behavior in controlled studies, but with known side effects (avoidance, emotional responding, recovery when it stops); suggested or self-applied punishment from a script is unstudied. Tested in another setting (persuasion, learning or memory research) and borrowed. Source: Azrin & Holz, Punishment, in Honig (ed.), Operant Behavior: Areas of Research and Application (1966).
+
+**Aims at:** doing what is asked now, acting on it later.
 
 **Why it works:** Conditional regard, Operant conditioning, Psychological reactance.
 
@@ -5559,7 +6004,9 @@ Response cost is punishment by removal: a lapse costs the listener points, a pri
 
 **Not to be confused with:** Punishment (plain punishment adds something unpleasant or extra work; response cost removes something already held); Time-out (time-out suspends the chance to earn or receive rewards for a stated period; response cost takes back a specific thing already earned); Deprivation (deprivation withholds in advance to raise a reward's value; response cost removes as a consequence of a lapse); Extinction (extinction simply stops delivering the outcome; response cost takes back what was already given).
 
-**Evidence:** experimental. Response cost reduces target behavior in token-economy and classroom studies; nothing is known about self-applied penalties prescribed by a recording. Source: Weiner, Some effects of response cost upon human operant behavior, Journal of the Experimental Analysis of Behavior (1962).
+**Evidence:** experimental. Response cost reduces target behavior in token-economy and classroom studies; nothing is known about self-applied penalties prescribed by a recording. Tested in another setting (persuasion, learning or memory research) and borrowed. Source: Weiner, Some effects of response cost upon human operant behavior, Journal of the Experimental Analysis of Behavior (1962).
+
+**Aims at:** doing what is asked now, acting on it later.
 
 **Why it works:** Operant conditioning, Sunk-cost effect.
 
@@ -5584,7 +6031,9 @@ Punishment by a fixed interval in which nothing good can be earned or received: 
 
 **Not to be confused with:** Response cost (response cost takes back something already held (points, a streak); time-out removes the chance to receive anything for a period and takes nothing back); Extinction (extinction stops rewarding one response with no end date and no announcement; time-out is a brief, bounded suspension of all reward after a lapse); Deprivation (deprivation withholds in advance to raise a reward's value; time-out withholds afterwards as a consequence); Hot and cold (hot-and-cold withdraws warmth unpredictably to tighten attachment; time-out follows a stated rule, has a stated length and ends on schedule).
 
-**Evidence:** experimental. Time-out from positive reinforcement reduces target behavior in controlled studies, mostly with children and when the surrounding setting is rewarding; a self-applied or scripted time-out in a recording is unstudied.
+**Evidence:** experimental. Time-out from positive reinforcement reduces target behavior in controlled studies, mostly with children and when the surrounding setting is rewarding; a self-applied or scripted time-out in a recording is unstudied. Tested in another setting (persuasion, learning or memory research) and borrowed. Source: Solnick, Rincover & Peterson, Some determinants of the reinforcing and punishing effects of timeout (1977).
+
+**Aims at:** doing what is asked now, going along further.
 
 **Why it works:** Conditional regard, Contrast effect, Operant conditioning, Rejection sensitivity.
 
@@ -5609,7 +6058,9 @@ Shaping builds a response the listener cannot yet produce by reinforcing success
 
 **Not to be confused with:** Compliance ladder (the ladder relies on consistency with earlier agreements; shaping relies on a reward criterion that moves); Graded escalation (graded escalation asks for more each time; shaping is the reinforcement of each approximation along the way); Behavior chaining (chaining links several different responses into a sequence; shaping refines one response).
 
-**Evidence:** experimental. Shaping is a core, well-tested procedure when a trainer observes each approximation; a fixed script cannot adjust the criterion to the listener, and that version is untested. Source: Skinner, Science and Human Behavior (1953).
+**Evidence:** experimental. Shaping is a core, well-tested procedure when a trainer observes each approximation; a fixed script cannot adjust the criterion to the listener, and that version is untested. Tested in another setting (persuasion, learning or memory research) and borrowed. Source: Skinner, Science and Human Behavior (1953).
+
+**Aims at:** going along further.
 
 **Why it works:** Operant conditioning.
 
@@ -5634,7 +6085,9 @@ Intermittent reinforcement delivers the reward after some occurrences of the res
 
 **Not to be confused with:** Hot and cold (hot-and-cold alternates warmth with coldness or hostility in a relationship; an intermittent schedule only omits some rewards); Extinction (extinction stops the reward entirely so the response fades; an intermittent schedule keeps paying occasionally so it persists); Anticipation (anticipation announces something coming and delays it once; a schedule governs reward across many responses).
 
-**Evidence:** experimental. Schedule effects and resistance to extinction are robust in laboratory work; in a fixed recording the 'random' schedule is the same on every listen, and its effect there is untested. Source: Ferster & Skinner, Schedules of Reinforcement (1957).
+**Evidence:** experimental. Schedule effects and resistance to extinction are robust in laboratory work; in a fixed recording the 'random' schedule is the same on every listen, and its effect there is untested. Tested in another setting (persuasion, learning or memory research) and borrowed. Source: Ferster & Skinner, Schedules of Reinforcement (1957).
+
+**Aims at:** going along further.
 
 **Why it works:** Intermittent reinforcement, Operant conditioning, Prediction error, Variable-ratio schedules.
 
@@ -5659,7 +6112,9 @@ Differential reinforcement puts two responses on different consequences: the wan
 
 **Not to be confused with:** Punishment (punishment adds an unpleasant consequence for the unwanted response; here the unwanted response just goes unrewarded); Extinction (extinction only withholds what used to follow; differential reinforcement withholds from one response and rewards another in the same passage); Discrimination (discrimination restricts a response to one cue or setting; differential reinforcement chooses between two responses); Thought replacement (thought replacement instructs a swap directly; differential reinforcement arranges consequences so the swap pays).
 
-**Evidence:** experimental. DRA, DRI and DRO are standard, well-tested procedures in applied behavior analysis with an observer delivering consequences; script-delivered versions are untested.
+**Evidence:** experimental. DRA, DRI and DRO are standard, well-tested procedures in applied behavior analysis with an observer delivering consequences; script-delivered versions are untested. Tested in another setting (persuasion, learning or memory research) and borrowed. Source: Vollmer & Iwata, Differential reinforcement as treatment for behavior disorders: Procedural and functional variations (1992).
+
+**Aims at:** going along further.
 
 **Why it works:** Operant conditioning.
 
@@ -5680,20 +6135,22 @@ A behavior chain is a sequence of distinct responses in which each completed ste
 
 **Spot it by:** 'and that is your signal to', 'which leads into', 'tells you to'; three or more distinct acts given in a fixed order; 'always in that order', 'each step leads to the next'; 'then ... then ... then ...' ending in a single reward; a completed act named as the start condition for the next act.
 
-**Not to be confused with:** Chaining anchors (chaining anchors links installed cues and states; behavior chaining links the listener's own acts); Habit stacking (habit stacking attaches a new behavior to an existing daily routine; behavior chaining links distinct acts so completion of each cues the next); Contingent suggestion (a contingent suggestion ties one response to an ongoing or certain event; a behavior chain links successive acts); Shaping (shaping moves the criterion on one response; chaining joins different responses end to end).
+**Not to be confused with:** Chaining anchors (chaining anchors links installed cues and states; behavior chaining links the listener's own acts); Implementation intention (implementation intention attaches a new behavior to an existing daily routine; behavior chaining links distinct acts so completion of each cues the next); Contingent suggestion (a contingent suggestion ties one response to an ongoing or certain event; a behavior chain links successive acts); Shaping (shaping moves the criterion on one response; chaining joins different responses end to end).
 
-**Evidence:** experimental. Forward and backward chaining are established teaching procedures for observed behavior; chains installed by spoken description alone have not been studied.
+**Evidence:** experimental. Forward and backward chaining are established teaching procedures for observed behavior; chains installed by spoken description alone have not been studied. Tested in another setting (persuasion, learning or memory research) and borrowed. Source: Slocum & Tiger, An assessment of the efficiency of and child preference for forward and backward chaining (2011).
+
+**Aims at:** a cue firing.
 
 **Why it works:** Automaticity, Implementation intentions, Operant conditioning.
 
 **Consent:** A chain meant to run by itself after the session is a posthypnotic routine; describe it up front and say how to drop it.
 
 
-#### Earn-it contingency *(unit)*
+#### Premack principle *(unit)*
 
-Also called: Premack principle, first-then, permission as reward, grandma's rule, earn it.
+Also called: first-then, permission as reward, grandma's rule, earn it, earn-it contingency.
 
-The earn-it contingency uses an activity as the reward: access to a preferred activity is granted only after a less preferred one is done. It differs from ordinary positive reinforcement in that the reward is a thing the listener gets to do, usually by permission, not a thing they receive. The wording is a first-then rule. Premack's finding was that a more probable behavior will reinforce a less probable one.
+The Premack principle uses an activity as the reward: access to a preferred activity is granted only after a less preferred one is done. It differs from ordinary positive reinforcement in that the reward is a thing the listener gets to do, usually by permission, not a thing they receive. The wording is a first-then rule. Premack's finding was that a more probable behavior will reinforce a less probable one.
 
 **How:** Find the thing the listener already wants at that moment: to rest, to sink deeper, to open their eyes, to hear the next part. Put the wanted response in front of it as a plain first-then rule, and keep the first part short and doable. Then grant the permission clearly and at once. It fails if the listener can simply take the wanted activity anyway, so use it where the script controls access or where the listener has agreed to wait for permission.
 
@@ -5707,16 +6164,18 @@ The earn-it contingency uses an activity as the reward: access to a preferred ac
 
 **Not to be confused with:** Pleasure gated on compliance (that variant belongs to tease and denial and gates built-up release; the earn-it rule is the general first-then form with any wanted activity); Implied directive (an implied directive makes an inner response signal itself by a movement; no wanted activity is being earned); Contingent suggestion (a contingent suggestion links a response to something already happening; here a wanted activity is withheld until a task is done).
 
-**Evidence:** experimental. Activity reinforcement is well supported, though later work (response deprivation) shows what matters is restricting access below baseline, not simply which activity is preferred. Source: David Premack, Toward Empirical Behavior Laws: I. Positive Reinforcement, Psychological Review (1959).
+**Evidence:** experimental. Activity reinforcement is well supported, though later work (response deprivation) shows what matters is restricting access below baseline, not simply which activity is preferred. Tested in another setting (persuasion, learning or memory research) and borrowed. Source: David Premack, Toward Empirical Behavior Laws: I. Positive Reinforcement, Psychological Review (1959).
+
+**Aims at:** doing what is asked now.
 
 **Why it works:** Effort justification, Motivating operations, Operant conditioning.
 
 **Consent:** Rules that gate everyday activities on tasks outside the session should be agreed in advance and time-limited.
 
 
-#### Points and tokens *(unit)*
+#### Token economy *(unit)*
 
-Also called: token economy, score, streak, points system, gold stars, levels.
+Also called: score, streak, points system, gold stars, points and tokens.
 
 A token is a symbol given right after the response that has value only because it can be exchanged for, or counts toward, a real reward. Tokens bridge the gap between a response now and a reward later, and they make progress countable. A system needs three parts: what earns a token, what tokens buy or unlock, and who keeps count. A streak is a token system where the token is an unbroken run of days.
 
@@ -5732,7 +6191,9 @@ A token is a symbol given right after the response that has value only because i
 
 **Not to be confused with:** Marker signal (a marker signal marks the moment and is not saved up; tokens accumulate and are exchanged); Depth scale (a depth scale puts a number on the state, not on rewards earned); Sunk-cost appeal (the sunk-cost appeal cites past investment as a reason to continue; a token system is the counting itself).
 
-**Evidence:** experimental. Token economies change behavior reliably in supervised settings; effects often fade when the system is withdrawn, and self-counted points from a recording are untested. Source: Ayllon & Azrin, The Token Economy (1968).
+**Evidence:** experimental. Token economies change behavior reliably in supervised settings; effects often fade when the system is withdrawn, and self-counted points from a recording are untested. Tested in another setting (persuasion, learning or memory research) and borrowed. Source: Ayllon & Azrin, The Token Economy (1968).
+
+**Aims at:** going along further.
 
 **Why it works:** Commitment and consistency, Operant conditioning, Self-determination theory, Sunk-cost effect, Variable-ratio schedules.
 
@@ -5757,7 +6218,9 @@ Deprivation is a motivating operation: restricting access to a reward raises its
 
 **Not to be confused with:** Tease and denial (tease and denial actively raises desire and then withholds satisfaction; deprivation is the withholding alone, with any reward); Response cost (response cost takes something away because of a lapse; deprivation withholds in advance to raise value); Anticipation (anticipation announces and delays an event; deprivation restricts access to a reward the listener already knows).
 
-**Evidence:** experimental. Deprivation reliably raises the reinforcing value of food, attention and activities in controlled studies; the effect of merely announcing that praise or a feeling is being withheld is untested. Source: Skinner, Science and Human Behavior (1953).
+**Evidence:** experimental. Deprivation reliably raises the reinforcing value of food, attention and activities in controlled studies; the effect of merely announcing that praise or a feeling is being withheld is untested. Tested in another setting (persuasion, learning or memory research) and borrowed. Source: Skinner, Science and Human Behavior (1953).
+
+**Aims at:** a feeling.
 
 **Why it works:** Motivating operations, Operant conditioning, Scarcity principle.
 
@@ -5782,7 +6245,9 @@ Satiation is the opposite motivating operation to deprivation: free or repeated 
 
 **Not to be confused with:** Reverse psychology (reverse psychology instructs the opposite of the desired response in expectation of resistance; satiation calls for engaging in a behavior until its pull fades); Semantic satiation (semantic satiation repeats one word until it loses meaning; this repeats a reward or behavior until it loses value); Extinction (extinction withholds what used to follow a response; satiation supplies an outcome until it loses value); Wearing down (wearing down outlasts the listener's opposition; satiation uses up the value of a reward or urge).
 
-**Evidence:** experimental. Satiation lowering reinforcer value is well established, and stimulus satiation and negative practice have clinical reports of mixed quality; deliberate satiation delivered by script is untested. Source: Skinner, Science and Human Behavior (1953).
+**Evidence:** experimental. Satiation lowering reinforcer value is well established, and stimulus satiation and negative practice have clinical reports of mixed quality; deliberate satiation delivered by script is untested. Tested in another setting (persuasion, learning or memory research) and borrowed. Source: Skinner, Science and Human Behavior (1953).
+
+**Aims at:** acting on it later, quiet mind.
 
 **Why it works:** Habituation, Motivating operations, Operant conditioning.
 
@@ -5805,7 +6270,9 @@ Self-administered reinforcement hands delivery of the reward to the listener: th
 
 **Not to be confused with:** Affirmations (affirmations are repeated on a schedule whatever the listener did; self-reward is given only after the behavior); Self-policing (self-policing has the listener watch for and report lapses; self-reinforcement has them reward successes); Internal-event trigger (an internal-event trigger makes a thought or feeling the cue for a response; here the listener's response is followed by a self-given reward).
 
-**Evidence:** experimental. Self-reward is a studied component of self-management programs with positive results, though behavior analysts dispute whether it is true reinforcement or works through self-monitoring and commitment.
+**Evidence:** experimental. Self-reward is a studied component of self-management programs with positive results, though behavior analysts dispute whether it is true reinforcement or works through self-monitoring and commitment. Tested in another setting (persuasion, learning or memory research) and borrowed. Source: Bandura & Perloff, Relative efficacy of self-monitored and externally imposed reinforcement systems (1967).
+
+**Aims at:** acting on it later.
 
 **Why it works:** Implementation intentions, Operant conditioning, Self-determination theory.
 
@@ -5828,9 +6295,11 @@ A contingency in which the consequence for one person is set by the behavior of 
 
 **Spot it by:** 'when everyone has', 'once all of you', 'if the whole group', 'only when every one of you'; a reward or unlock stated for 'all of you', 'the group', 'the team', 'you both'; one person's outcome tied to another's act: 'if your partner ..., you ...'; a group total or shared goal: 'together you need', 'the group's count'; instructions to check on, remind or encourage other members; 'don't let the others down', 'they are counting on you'.
 
-**Not to be confused with:** Social proof (social proof reports what others do as a guide; a group contingency makes the listener's outcome depend on what others do); Points and tokens (a token economy counts one listener's own responses toward that listener's own reward; here the count is across people); Unity (unity invokes shared identity with no consequence attached; a group contingency attaches a stated reward or cost).
+**Not to be confused with:** Social proof (social proof reports what others do as a guide; a group contingency makes the listener's outcome depend on what others do); Token economy (a token economy counts one listener's own responses toward that listener's own reward; here the count is across people); Unity (unity invokes shared identity with no consequence attached; a group contingency attaches a stated reward or cost).
 
-**Evidence:** experimental. Group contingencies change behavior reliably in supervised classrooms and similar settings; their use in recordings or online communities, where nobody verifies the count, is untested. Source: Barrish, Saunders & Wolf, Good behavior game: Effects of individual contingencies for group consequences on disruptive behavior in a classroom (1969).
+**Evidence:** experimental. Group contingencies change behavior reliably in supervised classrooms and similar settings; their use in recordings or online communities, where nobody verifies the count, is untested. Tested in another setting (persuasion, learning or memory research) and borrowed. Source: Barrish, Saunders & Wolf, Good behavior game: Effects of individual contingencies for group consequences on disruptive behavior in a classroom (1969).
+
+**Aims at:** going along further.
 
 **Why it works:** Injunctive norms, Normative social influence, Operant conditioning, Unity principle.
 
@@ -5847,6 +6316,8 @@ This family covers the life of a cue: making it (anchoring, trigger installation
 
 **Not to be confused with:** Classical conditioning (that family is about pairing as a learning process; this one is about the named cue a script sets up and manages); Posthypnotic suggestion (a suggestion form for any after-session response; a trigger is the cue-bound case with its own install, test and removal steps).
 
+**Aims at:** a cue firing.
+
 **Why it works:** Anchoring (NLP), Classical conditioning, Implementation intentions, Posthypnotic suggestion, Response expectancy theory.
 
 **Consent:** Everything in this family is meant to work after the session, so the listener should know before listening what cue is installed, what it does, who can fire it and how it ends.
@@ -5854,7 +6325,7 @@ This family covers the life of a cue: making it (anchoring, trigger installation
 
 #### Anchoring *(unit)*
 
-Also called: NLP anchoring, anchor, state anchor, setting an anchor, resource anchor.
+Also called: NLP anchoring, anchor, state anchor, setting an anchor, resource anchor, kinesthetic anchor, self-touch anchor.
 
 Anchoring ties a cue to a state the listener is having right now. The state comes first and the cue is applied at its peak, usually more than once. It differs from trigger installation, which states a rule about a future response and does not need the state to be present.
 
@@ -5868,13 +6339,13 @@ Anchoring ties a cue to a state the listener is having right now. The state come
 
 **Spot it by:** 'as that feeling peaks', 'at its strongest', 'when it is at its fullest' followed by a cue instruction; 'press your thumb and finger together', 'touch your wrist', 'say the word ... to yourself' during a described state; the words 'anchor', 'anchored', 'anchor this feeling'; state elicitation ('remember a time when...') immediately before a gesture or word instruction; 'hold... and release' timing around the cue.
 
-**Not to be confused with:** Trigger installation (installation declares a cue-response rule in words ('whenever X, you Y'); anchoring has the cue applied while the state is live. A passage that does both gets both labels); Touch / gesture trigger (that is a stated when-then rule whose cue is a touch or gesture; a touch applied at the peak of a live state with no rule stated is anchoring); Pairing (pairing is the general repeated co-presentation of cue and state; anchoring is the specific peak-timed, usually listener-applied form); Reference point (that is the judgment bias from a reference number, unrelated to state cues).
+**Not to be confused with:** Trigger installation (installation declares a cue-response rule in words ('whenever X, you Y'); anchoring has the cue applied while the state is live. A passage that does both gets both labels); Physical trigger (that is a stated when-then rule whose cue is a touch or gesture; a touch applied at the peak of a live state with no rule stated is anchoring); Pairing (pairing is the general repeated co-presentation of cue and state; anchoring is the specific peak-timed, usually listener-applied form); Numeric anchoring (that is the judgment bias from a reference number, unrelated to state cues).
 
 **Evidence:** practitioner-lore. Cue-state association is real conditioning, but NLP's claim that one or a few peak-timed pairings give a reliable, lasting state switch has not been shown in controlled studies. Source: Richard Bandler and John Grinder, Frogs into Princes: Neuro Linguistic Programming, Real People Press (1979).
 
-**Why it works:** Anchoring (NLP), Classical conditioning, Response expectancy theory, State-dependent memory.
+**Aims at:** a cue firing.
 
-**Consent:** The anchor is meant to work after the session, so say plainly what state is being tied to what cue.
+**Why it works:** Anchoring (NLP), Classical conditioning, State-dependent memory.
 
 
 #### Trigger installation *(unit)*
@@ -5893,16 +6364,16 @@ Trigger installation is a posthypnotic suggestion in rule form: it names one cue
 
 **Spot it by:** 'whenever I say...', 'each time you hear...', 'every time you see...' followed by a response; 'from now on', 'from this moment', 'in the future' before a cue-response rule; a quoted or capitalized word or phrase named as a cue; 'automatically', 'instantly', 'without thinking', 'all on its own' attached to the response; the words 'trigger', 'cue', 'signal', 'keyword'; the same when-then rule restated several times in close succession.
 
-**Not to be confused with:** Anchoring (anchoring attaches the cue during a live peak state; installation states the rule in words); Posthypnotic suggestion (the broader form; label it alone when the later response has no discrete, reusable cue (a time, a general change). A cue set up only for use inside the session is installation without being posthypnotic); Contingent suggestion (ties a response to something already going on in the session (the breath, the voice, a count) and names no cue for anyone to deliver later; installation names a discrete cue and says it will work from now on); Habit stacking (also a when-then sentence, but the response is a deliberate act the listener plans to carry out; an installed response is worded as happening by itself).
+**Not to be confused with:** Anchoring (anchoring attaches the cue during a live peak state; installation states the rule in words); Posthypnotic suggestion (the broader form; label it alone when the later response has no discrete, reusable cue (a time, a general change). A cue set up only for use inside the session is installation without being posthypnotic); Contingent suggestion (ties a response to something already going on in the session (the breath, the voice, a count) and names no cue for anyone to deliver later; installation names a discrete cue and says it will work from now on); Implementation intention (also a when-then sentence, but the response is a deliberate act the listener plans to carry out; an installed response is worded as happening by itself).
 
 **Evidence:** clinical-tradition. Cued posthypnotic responding is documented in laboratory and clinical work, mainly in highly hypnotizable subjects; how long it lasts and how well it works from recordings for ordinary listeners is not established.
 
-**Why it works:** Anchoring (NLP), Classical conditioning, Direct verbal suggestion, Hypnotizability, Implementation intentions, Posthypnotic suggestion, Response expectancy theory.
+**Aims at:** a cue firing.
 
-**Consent:** It persists after the session; the listener should agree to the cue and response beforehand and be told how it is limited and removed.
+**Why it works:** Anchoring (NLP), Classical conditioning, Direct verbal suggestion, Hypnotizability, Implementation intentions, Posthypnotic suggestion.
 
 
-##### Trigger word / phrase *(variant)*
+##### Trigger word *(variant)*
 
 Also called: keyword, command word, trigger phrase, cue word.
 
@@ -5922,7 +6393,9 @@ A trigger whose cue is language: a single word or a fixed short phrase. It is th
 
 **Evidence:** clinical-tradition. Verbal cues for posthypnotic responses are standard in the clinical and experimental literature; reliability outside highly responsive, practiced listeners is unmeasured.
 
-**Why it works:** Classical conditioning, Mere-exposure effect, Posthypnotic suggestion, Response expectancy theory.
+**Aims at:** a cue firing.
+
+**Why it works:** Classical conditioning, Mere-exposure effect, Posthypnotic suggestion.
 
 **Consent:** Pick a word that will not fire by accident in daily life, and tell the listener what it is before the session.
 
@@ -5943,18 +6416,20 @@ A trigger whose cue is a sound with no words. Because the sound carries no meani
 
 **Spot it by:** 'snap', 'click', 'bell', 'chime', 'tone', 'gong', 'clap' inside a when-then rule; bracketed or parenthesized sound directions: [snap], (bell), *click*; 'when you hear the sound of...', 'that sound means...', 'each time it rings'; 'on the snap', 'at the sound'.
 
-**Not to be confused with:** Sound effects (that is the production choice of using sounds; this is a sound given a stated response); Marker signal (a marker signal says 'that was right' after a response; a sound trigger comes before and causes the response); Metronome / steady beat (a continuous beat for pacing, not a discrete cue with a response).
+**Not to be confused with:** Sound effects (that is the production choice of using sounds; this is a sound given a stated response); Marker signal (a marker signal says 'that was right' after a response; a sound trigger comes before and causes the response); Metronome (a continuous beat for pacing, not a discrete cue with a response).
 
 **Evidence:** practitioner-lore. Sound cues are ordinary conditioned stimuli and a stage and recording staple, but no controlled work shows a snap or bell does more than a spoken cue.
 
-**Why it works:** Classical conditioning, Orienting response, Posthypnotic suggestion, Response expectancy theory.
+**Aims at:** a cue firing.
+
+**Why it works:** Classical conditioning, Orienting response, Posthypnotic suggestion.
 
 **Consent:** Common sounds occur outside the session, so limit the trigger to the recording or the speaker and say so.
 
 
-##### Touch / gesture trigger *(variant)*
+##### Physical trigger *(variant)*
 
-Also called: kinesthetic anchor, self-touch anchor, gesture trigger, posture trigger, worn-object trigger, collar.
+Also called: gesture trigger, posture trigger, worn-object trigger, collar, touch trigger.
 
 A trigger whose cue is felt in or done with the body: pressing two fingers together, a hand on the chest, kneeling, putting on a ring or collar. In recordings the listener applies it themselves; in person the hypnotist may. It is the usual cue type for self-use because the listener carries it everywhere.
 
@@ -5971,6 +6446,8 @@ A trigger whose cue is felt in or done with the body: pressing two fingers toget
 **Not to be confused with:** Anchoring (anchoring applies a touch at the peak of a live state without stating a rule; label this only when a when-then rule names the touch, gesture, posture or object as the cue. A passage that anchors and then states the rule gets both); Physical drop deepener (a limb drop used once to deepen, with no standing cue for later); Imagined ritual (an imagined or one-time act that stands for the change, not a reusable cue).
 
 **Evidence:** practitioner-lore. Self-applied cue gestures are used in clinical self-hypnosis and relaxation training, but the NLP claims for kinesthetic anchors have not been independently confirmed.
+
+**Aims at:** a cue firing.
 
 **Why it works:** Anchoring (NLP), Classical conditioning, Posthypnotic suggestion, State-dependent memory.
 
@@ -5993,11 +6470,13 @@ A trigger whose cue is recognized by its look, not its wording: a symbol, a colo
 
 **Spot it by:** 'whenever you see', 'when you look at', 'each time I show you' followed by a specific image, symbol or object and a response; named colors, shapes, symbols or pictures inside a when-then rule; 'on your screen', 'this image', 'this symbol', 'the picture of'; 'when I show you', 'when I hold up', 'when you display': someone deliberately presents the image.
 
-**Not to be confused with:** Trigger word / phrase (a word is a trigger word in any medium, including text on a screen; label this only when the cue is recognized by its look, not its wording); Everyday-cue trigger (that uses sights the day supplies without anyone deciding ('every red light'); this is one chosen image that the author or listener presents on purpose); Spiral fixation (looking at a visual to induce trance, with no installed response for later); Visuals (the production choice of showing visuals, not a rule tying one to a response).
+**Not to be confused with:** Trigger word (a word is a trigger word in any medium, including text on a screen; label this only when the cue is recognized by its look, not its wording); Everyday-cue trigger (that uses sights the day supplies without anyone deciding ('every red light'); this is one chosen image that the author or listener presents on purpose); Spiral fixation (looking at a visual to induce trance, with no installed response for later); Visuals (the production choice of showing visuals, not a rule tying one to a response).
 
 **Evidence:** practitioner-lore. Visual stimuli condition like any other cue, and visual posthypnotic cues appear in experiments, but the image and text triggers used in online practice have not been studied.
 
-**Why it works:** Attentional capture, Classical conditioning, Posthypnotic suggestion, Response expectancy theory.
+**Aims at:** a cue firing.
+
+**Why it works:** Attentional capture, Classical conditioning, Posthypnotic suggestion.
 
 **Consent:** Images and colors turn up uninvited, so tie the trigger to a specific image and sender and tell the listener what it is.
 
@@ -6018,9 +6497,11 @@ A trigger whose cue is something that will happen anyway: a door opening, a phon
 
 **Spot it by:** 'every time you', 'whenever you', 'each time you' followed by a routine event (open a door, hear your phone, see a clock, sit down); 'throughout your day', 'in your daily life', 'wherever you are'; 'even when I'm not there', 'without anyone saying anything'; common objects or events named as cues: doorways, mirrors, traffic lights, notifications, water.
 
-**Not to be confused with:** Habit stacking (habit stacking attaches a deliberate behavior to a routine; this attaches an automatic state or response); Visual trigger (a specific chosen image shown on purpose, not whatever the day supplies); Generalization (spreading an existing response to more cues, not installing a rule on a named everyday event).
+**Not to be confused with:** Implementation intention (implementation intention attaches a deliberate behavior to a routine; this attaches an automatic state or response); Visual trigger (a specific chosen image shown on purpose, not whatever the day supplies); Generalization (spreading an existing response to more cues, not installing a rule on a named everyday event).
 
 **Evidence:** clinical-tradition. Tying a planned response to an everyday situation has solid support from implementation-intention research for deliberate actions; whether suggested automatic states fire this way from a recording is not tested.
+
+**Aims at:** a cue firing, acting on it later.
 
 **Why it works:** Automaticity, Classical conditioning, Implementation intentions, Posthypnotic suggestion.
 
@@ -6047,6 +6528,8 @@ A trigger whose cue happens inside the listener: a thought, an emotion, a body f
 
 **Evidence:** clinical-tradition. Cueing a coping response to an internal signal is standard in clinical hypnosis and supported for deliberate plans by implementation-intention research; automatic firing from a recording is assumed, not shown.
 
+**Aims at:** a cue firing.
+
 **Why it works:** Automaticity, Implementation intentions, Metacognitive monitoring, Posthypnotic suggestion.
 
 **Consent:** The listener's own thoughts fire it and no one else can see it happen, so they should know exactly which thought or feeling is being linked to what.
@@ -6071,6 +6554,8 @@ A conditional suggestion whose cue is the listener's own thought and whose respo
 **Not to be confused with:** Internal-event trigger (an internal-event trigger can fire any response; this targets thought content and replaces it); Mind-blanking (mind-blanking quiets thought in general; this swaps a specific one); Inner-voice suggestion (inner-voice suggestion changes whose voice thinks, not which thought).
 
 **Evidence:** contested. Thought stopping was a behavior-therapy technique, but suppression research shows trying to stop a thought can make it return more often; replacement with an alternative fares better than stopping alone.
+
+**Aims at:** a cue firing.
 
 **Why it works:** Continued influence effect, Implementation intentions, Ironic process theory, Posthypnotic suggestion.
 
@@ -6097,7 +6582,9 @@ A trigger test delivers the installed cue right after installation and describes
 
 **Evidence:** practitioner-lore. Rehearsing and demonstrating a cued response is universal practice and consistent with expectancy research, but the added effect of an in-session test has not been isolated.
 
-**Why it works:** Automaticity, Classical conditioning, Demand characteristics, Posthypnotic suggestion, Response expectancy theory, Self-perception theory.
+**Aims at:** a cue firing.
+
+**Why it works:** Automaticity, Classical conditioning, Demand characteristics, Posthypnotic suggestion, Self-perception theory.
 
 
 #### Stacking anchors *(unit)*
@@ -6119,6 +6606,8 @@ Stacking ties more than one separately built state or response to a single cue: 
 **Not to be confused with:** Trigger installation (one rule whose response has several parts is still one install; stacking needs a response added to an existing cue, or several separately built states tied to it in turn); Chaining anchors (chaining is a sequence across several cues; stacking is several responses on one cue); Trigger strengthening (strengthening makes the same response stronger; stacking adds different ones); Second-order conditioning (that adds more cues to one response; stacking adds more responses to one cue); Compounding (that declares suggestions strengthen each other, with no shared cue).
 
 **Evidence:** practitioner-lore. A cue can be associated with more than one outcome, but the NLP claim that stacked anchors produce a stronger combined state is untested.
+
+**Aims at:** a cue firing.
 
 **Why it works:** Anchoring (NLP), Classical conditioning, Spreading activation.
 
@@ -6145,6 +6634,8 @@ Chaining anchors links several cue-response pairs in a fixed order, so firing th
 
 **Evidence:** practitioner-lore. Response chains are well established in behavior analysis for trained actions; the NLP procedure of chaining suggested states has no independent test.
 
+**Aims at:** a cue firing.
+
 **Why it works:** Anchoring (NLP), Automaticity, Classical conditioning, Operant conditioning.
 
 **Consent:** The listener should know where the chain ends, since firing the first cue commits them to the whole sequence.
@@ -6170,7 +6661,9 @@ Collapsing anchors fires two anchors for opposed states at the same moment and h
 
 **Evidence:** practitioner-lore. Counterconditioning has experimental support, but this one-pass NLP procedure has not been validated and its claimed mechanism is unproven. Source: Richard Bandler and John Grinder, Frogs into Princes: Neuro Linguistic Programming, Real People Press (1979).
 
-**Why it works:** Anchoring (NLP), Classical conditioning, Response expectancy theory.
+**Aims at:** a feeling.
+
+**Why it works:** Anchoring (NLP), Classical conditioning.
 
 **Consent:** It deliberately calls up an unpleasant state; the listener should agree to that first, and it is not a substitute for treatment of serious distress.
 
@@ -6194,6 +6687,8 @@ A suggestion about the trigger itself: that each firing increases its effect. It
 **Not to be confused with:** Stepwise doubling (there each firing adds a stated amount to the state ('each snap, twice as deep'); here the claim is that the trigger itself works better on later uses); Positive reinforcement (that follows a response with a reward; this only asserts that strength increases); Next-time-deeper suggestion (the same claim applied to future sessions and inductions, not to one trigger); Drill (a drill makes the trigger stronger by actually firing it many times).
 
 **Evidence:** practitioner-lore. Repeated practice does strengthen cued responses and expectancy shapes them, but nothing shows that telling a listener the trigger strengthens itself adds to that.
+
+**Aims at:** expecting it to work, a cue firing.
 
 **Why it works:** Classical conditioning, Illusory truth effect, Posthypnotic suggestion, Response expectancy theory.
 
@@ -6220,7 +6715,7 @@ A clause attached to a trigger that sets its conditions of use: which person or 
 
 **Evidence:** clinical-tradition. Limiting a posthypnotic cue to stated persons and settings is standard safe practice, and posthypnotic responses are known to be context-sensitive; how reliably a written condition holds is not measured.
 
-**Why it works:** Classical conditioning, Posthypnotic suggestion, Response expectancy theory, Self-determination theory.
+**Why it works:** Classical conditioning, Posthypnotic suggestion, Self-determination theory.
 
 **Consent:** This is the clause that keeps a persistent trigger within what was agreed; leaving it out is a safety gap, and widening it later needs fresh agreement.
 
@@ -6245,7 +6740,9 @@ A trigger condition that widens the 'who': a partner, a named person, anyone the
 
 **Evidence:** practitioner-lore. Clinical texts describe transferring rapport or cues to another operator, but whether a recorded trigger works for a third party has not been studied.
 
-**Why it works:** Posthypnotic suggestion, Response expectancy theory, Trust calibration.
+**Aims at:** a cue firing.
+
+**Why it works:** Posthypnotic suggestion, Trust calibration.
 
 **Consent:** It gives other people a way to affect the listener, so the listener must choose who, and must be able to withdraw it.
 
@@ -6270,7 +6767,7 @@ Removal is the explicit cancellation of something installed earlier: the cue is 
 
 **Evidence:** clinical-tradition. Cancelling suggestions before the end of a session is standard procedure in clinical practice and in standardized hypnosis scales; it is assumed to work as other direct suggestions do and is rarely tested on its own.
 
-**Why it works:** Direct verbal suggestion, Posthypnotic suggestion, Response expectancy theory.
+**Why it works:** Direct verbal suggestion, Posthypnotic suggestion.
 
 **Consent:** A listener can ask for removal at any time and should be told beforehand how it is done; a script that says a trigger can never be removed is making a permanence claim, not stating a fact.
 
@@ -6295,7 +6792,7 @@ An expiry clause builds the end into the install: a date, a duration, a number o
 
 **Evidence:** practitioner-lore. Posthypnotic responses tend to weaken over time without renewal, but whether a stated expiry makes a suggestion end on schedule has not been tested.
 
-**Why it works:** Posthypnotic suggestion, Response expectancy theory.
+**Why it works:** Posthypnotic suggestion.
 
 **Consent:** It is a safeguard for persistent suggestions; do not rely on it alone, and offer removal as well.
 
@@ -6309,6 +6806,8 @@ This family covers devices that work through the order of requests and through t
 **Choosing:** Choose by what you already have. If the listener has given nothing yet, start a compliance ladder (yes set for verbal agreement, small physical tasks for acts, foot in the door for one small request before a larger one), or ask for a trial period so that agreeing now costs little. If they have already agreed or acted, point back at it: commitment and consistency, stated commitment, your actions prove it, labeling, sunk-cost appeal. If you expect a refusal, use door in the face, but you are free, or disrupt then reframe; if they are still weighing an offer, use that's not all. Use task assignment, asking permission, asking for a yes and self-persuasion when you want the listener to produce the response themselves. Low-ball hides the full cost and sunk-cost appeal argues from a known bias; keep both out of anything that is not agreed fantasy.
 
 **Not to be confused with:** Social influence (appeals to what other people do or say, not to the listener's own prior agreement); Binds and choices (works through the shape of an offered choice, not through a sequence of agreements); Operant conditioning (changes behavior by what follows it, not by consistency with what came before).
+
+**Aims at:** going along further, doing what is asked now.
 
 **Why it works:** Cognitive dissonance, Commitment and consistency, Foot-in-the-door, Self-perception theory.
 
@@ -6335,7 +6834,9 @@ A graded sequence of requests in which the early ones are almost impossible to r
 
 **Evidence:** clinical-tradition. Ordering suggestions from easy to hard is standard in clinical texts and in suggestibility scales, and the foot-in-the-door effect is experimentally supported, but long multi-step ladders in scripts have not been tested as such.
 
-**Why it works:** Cognitive dissonance, Commitment and consistency, Foot-in-the-door, Mere-agreement effect / acquiescence, Response expectancy theory, Self-perception theory, Task-set inertia.
+**Aims at:** going along further.
+
+**Why it works:** Cognitive dissonance, Commitment and consistency, Foot-in-the-door, Mere-agreement effect / acquiescence, Self-perception theory, Task-set inertia.
 
 **Consent:** The listener should know where the ladder leads before the first rung; a ladder toward an undisclosed end is manipulation.
 
@@ -6360,6 +6861,8 @@ A compliance ladder whose rungs are agreements, spoken or inward. Three or more 
 
 **Evidence:** clinical-tradition. Standard in Ericksonian and sales teaching; a few experiments on agreement momentum support a small effect, but the claim that three yeses reliably carry a fourth is not established. Source: Erickson, Rossi & Rossi, Hypnotic Realities (1976).
 
+**Aims at:** going along further, accepting without arguing.
+
 **Why it works:** Commitment and consistency, Counter-attitudinal processing, Foot-in-the-door, Mere-agreement effect / acquiescence, Pacing and leading, Processing fluency.
 
 
@@ -6381,7 +6884,9 @@ The two-step form of the compliance ladder: one small request that is granted an
 
 **Not to be confused with:** Low-ball (low-ball keeps one request and raises its cost after agreement; FITD makes a second, larger request); Door in the face (opposite order: a large request refused, then a smaller one); Small physical tasks (that is many trivial acts to build a habit of following, not one meaningful small request before a target).
 
-**Evidence:** experimental. Replicated many times; meta-analyses find a real but small average effect that depends on the first request being performed, unpaid and related to the second. Source: Freedman & Fraser, Compliance without pressure: The foot-in-the-door technique (1966).
+**Evidence:** experimental. Replicated many times; meta-analyses find a real but small average effect that depends on the first request being performed, unpaid and related to the second. Tested in another setting (persuasion, learning or memory research) and borrowed. Source: Freedman & Fraser, Compliance without pressure: The foot-in-the-door technique (1966).
+
+**Aims at:** going along further.
 
 **Why it works:** Commitment and consistency, Foot-in-the-door, Self-perception theory.
 
@@ -6408,6 +6913,8 @@ A compliance ladder whose rungs are small bodily acts with no stake. Each act is
 
 **Evidence:** practitioner-lore. Common in stage, street and recorded erotic hypnosis; it is consistent with foot-in-the-door research but has not been tested as a separate technique.
 
+**Aims at:** doing what is asked now, going along further.
+
 **Why it works:** Automaticity, Foot-in-the-door, Self-perception theory, Task-set inertia.
 
 
@@ -6427,9 +6934,11 @@ A compliance ladder stretched over sections of one script or over a series of fi
 
 **Spot it by:** 'a little further', 'one step more', 'more than last time', 'this time' attached to a request; reference to an earlier level as already achieved before a larger ask; numbered levels, stages or parts with rising demands; the same kind of request repeated across sections or files with a larger amount each time (one minute, then two); increments stated as small ('just a bit more', 'only slightly').
 
-**Not to be confused with:** Shaping (shaping rewards successive approximations of one target behavior; escalation enlarges the request); Next-time-deeper suggestion (that predicts future trance will come faster and deeper; escalation raises what the listener is asked to do); Series / curriculum (the series is the container of ordered files; escalation is the rising ask inside it); Wearing down (that persists at the same ask until refusal tires; escalation increases the ask across sections or sessions).
+**Not to be confused with:** Shaping (shaping rewards successive approximations of one target behavior; escalation enlarges the request); Next-time-deeper suggestion (that predicts future trance will come faster and deeper; escalation raises what the listener is asked to do); Series (the series is the container of ordered files; escalation is the rising ask inside it); Wearing down (that persists at the same ask until refusal tires; escalation increases the ask across sections or sessions).
 
 **Evidence:** practitioner-lore. Gradual commitment is well documented in social psychology as a phenomenon, but stepwise escalation across recorded sessions is community practice without direct tests.
+
+**Aims at:** going along further.
 
 **Why it works:** Commitment and consistency, Foot-in-the-door, Habituation, Investment model of commitment, Sunk-cost effect.
 
@@ -6454,7 +6963,9 @@ A two-step request running large to small. The first request is big enough to be
 
 **Not to be confused with:** Foot in the door (runs small to large and depends on the first request being granted, not refused); Contrast (contrast only mentions a larger thing beside the target ('I could ask for an hour. I won't.'); label door in the face only when a refusal or reluctance is voiced between the two requests and the speaker backs down); That's not all (that improves one offer before any answer; this replaces a refused request with a smaller one).
 
-**Evidence:** experimental. Replicated with a small-to-moderate average effect in live requests; whether a scripted, one-sided version with an imagined refusal works is untested. Source: Cialdini et al., Reciprocal concessions procedure for inducing compliance: The door-in-the-face technique (1975).
+**Evidence:** experimental. Replicated with a small-to-moderate average effect in live requests; whether a scripted, one-sided version with an imagined refusal works is untested. Tested in another setting (persuasion, learning or memory research) and borrowed. Source: Cialdini et al., Reciprocal concessions procedure for inducing compliance: The door-in-the-face technique (1975).
+
+**Aims at:** doing what is asked now.
 
 **Why it works:** Anchoring effect (judgment), Contrast effect, Door-in-the-face, Reciprocity principle.
 
@@ -6477,7 +6988,9 @@ Agreement is secured on incomplete terms; the full cost is disclosed only after 
 
 **Not to be confused with:** Foot in the door (FITD makes a second, separate request; low-ball changes the price of the one already accepted); Advance agreement (advance agreement is openly content-blind; low-ball hides part of a specific request); Commitment and consistency (that asks for an act that is plainly an instance of what was agreed; label low-ball when the line adds a cost, duration or condition the agreement did not mention).
 
-**Evidence:** experimental. Supported by controlled studies and meta-analysis for live requests; no studies cover its use in hypnosis scripts. Source: Cialdini, Cacioppo, Bassett & Miller, Low-ball procedure for producing compliance: Commitment then cost (1978).
+**Evidence:** experimental. Supported by controlled studies and meta-analysis for live requests; no studies cover its use in hypnosis scripts. Tested in another setting (persuasion, learning or memory research) and borrowed. Source: Cialdini, Cacioppo, Bassett & Miller, Low-ball procedure for producing compliance: Commitment then cost (1978).
+
+**Aims at:** going along further.
 
 **Why it works:** Cognitive dissonance, Commitment and consistency, Low-ball.
 
@@ -6502,7 +7015,9 @@ An offer is made and, without a pause for a reply, made better: something is add
 
 **Not to be confused with:** Door in the face (DITF needs a refusal and a retreat to a smaller request; here the same offer is improved unasked); Reciprocity (reciprocity gives first and asks later; the bonus here is part of the offer being made); Contrast (contrast compares the target with something else; this compares the offer with its own earlier version).
 
-**Evidence:** experimental. Supported in sales-style experiments; the effect weakens or reverses when the first offer is too large, and it has not been studied for suggestions. Source: Burger, Increasing compliance by improving the deal: The that's-not-all technique (1986).
+**Evidence:** experimental. Supported in sales-style experiments; the effect weakens or reverses when the first offer is too large, and it has not been studied for suggestions. Tested in another setting (persuasion, learning or memory research) and borrowed. Source: Burger, Increasing compliance by improving the deal: The that's-not-all technique (1986).
+
+**Aims at:** doing what is asked now.
 
 **Why it works:** Anchoring effect (judgment), Contrast effect, Reciprocity principle.
 
@@ -6527,12 +7042,14 @@ The writer cites the listener's earlier commitment, in the session or before it,
 
 **Evidence:** experimental. The pull toward consistency with active, freely made commitments is well supported; its strength varies between people and it is weaker for commitments felt as coerced. Source: Cialdini, Influence (1984).
 
+**Aims at:** going along further.
+
 **Why it works:** Cognitive dissonance, Commitment and consistency, Investment model of commitment, Low-ball, Self-perception theory, Sunk-cost effect.
 
 **Consent:** Cite only commitments the listener actually made; attributing an agreement they never gave shades into gaslighting.
 
 
-#### Stated commitment *(variant)*
+### Stated commitment *(unit)*
 
 Also called: public commitment, pledge, vow, contract, written commitment.
 
@@ -6548,9 +7065,11 @@ The form of commitment and consistency in which the commitment is created on the
 
 **Spot it by:** 'say it out loud', 'write it down', 'sign', 'promise me', 'I want to hear you say'; first-person future statements the listener is told to utter ('I will ...', 'I promise ...'); words such as pledge, vow, oath, contract, agreement; instruction to tell another person or post the commitment; later reference back to 'what you promised' or 'what you signed'.
 
-**Not to be confused with:** Repeat after me (that has the listener voice a suggestion or description; this is a promise about what they will do); Asking for a yes (a bare yes to a question, not a stated undertaking); Imagined ritual (an imagined signing stands for a change in imagery; a stated commitment is actually spoken or written).
+**Not to be confused with:** Repeat after me (that has the listener voice a suggestion or description; this is a promise about what they will do); Asking for a yes (a bare yes to a question, not a stated undertaking); Imagined ritual (an imagined signing stands for a change in imagery; a stated commitment is actually spoken or written); Commitment and consistency (Eliciting a pledge creates a commitment. Commitment and consistency requires citing an existing commitment to request matching behavior. A pledge alone completes this device.).
 
-**Evidence:** experimental. Public and written commitments raise follow-through in many field studies, with effects that vary by setting; nothing shows that an imagined or solitary spoken pledge matches a witnessed one. Source: Cialdini, Influence (1984).
+**Evidence:** experimental. Public and written commitments raise follow-through in many field studies, with effects that vary by setting; nothing shows that an imagined or solitary spoken pledge matches a witnessed one. Tested in another setting (persuasion, learning or memory research) and borrowed. Source: Cialdini, Influence (1984).
+
+**Aims at:** acting on it later, going along further.
 
 **Why it works:** Cognitive dissonance, Commitment and consistency, Generation effect, Implementation intentions, Speech-act theory.
 
@@ -6575,7 +7094,9 @@ The writer assigns a trait ('you're someone who responds easily') and then makes
 
 **Not to be confused with:** Identity statement (that states what the listener is as the suggestion itself; labeling uses the trait as a lever for a request); From act to trait (that builds the trait out of a specific act; labeling assigns it outright); Praise (praise follows a response as a reward; a label precedes the request it supports).
 
-**Evidence:** experimental. Trait labels have raised label-consistent behavior in several experiments, mostly short-term; durable identity change from a spoken label is not shown. Source: Richard L. Miller, Philip Brickman and Diana Bolen, Attribution versus Persuasion as a Means for Modifying Behavior, Journal of Personality and Social Psychology (1975).
+**Evidence:** experimental. Trait labels have raised label-consistent behavior in several experiments, mostly short-term; durable identity change from a spoken label is not shown. Tested in another setting (persuasion, learning or memory research) and borrowed. Source: Richard L. Miller, Philip Brickman and Diana Bolen, Attribution versus Persuasion as a Means for Modifying Behavior, Journal of Personality and Social Psychology (1975).
+
+**Aims at:** doing what is asked now.
 
 **Why it works:** Commitment and consistency, Labeling effect, Self-perception theory, Self-reference effect.
 
@@ -6602,6 +7123,8 @@ The writer names an observable act (still listening, eyes closed, came back agai
 
 **Evidence:** practitioner-lore. Self-perception theory has experimental support, but telling a listener what their behavior proves is a script convention that has not been tested as a device. Source: Bem, Self-perception theory (1972).
 
+**Aims at:** changed belief, changed self-image.
+
 **Why it works:** Belief perseverance, Cognitive dissonance, Commitment and consistency, Confirmation bias, Diagnosticity, Foot-in-the-door, Self-perception theory.
 
 **Consent:** The inference is the writer's, not the listener's; do not use continued listening as proof of consent to content that was not disclosed.
@@ -6609,7 +7132,7 @@ The writer names an observable act (still listening, eyes closed, came back agai
 
 #### You chose this *(variant)*
 
-Also called: choice attribution, chosen descent, you chose this, you pressed play.
+Also called: choice attribution, chosen descent, you pressed play.
 
 The writer names a real, observable choice and draws a conclusion from it about the listener's will: you chose to be here, so this is what you want. The anchor is a specific act of choosing, which separates it from general claims about the listener's desires. It converts the freedom the listener did exercise into responsibility for content they may not have foreseen.
 
@@ -6626,6 +7149,8 @@ The writer names a real, observable choice and draws a conclusion from it about 
 **Not to be confused with:** It's what you want (that asserts what the listener wants without citing a choice; label this entry when a specific act of choosing is the evidence); Your actions prove it (the parent cites any voluntary act as proof; label this variant only when the line names a choice or decision or stresses that the act was free); Commitment and consistency (that cites an earlier promise and asks for matching behavior; this cites a choice and infers a wish).
 
 **Evidence:** practitioner-lore. People do infer their attitudes from choices they believe were free, and perceived choice strengthens that inference in laboratory studies, but the scripted line itself is untested and can backfire when the listener notices the inference is larger than the choice.
+
+**Aims at:** changed belief.
 
 **Why it works:** Cognitive dissonance, Commitment and consistency, Effort justification, Psychological reactance, Self-determination theory, Self-perception theory.
 
@@ -6650,7 +7175,9 @@ The script points at a single act and states the trait it supposedly reveals: 'y
 
 **Not to be confused with:** Your actions prove it (your-actions-prove-it treats the act as evidence of a present want or state, not a lasting trait); Labeling (labeling assigns the trait without needing an act and then asks for behavior); Ratification (ratification confirms the response is happening without generalizing it).
 
-**Evidence:** experimental. Attributing a trait to someone after a behavior increases later trait-consistent behavior in controlled studies; its effect inside hypnosis is untested.
+**Evidence:** experimental. Attributing a trait to someone after a behavior increases later trait-consistent behavior in controlled studies; its effect inside hypnosis is untested. Tested in another setting (persuasion, learning or memory research) and borrowed. Source: Miller, Brickman & Bolen, Attribution versus persuasion as a means for modifying behavior (1975).
+
+**Aims at:** changed self-image.
 
 **Why it works:** Commitment and consistency, Confirmation bias, Labeling effect, Self-perception theory.
 
@@ -6671,9 +7198,11 @@ An instruction to perform a concrete, checkable action that has its own purpose:
 
 **Spot it by:** 'your task', 'your homework', 'your assignment', 'your orders', 'I want you to'; a concrete action with a time or count ('each evening', 'three times', 'before bed'); instructions placed just before or after the wake-up that concern later behavior; request for a report or record ('write down', 'tell me next time'); reference in a later session to whether the task was done.
 
-**Not to be confused with:** Posthypnotic suggestion (a posthypnotic response is suggested to happen automatically on a cue; a task is done deliberately); Small physical tasks (trivial in-session acts that exist only to start the habit of following); Habit stacking (that attaches a behavior to an existing recurring cue; a task explicitly assigns an action, often with a count, deadline or report, and one line can use both); Repeat listening (that prescribes re-listening or repetition of the session itself, not a separate action).
+**Not to be confused with:** Posthypnotic suggestion (a posthypnotic response is suggested to happen automatically on a cue; a task is done deliberately); Small physical tasks (trivial in-session acts that exist only to start the habit of following); Implementation intention (that attaches a behavior to an existing recurring cue; a task explicitly assigns an action, often with a count, deadline or report, and one line can use both); Repeat listening (that prescribes re-listening or repetition of the session itself, not a separate action).
 
 **Evidence:** clinical-tradition. Between-session assignments are standard in clinical hypnosis and behavior therapy, and homework completion is linked to better therapy outcomes; tasks given as obedience exercises have not been studied.
+
+**Aims at:** acting on it later, doing what is asked now.
 
 **Why it works:** Commitment and consistency, Effort justification, Implementation intentions, Self-perception theory.
 
@@ -6700,6 +7229,8 @@ A direct instruction or suggestion to spend money on the speaker, often framed a
 
 **Evidence:** practitioner-lore. Common in commercial erotic hypnosis and financial-domination content and documented in cult finance; there is no study of scripted money asks.
 
+**Aims at:** doing what is asked now, acting on it later.
+
 **Why it works:** Commitment and consistency, Effort justification, Equity theory, Posthypnotic suggestion, Reciprocity principle.
 
 **Consent:** A money instruction inside trance or tied to a trigger bypasses ordinary financial judgment; it requires the listener's explicit prior agreement and should never persist past the session.
@@ -6724,6 +7255,8 @@ A direct instruction to recruit: share, recommend, play the file for someone, or
 **Not to be confused with:** Social proof (social proof reports others' participation; recruiting instructs the listener to add more people); Shareable trigger (a shareable trigger can be used by others; recruiting instructs bringing them in); Money ask (a money ask requests payment; recruiting requests other people).
 
 **Evidence:** practitioner-lore. Recruitment duties are documented in high-control groups and multi-level marketing, and public advocacy is known to strengthen commitment, but scripted recruitment asks have not been studied.
+
+**Aims at:** acting on it later.
 
 **Why it works:** Commitment and consistency, Effort justification, Self-perception theory.
 
@@ -6750,6 +7283,8 @@ The script makes the listener the one who requests: to go deeper, to rest, to re
 
 **Evidence:** practitioner-lore. A convention of dominance-themed scripts; it plausibly draws on commitment and self-perception effects, but it has not been studied.
 
+**Aims at:** doing what is asked now.
+
 **Why it works:** Commitment and consistency, Generation effect, Self-perception theory.
 
 **Consent:** A scripted 'please' inside trance is part of the scene, not evidence of consent to the content; consent is settled before the session.
@@ -6773,7 +7308,9 @@ A request with a statement of the listener's freedom attached: 'but you are free
 
 **Not to be confused with:** Consent check (a consent check is an actual exit point with a pause; BYAF is a phrase attached to a request); Permissive suggestion ('you may' phrases the response itself as allowed; BYAF affirms the right to refuse it); Protected core (that promises harmful suggestions will be rejected; this affirms the choice over the present request).
 
-**Evidence:** experimental. Meta-analysis of dozens of studies finds a reliable effect for face-to-face requests acted on at once; it is weaker when the request is remote or the response is delayed, which is the situation of a recording. Source: Nicolas Guéguen and Alexandre Pascual, Evocation of Freedom and Compliance: The ‘But You Are Free of...’ Technique, Current Research in Social Psychology (2000).
+**Evidence:** experimental. Meta-analysis of dozens of studies finds a reliable effect for face-to-face requests acted on at once; it is weaker when the request is remote or the response is delayed, which is the situation of a recording. Tested in another setting (persuasion, learning or memory research) and borrowed. Source: Nicolas Guéguen and Alexandre Pascual, Evocation of Freedom and Compliance: The ‘But You Are Free of...’ Technique, Current Research in Social Psychology (2000).
+
+**Aims at:** doing what is asked now.
 
 **Why it works:** Cognitive dissonance, Commitment and consistency, Psychological reactance, Self-determination theory.
 
@@ -6798,7 +7335,9 @@ A small, harmless oddity in the wording of a request (an unusual unit, a reverse
 
 **Not to be confused with:** Confusion technique (sustained confusing language resolved by a suggestion; DTR is one mild oddity plus a reframe of a request); Pattern interrupt (the interrupt alone, with no reframe required); Reframing (a new meaning given without any preceding disruption).
 
-**Evidence:** experimental. Supported by the original studies and a later meta-analysis, mainly in sales and donation requests; untested in hypnosis scripts. Source: Davis & Knowles, A disrupt-then-reframe technique of social influence (1999).
+**Evidence:** experimental. Supported by the original studies and a later meta-analysis, mainly in sales and donation requests; untested in hypnosis scripts. Tested in another setting (persuasion, learning or memory research) and borrowed. Source: Davis & Knowles, A disrupt-then-reframe technique of social influence (1999).
+
+**Aims at:** doing what is asked now.
 
 **Why it works:** Confusion-restructuring, Counterarguing, Distraction-induced persuasion, Ericksonian confusion technique, Expectation violation, Pattern interruption.
 
@@ -6823,7 +7362,9 @@ The writer points to what has already been spent (minutes, sessions, effort) and
 
 **Not to be confused with:** Commitment and consistency (that cites what the listener said they would do; sunk cost cites what they have spent); Your actions prove it (that reads past acts as proof of wanting; this argues from the cost of abandoning them); Fear of leaving (that attaches dread to stopping; sunk cost argues only from waste).
 
-**Evidence:** experimental. The sunk-cost effect on decisions is well replicated; whether reminding someone of their investment increases persistence in a session has not been tested. Source: Arkes & Blumer, The psychology of sunk cost (1985).
+**Evidence:** experimental. The sunk-cost effect on decisions is well replicated; whether reminding someone of their investment increases persistence in a session has not been tested. The effect is established; this way of producing it has not been tested. Source: Arkes & Blumer, The psychology of sunk cost (1985).
+
+**Aims at:** going along further.
 
 **Why it works:** Cognitive dissonance, Commitment and consistency, Effort justification, Framing effect, Investment model of commitment, Low-ball, Sunk-cost effect.
 
@@ -6832,7 +7373,7 @@ The writer points to what has already been spent (minutes, sessions, effort) and
 
 ### Asking for a yes *(unit)*
 
-Also called: nod, say yes, consent harvest, explicit yes, verbal agreement prompt.
+Also called: say yes, explicit yes, verbal agreement prompt.
 
 A direct prompt for an overt yes: spoken, whispered, thought or nodded. The yes is an act, and it becomes a commitment that later lines can cite. It differs from the yes set, where agreement is collected implicitly across a run of easy items, and from a consent check, whose purpose is to let the listener stop.
 
@@ -6849,6 +7390,8 @@ A direct prompt for an overt yes: spoken, whispered, thought or nodded. The yes 
 **Not to be confused with:** Yes set (a run of easy items that gather implicit yeses before a target; this is one explicit request for a yes); Consent check (a consent check offers a real exit; this prompts an expected yes to build commitment); Ideomotor signal (an ideomotor nod is suggested to happen by itself; here the listener nods or speaks on purpose).
 
 **Evidence:** practitioner-lore. Common in live and recorded hypnosis and in sales; active commitment effects are documented, but a prompted yes inside a script has not been tested for added effect.
+
+**Aims at:** doing what is asked now.
 
 **Why it works:** Commitment and consistency, Generation effect, Mere-agreement effect / acquiescence, Self-perception theory.
 
@@ -6873,7 +7416,9 @@ The writer supplies a prompt and a gap, and the listener supplies the argument: 
 
 **Not to be confused with:** Repeat after me (repeat-after-me gives the exact words to say; self-persuasion gives a question and takes whatever the listener generates); Asking for a yes (asking for a yes collects assent to the speaker's statement; here the listener authors the statement); It's what you want (desire attribution tells the listener what they want; self-persuasion asks them and waits); Question as suggestion (a question as suggestion is answered by having the response; this question is answered by producing reasons or content).
 
-**Evidence:** experimental. Arguments people generate themselves change their attitudes more, and for longer, than the same arguments heard from someone else; this is shown for live role-play and writing tasks, not for a silent pause in a recording. Source: Elliot Aronson, The Power of Self-Persuasion, American Psychologist (1999).
+**Evidence:** experimental. Arguments people generate themselves change their attitudes more, and for longer, than the same arguments heard from someone else; this is shown for live role-play and writing tasks, not for a silent pause in a recording. Tested in another setting (persuasion, learning or memory research) and borrowed. Source: Elliot Aronson, The Power of Self-Persuasion, American Psychologist (1999).
+
+**Aims at:** changed belief.
 
 **Why it works:** Belief perseverance, Cognitive dissonance, Commitment and consistency, Counterarguing, Elaboration likelihood model, Enthymematic persuasion, Generation effect, Motivated reasoning, Psychological reactance, Self-determination theory, Self-perception theory, Self-reference effect.
 
@@ -6900,6 +7445,8 @@ The request is cut down in time and in finality: do it for a stated period, then
 
 **Evidence:** practitioner-lore. A standard sales close; research on defaults, ownership and commitment suggests people tend to keep what they have started using, but the trial offer as a script device has not been tested in hypnosis.
 
+**Aims at:** doing what is asked now, going along further.
+
 **Why it works:** Commitment and consistency, Foot-in-the-door, Mere-exposure effect, Psychological reactance, Self-perception theory, Sunk-cost effect.
 
 **Consent:** The promise of reversal must be true: the trial has to end when stated, stopping must cost nothing, and extending it requires a fresh yes; a 'trial' that later turns out to be permanent is a low-ball.
@@ -6914,6 +7461,8 @@ This family groups appeals based on what other people do, the speaker's standing
 **Choosing:** Pick by what the listener is unsure about. If they doubt the response is normal, use social proof or a testimonial. If they doubt the speaker, use authority or liking. If they need a reason to act now, use scarcity or exclusivity; if they need a reason to give something back, use reciprocity. Unity and in-group language suit series and communities where a shared identity already exists. Most of these belong in the pre-talk or the description; inside trance they should be short and should not invite evaluation.
 
 **Not to be confused with:** Compliance and commitment (compliance devices work from the listener's own earlier acts and agreements, not from other people); Expectation and framing (framing sets how the experience is interpreted without appealing to people or relationships); Coercive-control patterns (coercive patterns cut off alternatives and exits; these appeals leave the listener free to weigh them).
+
+**Aims at:** accepting without arguing, doing what is asked now.
 
 **Why it works:** Authority principle, Contrast effect, Liking principle, Reciprocity principle, Scarcity principle, Social proof, Unity principle.
 
@@ -6938,16 +7487,18 @@ Social proof cites the behavior or experience of other people as a guide to what
 
 **Not to be confused with:** Normalizing (normalizing reassures that a response the listener has, or fears having, is ordinary ('that's normal', 'nothing is wrong'); social proof reports what others do or feel so the listener does the same. If the line predicts or invites a response, label social proof; if it excuses one, label normalizing); Modeling (modeling shows one person performing the response and what it earned them; social proof reports what many do, with no scene and no reward); Unspecified referent ('people can relax' states a possibility about a vague subject; social proof reports what others actually do); Authority (authority rests on one expert or powerful source, not on the number of peers).
 
-**Evidence:** experimental. Conformity and descriptive-norm effects are well replicated; whether a line of social proof inside a recording changes hypnotic response has not been tested directly. Source: Cialdini, Influence (1984).
+**Evidence:** experimental. Conformity and descriptive-norm effects are well replicated; whether a line of social proof inside a recording changes hypnotic response has not been tested directly. Tested in another setting (persuasion, learning or memory research) and borrowed. Source: Cialdini, Influence (1984).
 
-**Why it works:** Argument from consensus, Descriptive norms, Dual-process theory, Informational social influence, Injunctive norms, Manufactured consensus, Normative social influence, Response expectancy theory, Social proof.
+**Aims at:** expecting it to work.
+
+**Why it works:** Argument from consensus, Descriptive norms, Dual-process theory, Informational social influence, Injunctive norms, Manufactured consensus, Normative social influence, Social proof.
 
 **Consent:** Claims about what others do should be true or clearly generic; invented numbers are deception.
 
 
 #### Testimonial *(variant)*
 
-Also called: listener stories, others report, case story, review.
+Also called: listener stories, others report, case story.
 
 A testimonial is social proof carried by one specific case instead of a count. It describes, or quotes, an individual who went through the process and what happened to them. The single vivid case is what separates it from general social proof; the fact that the person is presented as real and reporting separates it from My friend John, where the third person is a vehicle for live suggestions.
 
@@ -6963,7 +7514,9 @@ A testimonial is social proof carried by one specific case instead of a count. I
 
 **Not to be confused with:** Modeling (modeling shows someone performing a response and its consequence; a testimonial reports an earlier person's completed experience as evidence, whether quoted or described by the speaker); My friend John (My friend John delivers live suggestions through the third person; a testimonial reports a finished result); Vicarious deepening (vicarious deepening narrates someone going under in the present for the listener to follow); Borrowed authority (borrowed authority cites an expert or science, not a peer's experience).
 
-**Evidence:** experimental. Single cases can shift judgment, and base rates are often underused, but studies comparing narrative with statistical evidence give mixed results; no controlled work shows testimonials inside a script raise hypnotic response.
+**Evidence:** experimental. Single cases can shift judgment, and base rates are often underused, but studies comparing narrative with statistical evidence give mixed results; no controlled work shows testimonials inside a script raise hypnotic response. Tested in another setting (persuasion, learning or memory research) and borrowed. Source: Allen & Preiss, Comparing the persuasiveness of narrative and statistical evidence using meta-analysis (1997).
+
+**Aims at:** expecting it to work.
 
 **Why it works:** Argument from consensus, Availability heuristic, Character identification, Informational social influence, Manufactured consensus, Moral exemplification, Narrative persuasion, Response expectancy theory, Social learning theory, Social proof.
 
@@ -6972,7 +7525,7 @@ A testimonial is social proof carried by one specific case instead of a count. I
 
 #### Manufactured consensus *(variant)*
 
-Also called: chorus, staged agreement, crowd effect, astroturfing.
+Also called: staged agreement, crowd effect, astroturfing.
 
 Manufactured consensus is social proof that is shown instead of claimed. The script or production supplies the crowd: a chorus repeating the line, background voices saying yes, a scene where every character complies. It differs from plain social proof, which only asserts what others do, and from layered voices, which is the audio technique and need not carry agreement.
 
@@ -6988,7 +7541,9 @@ Manufactured consensus is social proof that is shown instead of claimed. The scr
 
 **Not to be confused with:** Social proof (plain social proof asserts what others do; this stages the others so the listener seems to witness it); Layered voices (layered voices is the audio technique of overlapping tracks, whatever they say); Vicarious deepening (vicarious deepening follows one person going under; this shows a unanimous group).
 
-**Evidence:** experimental. Conformity to a unanimous group and effects of staged audience reactions are established in the lab; their use in recorded hypnosis is untested practice.
+**Evidence:** experimental. Conformity to a unanimous group and effects of staged audience reactions are established in the lab; their use in recorded hypnosis is untested practice. Tested in another setting (persuasion, learning or memory research) and borrowed. Source: Asch, Studies of independence and conformity: I. A minority of one against a unanimous majority (1956).
+
+**Aims at:** doing what is asked now, accepting without arguing.
 
 **Why it works:** Argument from consensus, Descriptive norms, Informational social influence, Manufactured consensus, Normative social influence, Social proof.
 
@@ -7015,12 +7570,14 @@ Authority is any statement or stance that sets up the speaker's standing: traini
 
 **Evidence:** experimental. Obedience to authority and source-credibility effects are well documented; perceived prestige of the hypnotist raises expectancy, but its separate effect on hypnotic response is modest and mixed. Source: Cialdini, Influence (1984).
 
-**Why it works:** Authority principle, Demand characteristics, Dual-process theory, Elaboration likelihood model, Epistemic trust, Epistemic vigilance, Response expectancy theory, Sociocognitive theory of hypnosis, Source derogation.
+**Aims at:** accepting without arguing.
+
+**Why it works:** Authority principle, Demand characteristics, Dual-process theory, Elaboration likelihood model, Epistemic trust, Epistemic vigilance, Sociocognitive theory of hypnosis, Source derogation.
 
 **Consent:** False credentials are deception, and claimed clinical authority carries a duty of care the script must be able to meet.
 
 
-#### Borrowed authority *(variant)*
+### Borrowed authority *(unit)*
 
 Also called: science says, studies show, appeal to tradition, appeal to authority, expert citation.
 
@@ -7038,9 +7595,11 @@ Borrowed authority supports a claim by pointing to a source outside the speaker:
 
 **Not to be confused with:** Authority (authority is the speaker's own expertise or role, not an outside source); Giving a reason (reason-giving attaches any 'because'; borrowed authority needs a cited source); Social proof (social proof cites many ordinary peers, not an expert or a body of knowledge).
 
-**Evidence:** experimental. Credible sources raise acceptance of a message in persuasion research; many 'science says' lines in hypnosis scripts cite findings that do not exist or do not say what is claimed.
+**Evidence:** experimental. Credible sources raise acceptance of a message in persuasion research; many 'science says' lines in hypnosis scripts cite findings that do not exist or do not say what is claimed. Tested in another setting (persuasion, learning or memory research) and borrowed. Source: Hovland & Weiss, The influence of source credibility on communication effectiveness (1951).
 
-**Why it works:** Authority principle, Elaboration likelihood model, Epistemic trust, Placebo effect, Response expectancy theory, Trust calibration.
+**Aims at:** expecting it to work.
+
+**Why it works:** Authority principle, Elaboration likelihood model, Epistemic trust, Placebo effect, Trust calibration.
 
 **Consent:** Citing science or experts that do not support the claim is deception; cite only what is true.
 
@@ -7061,9 +7620,11 @@ Liking covers what the speaker says to be liked: friendliness, stated similarity
 
 **Spot it by:** 'I'm glad you're here', 'it's good to have you', greetings with warmth; 'I'm like that too', 'just like you, I' - stated similarity; compliments not tied to a response just performed; 'I like', 'I enjoy', 'I care about' with the listener as object; light humor shared with the listener; a personal admission by the speaker (label the self-disclosure variant, which also counts as liking).
 
-**Not to be confused with:** Praise (praise follows a specific response as its reward; liking builds affection before or apart from any response); Matching (matching mirrors the listener's pace or words; liking is expressed warmth and similarity); Affection flooding (affection flooding is intense, sustained and out of proportion; liking is ordinary warmth).
+**Not to be confused with:** Praise (praise follows a specific response as its reward; liking builds affection before or apart from any response); Matching (matching mirrors the listener's pace or words; liking is expressed warmth and similarity); Love bombing (love bombing is intense, sustained and out of proportion; liking is ordinary warmth).
 
-**Evidence:** experimental. Similarity, compliments and familiarity reliably raise liking and compliance; rapport is held essential in clinical hypnosis but its measured contribution to hypnotic response is small. Source: Cialdini, Influence (1984).
+**Evidence:** experimental. Similarity, compliments and familiarity reliably raise liking and compliance; rapport is held essential in clinical hypnosis but its measured contribution to hypnotic response is small. Tested in another setting (persuasion, learning or memory research) and borrowed. Source: Cialdini, Influence (1984).
+
+**Aims at:** attachment to the speaker.
 
 **Why it works:** Entertainment Overcoming Resistance Model, Epistemic trust, Liking principle, Mere-exposure effect, Parasocial interaction, Rapport matching, Source derogation.
 
@@ -7084,9 +7645,11 @@ Parasocial intimacy simulates a personal relationship in a one-way medium. The s
 
 **Spot it by:** 'just us', 'just you and me', 'nobody else', 'alone together'; 'I missed you', 'I was thinking about you', 'I'm glad you came back'; references to shared history: 'last time', 'like we always do'; 'I'm right here', 'I'm watching you', 'I can see you' in a recording; pet names and terms of endearment; stage directions for whispering or close-mic delivery.
 
-**Not to be confused with:** Liking (liking shows warmth and similarity; parasocial intimacy claims a private ongoing relationship); Isolation (isolation runs down or replaces the listener's other people ('they wouldn't understand'); intimacy says only that speaker and listener are alone together now, with no claim about anyone else); Affection flooding (affection flooding is overwhelming approval used to bind; this is the simulated one-to-one frame at any intensity); Direct address (direct address is second-person wording; intimacy adds the claim of closeness); Mind reading (mind reading claims to know the listener's inner state; this claims presence and relationship).
+**Not to be confused with:** Liking (liking shows warmth and similarity; parasocial intimacy claims a private ongoing relationship); Isolation (isolation runs down or replaces the listener's other people ('they wouldn't understand'); intimacy says only that speaker and listener are alone together now, with no claim about anyone else); Love bombing (love bombing is overwhelming approval used to bind; this is the simulated one-to-one frame at any intensity); Direct address (direct address is second-person wording; intimacy adds the claim of closeness); Mind reading (mind reading claims to know the listener's inner state; this claims presence and relationship).
 
 **Evidence:** experimental. Parasocial relationships are well documented and can raise a source's persuasive pull; nothing shows they raise hypnotic response, and effects on lonely listeners are a known concern. Source: Donald Horton and R. Richard Wohl, Mass Communication and Para-Social Interaction: Observations on Intimacy at a Distance, Psychiatry (1956).
+
+**Aims at:** attachment to the speaker.
 
 **Why it works:** Attachment theory, Entertainment Overcoming Resistance Model, Epistemic trust, Liking principle, Parasocial interaction, Self-reference effect, Unity principle.
 
@@ -7111,7 +7674,9 @@ A first-person statement about the speaker's own inner life or imperfection that
 
 **Not to be confused with:** Confession (confession has the listener disclose private material to the speaker; here the speaker discloses to the listener); Parasocial intimacy (that claims a private ongoing relationship with the listener; a disclosure is one revealed fact about the speaker and claims no relationship); Naming the technique (naming the technique tells the listener what is being done to them; self-disclosure tells them something about the speaker).
 
-**Evidence:** experimental. Disclosure raises liking for the discloser and invites disclosure in return in controlled studies, and a small blunder can make a competent person more likeable; the scripted, one-way version in a recording has not been tested. Source: Collins & Miller, 'Self-disclosure and liking: a meta-analytic review' (1994).
+**Evidence:** experimental. Disclosure raises liking for the discloser and invites disclosure in return in controlled studies, and a small blunder can make a competent person more likeable; the scripted, one-way version in a recording has not been tested. Tested in another setting (persuasion, learning or memory research) and borrowed. Source: Collins & Miller, 'Self-disclosure and liking: a meta-analytic review' (1994).
+
+**Aims at:** attachment to the speaker.
 
 **Why it works:** Epistemic trust, Liking principle, Parasocial interaction, Persuasion Knowledge Model, Reciprocity principle, Source derogation.
 
@@ -7136,7 +7701,9 @@ Reciprocity uses the felt obligation to repay. The script provides a benefit (re
 
 **Not to be confused with:** Positive reinforcement (reinforcement rewards after the response; reciprocity gives before the ask); Door in the face (door in the face trades a concession on a refused large request, not a prior gift); Thanking (thanking has the listener express gratitude; reciprocity asks for repayment); That's not all (that's-not-all adds extras to an offer still on the table, before any answer).
 
-**Evidence:** experimental. An unrequested favor raises later compliance in controlled studies; the effect of a 'gift' that is itself only suggested has not been tested. Source: Cialdini, Influence (1984).
+**Evidence:** experimental. An unrequested favor raises later compliance in controlled studies; the effect of a 'gift' that is itself only suggested has not been tested. Tested in another setting (persuasion, learning or memory research) and borrowed. Source: Cialdini, Influence (1984).
+
+**Aims at:** doing what is asked now.
 
 **Why it works:** Door-in-the-face, Equity theory, Injunctive norms, Reciprocity principle.
 
@@ -7159,9 +7726,11 @@ Scarcity states that the opportunity is rare, short-lived or about to be lost. T
 
 **Spot it by:** 'limited', 'rare', 'just this once', 'only a few' applied to the session, the moment or the offer; 'while it lasts', 'before it's gone', 'this moment won't come again'; deadlines and counts: 'only a few minutes left', 'the last chance'; 'don't miss', 'don't waste', loss wording attached to the present opportunity; 'now or never', 'it won't be here later'.
 
-**Not to be confused with:** Deprivation (deprivation actually withholds something; scarcity describes the offer as limited); Gain / loss framing (loss framing recasts an outcome as an avoided loss without claiming limited supply); Warning as lure (a warning-as-lure forbids or cautions; scarcity says supply or time is short).
+**Not to be confused with:** Deprivation (deprivation actually withholds something; scarcity describes the offer as limited); Gain-loss framing (loss framing recasts an outcome as an avoided loss without claiming limited supply); Warning as lure (a warning-as-lure forbids or cautions; scarcity says supply or time is short).
 
-**Evidence:** experimental. Scarce items are rated more valuable in controlled studies, with effect size depending on context; no evidence shows scarcity wording changes hypnotic response. Source: Cialdini, Influence (1984).
+**Evidence:** experimental. Scarce items are rated more valuable in controlled studies, with effect size depending on context; no evidence shows scarcity wording changes hypnotic response. Tested in another setting (persuasion, learning or memory research) and borrowed. Source: Cialdini, Influence (1984).
+
+**Aims at:** doing what is asked now.
 
 **Why it works:** Framing effect, Psychological reactance, Scarcity principle.
 
@@ -7188,6 +7757,8 @@ Exclusivity is scarcity of access: what is limited is who may have it. The liste
 
 **Evidence:** practitioner-lore. It follows from scarcity research and is standard in sales copy, but being 'chosen' by a mass recording has no direct test.
 
+**Aims at:** doing what is asked now.
+
 **Why it works:** Labeling effect, Normative social influence, Scarcity principle, Self-reference effect, Unity principle.
 
 **Consent:** Telling every listener they alone were chosen is a false claim; tie it to a condition the listener really met.
@@ -7213,6 +7784,8 @@ Unity invokes a shared identity: speaker and listener, or listener and a communi
 
 **Evidence:** experimental. In-group favoritism and greater influence from in-group sources are well established; unity as a distinct principle is Cialdini's later synthesis and is untested in hypnosis. Source: Cialdini, Pre-Suasion (2016).
 
+**Aims at:** accepting without arguing, attachment to the speaker.
+
 **Why it works:** Epistemic trust, Injunctive norms, Normative social influence, Unity principle.
 
 **Consent:** Belonging offered on condition of compliance, or set against outsiders, shades into the coercive family.
@@ -7234,9 +7807,11 @@ In-group language is unity carried by vocabulary. The script uses terms of art, 
 
 **Spot it by:** 'we call it', 'what we call', 'regulars call', 'those of us who'; a coined or capitalized term for a state or practice, used without explanation; scare quotes or italics around a term presented as the group's word; 'you know what that means', 'you know the one'; the same coined term recurring across files in a series.
 
-**Not to be confused with:** Loaded language (loaded language builds a verdict into the term and narrows thought; in-group terms only mark membership); Naming the state (naming the state tells the listener what a state is called; in-group language presents the name as the group's own); Trigger word / phrase (a trigger word is installed to produce a response; an in-group term only signals belonging).
+**Not to be confused with:** Loaded language (loaded language builds a verdict into the term and narrows thought; in-group terms only mark membership); Naming the state (naming the state tells the listener what a state is called; in-group language presents the name as the group's own); Trigger word (a trigger word is installed to produce a response; an in-group term only signals belonging).
 
 **Evidence:** practitioner-lore. Shared vocabulary as a marker of group membership is documented in sociolinguistics; its effect on acceptance of suggestions has not been tested.
+
+**Aims at:** attachment to the speaker.
 
 **Why it works:** Common ground, Injunctive norms, Normative social influence, Processing fluency, Unity principle.
 
@@ -7261,9 +7836,11 @@ The script presents a model: one person who performs the response, and what they
 
 **Not to be confused with:** Social proof (social proof reports what many people do as a norm; modeling shows one person doing it and what it earned them); My friend John (there the third person receives live suggestions step by step for the listener to carry out; a model is only watched); Vicarious deepening (that is the narrower use where the listener follows a described person down into trance; label it when depth is the response shown); Testimonial (a testimonial is an earlier listener's report of a finished result, offered as evidence; a model is shown in the act).
 
-**Evidence:** experimental. Observational learning and vicarious reinforcement are well established, and watching a responsive model raises hypnotic responding in controlled studies; a model who is only described in a recording has not been tested separately. Source: Bandura, Social Learning Theory (1977).
+**Evidence:** experimental. Observational learning and vicarious reinforcement are well established, and watching a responsive model raises hypnotic responding in controlled studies; a model who is only described in a recording has not been tested separately. Tested in hypnosis research. Source: Bandura, Social Learning Theory (1977).
 
-**Why it works:** Character identification, Descriptive norms, Moral exemplification, Response expectancy theory, Social learning theory, Social proof.
+**Aims at:** doing what is asked now, expecting it to work.
+
+**Why it works:** Character identification, Descriptive norms, Moral exemplification, Social learning theory, Social proof.
 
 **Consent:** The listener is not told that the model is there to be copied; a model presented as a real past listener should be one.
 
@@ -7274,9 +7851,11 @@ Also called: framing, expectation management, meaning-making.
 
 Framing devices do not ask for a response directly; they shape the expectation or meaning that a response will be read through. Some act before the experience (expectation setting, seeding, title priming, myth correction), some reinterpret it as it happens or after (reframing and its variants, naming the state, redefinition). The family is distinct from presupposition, which builds a claim into sentence grammar, and from suggestion forms, which phrase the request itself.
 
-**Choosing:** Choose by timing and target. Before the experience, use expectation setting, seeding, myth correction, objection preemption or title priming to decide what the listener will look for. During it, use naming the state, reframing or no-fail framing to decide what what they notice means. Use gain/loss framing, reference points and redefinition when the job is to change how a single outcome or word is judged; use inevitability or the as-if frame when the job is to change how certain or how real the outcome feels. Fiction frame and naming the technique set the overall contract with the listener and should be chosen early, since they change how everything after is evaluated.
+**Choosing:** Choose by timing and target. Before the experience, use expectation setting, seeding, myth correction, objection preemption or title priming to decide what the listener will look for. During it, use naming the state, reframing or no-fail framing to decide what what they notice means. Use gain-loss framing, reference points and redefinition when the job is to change how a single outcome or word is judged; use inevitability or the as-if frame when the job is to change how certain or how real the outcome feels. Fiction frame and naming the technique set the overall contract with the listener and should be chosen early, since they change how everything after is evaluated.
 
 **Not to be confused with:** Presupposition and implication (presupposition hides the claim inside sentence grammar; framing states or shapes the interpretation openly); Suggestion forms (suggestion forms phrase the request itself; framing sets how the request and its result are read).
+
+**Aims at:** expecting it to work, changed belief.
 
 **Why it works:** Conversational framing, Framing effect, Response expectancy theory.
 
@@ -7297,9 +7876,11 @@ Contrast sets up a comparison whose only job is to shift how the next item is ju
 
 **Spot it by:** 'compared with', 'compared to', 'next to', 'after all that' linking the target to something more extreme; 'all I'm asking', 'just', 'only' directly after a larger effort or request has been described; a harder or more extreme alternative named and then set aside by the speaker ('I could ask... I won't'); 'so much easier than', 'nothing like as', comparatives with the standard stated; an earlier, worse state named so the present one is judged against it ('compared with how tight they were').
 
-**Not to be confused with:** Door in the face (door in the face puts a large request to the listener, voices refusal or reluctance, then retreats to a smaller request; contrast may merely mention and set aside the larger option); Reference point (a reference point supplies a number before inviting a judgment of the same quantity; contrast compares experiences or requests to change how one is judged, even when their descriptions include numbers); Antithesis (antithesis is a balanced figure of opposed ideas; contrast is a comparison meant to shift a judgment); Apposition of opposites (apposition pairs two simultaneous opposed experiences as a suggestion; contrast compares to change how one is judged); That's not all (that's-not-all improves an offer before the listener answers; contrast compares the target with a separate, more extreme option or experience).
+**Not to be confused with:** Door in the face (door in the face puts a large request to the listener, voices refusal or reluctance, then retreats to a smaller request; contrast may merely mention and set aside the larger option); Numeric anchoring (a reference point supplies a number before inviting a judgment of the same quantity; contrast compares experiences or requests to change how one is judged, even when their descriptions include numbers); Antithesis (antithesis is a balanced figure of opposed ideas; contrast is a comparison meant to shift a judgment); Apposition of opposites (apposition pairs two simultaneous opposed experiences as a suggestion; contrast compares to change how one is judged); That's not all (that's-not-all improves an offer before the listener answers; contrast compares the target with a separate, more extreme option or experience).
 
-**Evidence:** experimental. Contrast effects in perception and judgment are well established; their size in spoken persuasion varies and is unmeasured in hypnosis. Source: Cialdini, Influence (1984).
+**Evidence:** experimental. Contrast effects in perception and judgment are well established; their size in spoken persuasion varies and is unmeasured in hypnosis. Tested in another setting (persuasion, learning or memory research) and borrowed. Source: Cialdini, Influence (1984).
+
+**Aims at:** doing what is asked now.
 
 **Why it works:** Anchoring effect (judgment), Contrast effect, Door-in-the-face, Framing effect.
 
@@ -7322,7 +7903,9 @@ A plain forward-looking statement of what the session will feel like or do. It w
 
 **Not to be confused with:** Seeding (seeding drops the idea casually without presenting it as the plan); Direct suggestion (direct suggestion asks for the response now; expectation setting predicts it for later); Normalizing (normalizing says a response is ordinary so the listener stops worrying about it; expectation setting forecasts what will be felt).
 
-**Evidence:** experimental. Expectancy reliably predicts hypnotic response in controlled studies, though it explains only part of the variance in suggestibility.
+**Evidence:** experimental. Expectancy reliably predicts hypnotic response in controlled studies, though it explains only part of the variance in suggestibility. Tested in hypnosis research. Source: Kirsch, Response expectancy as a determinant of experience and behavior (1985).
+
+**Aims at:** expecting it to work.
 
 **Why it works:** Attribute salience, Conversational framing, Demand characteristics, Engagement-based selection bias, Forewarning effect, Hypnotic induction, Hypnotic suggestibility, Informational social influence, Placebo effect, Pre-suasion, Predictive processing, Presuppositional framing, Response expectancy theory, Sociocognitive theory of hypnosis.
 
@@ -7343,12 +7926,14 @@ Expectation setting aimed at magnitude rather than content: the listener is told
 
 **Not to be confused with:** Warning as lure (a warning-as-lure frames the strength as a reason not to listen, inviting defiance); Authority (authority is about the speaker's standing, not the file's strength).
 
-**Evidence:** experimental. Labelling a procedure as hypnosis or as powerful raises response in studies of expectancy, but the gain is modest and depends on the claim being believed.
+**Evidence:** experimental. Labelling a procedure as hypnosis or as powerful raises response in studies of expectancy, but the gain is modest and depends on the claim being believed. Tested in hypnosis research. Source: Gandhi & Oakley, Does 'hypnosis' by any other name smell as sweet? The efficacy of 'hypnotic' inductions depends on the label 'hypnosis' (2005).
+
+**Aims at:** expecting it to work.
 
 **Why it works:** Attribute salience, Authority principle, Confounding variable, Engagement-based selection bias, Placebo effect, Response expectancy theory, Trust calibration.
 
 
-#### Warning as lure *(variant)*
+### Warning as lure *(unit)*
 
 Also called: do not listen unless, forbidden fruit, you've been warned.
 
@@ -7362,9 +7947,11 @@ A caution phrased to raise curiosity and appeal rather than to inform. It combin
 
 **Spot it by:** do not listen unless; fair warning; you have been warned; only if you're ready; warning followed by an effect presented as desirable.
 
-**Not to be confused with:** Content note (a content note informs so the listener can decline; a lure is built to make declining less likely); Listening conditions (listening conditions name a real hazard (driving, operating machinery); a lure names the file's wanted effect as the danger); Reverse psychology (reverse psychology instructs the opposite of a wanted in-session response; the lure is about whether to listen at all); Potency claim (a plain potency claim has no prohibition or dare in it).
+**Not to be confused with:** Content note (a content note informs so the listener can decline; a lure is built to make declining less likely); Listening conditions (listening conditions name a real hazard (driving, operating machinery); a lure names the file's wanted effect as the danger); Reverse psychology (reverse psychology instructs the opposite of a wanted in-session response; the lure is about whether to listen at all); Potency claim (a plain potency claim has no prohibition or dare in it); Expectation setting (The warning makes listening a dare. A prediction can supply the stakes, but forecasting the experience alone does not issue the dare.).
 
 **Evidence:** practitioner-lore. Forbidden-content labels can raise interest in some studies of reactance, but there is no direct study of this device in hypnosis audio.
+
+**Aims at:** a feeling.
 
 **Why it works:** Engagement-based selection bias, Forewarning effect, Placebo effect, Psychological reactance, Scarcity principle.
 
@@ -7391,6 +7978,8 @@ An early, low-key reference to a later target response, made without asking for 
 
 **Evidence:** practitioner-lore. Semantic priming is well established in the lab, but whether a seed made minutes earlier measurably raises response to a later hypnotic suggestion is untested.
 
+**Aims at:** accepting without arguing.
+
 **Why it works:** Interspersal technique, Pre-suasion, Priming, Processing fluency, Spacing effect, Spreading activation.
 
 **Consent:** A seed is meant to pass unnoticed, so seed only responses the listener has already agreed to in the description or pre-talk.
@@ -7412,9 +8001,11 @@ The facts stay the same; what they mean is changed. A meaning reframe says what 
 
 **Spot it by:** that just means; what that really is; is not a problem, it's; another way to see it; is exactly what you want when; an unwanted experience or trait is named, then given a favorable meaning or a setting where it is useful.
 
-**Not to be confused with:** Redefinition (redefinition changes a word's meaning, not an experience's); Complex equivalence (complex equivalence is the 'X means Y' sentence form given to any event; label reframing when the listener already holds a meaning (usually negative) that is being replaced); Utilization (utilization gives what the listener brings a job in the process; reframing only changes what it means); Positive intention (positive intention addresses a part and credits it with a purpose; reframing needs no part).
+**Not to be confused with:** Persuasive definition (redefinition changes a word's meaning, not an experience's); Complex equivalence (complex equivalence is the 'X means Y' sentence form given to any event; label reframing when the listener already holds a meaning (usually negative) that is being replaced); Utilization (utilization gives what the listener brings a job in the process; reframing only changes what it means); Positive intention (positive intention addresses a part and credits it with a purpose; reframing needs no part).
 
 **Evidence:** clinical-tradition. Reframing is standard in family therapy and clinical hypnosis, and cognitive reappraisal has experimental support; the NLP six-step form is not independently validated. Source: Watzlawick, Weakland & Fisch, Change: Principles of Problem Formation and Problem Resolution (1974).
+
+**Aims at:** changed belief.
 
 **Why it works:** Confusion-restructuring, Continued influence effect, Framing effect, Metalinguistic negotiation, Misattribution of arousal, Moral reframing, Reframing.
 
@@ -7437,7 +8028,9 @@ A reframe applied to a physical sensation the listener already has: a tingle, wa
 
 **Not to be confused with:** Suggested sensation (suggested sensation creates the feeling; relabeling reinterprets one already there); Pacing trance signs (if the meaning given is 'you are going into trance' or 'you are relaxing', label pacing trance signs; relabeling assigns any other cause or meaning); Complex equivalence (complex equivalence is the general 'X means Y' form; use this label when X is a felt body sensation).
 
-**Evidence:** experimental. Misattribution of arousal and reappraisal of bodily arousal have experimental support, though some classic misattribution findings replicate weakly.
+**Evidence:** experimental. Misattribution of arousal and reappraisal of bodily arousal have experimental support, though some classic misattribution findings replicate weakly. Tested in another setting (persuasion, learning or memory research) and borrowed. Source: Schachter & Singer, Cognitive, social, and physiological determinants of emotional state (1962).
+
+**Aims at:** changed belief.
 
 **Why it works:** Attribute salience, Misattribution of arousal, Predictive processing, Reframing.
 
@@ -7460,7 +8053,9 @@ A reframe that removes failure as a category: not going deep, staying alert or n
 
 **Evidence:** clinical-tradition. Common in clinical and Ericksonian practice for reducing performance anxiety; no controlled study isolates its effect.
 
-**Why it works:** Hypnotizability, Reframing, Response expectancy theory.
+**Aims at:** changed belief, a feeling.
+
+**Why it works:** Hypnotizability, Reframing.
 
 
 #### Surrender as freedom *(variant)*
@@ -7477,9 +8072,11 @@ A reframe of yielding: what might be read as giving something up is described as
 
 **Spot it by:** the freedom of following along; such a relief to let go; letting go feels like relief; free from having to decide; handing over control means you can rest; a relief or freedom word predicated of yielding, following or obeying.
 
-**Not to be confused with:** Safety and comfort (comfort and safety reassure without reframing control as gain); It's what you want (desire attribution says the listener wants it, not that it frees them); Not doing / not knowing (not doing tells the listener effort is unneeded; it does not claim release as the meaning).
+**Not to be confused with:** Safety and comfort (comfort and safety reassure without reframing control as gain); It's what you want (desire attribution says the listener wants it, not that it frees them); Not knowing, not doing (not doing tells the listener effort is unneeded; it does not claim release as the meaning).
 
 **Evidence:** practitioner-lore. No direct study; the general effect of reframing is supported, this specific frame is not.
+
+**Aims at:** a feeling.
 
 **Why it works:** Framing effect, Metalinguistic negotiation, Moral reframing, Reframing.
 
@@ -7504,6 +8101,8 @@ A reframe that removes the opposition between resisting and responding: the act 
 
 **Evidence:** practitioner-lore. Part of Ericksonian handling of resistance; not independently tested.
 
+**Aims at:** changed belief.
+
 **Why it works:** Persuasion resistance, Psychological reactance, Reframing, Utilization.
 
 
@@ -7527,7 +8126,9 @@ A reframe applied to doubt: the listener's 'this isn't working' becomes evidence
 
 **Evidence:** practitioner-lore. Widely used by hypnotists to handle 'I wasn't hypnotized'; it has not been tested separately, though expectancy effects on hypnotic response are well documented.
 
-**Why it works:** Confirmation bias, Diagnosticity, Inoculation theory, Metacognitive monitoring, Metalinguistic negotiation, Misattribution of arousal, Reframing, Response expectancy theory.
+**Aims at:** changed belief.
+
+**Why it works:** Confirmation bias, Diagnosticity, Inoculation theory, Metacognitive monitoring, Metalinguistic negotiation, Misattribution of arousal, Reframing.
 
 
 ### Fiction frame *(unit)*
@@ -7547,6 +8148,8 @@ An explicit statement that what follows is a story, game or roleplay. It lowers 
 **Not to be confused with:** As-if frame (the as-if frame asks the listener to suppose the outcome true and explore it); Story frame (the story frame structure is the scene the session is built on; this is the statement declaring it fiction); Fantasy boundary (a fantasy boundary states that claims end with the session, a safety move).
 
 **Evidence:** contested. In transportation studies, labelling a narrative fiction or fact made little difference to how much it shifted beliefs, so fiction-framed content still persuades, but there is no clear evidence that the label itself lowers scrutiny. Source: Bateson, A Theory of Play and Fantasy (1955).
+
+**Aims at:** accepting without arguing.
 
 **Why it works:** Cognitive decoupling, Conversational framing, Entertainment Overcoming Resistance Model, Narrative transportation, Persuasion Knowledge Model, Sleeper effect, Sociocognitive theory of hypnosis, Suspension of disbelief.
 
@@ -7571,6 +8174,8 @@ The speaker names or explains the device while using it (notice I keep saying 'd
 
 **Evidence:** practitioner-lore. Forewarning of persuasive intent usually reduces persuasion in the lab, so the claim that disclosure raises response is unsupported in general; it may help through trust and play.
 
+**Aims at:** attachment to the speaker.
+
 **Why it works:** Conversational framing, Forewarning effect, Persuasion Knowledge Model, Psychological reactance, Source derogation.
 
 
@@ -7590,9 +8195,11 @@ A pre-talk move that names common misconceptions (you will be unconscious, you c
 
 **Not to be confused with:** Preempting objections (objection preemption answers this listener's likely objection, not general misconceptions); No-fail framing (no-fail framing redefines outcomes; myth correction fixes false beliefs about hypnosis); Protected core (protected core claims suggestions against one's values will be rejected, a specific assurance that may itself be inaccurate).
 
-**Evidence:** experimental. Favourable pre-hypnotic information raises responsiveness in controlled studies, but the gain from information alone is modest; the larger effects come from programmes that add attitude change and practice.
+**Evidence:** experimental. Favourable pre-hypnotic information raises responsiveness in controlled studies, but the gain from information alone is modest; the larger effects come from programmes that add attitude change and practice. Tested in hypnosis research. Source: Gorassini & Spanos, A social-cognitive skills approach to the successful modification of hypnotic susceptibility (1986).
 
-**Why it works:** Authority principle, Continued influence effect, Demand characteristics, False balance, Inoculation theory, Motte-and-bailey, Response expectancy theory, Sociocognitive theory of hypnosis.
+**Aims at:** a feeling.
+
+**Why it works:** Authority principle, Continued influence effect, Demand characteristics, False balance, Inoculation theory, Motte-and-bailey, Sociocognitive theory of hypnosis.
 
 
 ### Preempting objections *(unit)*
@@ -7611,7 +8218,9 @@ The speaker voices the doubt or counterargument the listener is likely to have, 
 
 **Not to be confused with:** Myth correction (myth correction targets general misconceptions about hypnosis); Doubt as a sign (doubt-as-a-sign reinterprets doubt as progress instead of answering it); Mind reading (mind reading claims to know the listener's inner state; preemption uses that claim to raise and answer an objection).
 
-**Evidence:** experimental. Two-sided messages that refute counterarguments and inoculation by weakened counterarguments both have experimental support in persuasion research.
+**Evidence:** experimental. Two-sided messages that refute counterarguments and inoculation by weakened counterarguments both have experimental support in persuasion research. Tested in another setting (persuasion, learning or memory research) and borrowed. Source: Allen, Meta-analysis comparing the persuasiveness of one-sided and two-sided messages (1991).
+
+**Aims at:** accepting without arguing.
 
 **Why it works:** Counterarguing, False balance, Forewarning effect, Inoculation theory, Motte-and-bailey.
 
@@ -7634,10 +8243,12 @@ A label applied to the listener's present experience (this is trance, this is wh
 
 **Evidence:** practitioner-lore. Labelling ambiguous states shapes how they are experienced in emotion research, but naming trance has not been tested on its own.
 
+**Aims at:** changed belief.
+
 **Why it works:** Attribute salience, Demand characteristics, Hypnotic induction, Labeling effect, Metacognitive monitoring, Misattribution of arousal, Sociocognitive theory of hypnosis, Speech-act theory.
 
 
-### Gain / loss framing *(unit)*
+### Gain-loss framing *(unit)*
 
 Also called: framing effect, attribute framing, goal framing.
 
@@ -7651,16 +8262,18 @@ The outcome is fixed; only its description changes, as a benefit gained by actin
 
 **Spot it by:** you'll miss; you get to keep; don't lose; what you gain; what it costs you to; same outcome described as gain or loss.
 
-**Not to be confused with:** Reframing (reframing changes an experience's meaning; gain/loss framing changes only its valence description); Scarcity (scarcity claims the opportunity is limited; a loss frame need not).
+**Not to be confused with:** Reframing (reframing changes an experience's meaning; gain-loss framing changes only its valence description); Scarcity (scarcity claims the opportunity is limited; a loss frame need not).
 
-**Evidence:** experimental. Framing effects on choice are robust; effects of gain versus loss frames on persuasion are smaller and depend on topic. Source: Tversky & Kahneman, The framing of decisions and the psychology of choice (1981).
+**Evidence:** experimental. Framing effects on choice are robust; effects of gain versus loss frames on persuasion are smaller and depend on topic. Tested in another setting (persuasion, learning or memory research) and borrowed. Source: Tversky & Kahneman, The framing of decisions and the psychology of choice (1981).
+
+**Aims at:** doing what is asked now.
 
 **Why it works:** Attribute salience, Framing effect, Scarcity principle.
 
 
-### Reference point *(unit)*
+### Numeric anchoring *(unit)*
 
-Also called: numeric anchoring, anchoring effect, reference value, anchor number.
+Also called: anchoring effect, reference value, anchor number, reference point.
 
 A specific value stated just before the listener judges how deep, how long, how heavy or how strong something is: a typical figure, a benchmark or an extreme. The offered value may influence the listener's estimate. It differs from the depth scale, which gives depth its own numbered dial; from stepwise doubling, which ties a multiplier to each count as an instruction to go further; and from NLP anchoring, which ties a state to a cue.
 
@@ -7674,14 +8287,16 @@ A specific value stated just before the listener judges how deep, how long, how 
 
 **Not to be confused with:** Stepwise doubling ('twice as deep' or 'ten times deeper' tied to a count or breath is an instruction to increase, not a value to judge against); Depth scale (a depth scale is a numbered dial or scale for depth; a reference point is one value offered before an estimate); Contrast (contrast sets two experiences side by side; a reference point is a number); Anchoring (NLP anchoring links a state to a cue; this sets a number for judgment).
 
-**Evidence:** experimental. Numeric anchoring of judgment is well replicated; whether it changes felt depth, rather than reported depth, is unknown. Source: Daniel Kahneman and Amos Tversky, Prospect Theory: An Analysis of Decision under Risk, Econometrica (1979).
+**Evidence:** experimental. Numeric anchoring of judgment is well replicated; whether it changes felt depth, rather than reported depth, is unknown. Tested in another setting (persuasion, learning or memory research) and borrowed. Source: Daniel Kahneman and Amos Tversky, Prospect Theory: An Analysis of Decision under Risk, Econometrica (1979).
+
+**Aims at:** expecting it to work, feeling deeper.
 
 **Why it works:** Anchoring effect (judgment), Contrast effect.
 
 
-### Redefinition *(unit)*
+### Persuasive definition *(unit)*
 
-Also called: persuasive definition, what X really means, stipulative definition.
+Also called: what X really means, stipulative definition, redefinition.
 
 The speaker declares what a word truly means (real strength is letting go; relaxing is a skill) and then relies on the new sense. The listener's positive or negative feeling about the word carries over to the new content. It differs from reframing, which changes the meaning of an experience, and from loaded language, which is a group's whole stock of judgment-laden terms.
 
@@ -7696,6 +8311,8 @@ The speaker declares what a word truly means (real strength is letting go; relax
 **Not to be confused with:** Reframing (reframing changes what an experience means, not what a word means); Complex equivalence (in complex equivalence X is an event or behavior that is said to show Y; in redefinition X is a word or value term (often marked 'real', 'true', 'really') whose sense is being replaced); Loaded language (loaded language is a group's whole vocabulary of judgment-laden terms).
 
 **Evidence:** rhetorical-tradition. Persuasive definition is a long-recognized rhetorical and argumentation figure; its persuasive effect is not directly measured. Source: Stevenson, Persuasive definitions (1938).
+
+**Aims at:** changed belief.
 
 **Why it works:** Continued influence effect, Equivocation, Framing effect, Metalinguistic negotiation, Motte-and-bailey.
 
@@ -7718,6 +8335,8 @@ Open assertion that the response will happen whatever the listener does. It remo
 
 **Evidence:** practitioner-lore. Confident framing raises expectancy, which predicts response, but strong inevitability language can also trigger reactance; no direct study.
 
+**Aims at:** expecting it to work.
+
 **Why it works:** Presuppositional framing, Psychological reactance, Response expectancy theory.
 
 **Consent:** Inevitability language aimed at outcomes after the session should be balanced by a stated way to stop or undo them.
@@ -7737,9 +8356,11 @@ An invitation to imagine a hypothetical as real and to elaborate it from the ins
 
 **Spot it by:** suppose the outcome had already happened; what would it be like if; imagine that you already; just for a moment, pretend that you; act as though you already; a hypothetical outcome followed by a question about what the listener notices.
 
-**Not to be confused with:** Fiction frame (the fiction frame declares the whole content to be play); Mental rehearsal (mental rehearsal walks through a specific future behavior); Pretend / as-if induction (the pretend induction asks the listener to act hypnotized as the route into trance).
+**Not to be confused with:** Fiction frame (the fiction frame declares the whole content to be play); Mental rehearsal (mental rehearsal walks through a specific future behavior); Pretend induction (the pretend induction asks the listener to act hypnotized as the route into trance).
 
-**Evidence:** experimental. Imagining an outcome raises its judged likelihood and can inflate belief that it happened; the NLP 'as if frame' itself is not independently tested.
+**Evidence:** experimental. Imagining an outcome raises its judged likelihood and can inflate belief that it happened; the NLP 'as if frame' itself is not independently tested. Tested in another setting (persuasion, learning or memory research) and borrowed. Source: Gregory, Cialdini & Carpenter, Self-relevant scenarios as mediators of likelihood estimates and compliance: Does imagining make it so? (1982).
+
+**Aims at:** expecting it to work.
 
 **Why it works:** Cognitive decoupling, Conversational framing, Generation effect, Imagination inflation, Presuppositional framing, Self-perception theory, Suspension of disbelief.
 
@@ -7762,6 +8383,8 @@ Framing carried in the material around the script rather than in it: the file na
 
 **Evidence:** practitioner-lore. Prior labels shape expectancy and experience in placebo and expectancy studies; the effect of file paratext on hypnosis audio is untested.
 
+**Aims at:** expecting it to work.
+
 **Why it works:** Algorithmic amplification, Demand characteristics, Placebo effect, Pre-suasion, Priming, Response expectancy theory.
 
 
@@ -7775,18 +8398,24 @@ This family holds the phenomena a script suggests in order to be noticed: locked
 
 **Not to be confused with:** Convincer section (the section is the place in the script; the family is the set of devices used there); Ratification (ratification interprets a response as proof; a convincer is the suggestion that produces the response); Challenge suggestion (the challenge is the 'try and you can't' wording; convincers are the phenomena it is often attached to).
 
+**Aims at:** feeling it happen by itself, changed belief.
+
 **Why it works:** Hypnotic suggestibility, Ideomotor effect, Response expectancy theory, Self-perception theory.
 
 **Consent:** Convincers can be used to persuade a listener they are under more control than they are; a script should not use them to imply the listener cannot stop or leave.
 
 
-### Convincer *(unit)*
+### Convincer *(recipe)*
 
 Also called: trance ratifier, proof, trance test, hypnotic challenge item.
 
 A convincer is a suggested effect staged to be checked: the script names an effect, usually an inability, has the listener test it, and treats the result as proof of trance or of the speaker's influence. Its point is the check, not the effect. Label the whole passage, from build-up to release, with the named variant where one fits (eyelid lock, rigid arm, stuck, freeze, speech lock, name or number amnesia) and with this generic label only where none does, such as a limb too heavy to lift. The 'try and you can't' sentence inside the passage is also a challenge suggestion, and the comment that follows the result is ratification.
 
 **How:** Place it after induction and some deepening, when the listener is settled. Build the effect first with several sentences of direct suggestion, then give a short, permissive test ('try, and notice'), then stop the test quickly and release the effect explicitly. Ratify the outcome either way: a pass is proof, a partial pass is 'already beginning'. Do not run a long test, which gives effort time to win.
+
+1. Suggest an effect the listener can check. (Direct suggestion)
+1. Invite the listener to test it. (Challenge suggestion)
+1. Name the result as evidence. (Ratification)
 
 > Your right arm is so heavy it will not lift from your lap; try lifting it, then notice how that shows the suggestion took hold.
 
@@ -7799,6 +8428,8 @@ A convincer is a suggested effect staged to be checked: the script names an effe
 **Not to be confused with:** Challenge suggestion (the challenge is the single 'try and you can't' sentence; the convincer is the whole staged passage from build-up to release. Label the sentence as the challenge and the passage as the convincer; both apply); Ratification (ratification is the short comment on a result ('that's right'); the convincer is the suggestion and test that produce the result); Suggestibility test (a suggestibility test is run awake before the induction and framed as imagination; a convincer is run in trance and framed as proof); Trigger test (a trigger test fires an installed cue to show the cue works; a convincer checks an effect suggested just now).
 
 **Evidence:** clinical-tradition. Challenge items behave reliably on susceptibility scales, but the clinical claim that a passed convincer deepens trance or improves outcomes has not been tested directly.
+
+**Aims at:** changed belief, feeling it happen by itself.
 
 **Why it works:** Construct validity, Diagnosticity, Epistemic vigilance, Ideomotor effect, Metacognitive monitoring, Response expectancy theory, Self-perception theory, Sociocognitive theory of hypnosis, Trust calibration.
 
@@ -7823,7 +8454,9 @@ The eyelid form of the convincer: suggest that the eyes cannot open and invite t
 
 **Evidence:** clinical-tradition. Eye catalepsy is an item on standard group and individual scales and is passed by roughly half of participants in normative samples; its use as a gateway to deeper trance is clinical convention.
 
-**Why it works:** Ideomotor effect, Response expectancy theory.
+**Aims at:** automatic movement or stuck muscles, feeling it happen by itself.
+
+**Why it works:** Ideomotor effect.
 
 
 #### Rigid arm *(variant)*
@@ -7846,7 +8479,9 @@ The arm form of the convincer: an outstretched arm is suggested to be stiff and 
 
 **Evidence:** clinical-tradition. Arm rigidity is a standard item on susceptibility scales; it is also one of the items most easily produced by plain voluntary tension.
 
-**Why it works:** Ideomotor effect, Response expectancy theory.
+**Aims at:** automatic movement or stuck muscles, feeling it happen by itself.
+
+**Why it works:** Ideomotor effect.
 
 
 #### Stuck *(variant)*
@@ -7869,12 +8504,14 @@ A convincer that fixes a body part to something outside it: hand to the table, h
 
 **Evidence:** clinical-tradition. Hand-lock and hands-stuck-together items appear on standard scales; stage forms (stuck to the chair) are stage practice without separate study.
 
-**Why it works:** Ideomotor effect, Response expectancy theory.
+**Aims at:** automatic movement or stuck muscles, feeling it happen by itself.
+
+**Why it works:** Ideomotor effect.
 
 
-#### Name / number amnesia *(variant)*
+#### Name amnesia *(variant)*
 
-Also called: forget your name, forget a number, number block, missing number, lost seven.
+Also called: forget your name, forget a number, number block, missing number, lost seven, number amnesia.
 
 A convincer that tests memory instead of muscle: one well-known item is suggested away, and a routine task (counting fingers, saying their name) reveals the gap. It differs from amnesia suggestion in its narrow target and built-in test, and from speech lock, where the word is known but cannot be said.
 
@@ -7892,7 +8529,9 @@ A convincer that tests memory instead of muscle: one well-known item is suggeste
 
 **Evidence:** practitioner-lore. A stage and clinical staple; suggested amnesia in general is well studied, but the single-number form is not studied separately and responses vary widely.
 
-**Why it works:** Hypnotic amnesia, Response expectancy theory, Sociocognitive theory of hypnosis.
+**Aims at:** forgetting.
+
+**Why it works:** Hypnotic amnesia, Sociocognitive theory of hypnosis.
 
 **Consent:** Always restore the item explicitly and check it before the session ends.
 
@@ -7913,11 +8552,13 @@ A convincer that blocks or narrows speech. The listener keeps knowing what they 
 
 **Spot it by:** 'can't speak', 'can't say', 'no words come out'; 'the only word you can say is'; 'voice is resting', 'throat is quiet', 'mouth won't open'; 'your voice comes back'.
 
-**Not to be confused with:** Name / number amnesia (amnesia removes the item from memory; speech lock blocks saying it); Freeze (freeze locks the whole body; speech lock targets the voice); Repeat after me (repeat-after-me asks for speech; a one-word lock forbids everything else).
+**Not to be confused with:** Name amnesia (amnesia removes the item from memory; speech lock blocks saying it); Freeze (freeze locks the whole body; speech lock targets the voice); Repeat after me (repeat-after-me asks for speech; a one-word lock forbids everything else).
 
 **Evidence:** clinical-tradition. Verbal inhibition is a recognized challenge item in hypnosis testing and stage work; it has not been studied as a separate effect.
 
-**Why it works:** Cold control theory, Response expectancy theory, Sociocognitive theory of hypnosis.
+**Aims at:** automatic movement or stuck muscles, feeling it happen by itself.
+
+**Why it works:** Cold control theory, Sociocognitive theory of hypnosis.
 
 **Consent:** A speech lock can stop a listener using a safeword; keep it short, never cover the safeword, and release it explicitly.
 
@@ -7938,11 +8579,13 @@ The whole-body form of the convincer: every limb stops at once. Scripts use it a
 
 **Spot it by:** 'can't move', 'frozen', 'statue', 'paralysed', 'locked in place'; 'whole body', 'every muscle' with an inability; 'try to move' after a body-wide stillness suggestion; 'free to move again', 'stretch' as a release.
 
-**Not to be confused with:** Stuck (stuck fixes one contact point; freeze stops the whole body); Heaviness / floating (heaviness describes weight without testing movement); Physical drop deepener (a deepener uses the body to go deeper; freeze stages a test of control).
+**Not to be confused with:** Stuck (stuck fixes one contact point; freeze stops the whole body); Heaviness and floating (heaviness describes weight without testing movement); Physical drop deepener (a deepener uses the body to go deeper; freeze stages a test of control).
 
 **Evidence:** practitioner-lore. A stage and community staple; full-body immobility is not a standard scale item and has not been studied apart from single-limb challenges.
 
-**Why it works:** Ideomotor effect, Response expectancy theory.
+**Aims at:** automatic movement or stuck muscles, feeling it happen by itself.
+
+**Why it works:** Ideomotor effect.
 
 **Consent:** A freeze implies the listener cannot act; keep it short, leave breathing and safewords free, and release it clearly.
 
@@ -7963,9 +8606,11 @@ A small movement assigned a meaning (yes, no, ready) and requested from 'the unc
 
 **Spot it by:** 'yes finger', 'no finger', 'I don't know finger'; a movement assigned a meaning: 'this finger means yes', 'a nod for yes'; 'let your unconscious answer', 'let the finger answer'; a yes/no question followed by a pause or a wait for movement; 'lift on its own', 'by itself' said of the assigned finger or the head.
 
-**Not to be confused with:** Implied directive (the implied directive is the sentence 'when X has happened inside, your finger will lift'; the signal is a movement given a meaning and used to answer. Label setting up the signal and asking it questions here; label a 'when ..., your finger lifts' sentence as the implied directive, and add this label only if the finger was set up as a signal); Ideomotor induction (ideomotor induction uses a movement as the route into trance; the signal uses it to answer); It happens by itself (automaticity framing words any response as happening by itself; the signal is one movement assigned a meaning); Conscious / unconscious split (the split is the address to 'your unconscious' as a separate listener; the signal is the channel it is asked to answer through).
+**Not to be confused with:** Implied directive (the implied directive is the sentence 'when X has happened inside, your finger will lift'; the signal is a movement given a meaning and used to answer. Label setting up the signal and asking it questions here; label a 'when ..., your finger lifts' sentence as the implied directive, and add this label only if the finger was set up as a signal); Ideomotor induction (ideomotor induction uses a movement as the route into trance; the signal uses it to answer); It happens by itself (automaticity framing words any response as happening by itself; the signal is one movement assigned a meaning); Conscious-unconscious split (the split is the address to 'your unconscious' as a separate listener; the signal is the channel it is asked to answer through).
 
 **Evidence:** contested. The ideomotor effect itself is well established; the clinical claim that finger signals give reliable access to unconscious knowledge is not supported and risks producing false answers. Source: Cheek & LeCron, Clinical Hypnotherapy (1968).
+
+**Aims at:** automatic movement or stuck muscles, feeling it happen by itself.
 
 **Why it works:** Cold control theory, Dissociated control theory, Ideomotor effect.
 
@@ -7974,7 +8619,7 @@ A small movement assigned a meaning (yes, no, ready) and requested from 'the unc
 
 ### Suggested sensation *(unit)*
 
-Also called: kinesthetic hallucination, phantom touch, tingling, warmth, suggested feeling.
+Also called: kinesthetic hallucination, phantom touch, tingling, suggested feeling.
 
 A suggestion for something felt in the body that nothing outside is causing. It is the gentlest convincer, since attention alone produces mild tingling or warmth in most people, and the script can claim it. It differs from positive hallucination, which covers sight, sound, taste and smell, and from sensation relabeling, which renames a feeling already there.
 
@@ -7988,11 +8633,13 @@ A suggestion for something felt in the body that nothing outside is causing. It 
 
 **Spot it by:** 'tingling', 'warmth', 'coolness', 'pressure', 'buzzing' tied to a named body part; 'notice a sensation', 'you may begin to feel'; 'as if a hand', 'like a touch', 'a breath on your skin'; a sensation stated with no outside cause and no instruction to imagine a scene.
 
-**Not to be confused with:** Positive hallucination (positive hallucination is perception of an absent sight, sound, smell or taste; suggested sensation is a feeling in the body); Relabeling sensation (relabeling renames a feeling already there; this creates one); Heaviness / floating (heaviness or floating is a whole-body weight feeling tied to depth; this is a local feeling in a named place with no depth claim); Pleasure as reward (a sensation stated as the result of the listener's response is a reward; one simply suggested is this); Sensory language (sense wording given to a suggestion about something else; when the listener is told they feel a sensation in a named part of their own body, label this entry alone); Guided imagery (a sensation that belongs to an imagined scene (sand underfoot, sun on the face) is part of the scene; this entry is a feeling claimed in the listener's actual body with no scene).
+**Not to be confused with:** Positive hallucination (positive hallucination is perception of an absent sight, sound, smell or taste; suggested sensation is a feeling in the body); Relabeling sensation (relabeling renames a feeling already there; this creates one); Heaviness and floating (heaviness or floating is a whole-body weight feeling tied to depth; this is a local feeling in a named place with no depth claim); Pleasure as reward (a sensation stated as the result of the listener's response is a reward; one simply suggested is this); Sensory language (sense wording given to a suggestion about something else; when the listener is told they feel a sensation in a named part of their own body, label this entry alone); Guided imagery (a sensation that belongs to an imagined scene (sand underfoot, sun on the face) is part of the scene; this entry is a feeling claimed in the listener's actual body with no scene).
 
 **Evidence:** clinical-tradition. Suggested warmth and tingling are routine in clinical scripts and autogenic training; attention alone produces mild versions, so success says little about trance.
 
-**Why it works:** Direct verbal suggestion, Hypnotic suggestibility, Placebo effect, Predictive processing, Response expectancy theory.
+**Aims at:** changed body sensation.
+
+**Why it works:** Direct verbal suggestion, Hypnotic suggestibility, Placebo effect, Predictive processing.
 
 
 #### Numbness *(variant)*
@@ -8015,7 +8662,9 @@ A suggested loss of feeling in a named area. Glove anesthesia, the classic form,
 
 **Evidence:** experimental. Suggested analgesia reliably reduces reported pain in controlled laboratory and clinical studies, more so in high scorers. That evidence concerns pain relief; the use of a numb hand as proof of trance has not been studied separately. Source: Hilgard & Hilgard, Hypnosis in the Relief of Pain (1975).
 
-**Why it works:** Direct verbal suggestion, Hypnotic suggestibility, Neodissociation theory, Placebo effect, Response expectancy theory.
+**Aims at:** changed body sensation.
+
+**Why it works:** Direct verbal suggestion, Hypnotic suggestibility, Neodissociation theory, Placebo effect.
 
 **Consent:** Restore normal feeling explicitly unless pain relief is the agreed goal; numbness can hide injury.
 
@@ -8040,7 +8689,9 @@ A variant that moves an existing suggested sensation instead of building a new o
 
 **Evidence:** clinical-tradition. Glove anesthesia transfer is standard in clinical pain-control scripts; the transfer step itself has not been studied apart from hypnotic analgesia in general.
 
-**Why it works:** Hypnotic suggestibility, Response expectancy theory.
+**Aims at:** changed body sensation.
+
+**Why it works:** Hypnotic suggestibility.
 
 **Consent:** Restore normal feeling to every area that received the transfer before the session ends.
 
@@ -8065,7 +8716,9 @@ The form of suggested sensation in which a single feeling (warmth, heaviness, ti
 
 **Evidence:** clinical-tradition. Spreading warmth and waves of relaxation are routine in clinical relaxation scripts; attention to a body part produces mild sensation in most people, and no study separates the travelling form from plain region-by-region relaxation.
 
-**Why it works:** Absorption (trait), Attentional tunneling, Hypnotic suggestibility, Response expectancy theory.
+**Aims at:** changed body sensation, relaxation.
+
+**Why it works:** Absorption (trait), Attentional tunneling, Hypnotic suggestibility.
 
 
 ### Positive hallucination *(unit)*
@@ -8086,9 +8739,11 @@ A suggestion to perceive an absent thing with the outer senses: a sound in the r
 
 **Not to be confused with:** Guided imagery (imagery asks the listener to picture; hallucination claims they perceive); Suggested sensation (body feeling belongs there; this covers sight, sound, smell and taste); Imagined substance (imagined substance is a fictional object whose effects are suggested; here the percept itself is the proof).
 
-**Evidence:** experimental. Hallucination items are on standard scales and pass mainly in high scorers; imaging studies show suggested colour changes alter brain activity, but most listeners report vivid imagery rather than true perception. Source: Weitzenhoffer & Hilgard, Stanford Hypnotic Susceptibility Scale, Form C (1962).
+**Evidence:** experimental. Hallucination items are on standard scales and pass mainly in high scorers; imaging studies show suggested colour changes alter brain activity, but most listeners report vivid imagery rather than true perception. Tested in hypnosis research. Source: Weitzenhoffer & Hilgard, Stanford Hypnotic Susceptibility Scale, Form C (1962).
 
-**Why it works:** Absorption (trait), Direct verbal suggestion, Hypnotic suggestibility, Predictive processing, Response expectancy theory, Trance logic.
+**Aims at:** changed perception.
+
+**Why it works:** Absorption (trait), Direct verbal suggestion, Hypnotic suggestibility, Predictive processing, Trance logic.
 
 
 ### Negative hallucination *(unit)*
@@ -8109,9 +8764,11 @@ A suggestion to not perceive a real object, sound or person. It is one of the ha
 
 **Not to be confused with:** Positive hallucination (adds a percept; negative removes one); Narrowing attention (narrowing says ignore; negative hallucination says it is not there); Numbness (numbness removes body feeling, not outside percepts).
 
-**Evidence:** experimental. Negative hallucination items are among the hardest on standard scales and pass in a minority of participants; studies show changes in report and some brain response, not true blindness. Source: Weitzenhoffer & Hilgard, Stanford Hypnotic Susceptibility Scale, Form C (1962).
+**Evidence:** experimental. Negative hallucination items are among the hardest on standard scales and pass in a minority of participants; studies show changes in report and some brain response, not true blindness. Tested in hypnosis research. Source: Weitzenhoffer & Hilgard, Stanford Hypnotic Susceptibility Scale, Form C (1962).
 
-**Why it works:** Hypnotic suggestibility, Neodissociation theory, Response expectancy theory, Trance logic.
+**Aims at:** changed perception.
+
+**Why it works:** Hypnotic suggestibility, Neodissociation theory, Trance logic.
 
 **Consent:** Do not suggest that a person or something the listener needs to see for safety is invisible, and restore perception before waking.
 
@@ -8134,7 +8791,9 @@ A brief exercise done awake, before formal trance, to show the listener they res
 
 **Not to be confused with:** Convincer (a convincer is run in trance and framed as proof; a suggestibility test is run awake before the induction and framed as imagination); Magnetic hands (the same magnet exercise is an induction when contact is tied to closing the eyes or going under; with no trance claim at contact it is this test); Book and balloon (book and balloon is one named form of this test; use its label when the two-arm weight and balloon exercise appears); Expectation setting (expectation-setting tells the listener what will happen; the test has them do an exercise and notice a response).
 
-**Evidence:** experimental. Responses to such tests correlate with formal hypnotizability scores, and the waking items share much with nonhypnotic suggestibility; that a pass improves later trance is assumed rather than shown.
+**Evidence:** experimental. Responses to such tests correlate with formal hypnotizability scores, and the waking items share much with nonhypnotic suggestibility; that a pass improves later trance is assumed rather than shown. Tested in hypnosis research. Source: Braffman & Kirsch, Imaginative suggestibility and hypnotizability: An empirical analysis (1999).
+
+**Aims at:** expecting it to work.
 
 **Why it works:** Construct validity, Hypnotic suggestibility, Hypnotizability, Ideomotor effect, Nonhypnotic suggestibility, Response expectancy theory.
 
@@ -8155,16 +8814,18 @@ A convincer built from two opposite imagined sensations at once, ending with the
 
 **Spot it by:** 'one arm' / 'the other arm' with 'heavy' and 'light' in alternation; 'book', 'bucket', 'dictionary', 'weight' paired with 'balloon', 'helium'; 'open your eyes and look at your hands'; 'notice the distance between them'.
 
-**Not to be confused with:** Apposition of opposites (apposition pairs opposite experiences in a sentence; book and balloon is the two-arm exercise ending with a visible comparison, and both labels may apply to their respective spans); Heaviness / floating (heaviness-lightness suggests a weight feeling as a depth cue; book and balloon contrasts the two arms and asks the listener to see the gap); Arm levitation (levitation ties one arm's rise to induction or depth; here the two arms diverge and the gap is shown as a test); Suggestibility test (suggestibility test is the general waking exercise before induction; use book and balloon for this named two-arm form, whether it occurs before or after induction).
+**Not to be confused with:** Apposition of opposites (apposition pairs opposite experiences in a sentence; book and balloon is the two-arm exercise ending with a visible comparison, and both labels may apply to their respective spans); Heaviness and floating (heaviness-lightness suggests a weight feeling as a depth cue; book and balloon contrasts the two arms and asks the listener to see the gap); Arm levitation (levitation ties one arm's rise to induction or depth; here the two arms diverge and the gap is shown as a test); Suggestibility test (suggestibility test is the general waking exercise before induction; use book and balloon for this named two-arm form, whether it occurs before or after induction).
 
 **Evidence:** practitioner-lore. Widely used in stage and clinical pre-talks; the related hand-lowering and hands-moving items are validated scale items, but this particular test has not been studied on its own.
 
-**Why it works:** Ideomotor effect, Nonhypnotic suggestibility, Response expectancy theory.
+**Aims at:** automatic movement or stuck muscles.
+
+**Why it works:** Ideomotor effect, Nonhypnotic suggestibility.
 
 
 ### Puppeteering *(unit)*
 
-Also called: body control, involuntary movement, puppet, remote control, puppet strings.
+Also called: body control, involuntary movement, puppet, puppet strings.
 
 A suggestion that the speaker directs specific movements (a hand lifts, the head nods, fingers curl) while the listener only watches. It differs from ideomotor signal, where the unconscious answers through movement, and from obedience task, where the listener chooses to act on a command; here the framing is that the body moves without them.
 
@@ -8182,14 +8843,16 @@ A suggestion that the speaker directs specific movements (a hand lifts, the head
 
 **Evidence:** practitioner-lore. Built on the established ideomotor effect; as a named device it comes from stage and community practice and has no separate study.
 
-**Why it works:** Cold control theory, Dissociated control theory, Ideomotor effect, Response expectancy theory.
+**Aims at:** automatic movement or stuck muscles, feeling it happen by itself.
+
+**Why it works:** Cold control theory, Dissociated control theory, Ideomotor effect.
 
 **Consent:** Framing the body as controlled by the speaker works by the listener not owning the action; agree to it beforehand and return control explicitly.
 
 
-### Suggested arousal / orgasm *(unit)*
+### Hands-free orgasm *(unit)*
 
-Also called: HFO, hands-free orgasm, cum command, arousal on command, hands-free.
+Also called: HFO, cum command, arousal on command, hands-free, suggested arousal.
 
 A suggested bodily response of arousal and release, built in steps and tied to a cue. It is used both as a convincer (proof of the speaker's influence) and as the goal of a file. It differs from suggested sensation by its build-and-release shape and cue, and from pleasure pairing, which attaches a feeling to something else rather than producing a peak.
 
@@ -8207,7 +8870,9 @@ A suggested bodily response of arousal and release, built in steps and tied to a
 
 **Evidence:** practitioner-lore. Orgasm from imagery alone, without touch, has been recorded physiologically in a small laboratory sample of women (Whipple, Ogden & Komisaruk, 1992). No controlled study of the suggested, cue-released form used in hypnosis is known, and success rates claimed online are anecdotal.
 
-**Why it works:** Classical conditioning, Misattribution of arousal, Response expectancy theory.
+**Aims at:** arousal or pleasure, a cue firing.
+
+**Why it works:** Classical conditioning, Misattribution of arousal.
 
 **Consent:** Sexual content needs explicit adult consent before the session; a release cue meant to work after the session is a persistent trigger and must be disclosed.
 
@@ -8232,7 +8897,9 @@ A convincer placed after emergence. The script asks the listener to check someth
 
 **Evidence:** practitioner-lore. Time underestimation after hypnosis is commonly reported and was observed in early studies, but expectation explains much of it; as a deliberate script device it is practitioner convention.
 
-**Why it works:** Confirmation bias, Confounding variable, Diagnosticity, Misinformation effect, Response expectancy theory, Self-perception theory, Trust calibration.
+**Aims at:** changed belief.
+
+**Why it works:** Confirmation bias, Confounding variable, Diagnosticity, Misinformation effect, Self-perception theory, Trust calibration.
 
 
 ## Memory and time
@@ -8244,6 +8911,8 @@ Devices that act on memory or on the listener's sense of when they are: forgetti
 **Choosing:** Pick by what the suggestion should do to memory or time. To make material fade, use amnesia suggestion or one of its variants: on waking (tied to the exit), structured (bracketing the trance with one resumed topic), source (the idea stays, its origin goes) or distraction (an abrupt change of subject). To recover a resource or state from the past, use revivification; to suggest the listener is a younger age, use age regression. To make a change feel finished, use future progression; to make it feel like it was always there, use 'it was always so'. Suggested memory adds an event that did not happen and needs the strongest consent framing. Dream suggestion carries content into sleep; memory enhancement suggests clearer recall of named material. Related devices live elsewhere: name amnesia (convincers), losing the numbers (deepening), time distortion and trance time expansion (felt duration), time confusion (confusion), future pacing (imagery-story) and revivification induction (induction).
 
 **Not to be confused with:** Time distortion (changes felt duration of the session, not which time the listener is in or what they remember).
+
+**Aims at:** forgetting, vivid imagery.
 
 **Why it works:** Hypnotic amnesia, Misinformation effect, Posthypnotic suggestion, Source-monitoring error, State-dependent memory.
 
@@ -8266,9 +8935,11 @@ A suggestion whose content is forgetting: of the whole session, of one section, 
 
 **Spot it by:** forget / forgetting / forgotten; you don't need to remember; drift away / fade like a dream; remember to forget; whether you remember or forget; the harder you try to remember.
 
-**Not to be confused with:** Name / number amnesia (a brief in-trance convincer: one familiar item is suggested away and tested at once so the listener notices the gap); Losing the numbers (the listener's own count is relaxed away as a deepener; the fading is the route to depth, not a suggestion about recalling the session); Negative hallucination (suppresses perception of something present, not memory of something past); Capacity suggestion (changes the ability to remember in general ('your memory gets foggy'); amnesia names particular material to be forgotten); Structured amnesia (gets forgetting from how the session is arranged; no forgetting is stated in the text).
+**Not to be confused with:** Name amnesia (a brief in-trance convincer: one familiar item is suggested away and tested at once so the listener notices the gap); Losing the numbers (the listener's own count is relaxed away as a deepener; the fading is the route to depth, not a suggestion about recalling the session); Negative hallucination (suppresses perception of something present, not memory of something past); Capacity suggestion (changes the ability to remember in general ('your memory gets foggy'); amnesia names particular material to be forgotten); Structured amnesia (gets forgetting from how the session is arranged; no forgetting is stated in the text).
 
-**Evidence:** experimental. Posthypnotic amnesia is a standard item on hypnotic susceptibility scales and is reliably produced in highly suggestible people, but it is usually partial and reversible on a cue.
+**Evidence:** experimental. Posthypnotic amnesia is a standard item on hypnotic susceptibility scales and is reliably produced in highly suggestible people, but it is usually partial and reversible on a cue. Tested in hypnosis research. Source: Kihlstrom & Evans, Recovery of memory after posthypnotic amnesia (1976).
+
+**Aims at:** forgetting.
 
 **Why it works:** Hypnotic amnesia, Hypnotic suggestibility, Ironic process theory, Posthypnotic suggestion, State-dependent memory.
 
@@ -8291,38 +8962,15 @@ An amnesia suggestion delivered at the exit and tied to the moment of waking: th
 
 **Spot it by:** 'forget', 'won't remember', 'slips away', 'fades', 'out of reach' inside or just before the wake passage; 'when you wake', 'as you wake', 'once your eyes open' governing a forgetting clause; 'like a dream', 'the harder you try to remember'; contrast of memory and effect ('the words fade, the feeling stays'); a release clause ('until I say', 'you will remember when').
 
-**Not to be confused with:** Amnesia suggestion (the general device, usable anywhere; this row is its use tied to the wake); Forgetting where it came from (that keeps the idea and removes only where it came from); Distraction amnesia (that gets forgetting from an abrupt topic change, with no forgetting suggestion in the text).
+**Not to be confused with:** Amnesia suggestion (the general device, usable anywhere; this row is its use tied to the wake); Source amnesia (that keeps the idea and removes only where it came from); Distraction amnesia (that gets forgetting from an abrupt topic change, with no forgetting suggestion in the text).
 
-**Evidence:** experimental. Suggested posthypnotic amnesia is a standard, measured scale item: it is a temporary recall failure that reverses on a cue, occurs fully in a minority of highly responsive people, and does not erase the memory. Source: Weitzenhoffer & Hilgard, Stanford Hypnotic Susceptibility Scale, Form C (1962).
+**Evidence:** experimental. Suggested posthypnotic amnesia is a standard, measured scale item: it is a temporary recall failure that reverses on a cue, occurs fully in a minority of highly responsive people, and does not erase the memory. Tested in hypnosis research. Source: Weitzenhoffer & Hilgard, Stanford Hypnotic Susceptibility Scale, Form C (1962).
 
-**Why it works:** Demand characteristics, Hypnotic amnesia, Response expectancy theory, Source-monitoring error, State-dependent memory.
+**Aims at:** forgetting.
+
+**Why it works:** Demand characteristics, Hypnotic amnesia, Source-monitoring error, State-dependent memory.
 
 **Consent:** It works against the listener's later ability to review what was suggested, so it must be disclosed beforehand and paired with a way to recover the memory.
-
-
-#### Forgetting where it came from *(variant)*
-
-Also called: source amnesia, it feels like your own idea, own-idea framing.
-
-A suggestion about where a suggested idea will seem to have come from. The content stays and its origin is removed, in one of two ways a labeler can see: the script says the listener will not remember where the idea came from, or it says the idea, urge or behavior will later feel like their own decision. Both forms point forward from a suggestion just given. It differs from plain amnesia suggestion, which removes the content; from retroactive framing, which says the trait was always there; and from 'it's what you want', which claims a wish the listener has now and makes no statement about how a suggested idea will be experienced later.
-
-**How:** State the content first, then attach the source-forgetting: 'you'll simply find yourself ... and it will feel like your own idea'. Phrase it around ownership and naturalness, not concealment. It is stronger when the change is small and plausible. Do not combine it with checking questions that remind the listener of the session.
-
-> Tomorrow you'll reach for water instead of coffee, and it will just feel like something you decided.
-
-> You won't remember where this idea came from. It will simply be yours.
-
-> Later, the thought will arrive on its own, as if you'd always meant to think it.
-
-**Spot it by:** 'feel like your own idea', 'your own choice', 'your own thought' said of a suggestion just given; 'you won't remember where the idea came from', 'you won't remember being told it'; 'as if you decided it yourself' said of a decision the script has just suggested; a prediction that the listener will later attribute the suggested thought or action to themselves rather than to the speaker.
-
-**Not to be confused with:** It was always so (says the trait was always there; source amnesia says a newly suggested idea will lose its origin or seem self-made); Amnesia suggestion (removes the content itself, not only its source); It's what you want (claims the listener wants the response now or already; source amnesia predicts how a suggested idea will be experienced later); You chose this (cites a choice the listener has already made as proof of wanting; source amnesia makes no appeal to a past choice); Inner-voice suggestion (suggests the speaker's voice becomes the listener's thinking voice from now on; source amnesia concerns the origin of one suggested idea).
-
-**Evidence:** practitioner-lore. Posthypnotic source amnesia for facts learned during hypnosis has been demonstrated experimentally. That does not establish that a scripted suggestion can make a newly suggested idea feel self-generated. Source: Frederick J. Evans and William A. Thorn, Two Types of Posthypnotic Amnesia: Recall Amnesia and Source Amnesia, International Journal of Clinical and Experimental Hypnosis (1966).
-
-**Why it works:** Hypnotic amnesia, Sleeper effect, Source-monitoring error.
-
-**Consent:** Designed to hide its own influence; the listener should know beforehand that suggestions may later feel self-generated.
 
 
 ### Structured amnesia *(unit)*
@@ -8343,9 +8991,38 @@ An amnesia move done by structure, not by instruction. The speaker stops mid-sen
 
 **Evidence:** clinical-tradition. Described in Ericksonian clinical literature and consistent with event-boundary effects on memory; no controlled test of the scripted form. Source: Erickson & Rossi, Varieties of hypnotic amnesia, American Journal of Clinical Hypnosis (1974).
 
+**Aims at:** forgetting.
+
 **Why it works:** Event segmentation theory, Hypnotic amnesia, Indirect suggestion.
 
 **Consent:** Works without the listener noticing; disclose in advance if the script uses it.
+
+
+### Source amnesia *(unit)*
+
+Also called: it feels like your own idea, own-idea framing, forgetting where it came from.
+
+A suggestion about where a suggested idea will seem to have come from. The content stays and its origin is removed, in one of two ways a labeler can see: the script says the listener will not remember where the idea came from, or it says the idea, urge or behavior will later feel like their own decision. Both forms point forward from a suggestion just given. It differs from plain amnesia suggestion, which removes the content; from retroactive framing, which says the trait was always there; and from 'it's what you want', which claims a wish the listener has now and makes no statement about how a suggested idea will be experienced later.
+
+**How:** State the content first, then attach the source-forgetting: 'you'll simply find yourself ... and it will feel like your own idea'. Phrase it around ownership and naturalness, not concealment. It is stronger when the change is small and plausible. Do not combine it with checking questions that remind the listener of the session.
+
+> Tomorrow you'll reach for water instead of coffee, and it will just feel like something you decided.
+
+> You won't remember where this idea came from. It will simply be yours.
+
+> Later, the thought will arrive on its own, as if you'd always meant to think it.
+
+**Spot it by:** 'feel like your own idea', 'your own choice', 'your own thought' said of a suggestion just given; 'you won't remember where the idea came from', 'you won't remember being told it'; 'as if you decided it yourself' said of a decision the script has just suggested; a prediction that the listener will later attribute the suggested thought or action to themselves rather than to the speaker.
+
+**Not to be confused with:** It was always so (says the trait was always there; source amnesia says a newly suggested idea will lose its origin or seem self-made); Amnesia suggestion (removes the content itself, not only its source); It's what you want (claims the listener wants the response now or already; source amnesia predicts how a suggested idea will be experienced later); You chose this (cites a choice the listener has already made as proof of wanting; source amnesia makes no appeal to a past choice); Inner-voice suggestion (suggests the speaker's voice becomes the listener's thinking voice from now on; source amnesia concerns the origin of one suggested idea).
+
+**Evidence:** practitioner-lore. Posthypnotic source amnesia for facts learned during hypnosis has been demonstrated experimentally. That does not establish that a scripted suggestion can make a newly suggested idea feel self-generated. Source: Frederick J. Evans and William A. Thorn, Two Types of Posthypnotic Amnesia: Recall Amnesia and Source Amnesia, International Journal of Clinical and Experimental Hypnosis (1966).
+
+**Aims at:** forgetting.
+
+**Why it works:** Hypnotic amnesia, Sleeper effect, Source-monitoring error.
+
+**Consent:** Designed to hide its own influence; the listener should know beforehand that suggestions may later feel self-generated.
 
 
 ### Distraction amnesia *(unit)*
@@ -8365,6 +9042,8 @@ Amnesia produced by denying rehearsal: the speaker moves attention away immediat
 **Not to be confused with:** Structured amnesia (returns to the pre-trance topic rather than switching to a new one); Reorientation check (directs attention to body feeling, the room, or alertness after trance; distraction amnesia switches to unrelated content to draw attention away from the preceding material); Attention call (uses a change of sound, voice, or topic to capture attention; distraction amnesia uses a topic switch after material to reduce rehearsal of it); Pattern interrupt (breaks an ongoing sequence rather than shifting away from material after it has ended).
 
 **Evidence:** clinical-tradition. Used in Ericksonian practice; consistent with research showing interference after encoding reduces later recall, but the scripted technique itself is not separately tested. Source: Milton H. Erickson and Ernest L. Rossi, Varieties of Hypnotic Amnesia, American Journal of Clinical Hypnosis (1974).
+
+**Aims at:** forgetting.
 
 **Why it works:** Attentional capture, Event segmentation theory, Hypnotic amnesia, Working-memory interference.
 
@@ -8391,6 +9070,8 @@ A suggestion that moves the listener's sense of self to an earlier age, often by
 
 **Evidence:** contested. Listeners report vivid regression, but controlled studies find adult, not child-like, cognition and no special accuracy of recovered details. Source: Nash, What, if anything, is regressed about hypnotic age regression? (1987).
 
+**Aims at:** changed self-image, vivid imagery.
+
 **Why it works:** Abreaction, Imagination inflation, Sociocognitive theory of hypnosis, State-dependent memory, Trance logic.
 
 **Consent:** Can surface distressing material and produce confident but inaccurate memories; tell the listener beforehand, give a clear return path and do not treat what emerges as fact.
@@ -8416,6 +9097,8 @@ A recall device aimed at re-entering a state: the listener picks or is led to a 
 
 **Evidence:** clinical-tradition. Standard in clinical hypnosis for accessing resource states; affect returns with vivid recall in ordinary memory research, but the hypnotic version is not separately validated.
 
+**Aims at:** a feeling.
+
 **Why it works:** Abreaction, Priming, State-dependent memory, Utilization.
 
 
@@ -8439,7 +9122,9 @@ A time-orientation suggestion: the listener is told it is now a later date, the 
 
 **Evidence:** clinical-tradition. A standard clinical technique since Erickson; no controlled studies show it beats ordinary goal imagery. Source: Erickson, Pseudo-orientation in time as a hypnotherapeutic procedure (1954).
 
-**Why it works:** Imagination inflation, Presupposition, Response expectancy theory.
+**Aims at:** expecting it to work.
+
+**Why it works:** Imagination inflation, Presupposition.
 
 
 ### It was always so *(unit)*
@@ -8461,6 +9146,8 @@ A framing move that backdates the suggestion: instead of 'you will become calm',
 **Not to be confused with:** Identity statement (asserts the trait now, with no claim it was always there); It's what you want (claims a wish the listener has now; label retroactive framing when a backdating word (always, all along, never new) is present, and both when a wish is backdated ('you've always wanted this')); Suggested memory (supplies specific past events rather than a timeless trait); Already-happened framing (presupposes a change has happened; retroactive framing denies there was a change); Gaslighting (tells the listener their own memory or perception is wrong; retroactive framing adds a claim about the past without disputing what the listener recalls).
 
 **Evidence:** practitioner-lore. Common in practitioner and community scripts; it relies on presupposition and self-perception, which are studied, but the device itself is not.
+
+**Aims at:** changed self-image, changed belief.
 
 **Why it works:** Belief perseverance, Common-ground manipulation, Imagination inflation, Labeling effect, Misinformation effect, Presupposition, Self-perception theory, Source-monitoring error.
 
@@ -8485,7 +9172,9 @@ A suggestion that supplies the content of a memory: an event, a conversation, a 
 
 **Not to be confused with:** Revivification (invites recall of an experience the listener supplies; suggested memory supplies the event); It was always so (backdates a trait without supplying a specific event); Gaslighting (denies or rewrites a memory or perception the listener already has; a supplied past event can carry both labels if it also contradicts the listener's account); Memory enhancement (suggests clearer recall of established material; suggested memory supplies the event to be recalled); Positive hallucination (suggests perceiving something now rather than remembering a past event).
 
-**Evidence:** experimental. False memories can be created by suggestion and imagination in a minority of participants, with or without hypnosis; hypnosis raises confidence more than accuracy. Source: Laurence & Perry, Hypnotically created memory among highly hypnotizable subjects, Science (1983).
+**Evidence:** experimental. False memories can be created by suggestion and imagination in a minority of participants, with or without hypnosis; hypnosis raises confidence more than accuracy. Tested in hypnosis research. Source: Laurence & Perry, Hypnotically created memory among highly hypnotizable subjects, Science (1983).
+
+**Aims at:** changed belief, vivid imagery.
 
 **Why it works:** Illusory truth effect, Imagination inflation, Misinformation effect, Source-monitoring error.
 
@@ -8512,7 +9201,9 @@ A posthypnotic suggestion whose target is sleep: that a dream will occur, what i
 
 **Evidence:** clinical-tradition. Presleep suggestion can modestly shift dream content in some studies; effects are small and inconsistent, and reports depend on what the dreamer recalls.
 
-**Why it works:** Posthypnotic suggestion, Priming, Response expectancy theory.
+**Aims at:** acting on it later.
+
+**Why it works:** Posthypnotic suggestion, Priming.
 
 **Consent:** Acts during sleep after the session ends; say in the pretalk that dream suggestions are included.
 
@@ -8533,11 +9224,13 @@ A suggestion of improved recall of named material: a past event, study material,
 
 **Spot it by:** 'you'll remember every word', 'remember everything I say'; 'it will come back to you' when 'it' refers to named material; 'recall' or 'remember' + named material + 'clearly', 'perfectly', or 'in detail'; a retrieval moment tied to named material: 'when you sit the exam, what you studied will come back'; 'every detail' of a specified event or passage will be remembered.
 
-**Not to be confused with:** Sealing suggestions before waking (says the suggestions stay in effect after waking; memory enhancement says named material will be recalled); Capacity suggestion (claims memory as an ability improves in general; memory enhancement names what will be recalled); Revivification (re-experiences a memory's state rather than suggesting clearer recall); Amnesia suggestion (the opposite direction: suggests forgetting).
+**Not to be confused with:** Suggestion sealing (says the suggestions stay in effect after waking; memory enhancement says named material will be recalled); Capacity suggestion (claims memory as an ability improves in general; memory enhancement names what will be recalled); Revivification (re-experiences a memory's state rather than suggesting clearer recall); Amnesia suggestion (the opposite direction: suggests forgetting).
 
 **Evidence:** contested. Hypnotic recall enhancement produces more recalled items but also more errors, with confidence rising faster than accuracy; the popular claim of better memory outruns the evidence. Source: Jane Dywan and Kenneth S. Bowers, The Use of Hypnosis to Enhance Recall, Science (1983).
 
-**Why it works:** Imagination inflation, Placebo effect, Posthypnotic suggestion, Response expectancy theory.
+**Aims at:** remembering the suggestion.
+
+**Why it works:** Imagination inflation, Placebo effect, Posthypnotic suggestion.
 
 **Consent:** Hypnotic memory enhancement can increase confidence in inaccurate recollections; say beforehand if the script suggests clearer recall, and do not treat recalled material as verified.
 
@@ -8546,11 +9239,13 @@ A suggestion of improved recall of named material: a past event, study material,
 
 Also called: identity work, self-concept suggestion, belief change.
 
-This family groups moves aimed at the listener's self-description and standing beliefs rather than at a momentary state or action. Some state the new identity outright (identity statement, renaming, role assignment); some work through how the listener is referred to (pronoun shift, ownership and object language); some supply the reasoning that makes the new self feel earned (from act to trait, linking to values, it's what you want); some fix beliefs or the durability of the change (belief statement, permanence claim). It has no nested families. Close neighbours live elsewhere: labeling and your-actions-prove-it (compliance), persona/alter (dissociation), it-was-always-so (memory and time), first-person suggestion (suggestion forms) and using the listener's name (attention).
+This family groups moves aimed at the listener's self-description and standing beliefs rather than at a momentary state or action. Some state the new identity outright (identity statement, renaming, role assignment); some work through how the listener is referred to (pronoun shift, ownership and object language); some supply the reasoning that makes the new self feel earned (from act to trait, linking to values, it's what you want); some fix beliefs or the durability of the change (belief statement, permanence claim). It has no nested families. Close neighbours live elsewhere: labeling and your-actions-prove-it (compliance), persona/alter (dissociation), it-was-always-so (memory and time), first-person suggestion (suggestion forms) and term of address (attention).
 
 **Choosing:** Choose by what you need to change. To name the new self, use identity statement, renaming or role assignment; to make it feel earned, use from act to trait or linking to values; to change self-reference in the language itself, use pronoun shift or third-person self-reference; to change thinking habits, use inner-voice suggestion or thought replacement; to fix a rule or the durability of the change, use belief statement or permanence claim. Identity suggestions land best after the listener has already done something the identity can be built on, and they need a consent frame when they are meant to persist.
 
-**Not to be confused with:** Labeling (labeling assigns a trait in order to ask for matching behavior; this family changes the self-description itself); Persona / alter (a persona is a separate switchable self; identity devices change the listener's one ongoing self).
+**Not to be confused with:** Labeling (labeling assigns a trait in order to ask for matching behavior; this family changes the self-description itself); Persona (a persona is a separate switchable self; identity devices change the listener's one ongoing self).
+
+**Aims at:** changed self-image, changed belief.
 
 **Why it works:** Commitment and consistency, Labeling effect, Self-perception theory, Self-reference effect.
 
@@ -8577,6 +9272,8 @@ A direct suggestion whose predicate is a standing trait or a kind of person: "yo
 
 **Evidence:** clinical-tradition. Ego-strengthening identity statements are standard in clinical hypnosis texts; their specific contribution beyond the session as a whole is not well measured.
 
+**Aims at:** changed self-image.
+
 **Why it works:** Direct verbal suggestion, Illusory truth effect, Labeling effect, Self-reference effect, Speech-act theory.
 
 
@@ -8584,7 +9281,7 @@ A direct suggestion whose predicate is a standing trait or a kind of person: "yo
 
 Also called: new name, designation, title, assigned name.
 
-The act of assigning a name, designation or title to the listener, usually with a statement of what it means. It differs from using the listener's name, which is the later act of addressing them by it, and from role assignment, which gives a role with expected behavior rather than a label.
+The act of assigning a name, designation or title to the listener, usually with a statement of what it means. It differs from term of address, which is the later act of addressing them by it, and from role assignment, which gives a role with expected behavior rather than a label.
 
 **How:** Announce the name once, clearly, at a marked moment (often after deepening), and say what it stands for. Then use it consistently so it gathers meaning. A name that is easy to say and that fits the theme lands; changing it mid-script or never using it again wastes it.
 
@@ -8596,9 +9293,11 @@ The act of assigning a name, designation or title to the listener, usually with 
 
 **Spot it by:** 'your name is ...' / 'you will be called ...'; 'from now on you are ...' + proper noun or number; 'your designation/title is ...'; a capitalized new term then used as a form of address.
 
-**Not to be confused with:** Using the listener's name (name-use is addressing by a name; renaming is the act of assigning it); Role assignment (a role carries expected behavior; a name may carry none); Persona / alter (a persona is a separate self switched in by cue, not a new name for the listener).
+**Not to be confused with:** Term of address (name-use is addressing by a name; renaming is the act of assigning it); Role assignment (a role carries expected behavior; a name may carry none); Persona (a persona is a separate self switched in by cue, not a new name for the listener).
 
 **Evidence:** practitioner-lore. Common in community and ritual practice; there is no controlled work on renaming within hypnosis.
+
+**Aims at:** changed self-image.
 
 **Why it works:** Commitment and consistency, Labeling effect, Speech-act theory.
 
@@ -8621,16 +9320,18 @@ The listener is told they occupy a role in relation to the speaker or the scene,
 
 **Spot it by:** 'you're my ...' + role noun; 'your role is ...' / 'your job here is ...'; role noun followed by 'and a [role] ...' describing behavior; 'as my [role], you ...'.
 
-**Not to be confused with:** Identity statement (an identity statement names a trait; a role names a position with duties); Character identification (character identification casts the listener as a story character, not in a role toward the speaker); Persona / alter (a persona is a separate named self switched in by cue).
+**Not to be confused with:** Identity statement (an identity statement names a trait; a role names a position with duties); Character identification (character identification casts the listener as a story character, not in a role toward the speaker); Persona (a persona is a separate named self switched in by cue).
 
 **Evidence:** practitioner-lore. Role-taking is known to shape behavior in social psychology, but scripted role assignment in hypnosis has no independent study.
+
+**Aims at:** changed self-image, doing what is asked now.
 
 **Why it works:** Labeling effect, Self-perception theory, Sociocognitive theory of hypnosis, Speech-act theory.
 
 **Consent:** When the role is one of submission or service, the listener should have agreed to it before the session.
 
 
-### Old self / new self *(unit)*
+### Old self and new self *(unit)*
 
 Also called: before and after, leaving the old you behind, the old you, the new you.
 
@@ -8649,6 +9350,8 @@ The script splits the listener's identity in time: an old self with the unwanted
 **Not to be confused with:** It was always so (it-was-always-so denies any earlier self; this device needs one); Future progression (future progression relocates the listener in time; this contrasts two selves); Antithesis (antithesis is the balanced phrasing; this is the old/new identity content it may carry).
 
 **Evidence:** practitioner-lore. A staple of change-work scripts with no direct study of the contrast as a device.
+
+**Aims at:** changed self-image.
 
 **Why it works:** Contrast effect, Self-reference effect.
 
@@ -8669,9 +9372,11 @@ A suggestion about the source of the listener's thoughts: the speaker's voice mo
 
 **Spot it by:** 'my voice becomes your ...' (thoughts, inner voice, own voice); 'your thoughts' + 'my words' in the same sentence; 'inside your head' / 'the voice you think with'; 'you won't hear me as me' / 'as if you had thought it yourself'; 'my words sound like your own thinking'.
 
-**Not to be confused with:** First-person suggestion (first-person suggestion writes the thoughts directly as 'I' lines; this entry is the claim, made in the second person, that the speaker's words are or become the listener's thoughts); Forgetting where it came from (source amnesia removes the memory of the source; this suggests the speaker becomes the inner voice); Voice focus (voice focus narrows attention onto the voice without placing it inside); Thought replacement (thought replacement swaps one thought for another; this changes whose voice thinks).
+**Not to be confused with:** First-person suggestion (first-person suggestion writes the thoughts directly as 'I' lines; this entry is the claim, made in the second person, that the speaker's words are or become the listener's thoughts); Source amnesia (source amnesia removes the memory of the source; this suggests the speaker becomes the inner voice); Voice focus (voice focus narrows attention onto the voice without placing it inside); Thought replacement (thought replacement swaps one thought for another; this changes whose voice thinks).
 
 **Evidence:** practitioner-lore. Source-monitoring errors are real in memory research, but there is no study of suggestions that a speaker's voice becomes one's thoughts.
+
+**Aims at:** changed belief.
 
 **Why it works:** Self-reference effect, Source-monitoring error.
 
@@ -8696,7 +9401,9 @@ The suggestion is justified by a value the listener holds (health, family, freed
 
 **Not to be confused with:** Giving a reason (giving a reason supplies a justification for the suggestion, including 'for your own good' or 'you deserve it'; linking to values names a value the listener holds and derives the suggestion from it); Reframing (reframing changes the meaning of an experience; this ties a request to an existing value); It's what you want (it's-what-you-want attributes a wish for the response; this appeals to a value the response would serve).
 
-**Evidence:** experimental. Messages framed in the audience's own values persuade better in controlled studies; this has not been tested within hypnosis.
+**Evidence:** experimental. Messages framed in the audience's own values persuade better in controlled studies; this has not been tested within hypnosis. Tested in another setting (persuasion, learning or memory research) and borrowed. Source: Feinberg & Willer, From gulf to bridge: When do moral arguments facilitate political influence? (2015).
+
+**Aims at:** doing what is asked now.
 
 **Why it works:** Attitude bolstering, Commitment and consistency, Moral reframing, Moralization, Motivated reasoning, Self-determination theory, Self-reference effect.
 
@@ -8721,6 +9428,8 @@ The script claims the listener already wants the response, often 'deep down' or 
 
 **Evidence:** practitioner-lore. Common in community and sales copy; no study isolates attributed desire as a hypnotic device.
 
+**Aims at:** doing what is asked now.
+
 **Why it works:** Commitment and consistency, Motivated reasoning, Self-determination theory, Self-perception theory.
 
 **Consent:** Telling someone they secretly want something is a known coercive move, so in consensual use it should match what the listener has said they want.
@@ -8742,18 +9451,20 @@ Possessives applied to the listener ('my', 'mine', 'belongs to me') that frame t
 
 **Spot it by:** 'mine' / 'my' + listener or their body or mind; 'you belong to ...'; 'my property' / 'owned'; 'I own your ...'.
 
-**Not to be confused with:** Role assignment (a role gives a position with duties; ownership language gives a possessor); Object / it language (object language says what the listener is; ownership says whose); Using the listener's name (a possessive pet name may count as both, but name-use is about addressing).
+**Not to be confused with:** Role assignment (a role gives a position with duties; ownership language gives a possessor); Object language (object language says what the listener is; ownership says whose); Term of address (a possessive pet name may count as both, but name-use is about addressing).
 
 **Evidence:** practitioner-lore. No independent study; it is a community convention for dominance scenes.
+
+**Aims at:** changed self-image.
 
 **Why it works:** Labeling effect.
 
 **Consent:** Ownership framing belongs inside an agreed fiction; outside one it is a coercive-control pattern.
 
 
-### Object / it language *(unit)*
+### Object language *(unit)*
 
-Also called: objectification, dehumanization, thing, machine language, doll language.
+Also called: objectification, dehumanization, thing, machine language, doll language, it language.
 
 Nouns, verbs and pronouns that cast the listener as a non-person: a doll, a device, an animal, 'it'. It differs from embodied state-as-substance metaphor, which gives the state a form rather than the listener, and from body detachment, which makes the body feel distant without recasting the self.
 
@@ -8770,6 +9481,8 @@ Nouns, verbs and pronouns that cast the listener as a non-person: a doll, a devi
 **Not to be confused with:** Role assignment (role assignment casts the listener in a position and states its duties ('you are X, and X does ...'); object language is non-person nouns, verbs and pronouns applied to the listener. A non-person role given with duties ('you are a drone, and a drone listens') takes both labels; object wording with no duties takes only this one); Pronoun shift (pronoun shift is the switch point from 'you' to 'it'; sustained 'it' and object nouns after the switch are this entry); State-as-substance (state-as-substance gives the state a form, not the listener); Body detachment (body detachment distances the body without recasting the self).
 
 **Evidence:** practitioner-lore. Dehumanizing language is studied as a harm in social psychology; its use as a consensual hypnotic device is untested.
+
+**Aims at:** changed self-image.
 
 **Why it works:** Labeling effect, Self-reference effect.
 
@@ -8792,13 +9505,13 @@ A declarative sentence about how things are or must be, offered for the listener
 
 **Spot it by:** 'this is true' / 'the truth is' / 'that is simply how it is' + a general statement; 'the rule is' / 'the law is' / 'remember this:' + a general statement; a short general statement whose subject is not 'you', repeated verbatim; 'you know now that ...' / 'you believe ...' / 'you understand that ...' + general proposition; instruction to recite or hold a stated proposition.
 
-**Not to be confused with:** Identity statement (an identity statement is about the listener; a belief statement is about how things are); Lost performative (a lost performative is the judge-less evaluation form used in passing; label a belief statement only when the proposition is marked for adoption (flagged as true or as a rule, repeated verbatim, or to be recited). A marked evaluative sentence takes both labels); Truism (a truism is a readily accepted statement used to build agreement; a belief statement marks a proposition for the listener to hold, and an accepted proposition explicitly marked for adoption can take both labels); Redefinition (redefinition changes a word's meaning; this asserts a proposition); Thought-terminating cliche (a cliche is placed at a point of doubt to shut questioning down; a belief statement installs content wherever it appears).
+**Not to be confused with:** Identity statement (an identity statement is about the listener; a belief statement is about how things are); Lost performative (a lost performative is the judge-less evaluation form used in passing; label a belief statement only when the proposition is marked for adoption (flagged as true or as a rule, repeated verbatim, or to be recited). A marked evaluative sentence takes both labels); Truism (a truism is a readily accepted statement used to build agreement; a belief statement marks a proposition for the listener to hold, and an accepted proposition explicitly marked for adoption can take both labels); Persuasive definition (redefinition changes a word's meaning; this asserts a proposition); Thought-terminating cliche (a cliche is placed at a point of doubt to shut questioning down; a belief statement installs content wherever it appears).
 
 **Evidence:** practitioner-lore. Repeated statements are rated more believable (illusory truth), but whether hypnotic belief statements change lasting beliefs is not established.
 
-**Why it works:** Belief perseverance, Direct verbal suggestion, Illusory truth effect, Moralization.
+**Aims at:** changed belief.
 
-**Consent:** A belief meant to be held after the session should be one the listener asked for or agreed to beforehand.
+**Why it works:** Belief perseverance, Direct verbal suggestion, Illusory truth effect, Moralization.
 
 
 #### Numbered rules *(variant)*
@@ -8821,6 +9534,8 @@ A belief statement given as an ordered, numbered set ('Rule one... Rule two...')
 
 **Evidence:** practitioner-lore. Numbered lists aid recall in general, but no study tests numbered rules as a hypnotic device.
 
+**Aims at:** remembering the suggestion, changed belief.
+
 **Why it works:** Commitment and consistency, Generation effect, Illusory truth effect.
 
 **Consent:** A code of rules meant to be followed after the session should be agreed in advance and come with a stated way to retire it.
@@ -8842,9 +9557,11 @@ A statement about the duration of an effect: it lasts forever, cannot fade, cann
 
 **Spot it by:** 'forever' / 'for the rest of your life' / 'from now on, always' + the effect (pointing forward, not 'you have always'); 'permanent' / 'permanently'; 'can never be undone' / 'can't be removed' / 'no way back'; 'for good' / 'never fades' / 'never wears off'.
 
-**Not to be confused with:** Inevitability (inevitability says it will happen; permanence says it will not stop); Expiry clause (an expiry clause sets an end; a permanence claim denies one); Sealing suggestions before waking (sealing states what stays after waking; a permanence claim adds that it never fades).
+**Not to be confused with:** Inevitability (inevitability says it will happen; permanence says it will not stop); Expiry clause (an expiry clause sets an end; a permanence claim denies one); Suggestion sealing (sealing states what stays after waking; a permanence claim adds that it never fades).
 
 **Evidence:** practitioner-lore. Posthypnotic responses generally weaken over time without reinforcement, and there is no evidence that asserting permanence makes an effect last.
+
+**Aims at:** changed belief, acting on it later.
 
 **Why it works:** Posthypnotic suggestion, Response expectancy theory.
 
@@ -8871,7 +9588,9 @@ The change is narrated as a sequence over parts of the listener: one habit, then
 
 **Evidence:** practitioner-lore. A common transformation-script structure; not independently studied.
 
-**Why it works:** Commitment and consistency, Response expectancy theory.
+**Aims at:** changed self-image.
+
+**Why it works:** Commitment and consistency.
 
 
 ### Capacity suggestion *(unit)*
@@ -8892,9 +9611,11 @@ A suggestion targeting what the listener can do (think, calculate, concentrate, 
 
 **Not to be confused with:** Mind-blanking (mind-blanking quiets thought as a passing state inside the session; this changes an ability for a stated period or for good); Memory enhancement (suggested better recall is memory enhancement; this entry covers other abilities); Speech lock (speech lock is a staged convincer with an invitation to test; this is a standing change in capacity); Amnesia suggestion (amnesia targets specific content; this targets an ability in general).
 
-**Evidence:** experimental. Suggestion can measurably shift performance on some tasks in highly suggestible people, but claims of large or lasting changes in intelligence have no support.
+**Evidence:** experimental. Suggestion can measurably shift performance on some tasks in highly suggestible people, but claims of large or lasting changes in intelligence have no support. Tested in hypnosis research. Source: Raz, Shapiro, Fan & Posner, Hypnotic suggestion and the modulation of Stroop interference (2002).
 
-**Why it works:** Direct verbal suggestion, Placebo effect, Response expectancy theory.
+**Aims at:** acting on it later.
+
+**Why it works:** Direct verbal suggestion, Placebo effect.
 
 **Consent:** Suggested reductions in ability should be scoped to the session and explicitly reversed at emergence.
 
@@ -8903,11 +9624,13 @@ A suggestion targeting what the listener can do (think, calculate, concentrate, 
 
 Also called: handling resistance, resistance management, objection handling.
 
-Devices whose target is the listener's resistance itself rather than the suggested response. The members either turn opposition to use (reverse psychology), give it permission or a place to wait (permission to resist, setting doubt aside), or lower the guard that produces it (bypassing the critic, advance agreement, protected core, wearing down). Several resistance devices are filed as variants of the general device they narrow: using resistance under utilization, the-harder-you-resist under the-more-the-more, doubt as a sign and resistance as participation under reframing, and the reverse-set bind under double bind. Other close relatives are inevitability and preempting objections under framing, and but-you-are-free under compliance.
+Devices whose target is the listener's resistance itself rather than the suggested response. The members either turn opposition to use (reverse psychology), give it permission or a place to wait (permission to resist, setting doubt aside), or lower the guard that produces it (critical faculty bypass, advance agreement, protected core, wearing down). Several resistance devices are filed as variants of the general device they narrow: using resistance under utilization, the-harder-you-resist under the-more-the-more, doubt as a sign and resistance as participation under reframing, and the reverse-set bind under double bind. Other close relatives are inevitability and preempting objections under framing, and but-you-are-free under compliance.
 
-**Choosing:** Pick by what the resistance looks like. Open, playful opposition suits using resistance, reverse psychology or the-harder-you-resist. Quiet doubt in a new listener suits doubt as a sign, setting doubt aside or a protected-core statement in the pre-talk. Analytical over-monitoring suits bypassing the critic. Advance agreement and wearing down act on the listener's guard directly and need the clearest consent.
+**Choosing:** Pick by what the resistance looks like. Open, playful opposition suits using resistance, reverse psychology or the-harder-you-resist. Quiet doubt in a new listener suits doubt as a sign, setting doubt aside or a protected-core statement in the pre-talk. Analytical over-monitoring suits critical faculty bypass. Advance agreement and wearing down act on the listener's guard directly and need the clearest consent.
 
 **Not to be confused with:** Expectation and framing (framing sets how any experience is read; this family targets only doubt, objection and holding back); Binds and choices (binds limit the choices offered; resistance devices act on the listener's opposition itself).
+
+**Aims at:** accepting without arguing, going along further.
 
 **Why it works:** Counterarguing, Persuasion resistance, Psychological reactance, Utilization.
 
@@ -8916,7 +9639,7 @@ Devices whose target is the listener's resistance itself rather than the suggest
 
 ### Reverse psychology *(unit)*
 
-Also called: paradoxical instruction, paradoxical intention, don't go under yet, prescribing the symptom.
+Also called: paradoxical instruction, don't go under yet.
 
 A direct instruction that points away from the wanted response, aimed at a listener expected to push back: 'don't go under yet', 'stay awake as long as you can', 'don't relax too quickly'. The instruction itself names the opposite. It differs from negative suggestion, which works by forcing the listener to represent the named response, and from using resistance, which gives resistance a task rather than reversing the request.
 
@@ -8933,6 +9656,8 @@ A direct instruction that points away from the wanted response, aimed at a liste
 **Not to be confused with:** Negative suggestion (negative suggestion relies on representing the negated response; reverse psychology relies on the listener opposing the instruction); Challenge suggestion (a challenge invites a test of something suggested impossible; reverse psychology asks for the opposite of the goal); Reverse-set double bind (a reverse-set bind wraps the reversal in a choice).
 
 **Evidence:** contested. Reactance is well established experimentally, and paradoxical interventions have clinical studies with mixed results; whether reversed instructions reliably produce the wanted response in hypnosis is not established.
+
+**Aims at:** doing what is asked now.
 
 **Why it works:** Ironic process theory, Psychological reactance.
 
@@ -8956,6 +9681,8 @@ The writer tells the listener they may, or should, resist. Once invited, resista
 **Not to be confused with:** But you are free (but-you-are-free grants freedom to refuse the request; permission to resist invites resistance inside the session); Permission (permission giving licenses a wanted response; this licenses the opposing one); Reverse psychology (reverse psychology instructs the opposite of the goal).
 
 **Evidence:** practitioner-lore. Common in community practice; the nearby 'but you are free' effect has experimental support, but inviting resistance as a device has not been studied.
+
+**Aims at:** going along further.
 
 **Why it works:** Persuasion resistance, Psychological reactance, Utilization.
 
@@ -8982,12 +9709,14 @@ The writer does not argue with doubt or remove it; they postpone it. Doubts are 
 
 **Evidence:** practitioner-lore. Container and set-aside exercises are common in therapy and meditation instruction; their effect on resistance in hypnosis has not been tested.
 
+**Aims at:** accepting without arguing.
+
 **Why it works:** Cognitive load, Ironic process theory, Persuasion resistance.
 
 
-### Bypassing the critic *(unit)*
+### Critical faculty bypass *(unit)*
 
-Also called: critical factor bypass, conscious mind steps aside, the critical mind relaxes, bypass the conscious mind.
+Also called: critical factor bypass, conscious mind steps aside, the critical mind relaxes, bypass the conscious mind, bypassing the critic.
 
 A direct statement that the evaluating part of the mind is off duty: it can rest, step back, or fall asleep while the rest listens. It differs from occupying the conscious mind, which gives the analyst a job, and from the conscious/unconscious split, which addresses the unconscious as a listener without saying the critic stands down.
 
@@ -9001,9 +9730,11 @@ A direct statement that the evaluating part of the mind is off duty: it can rest
 
 **Spot it by:** 'conscious mind' or 'critical/analytical/thinking mind' plus 'rest', 'step aside', 'step back', 'sleep'; 'straight to your unconscious/subconscious'; 'nothing you need to think about/check'; 'no need to analyse'.
 
-**Not to be confused with:** Occupying the conscious mind (occupying the conscious mind keeps the critic busy with a task; this tells it to stand down); Conscious / unconscious split (the split addresses the unconscious as a listener; this specifically retires the critic); Mind-blanking (mind-blanking fades all thought; this targets evaluation only).
+**Not to be confused with:** Occupying the conscious mind (occupying the conscious mind keeps the critic busy with a task; this tells it to stand down); Conscious-unconscious split (the split addresses the unconscious as a listener; this specifically retires the critic); Mind-blanking (mind-blanking fades all thought; this targets evaluation only).
 
 **Evidence:** clinical-tradition. Elman's definition of hypnosis as bypass of the critical faculty is standard in hypnotherapy training; the 'critical faculty' is a teaching model, not an established brain structure. Source: Dave Elman, Findings in Hypnosis, Westwood Publishing (1964).
+
+**Aims at:** accepting without arguing.
 
 **Why it works:** Counterarguing, Critical faculty (Elman), Dual-process theory, Epistemic vigilance, Transportation-induced counterarguing reduction.
 
@@ -9030,6 +9761,8 @@ The writer extends the induction or a demand, and states or implies that the lis
 
 **Evidence:** practitioner-lore. Used in stage and erotic hypnosis; the idea of resistance as a depletable resource draws on ego-depletion research, which has failed large replications.
 
+**Aims at:** doing what is asked now.
+
 **Why it works:** Cognitive load, Persuasion resistance.
 
 **Consent:** Wearing someone down overrides refusal by fatigue; outside an agreed scene with a working safeword it is a coercive pattern.
@@ -9054,6 +9787,8 @@ The listener commits to the suggestions as a class, before their content is know
 **Not to be confused with:** Stated commitment (stated commitment pledges a known behavior; advance agreement accepts unseen content); Yes set (the yes set earns agreement with undeniable statements; advance agreement asks for blanket acceptance outright); You chose this (you-chose-this cites a past choice to be here; advance agreement secures a forward promise).
 
 **Evidence:** practitioner-lore. Commitment and consistency effects are experimental, but content-blind advance agreement as a resistance tool has not been studied.
+
+**Aims at:** going along further, accepting without arguing.
 
 **Why it works:** Cognitive dissonance, Commitment and consistency, Foot-in-the-door, Inoculation theory.
 
@@ -9080,6 +9815,8 @@ A reassurance that a part of the listener will filter out anything harmful or un
 
 **Evidence:** clinical-tradition. A standard clinical pre-talk assurance; whether hypnotized people reliably reject suggestions against their values is itself debated, so the statement is a reassurance, not an established fact.
 
+**Aims at:** accepting without arguing.
+
 **Why it works:** Attitude bolstering, Critical faculty (Elman), Epistemic vigilance, Persuasion Knowledge Model, Persuasion resistance, Trust calibration.
 
 **Consent:** Used to relax vigilance while the script pushes against the listener's interests, it is a false safety promise.
@@ -9094,6 +9831,8 @@ This family covers devices whose lever is a feeling or a drive: desire, fear, re
 **Choosing:** Choose by the feeling you need and where it should point. To make the listener want the response, use tease and denial, anticipation or the craving frame. To lower evaluation, use safety and comfort for a calm route or arousal as leverage for a heated one. To place one suggestion where it will stick, use timing to the peak, or fear then relief when a request should land in a moment of release. Use humiliation and thanking only inside agreed dynamics: they act on the listener's sense of self and of the speaker, and they are the members closest to the coercive family.
 
 **Not to be confused with:** Operant conditioning (shapes behavior by what follows it; this family changes the drive or feeling present while the suggestion is given); Expectation and framing (sets how an experience is interpreted, not how strongly it is felt or wanted); Coercive-control patterns (covers the same levers used to create dependency or prevent leaving, from abuse research).
+
+**Aims at:** a feeling, accepting without arguing.
 
 **Why it works:** Dual-process theory, Elaboration likelihood model, Misattribution of arousal, Motivating operations.
 
@@ -9116,20 +9855,22 @@ The writer repeatedly raises desire for a release, reward or experience and then
 
 **Spot it by:** 'not yet', 'stop', 'almost', 'so close' at the end of a build-up toward a named release; rising description that halts, fades or backs off just before the release arrives; 'edge', 'on the edge', 'right up to the edge', 'hold it there'; 'again', 'once more', 'a little higher this time' restarting the build after a stop; the wanting described as stronger after each stop ('still wanting', 'wanting it more').
 
-**Not to be confused with:** Deprivation (withholds a known reward to raise its value, with no build toward it; label tease and denial only when the text first raises the desire toward release and then stops short); Anticipation (announces a named coming event and stretches the wait for it; tease and denial brings desire to the brink and pulls it back); Pleasure gated on compliance (the variant: use it when the text states what response or permission opens the release; plain tease and denial states no condition); Suggested arousal / orgasm (builds a suggested arousal and delivers the peak on a cue; tease and denial stops short and withholds it. A hold at the edge that ends in a cued release is that entry; one that ends in 'not yet' is this one).
+**Not to be confused with:** Deprivation (withholds a known reward to raise its value, with no build toward it; label tease and denial only when the text first raises the desire toward release and then stops short); Anticipation (announces a named coming event and stretches the wait for it; tease and denial brings desire to the brink and pulls it back); Pleasure gated on compliance (the variant: use it when the text states what response or permission opens the release; plain tease and denial states no condition); Hands-free orgasm (builds a suggested arousal and delivers the peak on a cue; tease and denial stops short and withholds it. A hold at the edge that ends in a cued release is that entry; one that ends in 'not yet' is this one).
 
 **Evidence:** practitioner-lore. Deprivation raising the value of a reward is well supported in behavior analysis, but the in-script tease cycle has no independent study.
+
+**Aims at:** arousal or pleasure.
 
 **Why it works:** Effort justification, Intermittent reinforcement, Motivating operations, Operant conditioning, Scarcity principle, Variable-ratio schedules, Zeigarnik effect.
 
 **Consent:** Prolonged or post-session denial persists after the recording ends; state it up front and give a clear end condition.
 
 
-#### Pleasure gated on compliance *(variant)*
+### Pleasure gated on compliance *(unit)*
 
 Also called: orgasm control, permission to come, release on permission, earned release.
 
-A form of tease and denial in which the withheld release is opened only by a stated response: going deeper, obeying, saying a phrase, or waiting for the speaker's permission. The condition is what defines it. It differs from positive reinforcement, which delivers a reward after a response without a prior withholding, and from the earn-it contingency, which uses a liked activity as the reward rather than a desire held back.
+A form of tease and denial in which the withheld release is opened only by a stated response: going deeper, obeying, saying a phrase, or waiting for the speaker's permission. The condition is what defines it. It differs from positive reinforcement, which delivers a reward after a response without a prior withholding, and from the Premack principle, which uses a liked activity as the reward rather than a desire held back.
 
 **How:** State the condition plainly before the build: what the listener must do, and what it opens. Keep the condition achievable in the session so the gate can be opened. Deliver the release promptly when the condition is met; delays after compliance teach that complying does not work. Say clearly whether permission ever carries beyond the session.
 
@@ -9141,9 +9882,11 @@ A form of tease and denial in which the withheld release is opened only by a sta
 
 **Spot it by:** 'only when', 'not until', 'when you ... then you can' tied to release; 'permission', 'when I say', 'I'll tell you when'; release explicitly conditioned on depth, obedience or a spoken phrase; a stated gate followed later by its opening.
 
-**Not to be confused with:** Negative reinforcement (compliance ends an unpleasant state such as tension, effort or mental noise; when what compliance opens is a release or pleasure the script has built up and held back, label this variant even though the denial also ends); Earn-it contingency (the general first-then rule with any liked activity as the reward; this variant applies only when the reward is a release the script has already built up and withheld); Positive reinforcement (delivers a reward after the response with no prior build-up or withholding); Asking permission (the listener is made to ask for leave; here the speaker sets the condition and grants the release, whether or not the listener asks); Suggested arousal / orgasm (the suggested build and cued peak itself; label this variant for the sentence that states what response or permission opens the release, and a passage that states the gate and then fires the cue takes both labels).
+**Not to be confused with:** Negative reinforcement (compliance ends an unpleasant state such as tension, effort or mental noise; when what compliance opens is a release or pleasure the script has built up and held back, label this variant even though the denial also ends); Premack principle (the general first-then rule with any liked activity as the reward; this variant applies only when the reward is a release the script has already built up and withheld); Positive reinforcement (delivers a reward after the response with no prior build-up or withholding); Asking permission (the listener is made to ask for leave; here the speaker sets the condition and grants the release, whether or not the listener asks); Hands-free orgasm (the suggested build and cued peak itself; label this variant for the sentence that states what response or permission opens the release, and a passage that states the gate and then fires the cue takes both labels); Tease and denial (Release can be held once until permission. Tease and denial requires repeated approaches and withdrawals, while this device requires a condition for release.).
 
 **Evidence:** practitioner-lore. Contingent reward is well supported in operant research, but this specific gating in scripts has no independent study.
+
+**Aims at:** doing what is asked now.
 
 **Why it works:** Motivating operations, Operant conditioning.
 
@@ -9166,9 +9909,11 @@ A short burst of worry or tension is created and then removed, and the target re
 
 **Spot it by:** a sentence of worry or alarm about something going wrong, followed at once by reassurance ('you're safe', 'it's nothing', 'everything is fine'); a request or command in the sentence directly after the reassurance; 'for a moment you might wonder/worry ... you haven't' or 'what if ... no' turns; alarm wording ('wait', 'something's wrong', 'did you hear that') cancelled within two or three sentences.
 
-**Not to be confused with:** Negative reinforcement (relief is the stated result of complying; here the alarm is removed first, unconditionally, and the request follows); Safety and comfort (reassurance on its own; label fear then relief only when the text itself raised the worry just before and a request follows the reassurance); Tense-and-release (muscles tightened and let go for relaxation; fear then relief needs a worry or alarm about something, not a clenched muscle, even when a request follows the release); Shock / surprise (a single jolt with no reassurance phase and no request timed to it).
+**Not to be confused with:** Negative reinforcement (relief is the stated result of complying; here the alarm is removed first, unconditionally, and the request follows); Safety and comfort (reassurance on its own; label fear then relief only when the text itself raised the worry just before and a request follows the reassurance); Tense-and-release (muscles tightened and let go for relaxation; fear then relief needs a worry or alarm about something, not a clenched muscle, even when a request follows the release); Surprise (a single jolt with no reassurance phase and no request timed to it).
 
-**Evidence:** experimental. Field and lab studies found higher compliance after a removed scare, mostly from one research group; it has not been tested in hypnosis scripts. Source: Dariusz Doliński and Richard Nawrat, ‘Fear-Then-Relief’ Procedure for Producing Compliance: Beware When the Danger Is Over, Journal of Experimental Social Psychology (1998).
+**Evidence:** experimental. Field and lab studies found higher compliance after a removed scare, mostly from one research group; it has not been tested in hypnosis scripts. Tested in another setting (persuasion, learning or memory research) and borrowed. Source: Dariusz Doliński and Richard Nawrat, ‘Fear-Then-Relief’ Procedure for Producing Compliance: Beware When the Danger Is Over, Journal of Experimental Social Psychology (1998).
+
+**Aims at:** doing what is asked now.
 
 **Why it works:** Attachment theory, Cognitive load, Contrast effect, Dual-process theory, Misattribution of arousal.
 
@@ -9195,7 +9940,9 @@ The writer names the listener's wish to return as a need that grows, aches when 
 
 **Evidence:** practitioner-lore. Common in community scripts; whether labeling an urge as craving increases relistening has not been studied.
 
-**Why it works:** Labeling effect, Motivated reasoning, Response expectancy theory, Self-perception theory, Variable-ratio schedules.
+**Aims at:** acting on it later.
+
+**Why it works:** Labeling effect, Motivated reasoning, Self-perception theory, Variable-ratio schedules.
 
 **Consent:** Aims at behavior after the session; disclose it in the description and pair with a way to switch it off.
 
@@ -9204,7 +9951,7 @@ The writer names the listener's wish to return as a need that grows, aches when 
 
 Also called: you're safe, reassurance, safety statements.
 
-Plain reassurance of safety and ease: no danger, no threat, no judgment, the body comfortable and supported. It lowers the felt need to monitor, which makes absorption easier. Statements that the listener need not do, try or know anything are the not doing / not knowing form, and statements that no outcome is wrong are no-fail framing; they often sit beside safety statements and are labeled separately. It also differs from the safe place, which builds an imagined location, and from the protected core, which promises that unwanted suggestions will be filtered out.
+Plain reassurance of safety and ease: no danger, no threat, no judgment, the body comfortable and supported. It lowers the felt need to monitor, which makes absorption easier. Statements that the listener need not do, try or know anything are the not knowing, not doing form, and statements that no outcome is wrong are no-fail framing; they often sit beside safety statements and are labeled separately. It also differs from the safe place, which builds an imagined location, and from the protected core, which promises that unwanted suggestions will be filtered out.
 
 **How:** Place short safety statements in the pre-talk and early induction and return to them at transitions. State them flatly as fact ('you're safe here') and add the removal of demands ('nothing you need to do'). Repeat rather than elaborate; long justifications raise doubt. It fails when contradicted by later content that is alarming or demanding without warning.
 
@@ -9216,11 +9963,13 @@ Plain reassurance of safety and ease: no danger, no threat, no judgment, the bod
 
 **Spot it by:** 'you're safe', 'safe here', 'safe and comfortable', 'nothing can harm you'; 'comfortable', 'supported', 'at ease' stated as fact about the listener now; 'no one is judging you', 'nothing to worry about', 'nothing can disturb you'; the same safety statement repeated at transitions.
 
-**Not to be confused with:** Not doing / not knowing (says no effort, action or understanding is required ('nothing to do', 'no need to try'); safety and comfort says there is no danger or judgment); No-fail framing (says no outcome is wrong ('no right or wrong way'); safety and comfort makes no claim about outcomes); Protected core (promises that a part of the listener will reject unwanted suggestions; safety and comfort is general reassurance with no filter claim); Safe place (an imagined location of safety, not a direct statement); Permission (permits a particular response the listener may be holding back).
+**Not to be confused with:** Not knowing, not doing (says no effort, action or understanding is required ('nothing to do', 'no need to try'); safety and comfort says there is no danger or judgment); No-fail framing (says no outcome is wrong ('no right or wrong way'); safety and comfort makes no claim about outcomes); Protected core (promises that a part of the listener will reject unwanted suggestions; safety and comfort is general reassurance with no filter claim); Safe place (an imagined location of safety, not a direct statement); Permission (permits a particular response the listener may be holding back).
 
 **Evidence:** clinical-tradition. Reassurance and a sense of safety are standard in clinical induction texts; their separate contribution to response has not been isolated.
 
-**Why it works:** Affective priming, Attachment theory, Cognitive ease, Epistemic trust, Psychological reactance, Response expectancy theory.
+**Aims at:** a feeling.
+
+**Why it works:** Affective priming, Attachment theory, Cognitive ease, Epistemic trust, Psychological reactance.
 
 
 ### Timing to the peak *(unit)*
@@ -9243,9 +9992,9 @@ A placement choice: the key suggestion is given at the climax of a built state, 
 
 **Evidence:** practitioner-lore. Follows from NLP anchoring practice and the idea that high arousal strengthens memory, but placement at the peak has not been tested in scripts.
 
-**Why it works:** Anchoring (NLP), Classical conditioning, State-dependent memory.
+**Aims at:** remembering the suggestion.
 
-**Consent:** Suggestions placed at a peak are given when evaluation is lowest; place only what the listener agreed to.
+**Why it works:** Anchoring (NLP), Classical conditioning, State-dependent memory.
 
 
 ### Humiliation *(unit)*
@@ -9264,9 +10013,11 @@ The writer names or creates a moment of embarrassment, exposure or lowered statu
 
 **Spot it by:** 'embarrassing', 'embarrassed', 'blush', 'flush', 'cheeks warm', 'ashamed', 'shame'; the listener's ease or eagerness ('how easily', 'how fast') named as something to be embarrassed by; an imagined audience or exposure ('if anyone could see you now'); shame named and followed directly by deepening or a suggestion.
 
-**Not to be confused with:** Your actions prove it (cites the listener's act as proof of what they want; humiliation cites it as something to be embarrassed by, and a line that does both takes both labels); Object / it language (recasts the listener as an object; humiliation evokes a feeling without changing what they are called); Confession (has the listener disclose; humiliation is done to them by the speaker's words).
+**Not to be confused with:** Your actions prove it (cites the listener's act as proof of what they want; humiliation cites it as something to be embarrassed by, and a line that does both takes both labels); Object language (recasts the listener as an object; humiliation evokes a feeling without changing what they are called); Confession (has the listener disclose; humiliation is done to them by the speaker's words).
 
 **Evidence:** practitioner-lore. Community practice; there is no study of embarrassment as an intensifier of hypnotic response.
+
+**Aims at:** a feeling.
 
 **Why it works:** Evaluative conditioning, Misattribution of arousal, Rejection sensitivity.
 
@@ -9293,6 +10044,8 @@ The listener is instructed to thank the speaker, aloud or inwardly, for the sess
 
 **Evidence:** practitioner-lore. Expressing gratitude is studied for wellbeing and helping, but not as a way to strengthen acceptance in scripts.
 
+**Aims at:** a feeling, changed belief.
+
 **Why it works:** Cognitive dissonance, Commitment and consistency, Equity theory, Reciprocity principle, Self-perception theory.
 
 **Consent:** Thanking for something unwanted reframes it as wanted; keep it to experiences the listener agreed to.
@@ -9318,6 +10071,8 @@ The writer names a coming experience, sensation or event and holds it off with '
 
 **Evidence:** practitioner-lore. Expectancy shaping experience is well supported, but deliberate delay as a script device has not been studied directly.
 
+**Aims at:** expecting it to work.
+
 **Why it works:** Intermittent reinforcement, Motivating operations, Narrative closure, Prediction error, Response expectancy theory, Zeigarnik effect.
 
 
@@ -9327,9 +10082,11 @@ Also called: rhetorical figures, hypnotic language texture, figures of speech.
 
 This family holds the stylistic figures of rhetoric and poetics as they appear in scripts: repeated words, balanced clause shapes, rhyme and beat, questions asked for effect, written pauses, sentence-length trends and a few tropes. They do not carry a suggestion by themselves; they carry the rhythm, emphasis and memorability of whatever suggestion they hold. A span can carry a figure from this family and a suggestion-form device at the same time.
 
-**Choosing:** Pick by the job. For emphasis and memory, use the repetition figures: anaphora, epistrophe, epizeuxis, refrain. For momentum and a sense of completeness, use the shape figures: tricolon, parallelism, polysyndeton, gradatio, antithesis, chiasmus. For a lulling, chant-like surface, use rhyme, meter and alliteration, and pace the page with written pauses, lengthening or shortening sentences, counted passages and the present tense. Questions for effect (rhetorical question, hypophora) and tropes (euphemism, hyperbole, sense crossing) change how a claim is received; use them sparingly. These are choices in the wording; their spoken counterparts (tempo, silence, whisper) are in the delivery family.
+**Choosing:** Pick by the job. For emphasis and memory, use the repetition figures: anaphora, epistrophe, epizeuxis, refrain. For momentum and a sense of completeness, use the shape figures: tricolon, parallelism, polysyndeton, gradatio, antithesis, chiasmus. For a lulling, chant-like surface, use rhyme, meter and alliteration, and pace the page with written pauses, lengthening or shortening sentences, counted passages and the present tense. Questions for effect (rhetorical question, hypophora) and tropes (euphemism, hyperbole, synaesthetic metaphor) change how a claim is received; use them sparingly. These are choices in the wording; their spoken counterparts (tempo, silence, whisper) are in the delivery family.
 
 **Not to be confused with:** Delivery and production (delivery entries are heard in the voice or audio, not read in the wording); Suggestion forms (suggestion forms phrase what is suggested; these figures shape how it sounds).
+
+**Aims at:** remembering the suggestion, absorbed attention.
 
 **Why it works:** Illusory truth effect, Processing fluency.
 
@@ -9352,6 +10109,8 @@ Anaphora repeats the same words at the beginning of successive clauses, lines or
 
 **Evidence:** rhetorical-tradition. A classical figure; repetition in general raises perceived truth and fluency, but anaphora itself has no hypnosis-specific study.
 
+**Aims at:** remembering the suggestion.
+
 **Why it works:** Illusory truth effect, Processing fluency.
 
 
@@ -9373,12 +10132,14 @@ Epistrophe repeats the same words at the end of successive clauses or sentences,
 
 **Evidence:** rhetorical-tradition. A classical figure with no direct study in hypnosis; its emphasis effect is inferred from general work on repetition and end-focus.
 
+**Aims at:** remembering the suggestion.
+
 **Why it works:** Illusory truth effect, Processing fluency.
 
 
-### Immediate repetition *(unit)*
+### Epizeuxis *(unit)*
 
-Also called: epizeuxis, deeper, deeper, deeper, doubling.
+Also called: deeper, deeper, deeper, doubling, immediate repetition.
 
 Epizeuxis is repetition of a single word or short phrase back to back, with no intervening words. It intensifies the word and slows the line. It is shorter and tighter than anaphora, and far shorter than semantic satiation, which repeats until meaning drains away.
 
@@ -9393,6 +10154,8 @@ Epizeuxis is repetition of a single word or short phrase back to back, with no i
 **Not to be confused with:** Deeper and deeper (that repeats depth words across a passage, rather than immediately repeating the same word or phrase); Mantra (a whole line, or a fixed set of two to four, repeated five or more times as a block; epizeuxis is one word or short phrase said back to back inside ordinary prose. A passage takes one of the two); Semantic satiation (semantic satiation repeats a word until its meaning fades; epizeuxis repeats it for emphasis while its meaning remains clear); Anaphora (anaphora repeats an opening across separate clauses).
 
 **Evidence:** rhetorical-tradition. Standard in hypnotic patter by convention; no study isolates its effect.
+
+**Aims at:** remembering the suggestion.
 
 **Why it works:** Processing fluency.
 
@@ -9415,10 +10178,12 @@ Parallelism repeats a grammatical pattern across clauses or sentences while the 
 
 **Evidence:** rhetorical-tradition. A classical figure; parallel structure eases comprehension, but no study ties it to hypnotic response.
 
+**Aims at:** accepting without arguing.
+
 **Why it works:** Cognitive fluency of rhyme (rhyme-as-reason), Processing fluency.
 
 
-#### Rule of three *(variant)*
+### Rule of three *(unit)*
 
 Also called: tricolon, triad, three-part list.
 
@@ -9432,16 +10197,18 @@ A tricolon is a series of three parallel items, words or clauses. The third item
 
 **Spot it by:** three coordinated items joined by commas and a final 'and'; three parallel clauses in one sentence; three short sentences of the same shape in a row.
 
-**Not to be confused with:** Parallelism (parallelism is any run of matching shapes; label tricolon when there are exactly three members and the third closes the set); Pacing and leading (pacing and leading is defined by verifiable statements followed by a suggested one, whatever the count; a pace-pace-lead sentence in three matching clauses takes both labels); And... and... and (polysyndeton is defined by a conjunction before every member, whatever the count; three members each joined by 'and' take both labels).
+**Not to be confused with:** Parallelism (parallelism is any run of matching shapes; label tricolon when there are exactly three members and the third closes the set); Pacing and leading (pacing and leading is defined by verifiable statements followed by a suggested one, whatever the count; a pace-pace-lead sentence in three matching clauses takes both labels); Polysyndeton (polysyndeton is defined by a conjunction before every member, whatever the count; three members each joined by 'and' take both labels).
 
 **Evidence:** rhetorical-tradition. Widely taught in oratory and copywriting; the claim that three is uniquely persuasive is folk wisdom more than a tested finding.
+
+**Aims at:** accepting without arguing.
 
 **Why it works:** Processing fluency.
 
 
-### And... and... and *(unit)*
+### Polysyndeton *(unit)*
 
-Also called: polysyndeton, run-on linking, and-chaining.
+Also called: run-on linking, and-chaining, and... and... and.
 
 Polysyndeton uses a conjunction, usually 'and', before every item or clause instead of commas. The effect is an unbroken flow in which no point is a natural place to stop and evaluate. It is a figure of linkage and rhythm; it becomes a compound suggestion only when a verifiable statement and a suggestion are deliberately joined.
 
@@ -9457,12 +10224,14 @@ Polysyndeton uses a conjunction, usually 'and', before every item or clause inst
 
 **Evidence:** rhetorical-tradition. A classical figure and a staple of Ericksonian patter; its effect on trance is asserted, not measured.
 
+**Aims at:** accepting without arguing.
+
 **Why it works:** Cognitive load.
 
 
 ### Gradatio *(unit)*
 
-Also called: gradatio, climax, anadiplosis, chain linking.
+Also called: climax, anadiplosis, chain linking.
 
 Gradatio is a chain of anadiplosis: each clause picks up the last word or phrase of the previous clause and extends it, so the passage climbs by linked steps. The linking makes each new step feel like it follows from the last. Plain anadiplosis without the climb is labeled here too.
 
@@ -9477,6 +10246,8 @@ Gradatio is a chain of anadiplosis: each clause picks up the last word or phrase
 **Not to be confused with:** The more... the more (that ties two increases together in one comparison, without the linked chain); Contingent suggestion (contingent suggestion attaches a response to an ongoing event; gradatio is the repeated-word chain); Cause-effect link (cause-effect is the assertion that X makes or brings Y; gradatio is the carrying of the last term of one clause into the start of the next. A chain of 'X brings Y, Y brings Z' takes both labels); Parallelism (parallelism repeats the clause shape with new words; gradatio needs the end word of one clause repeated at the head of the next).
 
 **Evidence:** rhetorical-tradition. A classical figure; no study of its effect in hypnosis.
+
+**Aims at:** accepting without arguing.
 
 **Why it works:** Processing fluency.
 
@@ -9495,9 +10266,11 @@ Antithesis places contrasting ideas in parallel clauses so the contrast is sharp
 
 **Spot it by:** two adjacent clauses of the same shape whose key words are opposites (tense / loose, out there / in here, make / let); 'not X but Y' / 'you don't have to X; you only have to Y'; 'out there... in here' / 'before... now' set in matching clauses; a semicolon or comma at the midpoint of a balanced contrast.
 
-**Not to be confused with:** Apposition of opposites (apposition of opposites suggests two opposed experiences at once; antithesis is the balanced wording); The more... the more (that yokes two changing amounts with a correlative comparative, even when one rises and one falls; antithesis opposes two ideas without tying their amounts together); Old self / new self (old self / new self contrasts identities; antithesis is any balanced contrast); Chiasmus (chiasmus reverses the order of repeated terms).
+**Not to be confused with:** Apposition of opposites (apposition of opposites suggests two opposed experiences at once; antithesis is the balanced wording); The more... the more (that yokes two changing amounts with a correlative comparative, even when one rises and one falls; antithesis opposes two ideas without tying their amounts together); Old self and new self (old self / new self contrasts identities; antithesis is any balanced contrast); Chiasmus (chiasmus reverses the order of repeated terms).
 
 **Evidence:** rhetorical-tradition. A classical figure; contrast effects on judgment are studied, but not this figure in hypnosis.
+
+**Aims at:** accepting without arguing, remembering the suggestion.
 
 **Why it works:** Contrast effect, Processing fluency.
 
@@ -9520,6 +10293,8 @@ Chiasmus repeats key words or ideas in mirrored order, so the second clause turn
 
 **Evidence:** rhetorical-tradition. A classical figure; its memorability is widely claimed but untested in hypnotic scripts.
 
+**Aims at:** remembering the suggestion.
+
 **Why it works:** Cognitive fluency of rhyme (rhyme-as-reason), Processing fluency.
 
 
@@ -9537,9 +10312,11 @@ Rhyme matches the final stressed vowel and following sounds of two or more words
 
 **Spot it by:** line-final or phrase-final words sharing end sounds; short couplets; rhyming pairs inside one sentence ('slow... go', 'deep... sleep').
 
-**Not to be confused with:** Alliteration and sibilance (alliteration repeats initial consonants, not end sounds); Rhythm and meter (meter is a regular beat, which can exist without rhyme); Mantra (a line repeated word for word is not rhyme; label rhyme only when different words rhyme).
+**Not to be confused with:** Alliteration (alliteration repeats initial consonants, not end sounds); Rhythm and meter (meter is a regular beat, which can exist without rhyme); Mantra (a line repeated word for word is not rhyme; label rhyme only when different words rhyme).
 
-**Evidence:** experimental. Rhymed aphorisms were rated more accurate than unrhymed equivalents in controlled studies; that this deepens trance or strengthens suggestions is not tested. Source: McGlone & Tofighbakhsh, Birds of a feather flock conjointly (?): Rhyme as reason in aphorisms (2000).
+**Evidence:** experimental. Rhymed aphorisms were rated more accurate than unrhymed equivalents in controlled studies; that this deepens trance or strengthens suggestions is not tested. Tested in another setting (persuasion, learning or memory research) and borrowed. Source: McGlone & Tofighbakhsh, Birds of a feather flock conjointly (?): Rhyme as reason in aphorisms (2000).
+
+**Aims at:** remembering the suggestion.
 
 **Why it works:** Cognitive fluency of rhyme (rhyme-as-reason), Processing fluency.
 
@@ -9558,14 +10335,16 @@ Meter is a regular beat built into the wording itself, through syllable count an
 
 **Spot it by:** consecutive lines or phrases with the same number of stressed syllables; a run of same-shaped feet, such as stressed-unstressed pairs ('slowly drifting, softly sinking'); verse-like lineation with lines of near-equal syllable count; word order bent or filler words added ('and down and down') to keep the beat.
 
-**Not to be confused with:** Metronome / steady beat (a metronome is an audio beat under the voice, not a beat in the words); Breath-synced pacing (breath-synced pacing is how the lines are timed in performance); Parallelism (parallelism matches grammar; meter matches stress pattern).
+**Not to be confused with:** Metronome (a metronome is an audio beat under the voice, not a beat in the words); Breath-synced pacing (breath-synced pacing is how the lines are timed in performance); Parallelism (parallelism matches grammar; meter matches stress pattern).
 
 **Evidence:** rhetorical-tradition. Rhythm aids fluency and memory in general; claims that metrical language entrains trance are practitioner belief.
+
+**Aims at:** absorbed attention.
 
 **Why it works:** Cognitive ease, Cognitive fluency of rhyme (rhyme-as-reason), Habituation, Processing fluency.
 
 
-### Alliteration and sibilance *(unit)*
+### Alliteration *(unit)*
 
 Also called: soft sounds, s sounds, sibilance, consonance.
 
@@ -9585,6 +10364,8 @@ Alliteration repeats a consonant sound at the start of nearby words; sibilance f
 
 **Evidence:** rhetorical-tradition. A classical sound figure; sound symbolism is studied in linguistics, but the claim that soft consonants relax listeners is untested.
 
+**Aims at:** relaxation.
+
 **Why it works:** Cognitive fluency of rhyme (rhyme-as-reason), Processing fluency.
 
 
@@ -9602,16 +10383,18 @@ A rhetorical question is phrased as a question but works as an assertion: the an
 
 **Spot it by:** a question whose only sensible answer is built in ('Who doesn't...?', 'Why would you...?', 'What could be easier than...?'); a sentence-opening negative question that asserts its content ('Isn't it nice to...?', 'Wouldn't anyone...?'); the question makes a general claim or evaluation, not a request to check a present sensation; the speaker moves on without answering it and without leaving time for an answer.
 
-**Not to be confused with:** Question as suggestion (there considering the question produces the response; a rhetorical question asserts a point); Ask and answer (hypophora answers its own question aloud); Tag question (a tag question is a short add-on to a statement).
+**Not to be confused with:** Question as suggestion (there considering the question produces the response; a rhetorical question asserts a point); Hypophora (hypophora answers its own question aloud); Tag question (a tag question is a short add-on to a statement).
 
 **Evidence:** contested. Experiments find rhetorical questions can raise or lower persuasion depending on argument strength and listener involvement; there is no simple boost. Source: Petty, Cacioppo & Heesacker, Effects of rhetorical questions on persuasion: a cognitive response analysis (1981).
+
+**Aims at:** accepting without arguing.
 
 **Why it works:** Conversational implicature, Elaboration likelihood model.
 
 
-### Ask and answer *(unit)*
+### Hypophora *(unit)*
 
-Also called: hypophora, anthypophora, question and answer.
+Also called: anthypophora, question and answer, ask and answer.
 
 Hypophora raises a question and immediately supplies the answer. It lets the writer voice the listener's likely thought and then settle it, keeping control of where the thought goes. It differs from a rhetorical question, which leaves the answer unspoken.
 
@@ -9626,6 +10409,8 @@ Hypophora raises a question and immediately supplies the answer. It lets the wri
 **Not to be confused with:** Rhetorical question (a rhetorical question leaves its answer implied); Preempting objections (preemption names and answers an objection; hypophora is the question-answer form, used for any content).
 
 **Evidence:** rhetorical-tradition. A classical figure; no direct study in hypnosis.
+
+**Aims at:** accepting without arguing.
 
 **Why it works:** Conversational framing.
 
@@ -9648,6 +10433,8 @@ A refrain is a fixed line that recurs across a script, separated by other materi
 
 **Evidence:** rhetorical-tradition. A poetic and musical form; spaced repetition aids memory in general, but its hypnotic effect is untested.
 
+**Aims at:** remembering the suggestion, a cue firing.
+
 **Why it works:** Agenda-setting, Cognitive fluency of rhyme (rhyme-as-reason), Illusory truth effect, Mere-exposure effect, Processing fluency, Spacing effect.
 
 
@@ -9669,9 +10456,11 @@ And out.
 
 **Spot it by:** ellipses ('...') mid-sentence; dashes isolating a word; blank lines between short lines; bracketed stage notes like [pause], [beat], (wait).
 
-**Not to be confused with:** Silence / pause deepener (a silence deepener gives the silence a job (going deeper); a written pause only marks timing); Silence (silence is the heard gap in the audio); Analog marking (marking sets selected words apart (by pause, capitals or italics) so that together they carry a separate message; a written pause only sets the timing of the line); Unfinished sentence (an unfinished sentence breaks off and never resumes).
+**Not to be confused with:** Silence deepener (a silence deepener gives the silence a job (going deeper); a written pause only marks timing); Silence (silence is the heard gap in the audio); Analog marking (marking sets selected words apart (by pause, capitals or italics) so that together they carry a separate message; a written pause only sets the timing of the line); Unfinished sentence (an unfinished sentence breaks off and never resumes).
 
 **Evidence:** clinical-tradition. Pause marking is standard in clinical and practitioner scripts; its specific effect is not measured.
+
+**Aims at:** absorbed attention.
 
 **Why it works:** Attentional capture.
 
@@ -9688,9 +10477,11 @@ This is a trend across a passage or script: sentences start ordinary and become 
 
 **Spot it by:** average sentence length rising across the passage; late-script sentences of 40+ words with few full stops; clauses joined by 'and', 'as', 'while' in long chains.
 
-**Not to be confused with:** And... and... and (polysyndeton is the 'and' linking inside a run; lengthening is the trend across the script); Cognitive overload (overload piles up simultaneous demands; lengthening only loosens syntax); Shortening sentences (the opposite trend).
+**Not to be confused with:** Polysyndeton (polysyndeton is the 'and' linking inside a run; lengthening is the trend across the script); Cognitive overload (overload piles up simultaneous demands; lengthening only loosens syntax); Shortening sentences (the opposite trend).
 
 **Evidence:** practitioner-lore. Common in Ericksonian-style writing; no study shows that longer sentences deepen trance.
+
+**Aims at:** accepting without arguing.
 
 **Why it works:** Cognitive load.
 
@@ -9707,9 +10498,11 @@ This is a trend across a passage: full sentences give way to phrases, then to si
 
 **Spot it by:** average sentence length falling across a passage; four or more consecutive lines or sentences of one to three words; verbless lines near the end of a deepener.
 
-**Not to be confused with:** Lengthening sentences (the opposite trend); Immediate repetition (epizeuxis repeats one word back to back; shortening reduces length over a run); Mind-blanking (cognitive quieting suggests thoughts stopping; shortening is the stylistic reduction that can accompany it); Parallelism (parallelism needs full clauses, each with its own verb, in matching order; a run of one- to three-word fragments is shortening and not parallelism); Direct suggestion (a short command is still a direct suggestion; shortening is one span over the whole run, on top of whatever each line says).
+**Not to be confused with:** Lengthening sentences (the opposite trend); Epizeuxis (epizeuxis repeats one word back to back; shortening reduces length over a run); Mind-blanking (cognitive quieting suggests thoughts stopping; shortening is the stylistic reduction that can accompany it); Parallelism (parallelism needs full clauses, each with its own verb, in matching order; a run of one- to three-word fragments is shortening and not parallelism); Direct suggestion (a short command is still a direct suggestion; shortening is one span over the whole run, on top of whatever each line says).
 
 **Evidence:** practitioner-lore. A common stylistic choice in recorded scripts; no study of its effect.
+
+**Aims at:** quiet mind.
 
 
 ### Euphemism *(unit)*
@@ -9726,9 +10519,11 @@ A euphemism substitutes a gentle term for a harsh, explicit or alarming one ('le
 
 **Spot it by:** a mild expression in place of a blunter referent recoverable from the script's context; the same act or effect named plainly in one place and softly in another; an indirect phrase for bodily, sexual or control content whose direct referent is clear in context.
 
-**Not to be confused with:** Unspecified verb (a vague process verb ('let go', 'allow', 'drift') leaves out how; it is a euphemism only when the script shows a blunter thing it is standing in for); Surrender as freedom (that reframe claims that giving up control is a gain; euphemism makes no claim and only substitutes a gentler word); Redefinition (redefinition openly assigns a new meaning to a word); Loaded language (loaded language is a standing vocabulary that carries a group's judgment; euphemism softens one expression); Nominalization (nominalization turns a process into an abstract noun; euphemism swaps a harsh word for a soft one).
+**Not to be confused with:** Unspecified verb (a vague process verb ('let go', 'allow', 'drift') leaves out how; it is a euphemism only when the script shows a blunter thing it is standing in for); Surrender as freedom (that reframe claims that giving up control is a gain; euphemism makes no claim and only substitutes a gentler word); Persuasive definition (redefinition openly assigns a new meaning to a word); Loaded language (loaded language is a standing vocabulary that carries a group's judgment; euphemism softens one expression); Nominalization (nominalization turns a process into an abstract noun; euphemism swaps a harsh word for a soft one).
 
 **Evidence:** rhetorical-tradition. A recognized figure; framing effects of word choice are well studied, but not euphemism in hypnosis specifically.
+
+**Aims at:** a feeling.
 
 **Why it works:** Framing effect.
 
@@ -9749,16 +10544,18 @@ Hyperbole is deliberate exaggeration ('a thousand times deeper', 'heavier than s
 
 **Spot it by:** large round multipliers ('a thousand times', 'a million miles'); superlatives about felt states ('the deepest you've ever been'); impossible comparisons ('heavier than stone').
 
-**Not to be confused with:** Stepwise doubling (a multiplier or increment tied to each count, breath or repetition is stepwise doubling, even when the number is exaggerated); Reference point (a number offered as a reference point for later depth or judgment is anchoring; hyperbole is an obvious overstatement for emphasis, and a numeric phrase may do both); Comparative deletion (a bare comparative with no stated standard ('deeper', 'more relaxed') is not itself an overstatement); Potency claim (a potency claim describes the recording or technique in advance; hyperbole overstates a sensation, depth or effect).
+**Not to be confused with:** Stepwise doubling (a multiplier or increment tied to each count, breath or repetition is stepwise doubling, even when the number is exaggerated); Numeric anchoring (a number offered as a reference point for later depth or judgment is anchoring; hyperbole is an obvious overstatement for emphasis, and a numeric phrase may do both); Comparative deletion (a bare comparative with no stated standard ('deeper', 'more relaxed') is not itself an overstatement); Potency claim (a potency claim describes the recording or technique in advance; hyperbole overstates a sensation, depth or effect).
 
 **Evidence:** rhetorical-tradition. A classical figure; its effect on suggestion response is unstudied.
 
+**Aims at:** changed body sensation, feeling deeper.
 
-### Sense crossing *(unit)*
 
-Also called: synesthesia, synaesthetic metaphor, feel my voice, words as touch.
+### Synaesthetic metaphor *(unit)*
 
-Sense crossing describes a perception in one modality using words from another ('my voice wraps around you', 'a warm color of calm'). It makes the speaker's words seem physically present and blends attention across senses. It differs from sensory overlap, which leads step by step from one active sense into another, and from plain sensory language, which stays within each sense.
+Also called: synesthesia, feel my voice, words as touch, sense crossing.
+
+Synaesthetic metaphor describes a perception in one modality using words from another ('my voice wraps around you', 'a warm color of calm'). It makes the speaker's words seem physically present and blends attention across senses. It differs from sensory overlap, which leads step by step from one active sense into another, and from plain sensory language, which stays within each sense.
 
 **How:** Pick the sense the listener is receiving (usually hearing) and describe it with touch, temperature or weight words. Use it to make the voice tangible or a state visible. It fails when mixed so densely that nothing is concrete.
 
@@ -9768,9 +10565,11 @@ Sense crossing describes a perception in one modality using words from another (
 
 **Spot it by:** a sound, voice or silence described with touch, temperature or weight words ('warm voice wrapping', 'heavy silence'); 'feel my words' / 'feel my voice' / 'taste the sound'; a sound or touch given a colour or brightness ('a soft blue hush', 'a bright tingle'); a perception verb paired with the wrong sense's object ('hear the warmth', 'see how quiet it is').
 
-**Not to be confused with:** Sensory overlap (sensory overlap leads the listener in steps from a sense already active into another; sense crossing is a single phrase that describes one sense in another's words); State-as-substance (state-as-substance turns a state (calm, blankness) into a material that moves through the body; sense crossing starts from an actual perception (a voice, a touch) and borrows another sense's vocabulary for it); Sensory language (sensory language describes each sense in its own terms).
+**Not to be confused with:** Sensory overlap (sensory overlap leads the listener in steps from a sense already active into another; synaesthetic metaphor is a single phrase that describes one sense in another's words); State-as-substance (state-as-substance turns a state (calm, blankness) into a material that moves through the body; synaesthetic metaphor starts from an actual perception (a voice, a touch) and borrows another sense's vocabulary for it); Sensory language (sensory language describes each sense in its own terms).
 
 **Evidence:** practitioner-lore. Synaesthetic metaphor is a known literary figure; its use to deepen absorption is practitioner lore.
+
+**Aims at:** absorbed attention.
 
 **Why it works:** Absorption (trait).
 
@@ -9793,7 +10592,9 @@ Present-tense and progressive phrasing ('you are relaxing', 'your arm is lifting
 
 **Evidence:** clinical-tradition. Present-tense phrasing is standard advice in clinical suggestion writing; its advantage over other tenses is not experimentally shown.
 
-**Why it works:** Response expectancy theory, Situation-model updating.
+**Aims at:** changed belief.
+
+**Why it works:** Situation-model updating.
 
 
 ### Counted passage *(unit)*
@@ -9810,11 +10611,11 @@ A counted passage uses numbers as a scaffold: each count marks a beat, and mater
 
 **Spot it by:** numbers in sequence as their own sentences or line openings; sentences of content between consecutive numbers; 'ten... nine... eight' or 'one... two... three' spread over a passage.
 
-**Not to be confused with:** Countdown deepener (label the deepener when a rule is stated or plain that each number means deeper ('with each number, deeper'); label counted passage when the numbers only mark off the content and nothing is said to happen because of the number. A count takes one of the two, never both); Counting induction (counting induction ties each number to going into trance); Count-up wake (a count that ends in alertness is the wake and takes that label alone, whichever way the numbers run); Countdown finale (the finale is the session's closing count toward a release on the last number); Losing the numbers (losing the numbers makes the count disappear); Numbered rules (numbers that each name a rule or law are numbered rules; a counted passage counts through a sequence).
+**Not to be confused with:** Countdown deepener (label the deepener when a rule is stated or plain that each number means deeper ('with each number, deeper'); label counted passage when the numbers only mark off the content and nothing is said to happen because of the number. A count takes one of the two, never both); Counting induction (counting induction ties each number to going into trance); Counted wake (a count that ends in alertness is the wake and takes that label alone, whichever way the numbers run); Countdown finale (the finale is the session's closing count toward a release on the last number); Losing the numbers (losing the numbers makes the count disappear); Numbered rules (numbers that each name a rule or law are numbered rules; a counted passage counts through a sequence).
 
 **Evidence:** clinical-tradition. Counting is a long-standing clinical pacing tool; its role as pure scaffold, apart from depth suggestion, is not separately studied.
 
-**Why it works:** Response expectancy theory.
+**Aims at:** absorbed attention, expecting it to work.
 
 
 ## Coercive-control patterns
@@ -9823,18 +10624,20 @@ Also called: coercive control, thought-reform patterns, undue influence patterns
 
 Devices named by researchers of thought reform, high-control groups and coercive relationships, written here as things a script can say. Each one shifts power toward the speaker by controlling the listener's perception, information, relationships, attachment, self-judgment or freedom to leave. In consensual erotic hypnosis they appear as agreed fantasy with exits kept open; used on someone who has not agreed, or with no exit, they are abuse. Related devices that are not coercive by themselves sit elsewhere: intermittent reinforcement and deprivation under operant conditioning, fear then relief and the craving frame under motivation and emotion, exclusivity and in-group language under social influence, the money ask and recruiting others under task assignment.
 
-**Choosing:** Pick the child by what the line controls: perception or memory (gaslighting), relationships (isolation), information (controlling the inputs), vocabulary (loaded language), thinking (thought-terminating cliche), disclosure (confession), needs (sole-source claim; create the need, sell the cure), exit (fear of leaving), blame (blame reversal), attachment (affection flooding, hot and cold), standards (impossible standard), self-monitoring (self-policing). Label the most specific control target. An instruction to pay the speaker or to bring in other people is a task assignment variant (money ask, recruiting others); label it there, alongside whichever device in this family carries it. If the line only rewards or withholds without targeting one of these, use the operant-conditioning entries instead. Any script using these needs a visible fiction frame, a working exit, and nothing that persists past the session without explicit agreement.
+**Choosing:** Pick the child by what the line controls: perception or memory (gaslighting), relationships (isolation), information (milieu control), vocabulary (loaded language), thinking (thought-terminating cliche), disclosure (confession), needs (sole-source claim; create the need, sell the cure), exit (fear of leaving), blame (blame reversal), attachment (love bombing, hot and cold), standards (demand for purity), self-monitoring (self-policing). Label the most specific control target. An instruction to pay the speaker or to bring in other people is a task assignment variant (money ask, recruiting others); label it there, alongside whichever device in this family carries it. If the line only rewards or withholds without targeting one of these, use the operant-conditioning entries instead. Any script using these needs a visible fiction frame, a working exit, and nothing that persists past the session without explicit agreement.
 
 **Not to be confused with:** Operant conditioning (conditioning shapes behavior with consequences; coercive patterns target the listener's perception, ties, money or exit); Motivation and emotion (emotion levers raise or release feeling; coercive patterns use feeling to narrow the listener's options).
+
+**Aims at:** going along further, attachment to the speaker.
 
 **Why it works:** Cognitive dissonance, Commitment and consistency, Conditional regard, Epistemic trust, Intermittent reinforcement.
 
 **Consent:** Every device in this family is abuse when used on someone who has not agreed to it as fantasy, and should never be aimed at real money, relationships or self-trust outside an explicit, revocable agreement.
 
 
-### Affection flooding *(unit)*
+### Love bombing *(unit)*
 
-Also called: love bombing, overwhelming warmth, approval flooding.
+Also called: overwhelming warmth, approval flooding, affection flooding.
 
 A dense, unearned stream of warmth, praise and closeness at the start of a session or relationship. Its effect comes from volume and timing: the listener receives much more approval than the situation warrants. It differs from praise, which rewards a specific response, and from liking, which builds affection gradually through similarity and warmth.
 
@@ -9851,6 +10654,8 @@ A dense, unearned stream of warmth, praise and closeness at the start of a sessi
 **Not to be confused with:** Praise (rewards a specific response right after it; flooding is unearned and continuous); Exclusivity (claims the listener was selected or has access others lack; flooding gives a dense stream of affection and approval, and the two can occur together); Liking (builds affection gradually; flooding overwhelms at once); Hot and cold (alternates warmth and coldness; flooding is the warm phase alone).
 
 **Evidence:** contested. Described in accounts of cult recruitment and abusive relationships; controlled evidence that the flood itself increases compliance is thin.
+
+**Aims at:** attachment to the speaker.
 
 **Why it works:** Attachment theory, Conditional regard, Liking principle, Reciprocity principle.
 
@@ -9877,6 +10682,8 @@ A direct contradiction of the listener's own perception, memory or judgment, off
 
 **Evidence:** contested. Gaslighting is well described in clinical and sociological accounts of abusive relationships, and the misinformation effect shows memory can be altered by outside claims, but scripted reality denial has no direct study.
 
+**Aims at:** changed belief.
+
 **Why it works:** Authority principle, Common-ground manipulation, Epistemic trust, Misinformation effect, Source-monitoring error.
 
 **Consent:** Undermining someone's trust in their own perception is a core abuse tactic; use only inside agreed fantasy about trance events, never about real-world facts.
@@ -9886,7 +10693,7 @@ A direct contradiction of the listener's own perception, memory or judgment, off
 
 Also called: only me, cutting off others, social isolation, no one else understands you.
 
-Lines that devalue, exclude or replace the listener's other relationships and sources of support. It targets people, not information: controlling the inputs limits what the listener reads and hears, isolation limits whom they turn to. Exclusivity says the listener belongs to a special few; isolation says everyone else is a stranger or a threat.
+Lines that devalue, exclude or replace the listener's other relationships and sources of support. It targets people, not information: milieu control limits what the listener reads and hears, isolation limits whom they turn to. Exclusivity says the listener belongs to a special few; isolation says everyone else is a stranger or a threat.
 
 **How:** Contrast the speaker with 'them' (others, friends, everyone out there) and make the contrast unfavorable to them: they judge, they don't see you, they wouldn't understand. It lands when paired with warmth from the speaker and fails if it names specific real people, which invites resistance. In consensual fantasy, keep 'others' abstract and explicitly fictional; never tell a listener to withdraw from real people.
 
@@ -9898,9 +10705,11 @@ Lines that devalue, exclude or replace the listener's other relationships and so
 
 **Spot it by:** 'no one else', 'only me', 'only I', 'just between you and me'; 'they wouldn't understand', 'they don't see you', 'out there'; unfavorable contrast between the speaker and other people; instructions to keep the experience secret from others; 'you don't need anyone else'.
 
-**Not to be confused with:** Controlling the inputs (milieu control limits information sources; isolation limits relationships); Exclusivity (exclusivity flatters membership in a select group; isolation devalues everyone outside the speaker); Parasocial intimacy (parasocial intimacy builds closeness to the speaker without running down anyone else).
+**Not to be confused with:** Milieu control (milieu control limits information sources; isolation limits relationships); Exclusivity (exclusivity flatters membership in a select group; isolation devalues everyone outside the speaker); Parasocial intimacy (parasocial intimacy builds closeness to the speaker without running down anyone else).
 
 **Evidence:** contested. Isolation is a consistently reported feature of coercive relationships and high-control groups, but the effect of scripted isolation talk on a listener's real relationships is unstudied. Source: Evan Stark, Coercive Control (2007).
+
+**Aims at:** attachment to the speaker.
 
 **Why it works:** Attachment theory, Epistemic trust, Investment model of commitment, Normative social influence, Rejection sensitivity.
 
@@ -9923,9 +10732,11 @@ A private vocabulary in which words come pre-loaded with approval or condemnatio
 
 **Spot it by:** recurring coined terms with built-in value ('clean', 'noise', 'static', 'pure', 'good girl/boy' used as a category); correction of the listener's word choice ('say it the right way'); a negative coined term for doubt or questioning; terms used without definition, as if already shared; the same evaluative label applied to many different states.
 
-**Not to be confused with:** In-group language (in-group language marks belonging; loaded language carries a fixed judgment in each term); Redefinition (redefinition changes one word's meaning; loaded language is a standing vocabulary); Euphemism (euphemism softens one expression; loaded language evaluates the listener's whole experience).
+**Not to be confused with:** In-group language (in-group language marks belonging; loaded language carries a fixed judgment in each term); Persuasive definition (redefinition changes one word's meaning; loaded language is a standing vocabulary); Euphemism (euphemism softens one expression; loaded language evaluates the listener's whole experience).
 
 **Evidence:** contested. Framing effects of word choice are experimental, but Lifton's claim that loaded vocabulary constricts thought rests on interviews and case material. Source: Robert Jay Lifton, Thought Reform and the Psychology of Totalism (1961).
+
+**Aims at:** accepting without arguing.
 
 **Why it works:** Affective priming, Framing effect, Illusory truth effect, Injunctive norms, Labeling effect, Metalinguistic negotiation, Moralization.
 
@@ -9952,6 +10763,8 @@ A brief, memorable, repeatable phrase deployed at the moment of doubt to end inq
 
 **Evidence:** contested. Widely cited from Lifton's interviews and cult-recovery literature; the stopping effect of the phrases themselves has not been tested. Source: Robert Jay Lifton, Thought Reform and the Psychology of Totalism (1961).
 
+**Aims at:** accepting without arguing.
+
 **Why it works:** Cognitive ease, Epistemic vigilance, Processing fluency.
 
 **Consent:** Training the listener to shut down their own questions works by the listener not noticing; keep real doubts answerable outside the fantasy.
@@ -9976,6 +10789,8 @@ A demand or invitation to reveal something the listener would normally keep priv
 **Not to be confused with:** Self-persuasion (self-persuasion asks for the listener's reasons for wanting the change; confession asks for a secret, a failing or something shameful); Self-policing (self-policing reports lapses against a rule; confession reveals private material); Repeat after me (repeat after me supplies the words; confession asks for the listener's own); Stated commitment (a stated commitment promises future behavior; confession discloses the past or inner life).
 
 **Evidence:** contested. Disclosure is known to increase closeness, and coerced confession is well documented in thought-reform settings, but the effect of scripted confession prompts is unstudied. Source: Robert Jay Lifton, Thought Reform and the Psychology of Totalism (1961).
+
+**Aims at:** doing what is asked now, attachment to the speaker.
 
 **Why it works:** Commitment and consistency, Investment model of commitment, Observer effect, Self-perception theory.
 
@@ -10002,18 +10817,23 @@ Claims that place the speaker as the sole source of something the listener wants
 
 **Evidence:** contested. Dependency is a common theme in coercive-control and cult accounts, but whether scripted monopoly claims create real dependence is unstudied.
 
-**Why it works:** Attachment theory, Epistemic trust, Investment model of commitment, Motivating operations, Parasocial interaction, Response expectancy theory.
+**Aims at:** attachment to the speaker, changed belief.
+
+**Why it works:** Attachment theory, Epistemic trust, Investment model of commitment, Motivating operations, Parasocial interaction.
 
 **Consent:** Dependency claims are meant to persist after the session; state them only inside agreed fantasy and never undermine the listener's own ways of coping.
 
 
-### Create the need, sell the cure *(unit)*
+### Create the need, sell the cure *(recipe)*
 
 Also called: manufactured deficit, problem-agitate-solve, invented lack.
 
 A two-beat move: first the script asserts or amplifies a deficit the listener had not named (restlessness, emptiness, not being good enough), then it offers the speaker as the fix. It is one move because the deficit exists only to be cured. It differs from a sole-source claim, which asserts a monopoly on an existing need, from fear of leaving, which predicts harm only if the listener stops, and from fear then relief, which raises and resolves an emotion within the session rather than selling a remedy.
 
 **How:** Describe the lack in vague, relatable terms so most listeners recognize it, make it slightly uncomfortable, then immediately name the cure and where to get it. Vague deficits ('something missing') land better than specific claims the listener can reject. It fails when the cure is offered before the lack feels real. Avoid inventing deficits about health, body or worth outside an agreed fantasy.
+
+1. Tell the listener about a lack or worry they have not voiced. (Mind reading)
+1. Offer the speaker, the file or the session as the remedy.
 
 > You've felt it for a while now, that restless empty feeling. That's the part of you that's been waiting for this. Only this fills it.
 
@@ -10026,6 +10846,8 @@ A two-beat move: first the script asserts or amplifies a deficit the listener ha
 **Not to be confused with:** Sole-source claim (a sole-source claim asserts a monopoly on a need; this move first tells the listener they have the need); Fear of leaving (fear of leaving predicts harm if the listener stops; this asserts a lack the listener has now, whatever they do, and names the cure); Craving frame (the craving frame describes wanting the content itself; this describes a lack in the listener's life and offers the content as its fix); Fear then relief (fear then relief resolves a feeling in the session; this sells the speaker as an ongoing remedy); Mind reading (mind reading asserts a thought or feeling; this asserts a lack and pairs it with a cure).
 
 **Evidence:** practitioner-lore. Problem-agitate-solve is standard copywriting practice and appears in accounts of cult recruitment, but its effect has not been tested as such.
+
+**Aims at:** changed belief, attachment to the speaker.
 
 **Why it works:** Contrast effect, Framing effect, Motivating operations.
 
@@ -10052,6 +10874,8 @@ Suggestions that make the act of quitting feel dangerous or unbearable: the list
 
 **Evidence:** contested. Fear of leaving is consistently reported by former members of high-control groups, but whether scripted exit fear produces it is unstudied. Source: Steven Hassan, Combating Cult Mind Control (1988).
 
+**Aims at:** a feeling, going along further.
+
 **Why it works:** Classical conditioning, Framing effect, Investment model of commitment, Rejection sensitivity, Sunk-cost effect.
 
 **Consent:** Dread attached to stopping is designed to outlast the session; never use it outside explicit fantasy, and always keep a penalty-free real exit.
@@ -10077,6 +10901,8 @@ A response to a complaint, objection or failure that denies the speaker's part a
 
 **Evidence:** contested. DARVO has survey support as a pattern abusers use and as a factor in victim self-blame; scripted blame reversal has not been studied. Source: Sarah Harsey, Eileen L. Zurbriggen and Jennifer J. Freyd, Perpetrator Responses to Victim Confrontation: DARVO and Victim Self-Blame, Journal of Aggression, Maltreatment & Trauma (2017).
 
+**Aims at:** changed belief.
+
 **Why it works:** Cognitive dissonance, Conditional regard, Moralization.
 
 **Consent:** Blaming the listener for discomfort or failure can suppress real safety concerns; never apply it to unease, pain or a request to stop.
@@ -10098,18 +10924,20 @@ A pattern in which the speaker's affection, approval or attention is given and t
 
 **Spot it by:** abrupt shift from praise or affection to distance without a stated cause; 'maybe I will, maybe I won't', 'you'll have to wait and see'; warmth returned on the speaker's whim, not for anything the listener did ('because I felt like it'); speaker approval described as unpredictable or revocable.
 
-**Not to be confused with:** Intermittent reinforcement (intermittent reinforcement schedules rewards for a behavior; hot and cold switches the speaker's warmth regardless of behavior); Deprivation (deprivation withholds a known reward in advance to raise its value; hot and cold alternates the speaker's warmth without tying the shifts to the listener's behavior); Affection flooding (love bombing floods warmth; hot and cold alternates it with withdrawal); Tease and denial (tease and denial withholds pleasure or release; hot and cold withholds the speaker's affection).
+**Not to be confused with:** Intermittent reinforcement (intermittent reinforcement schedules rewards for a behavior; hot and cold switches the speaker's warmth regardless of behavior); Deprivation (deprivation withholds a known reward in advance to raise its value; hot and cold alternates the speaker's warmth without tying the shifts to the listener's behavior); Love bombing (love bombing floods warmth; hot and cold alternates it with withdrawal); Tease and denial (tease and denial withholds pleasure or release; hot and cold withholds the speaker's affection).
 
 **Evidence:** contested. Intermittent reinforcement is experimental and traumatic bonding has observational support in abusive relationships, but scripted hot-and-cold alternation has no direct study. Source: Donald G. Dutton and Susan L. Painter, Traumatic Bonding: The Development of Emotional Attachments in Battered Women and Other Relationships of Intermittent Abuse, Victimology (1981).
+
+**Aims at:** attachment to the speaker.
 
 **Why it works:** Attachment theory, Conditional regard, Contrast effect, Intermittent reinforcement, Rejection sensitivity, Variable-ratio schedules.
 
 **Consent:** Unpredictable withdrawal of affection is a core abuse pattern and works on attachment; use only in clearly agreed role-play and end warm.
 
 
-### Controlling the inputs *(unit)*
+### Milieu control *(unit)*
 
-Also called: milieu control, information control, only listen to me, media restriction.
+Also called: information control, only listen to me, media restriction, controlling the inputs.
 
 Instructions or suggestions that narrow what else the listener reads, hears or considers: other creators, criticism, outside opinions, the listener's own research. Lifton's milieu control covers the whole environment of a thought-reform setting; in a script it appears as rules about inputs. It differs from isolation, which targets relationships, and from narrowing attention, which focuses attention within the session rather than restricting outside sources.
 
@@ -10123,20 +10951,22 @@ Instructions or suggestions that narrow what else the listener reads, hears or c
 
 **Spot it by:** 'only my voice', 'the only one that gets in', 'other voices'; other sources described as noise, confusing or harmful; 'don't read', 'don't listen to', 'you don't need to look it up'; claims that other creators' content will not work.
 
-**Not to be confused with:** Isolation (isolation targets relationships; controlling the inputs targets information sources); Narrowing attention (narrowing attention focuses within the session; this restricts sources outside it); Exclusivity (exclusivity flatters the listener's access; this forbids alternatives).
+**Not to be confused with:** Isolation (isolation targets relationships; milieu control targets information sources); Narrowing attention (narrowing attention focuses within the session; this restricts sources outside it); Exclusivity (exclusivity flatters the listener's access; this forbids alternatives).
 
 **Evidence:** contested. Information control is central to accounts of thought reform and cult membership, but scripted input restriction has not been studied. Source: Robert Jay Lifton, Thought Reform and the Psychology of Totalism (1961).
+
+**Aims at:** acting on it later.
 
 **Why it works:** Agenda-setting, Confirmation bias, Epistemic trust, Investment model of commitment, Mere-exposure effect.
 
 **Consent:** Restricting what else a listener hears cuts them off from correction and safety information; never extend it beyond the session.
 
 
-### Impossible standard *(unit)*
+### Demand for purity *(unit)*
 
-Also called: demand for purity, never enough, perfectionism demand, moving goalposts.
+Also called: never enough, perfectionism demand, moving goalposts, impossible standard.
 
-A goal stated as total (perfectly empty, completely obedient, never doubting) and paired with the message that the listener has not yet reached it. Lifton called the cult form the demand for purity. It differs from shaping, which moves the target in reachable steps and rewards each one, and from escalation, which raises requests; the impossible standard keeps the final target out of reach on purpose.
+A goal stated as total (perfectly empty, completely obedient, never doubting) and paired with the message that the listener has not yet reached it. Lifton called the cult form the demand for purity. It differs from shaping, which moves the target in reachable steps and rewards each one, and from escalation, which raises requests; the demand for purity keeps the final target out of reach on purpose.
 
 **How:** State an absolute ideal, praise progress toward it, then point out that the listener still falls short and must do better. Reset the bar whenever it is reached. It lands when the listener is invested; it fails quickly in a first session. In consensual play, keep the standard about trance performance in the fiction, not about the listener's real worth or body.
 
@@ -10148,9 +10978,11 @@ A goal stated as total (perfectly empty, completely obedient, never doubting) an
 
 **Spot it by:** absolute ideals ('perfect', 'completely', 'no thoughts at all', 'never'); 'not yet', 'not quite', 'never enough', 'always deeper'; praise immediately followed by a remaining shortfall; the bar raised as soon as it is reached.
 
-**Not to be confused with:** Shaping (shaping rewards reachable approximations; an impossible standard keeps the target out of reach); Graded escalation (graded escalation raises requests; an impossible standard keeps the same request unmeetable); Deeper and deeper (deeper and deeper invites more depth without telling the listener they fall short).
+**Not to be confused with:** Shaping (shaping rewards reachable approximations; an demand for purity keeps the target out of reach); Graded escalation (graded escalation raises requests; an demand for purity keeps the same request unmeetable); Deeper and deeper (deeper and deeper invites more depth without telling the listener they fall short).
 
 **Evidence:** contested. Conditional regard and unmeetable standards are linked to guilt and compliance in developmental research, but the scripted form has not been studied. Source: Robert Jay Lifton, Thought Reform and the Psychology of Totalism (1961).
+
+**Aims at:** going along further, a feeling.
 
 **Why it works:** Cognitive dissonance, Conditional regard, Effort justification, Injunctive norms, Moralization, Zeigarnik effect.
 
@@ -10173,9 +11005,11 @@ An instruction to install an internal monitor that checks the listener against r
 
 **Spot it by:** 'a part of you is always watching', 'you'll notice every time'; 'you'll tell me', 'report', 'keep a count', 'confess it next time'; 'correct yourself', 'before I have to'; monitoring framed as continuous or extending past the session.
 
-**Not to be confused with:** Confession (confession discloses private material; self-policing reports lapses against a rule); Self-administered reinforcement (self-administered reinforcement rewards good behavior; self-policing watches for bad); Parts (parts work addresses a part for therapy or role; self-policing installs a part as monitor).
+**Not to be confused with:** Confession (confession discloses private material; self-policing reports lapses against a rule); Self-administered reinforcement (self-administered reinforcement rewards good behavior; self-policing watches for bad); Parts work (parts work addresses a part for therapy or role; self-policing installs a part as monitor).
 
 **Evidence:** contested. Self-monitoring changes behavior in behavioral studies, and self-surveillance is described in thought-reform accounts, but scripted self-policing has not been studied.
+
+**Aims at:** acting on it later, going along further.
 
 **Why it works:** Ironic process theory, Moralization, Observer effect, Operant conditioning, Posthypnotic suggestion, Self-perception theory.
 
@@ -10188,9 +11022,11 @@ Also called: safety framing, consent framing, safety clauses.
 
 The safety and consent family holds the statements a script makes to protect the listener rather than to deepen or install anything: warnings, opt-in points, stop words, limits on where and when suggestions apply, emergency waking, the line between fantasy and life, and settling afterward. They are judged by whether they give the listener real information and a real exit. Related limiting devices live elsewhere: trigger conditions, expiry clauses and trigger removal sit under Triggers and anchors, and reorientation sits under Emergence.
 
-**Choosing:** Pick by when the risk arises. Before the audio: content note and listening conditions. Before the induction: consent check, safeword and emergency wake. Around anything that persists: scope limits and, for roleplay, the fantasy boundary. At the end: wellbeing suggestions and aftercare, then a full reorientation. Intense, persistent or identity-level content needs more of these, not fewer.
+**Choosing:** Pick by when the risk arises. Before the audio: content note and listening conditions. Before the induction: consent check, safeword and emergency wake. Around anything that persists: scope limits and, for roleplay, the fantasy boundary. At the end: ego strengthening and aftercare, then a full reorientation. Intense, persistent or identity-level content needs more of these, not fewer.
 
 **Not to be confused with:** Protected core (a protective-sounding claim used to lower vigilance, not a working safeguard); But you are free (a freedom statement used as a compliance lever rather than as a real exit).
+
+**Aims at:** waking alert, a feeling.
 
 
 ### Scope limits *(unit)*
@@ -10218,9 +11054,9 @@ A scope limit bounds the whole session's suggestions to stated contexts: only wh
 
 ### Emergency wake *(unit)*
 
-Also called: safety suggestion, emergency awakening, if you need to, you'll wake, safety clause.
+Also called: safety suggestion, emergency awakening, if you need to, you'll wake.
 
-An emergency wake is a standing suggestion that real-world need overrides the session: an alarm, a voice, a child, a physical problem or real distress brings the listener fully alert, clear-headed and able to act. It differs from a safeword, which needs the listener to act, and from a count-up wake, which is the planned ending. It overrides any locked or conditional trance.
+An emergency wake is a standing suggestion that real-world need overrides the session: an alarm, a voice, a child, a physical problem or real distress brings the listener fully alert, clear-headed and able to act. It differs from a safeword, which needs the listener to act, and from a counted wake, which is the planned ending. It overrides any locked or conditional trance.
 
 **How:** Give it before or right after the induction, before anything intense or anything that limits movement or waking. Name concrete triggers (an emergency, someone needing you, any real discomfort) and the result (eyes open, fully alert, thinking clearly). Make it explicit that it beats any later suggestion, including suggestions that the listener cannot wake. Keep it short and in a plain voice so it is not heard as part of the play.
 
@@ -10232,11 +11068,13 @@ An emergency wake is a standing suggestion that real-world need overrides the se
 
 **Spot it by:** 'if anything needs your attention'; 'you will wake immediately / at once'; 'fully alert and clear-headed'; 'nothing in this session can stop you'; 'in an emergency'.
 
-**Not to be confused with:** Safeword (the listener speaks or thinks a word to stop; the emergency wake fires on outside need without any act); Count-up wake (the planned ending of the session, not an override); Conditional wake (its opposite: restricts waking, which the emergency wake must override).
+**Not to be confused with:** Safeword (the listener speaks or thinks a word to stop; the emergency wake fires on outside need without any act); Counted wake (the planned ending of the session, not an override); Conditional wake (its opposite: restricts waking, which the emergency wake must override).
 
 **Evidence:** clinical-tradition. Standard in clinical and recorded hypnosis practice; hypnotized people retain the ability to respond to real events, so the clause mainly reassures rather than creates the ability.
 
-**Why it works:** Abreaction, Posthypnotic suggestion, Response expectancy theory.
+**Aims at:** waking alert.
+
+**Why it works:** Abreaction, Posthypnotic suggestion.
 
 
 ### Consent check *(unit)*
@@ -10284,14 +11122,14 @@ A content note is an up-front, factual description of a recording's themes, inst
 
 **Evidence:** practitioner-lore. Standard community practice; research on trigger warnings in general shows little protective effect on distress, and none has studied hypnosis files specifically.
 
-**Why it works:** Forewarning effect, Response expectancy theory.
+**Why it works:** Forewarning effect.
 
 
 ### Aftercare *(unit)*
 
 Also called: post-session care, settling, comedown care.
 
-Aftercare is the passage that follows intense, humiliating, dominant or emotional content and returns the listener to a settled, valued state: warmth, reassurance that they are fine, permission to feel whatever they feel, and practical care (water, rest, a moment before standing). It differs from reorientation, which restores alertness and body awareness, and from wellbeing suggestions, which install lasting positive change. It often includes the speaker stepping out of role.
+Aftercare is the passage that follows intense, humiliating, dominant or emotional content and returns the listener to a settled, valued state: warmth, reassurance that they are fine, permission to feel whatever they feel, and practical care (water, rest, a moment before standing). It differs from reorientation, which restores alertness and body awareness, and from ego strengthening, which install lasting positive change. It often includes the speaker stepping out of role.
 
 **How:** Place it after the intense section and before or around the wake-up; it can continue after eyes open. Drop the dominant or charged voice, use a warm plain one, and say the listener is respected outside the scene. Give one or two concrete care steps. Scale it to the intensity of what came before. It fails when it is a single line tacked on after heavy content.
 
@@ -10303,9 +11141,11 @@ Aftercare is the passage that follows intense, humiliating, dominant or emotiona
 
 **Spot it by:** 'stepping out of the role'; 'whatever you're feeling is okay'; 'have some water' / 'take a minute before you stand'; reassurance after intense content; 'you did well' followed by settling.
 
-**Not to be confused with:** Reorientation check (restores body feeling, orientation and alertness; aftercare settles feelings and reassures); Wellbeing suggestions (general suggestions for the hours and days ahead (sleep, calm, confidence); aftercare addresses how the listener feels right now, after what just happened); Safety and comfort (reassurance of safety before or during the work, so vigilance drops; aftercare comes after intense content and refers back to it); Self-disclosure (the speaker leaves the role to reveal something about themselves; in aftercare the speaker leaves the role to reassure the listener); Affection flooding (heavy unearned warmth at the start; aftercare follows intense content and is scaled to it).
+**Not to be confused with:** Reorientation check (restores body feeling, orientation and alertness; aftercare settles feelings and reassures); Ego strengthening (general suggestions for the hours and days ahead (sleep, calm, confidence); aftercare addresses how the listener feels right now, after what just happened); Safety and comfort (reassurance of safety before or during the work, so vigilance drops; aftercare comes after intense content and refers back to it); Self-disclosure (the speaker leaves the role to reveal something about themselves; in aftercare the speaker leaves the role to reassure the listener); Love bombing (heavy unearned warmth at the start; aftercare follows intense content and is scaled to it).
 
 **Evidence:** practitioner-lore. Borrowed from BDSM practice and widely recommended; there is no controlled study of scripted aftercare in recordings.
+
+**Aims at:** a feeling.
 
 **Why it works:** Abreaction, Attachment theory, Rejection sensitivity.
 
@@ -10326,9 +11166,11 @@ A safeword is a listener-controlled stop: a named word or signal that, when the 
 
 **Spot it by:** 'your safeword is'; 'say it or think it'; 'nothing can override'; a named word paired with waking or cancelling; 'stop word'.
 
-**Not to be confused with:** Emergency wake (fires on outside need without any act by the listener); Trigger removal (the writer cancels a trigger; a safeword is the listener's tool); Trigger word / phrase (a cue that produces a response the writer wants, not an exit).
+**Not to be confused with:** Emergency wake (fires on outside need without any act by the listener); Trigger removal (the writer cancels a trigger; a safeword is the listener's tool); Trigger word (a cue that produces a response the writer wants, not an exit).
 
 **Evidence:** practitioner-lore. Borrowed from BDSM practice; whether a recorded safeword works better than simply stopping the file has not been studied.
+
+**Aims at:** waking alert.
 
 **Why it works:** Posthypnotic suggestion.
 
@@ -10376,6 +11218,8 @@ Listening conditions are practical instructions about the setting: never while d
 
 **Evidence:** clinical-tradition. A standard disclaimer on recorded hypnosis and relaxation audio; it is common sense rather than a tested effect.
 
+**Aims at:** doing what is asked now.
+
 
 ## Session structure
 
@@ -10386,6 +11230,8 @@ Session structure names the places where devices go, not devices. It holds two k
 **Choosing:** Start every script from the standard section order: pre-talk, induction, deepener, suggestion, optional convincer, emergence. Then choose one shape for the whole file by how it will be used: a loop for repeat play, a series for multi-week training, a lesson for practice drills, a story frame when the content is roleplay, multi-drop when depth matters more than content. Add a recap before the emergence when the suggestion section is long. Pick shapes deliberately; most files need only one, and stacking several (a branching loop inside a story frame) makes the script hard to follow and hard to end safely.
 
 **Not to be confused with:** Induction (the induction family lists ways to start trance; the induction section is the span where one of them sits); Emergence (emergence devices are the moves; the emergence section is their place in the script); Delivery and production (delivery is how the script is voiced and mixed, not how its parts are ordered).
+
+**Aims at:** absorbed attention.
 
 **Why it works:** Event segmentation theory, Response expectancy theory.
 
@@ -10410,7 +11256,9 @@ The pre-talk is the span of the script that comes before any attempt to start tr
 
 **Evidence:** clinical-tradition. Preparatory information that corrects misconceptions is standard clinical practice and studies of pre-hypnotic information suggest it can raise responsiveness modestly; the best content and length are not settled.
 
-**Why it works:** Conversational framing, Forewarning effect, Pre-suasion, Response expectancy theory, Sociocognitive theory of hypnosis.
+**Aims at:** expecting it to work.
+
+**Why it works:** Conversational framing, Forewarning effect, Pre-suasion, Sociocognitive theory of hypnosis.
 
 **Consent:** The pre-talk is the natural place to state what the file installs and how to stop; leaving that out removes the listener's chance to decline.
 
@@ -10435,7 +11283,9 @@ The induction section is the part of a script that moves the listener from ordin
 
 **Evidence:** clinical-tradition. Research scales and clinical texts treat the induction as a distinct phase; studies find the specific induction method matters less than expectation and the listener's hypnotizability.
 
-**Why it works:** Hypnotic induction, Hypnotizability, Response expectancy theory.
+**Aims at:** absorbed attention.
+
+**Why it works:** Hypnotic induction, Hypnotizability.
 
 
 ### Deepener section *(structure)*
@@ -10458,12 +11308,14 @@ The deepener section is the part of a script between the induction and the sugge
 
 **Evidence:** clinical-tradition. Deepening is a standard phase in clinical scripts; there is little controlled evidence that deepeners change responsiveness beyond the listener's own expectation of depth.
 
-**Why it works:** Response expectancy theory, Sociocognitive theory of hypnosis.
+**Aims at:** feeling deeper.
+
+**Why it works:** Sociocognitive theory of hypnosis.
 
 
 ### Suggestion section *(structure)*
 
-Also called: body, change work, programming, therapeutic section, suggestion phase, work section.
+Also called: body, change work, therapeutic section, suggestion phase, work section.
 
 The suggestion section is the part of a script, after deepening and before emergence, that carries the file's main content. Everything before it prepares; everything after it seals and exits. It is the span where triggers are installed, beliefs stated, imagery for change is run and posthypnotic suggestions are given. A labeler marks it from the first content suggestion after the deepener's arrival line to the start of the recap or emergence.
 
@@ -10481,9 +11333,9 @@ The suggestion section is the part of a script, after deepening and before emerg
 
 **Evidence:** clinical-tradition. Clinical scripts and research scales place the targeted suggestions after the induction, though suggestions also work with no induction; the ordering and number of suggestions within the section is convention, not tested.
 
-**Why it works:** Direct verbal suggestion, Hypnotic suggestibility, Posthypnotic suggestion.
+**Aims at:** acting on it later.
 
-**Consent:** This is where anything that persists after the session is installed; the listener should have been told what it contains before the file started.
+**Why it works:** Direct verbal suggestion, Hypnotic suggestibility, Posthypnotic suggestion.
 
 
 ### Convincer section *(structure)*
@@ -10506,14 +11358,16 @@ The convincer section is a bounded part of a script given over to suggested phen
 
 **Evidence:** clinical-tradition. Challenge items are standard in research scales and stage practice; that passing one raises later responsiveness is widely taught but not well tested.
 
-**Why it works:** Ideomotor effect, Response expectancy theory, Self-perception theory.
+**Aims at:** expecting it to work.
+
+**Why it works:** Ideomotor effect, Self-perception theory.
 
 
 ### Emergence section *(structure)*
 
-Also called: wakener, awakener, exit, termination, closing.
+Also called: wakener, awakener, closing.
 
-The emergence section is the last part of a script, from the end of the suggestion work (or recap) to the end of the file. It contains emergence devices: sealing, count-up wake, reorientation, or a deliberate non-wake such as drift into sleep or loop back. It is labelled as a span; its devices are labelled from the emergence family.
+The emergence section is the last part of a script, from the end of the suggestion work (or recap) to the end of the file. It contains emergence devices: sealing, counted wake, reorientation, or a deliberate non-wake such as drift into sleep or loop back. It is labelled as a span; its devices are labelled from the emergence family.
 
 **How:** Mark the start clearly ('in a moment I'll bring you back'). Seal what should stay, cancel anything temporary (heaviness, numbness, locks, amnesia that should lift), then run the exit. Give the wake its own space and do not slip new content into it. If the file ends in sleep or a loop, say so in the pre-talk or description, since the listener then has no explicit wake.
 
@@ -10529,14 +11383,16 @@ The emergence section is the last part of a script, from the end of the suggesti
 
 **Evidence:** clinical-tradition. An explicit termination is standard in clinical texts and research scales; reports of lingering after-effects make it a safety norm, but no wording has been shown superior.
 
-**Why it works:** Event segmentation theory, Response expectancy theory.
+**Aims at:** waking alert.
+
+**Why it works:** Event segmentation theory.
 
 **Consent:** An emergence that leaves trance, amnesia or a locked state in place should be disclosed before the session starts.
 
 
 ### Loop *(structure)*
 
-Also called: loopable file, loop file, endless loop, repeat file.
+Also called: loopable file, loop file, repeat file.
 
 A loop is a stretch of script built to repeat: its last lines lead into its first. Most often it is the whole file, with no wake, so that repeat playback continues the trance. A script can also loop one block inside a longer file, between an opening and an ending; label the repeated block as the loop and the ending as whatever it is. How many times a block repeats, and what comes before and after it, are arrangement, not separate devices. A loop usually carries a short core of repeated suggestions and mantra-like lines in place of a full arc. It differs from the loop-back ending, which is the join at the close of a file that restarts.
 
@@ -10550,18 +11406,20 @@ A loop is a stretch of script built to repeat: its last lines lead into its firs
 
 **Spot it by:** final line ends on a connective ('and', 'again', 'back to') that leads into the opening line; short repeated core suggestions or mantra lines; 'loop', 'on repeat', 'as many times as you like' in the title or description; a block marked to repeat: [x5], [repeat], 'this section plays five times'; for a whole-file loop: no count-up, wake instruction or 'eyes open' anywhere in the file.
 
-**Not to be confused with:** Loop back (the single closing device; this is the whole-file design); Repetition induction (an induction using a repeated phrase, inside a normal session); Series / curriculum (several distinct files heard in order, not one file repeated).
+**Not to be confused with:** Loop back (the single closing device; this is the whole-file design); Repetition induction (an induction using a repeated phrase, inside a normal session); Series (several distinct files heard in order, not one file repeated).
 
 **Evidence:** practitioner-lore. Loop files are common in online audio communities; that repeated exposure raises familiarity and acceptance is supported in general, but no study has examined looped hypnosis files.
+
+**Aims at:** remembering the suggestion.
 
 **Why it works:** Habituation, Illusory truth effect, Mere-exposure effect, Spacing effect.
 
 **Consent:** A loop has no built-in end or wake; listeners should be told how long it is meant to run and how to stop it.
 
 
-### Series / curriculum *(structure)*
+### Series *(structure)*
 
-Also called: training program, levels, curriculum, multi-part series, program.
+Also called: training program, curriculum, multi-part series, program.
 
 A series is a multi-file shape: each file is a complete session, but the set is designed as a sequence, with later files reusing triggers, names or states installed earlier. A series often carries graded escalation, each file asking a little more, but the label marks the ordered layout whether or not the asks grow. It differs from a repeat-listening schedule, which prescribes playing the same file again, and from a single file with multiple drops.
 
@@ -10575,9 +11433,11 @@ A series is a multi-file shape: each file is a complete session, but the set is 
 
 **Spot it by:** 'part two', 'level three', 'session 4 of 6' in title or opening; references to earlier sessions: 'last time', 'as you learned before', 'the word I gave you'; forward references: 'next session', 'in the next part'; triggers fired without being installed in this file.
 
-**Not to be confused with:** Graded escalation (the device of asking a bit more each time; the series is the multi-file layout that carries it); Repeat listening (repeat listening of the same file, not a sequence of different ones); Instructional / practice session (a single file framed as a lesson; a series may or may not be lessons).
+**Not to be confused with:** Graded escalation (the device of asking a bit more each time; the series is the multi-file layout that carries it); Repeat listening (repeat listening of the same file, not a sequence of different ones); Practice session (a single file framed as a lesson; a series may or may not be lessons).
 
 **Evidence:** clinical-tradition. Multi-session protocols are standard in clinical hypnosis and spaced practice improves learning in general; no study compares series designs for hypnosis files.
+
+**Aims at:** going along further.
 
 **Why it works:** Commitment and consistency, Effort justification, Foot-in-the-door, Spacing effect, Sunk-cost effect.
 
@@ -10588,7 +11448,7 @@ A series is a multi-file shape: each file is a complete session, but the set is 
 
 Also called: roleplay scene, scenario, narrative frame, fictional setting.
 
-A story frame is a whole-file shape in which the session is narrated as a scene: a visit, a lesson in a fictional place, an encounter with a character. The standard sections are still present but disguised as plot events (the induction is sitting down in the chair, the wake is leaving the room). It differs from guided imagery and story absorption, which are devices used within a section; here the fiction contains the session itself.
+A story frame is a whole-file shape in which the session is narrated as a scene: a visit, a lesson in a fictional place, an encounter with a character. The standard sections are still present but disguised as plot events (the induction is sitting down in the chair, the wake is leaving the room). It differs from guided imagery and immersive story, which are devices used within a section; here the fiction contains the session itself.
 
 **How:** Establish the setting and the listener's role in the first minute. Map each section onto a scene beat: arrival for the induction, moving further in for the deepener, the main encounter for suggestions, leaving for emergence. Keep the frame consistent; a shift out of the fiction mid-session reads as an error unless it is a deliberate wake. Close the fiction explicitly at the end so the listener knows the scene is over.
 
@@ -10600,9 +11460,11 @@ A story frame is a whole-file shape in which the session is narrated as a scene:
 
 **Spot it by:** scene-setting opening: place, time, who 'you' are; induction and wake described as story actions (sitting, entering, leaving, a door); a consistent fictional setting or character across the whole file; 'roleplay', 'scenario', 'story' in title or description.
 
-**Not to be confused with:** Guided imagery (an imagined scene used inside one section; here the scene contains the whole session); Fiction frame (a framing statement that the content is play; the story frame is the layout of the file); Story absorption (the absorption device; a story frame relies on it but is a structural choice).
+**Not to be confused with:** Guided imagery (an imagined scene used inside one section; here the scene contains the whole session); Fiction frame (a framing statement that the content is play; the story frame is the layout of the file); Immersive story (the absorption device; a story frame relies on it but is a structural choice).
 
 **Evidence:** practitioner-lore. In persuasion research, readers absorbed in a story tend to counterargue less, though results vary across studies; whether framing a whole hypnosis session as a story changes outcomes has not been studied.
+
+**Aims at:** absorbed attention.
 
 **Why it works:** Character identification, Narrative coherence, Narrative persuasion, Narrative transportation, Transportation-induced counterarguing reduction.
 
@@ -10625,9 +11487,11 @@ Call and response is a whole-session shape in which the speaker's lines are inte
 
 **Spot it by:** regular reply prompts: 'repeat after me', 'say it', 'answer me', 'say yes'; short quoted first-person lines followed by marked pauses; stage directions such as [pause], [listener repeats] at regular intervals; an opening instruction explaining how the listener should respond.
 
-**Not to be confused with:** Repeat after me (label the unit on each prompt to say supplied words; add this structure label when listener replies recur in a regular pattern through most of the session); Asking for a yes (one requested yes at a chosen moment does not make listener replies the session rhythm); Instructional / practice session (practice rounds teach a skill; call and response uses recurring listener replies as the session rhythm).
+**Not to be confused with:** Repeat after me (label the unit on each prompt to say supplied words; add this structure label when listener replies recur in a regular pattern through most of the session); Asking for a yes (one requested yes at a chosen moment does not make listener replies the session rhythm); Practice session (practice rounds teach a skill; call and response uses recurring listener replies as the session rhythm).
 
 **Evidence:** practitioner-lore. Self-generated and spoken statements are remembered better and can shift attitudes in lab studies; call-and-response hypnosis sessions themselves have not been studied.
+
+**Aims at:** doing what is asked now.
 
 **Why it works:** Commitment and consistency, Generation effect, Self-perception theory.
 
@@ -10636,7 +11500,7 @@ Call and response is a whole-session shape in which the speaker's lines are inte
 
 Also called: JOI countdown, final countdown, counted climax, climax countdown.
 
-A countdown finale is a session shape in which the main build of the file resolves in a counted sequence ending on a release: a burst of pleasure, a trigger firing, a let-go of tension that has been built up on purpose. The count is the climax of the content, and what happens on the last number is the payoff the file has been building toward. The test against a countdown deepener or count-up wake is what follows the last number: if further suggestions follow that rely on the depth reached, the count was a deepener; if the last number brings alertness, it was a wake; if the last number is itself the payoff and only settling or the wake follows, it is a finale. It is common in erotic audio, where the release is often permission to climax.
+A countdown finale is a session shape in which the main build of the file resolves in a counted sequence ending on a release: a burst of pleasure, a trigger firing, a let-go of tension that has been built up on purpose. The count is the climax of the content, and what happens on the last number is the payoff the file has been building toward. The test against a countdown deepener or counted wake is what follows the last number: if further suggestions follow that rely on the depth reached, the count was a deepener; if the last number brings alertness, it was a wake; if the last number is itself the payoff and only settling or the wake follows, it is a finale. It is common in erotic audio, where the release is often permission to climax.
 
 **How:** Build anticipation through the session so the count lands on something the listener wants. Announce the count and what happens at zero before starting. Let the gaps between numbers lengthen toward the end, and allow pauses, holds or restarts if the file uses denial. Put the release on the final number exactly, then give a short settling passage before any wake.
 
@@ -10648,9 +11512,11 @@ A countdown finale is a session shape in which the main build of the file resolv
 
 **Spot it by:** a descending or ascending count in the last part of the file, after the main build; 'when I reach zero', 'on one', 'at the end of the count' tied to a release; lengthening gaps, holds or restarts between numbers; 'now' or 'let go' on the final number, followed by settling language.
 
-**Not to be confused with:** Countdown deepener (counts toward depth, and suggestions that use that depth follow; after a finale's last number only settling or the wake follows); Count-up wake (the last number brings alertness; a finale's last number brings a release inside trance, and any wake comes separately afterward); Counted passage (numbers used to pace any passage; label both when the paced passage is the end-of-session climax).
+**Not to be confused with:** Countdown deepener (counts toward depth, and suggestions that use that depth follow; after a finale's last number only settling or the wake follows); Counted wake (the last number brings alertness; a finale's last number brings a release inside trance, and any wake comes separately afterward); Counted passage (numbers used to pace any passage; label both when the paced passage is the end-of-session climax).
 
 **Evidence:** practitioner-lore. A community convention from erotic audio; anticipation and delayed release raise arousal in general, but no study has examined counted finales.
+
+**Aims at:** arousal or pleasure.
 
 **Why it works:** Motivating operations, Prediction error.
 
@@ -10659,7 +11525,7 @@ A countdown finale is a session shape in which the main build of the file resolv
 
 ### Multi-drop session *(structure)*
 
-Also called: multiple inductions, fractionated session, drop cycles, wake and drop.
+Also called: multiple inductions, fractionated session, drop cycles.
 
 A multi-drop session uses fractionation as its skeleton: the file repeatedly brings the listener partway up, then re-induces, often with a trigger, and each cycle is framed as deeper than the last. Content may be placed in the drops or the session may be mostly drops. It differs from fractionation the device, which can be one short cycle inside a deepener, by organizing the whole file around the cycles.
 
@@ -10677,12 +11543,14 @@ A multi-drop session uses fractionation as its skeleton: the file repeatedly bri
 
 **Evidence:** practitioner-lore. Fractionation is a long-standing clinical and stage technique attributed to Vogt; claims that each cycle measurably deepens trance lack controlled support.
 
-**Why it works:** Habituation, Response expectancy theory.
+**Aims at:** feeling deeper.
+
+**Why it works:** Habituation.
 
 
-### Instructional / practice session *(structure)*
+### Practice session *(structure)*
 
-Also called: lesson, practice session, training session, skill session.
+Also called: lesson, training session, skill session, instructional session.
 
 An instructional session presents its content as a skill being taught: the speaker explains what will be learned, demonstrates or describes it, runs practice rounds, and praises progress. Each round is short and similar to the last. It differs from a series, which spreads learning across files, and from drill, which is repeated firing of one response with less teaching around it.
 
@@ -10696,9 +11564,11 @@ An instructional session presents its content as a skill being taught: the speak
 
 **Spot it by:** an opening statement of the skill to be learned: 'today you'll learn', 'this lesson', 'in this session you'll practice'; an explanation or demonstration of the step before the listener is asked to do it: 'here is how it works', 'first I'll show you'; practice rounds separated by feedback on progress: 'good, that was quicker', 'better than the last one'; a closing summary of the skill and how to practice it alone: 'now you know how to', 'practice this each day'; teacher and student wording throughout: 'lesson', 'exercise', 'you're learning', 'well done'.
 
-**Not to be confused with:** Drill (label drill on a block of repeated cue-response-reset rounds; add this structure label when a teaching frame explains a skill and uses practice with feedback across the session, even if the skill is not named at the start or summarized at the end); Series / curriculum (a series orders several files; a lesson is a shape within one file); Call and response (recurring listener replies set the session rhythm there; this structure teaches and practices a skill).
+**Not to be confused with:** Drill (label drill on a block of repeated cue-response-reset rounds; add this structure label when a teaching frame explains a skill and uses practice with feedback across the session, even if the skill is not named at the start or summarized at the end); Series (a series orders several files; a lesson is a shape within one file); Call and response (recurring listener replies set the session rhythm there; this structure teaches and practices a skill).
 
 **Evidence:** clinical-tradition. Teaching self-hypnosis and skills through practice rounds is standard clinical practice and practice with feedback improves learning generally; lesson-framed hypnosis files are not separately studied.
+
+**Aims at:** acting on it later.
 
 **Why it works:** Automaticity, Operant conditioning.
 
@@ -10719,9 +11589,11 @@ A recap is a section near the end of a script that restates, compactly, the sugg
 
 **Spot it by:** 'before you come back', 'so remember', 'to summarize', 'everything you've learned'; a block of short lines repeating key words from earlier suggestions; position directly before the count-up or sealing passage; no new suggestions introduced.
 
-**Not to be confused with:** Sealing suggestions before waking (states that suggestions stay, without listing them); Refrain (one line repeated at intervals through the file); Suggestion repetition (a suggestion coming back where it is given or later in the body; a recap is the listing near the end and takes this label alone).
+**Not to be confused with:** Suggestion sealing (states that suggestions stay, without listing them); Refrain (one line repeated at intervals through the file); Suggestion repetition (a suggestion coming back where it is given or later in the body; a recap is the listing near the end and takes this label alone).
 
 **Evidence:** practitioner-lore. Repetition aids recall and raises perceived truth in general; there is no specific evidence that a recap before waking improves hypnotic outcomes.
+
+**Aims at:** remembering the suggestion.
 
 **Why it works:** Illusory truth effect, Spacing effect.
 
@@ -10742,9 +11614,11 @@ A branching session offers the listener real choices that select different conti
 
 **Spot it by:** 'if you'd like... go to', 'skip to', 'choose now', 'track two'; named options with different continuations; file or track references in the script or description; a rejoin point where branches meet.
 
-**Not to be confused with:** Illusion of choice (options differ only in detail and lead to the same response); Forced choice (a choice inside the script's content, not one that selects the next section); Series / curriculum (files in a fixed order, not chosen).
+**Not to be confused with:** Illusion of choice (options differ only in detail and lead to the same response); Forced choice (a choice inside the script's content, not one that selects the next section); Series (files in a fixed order, not chosen).
 
 **Evidence:** practitioner-lore. Perceived choice can raise engagement and commitment in general; branching hypnosis files have not been studied.
+
+**Aims at:** going along further.
 
 **Why it works:** Commitment and consistency, Self-determination theory.
 
@@ -10760,6 +11634,8 @@ The family groups choices that live in the recording, not in the words: pace, to
 **Spot it by:** stage directions in brackets or parentheses: [whisper], (pause), [music fades]; production notes: 'pan left', 'layer under', 'add reverb'.
 
 **Not to be confused with:** Rhetoric, rhythm and sound (rhetoric and sound devices are in the wording itself; delivery is in the recording); Written pause (a written pause marks rhythm in text; delivery is the realized audio).
+
+**Aims at:** absorbed attention, relaxation.
 
 **Why it works:** Analog marking, Attentional capture.
 
@@ -10782,7 +11658,9 @@ Analog marking is a consistent non-verbal signal applied to selected words: a dr
 
 **Not to be confused with:** Embedded command (the embedded command is the wording; marking is how it is voiced); Tone shift (tone shift is a marked change of voice for a whole passage, not a signal on selected words); Interspersal (interspersal is the scattering of suggestion words in a narrative; marking is one way of making them stand out).
 
-**Evidence:** practitioner-lore. Vocal emphasis plainly changes what listeners attend to and remember, but the claim that marked words act as a separate message outside awareness is untested. Source: Bandler & Grinder, Patterns of the Hypnotic Techniques of Milton H. Erickson, M.D., Vol. 1 (1975).
+**Evidence:** practitioner-lore. Vocal emphasis plainly changes what listeners attend to and remember, but the claim that marked words act as a separate message outside awareness is untested. Source: Bandler & Grinder, Patterns of the Hypnotic Techniques of Milton H. Erickson, M.D., Volume 1 (1975).
+
+**Aims at:** accepting without arguing.
 
 **Why it works:** Analog marking, Attentional capture, Embedded commands, Interspersal technique, Milton Model.
 
@@ -10791,7 +11669,7 @@ Analog marking is a consistent non-verbal signal applied to selected words: a dr
 
 ### Matching *(delivery)*
 
-Also called: mirroring, rapport matching, breath matching, matching and mirroring, predicate matching, nonverbal pacing.
+Also called: mirroring, rapport matching, breath matching, matching and mirroring, nonverbal pacing.
 
 Matching is copying a feature of how this listener is behaving: speech rate, breathing rhythm, posture, or register (formality, sentence length, energy). It is pacing done through form instead of statements. Reusing the listener's words or topics is using their material, not matching. In live work it is mostly nonverbal. In a written script it is visible in stage directions that tell the speaker to follow the listener's observed breathing, tempo, posture, or way of speaking.
 
@@ -10808,6 +11686,8 @@ Matching is copying a feature of how this listener is behaving: speech rate, bre
 **Not to be confused with:** Pacing (pacing states what is true of the listener; matching copies how the listener is behaving without stating it); Breath-synced pacing (phrases timed to a fixed or typical breathing rhythm, as in any recording, are breath-synced delivery; label matching only when the direction is to follow this listener's observed breathing, tempo or posture); Using the listener's own material (repeating the listener's own words, interests or complaint is that variant; matching copies only how they speak and move (rate, rhythm, register), never what they said); Slowing pace (slowing pace is the delivery choice of getting slower through the session; matching starts at the listener's tempo, whatever it is).
 
 **Evidence:** contested. Behavioral mimicry has experimental support for increasing liking (Chartrand & Bargh 1999), but NLP claims about matching sensory predicates to a preferred representational system failed controlled tests, and no study shows matching raises hypnotic response.
+
+**Aims at:** attachment to the speaker.
 
 **Why it works:** Liking principle, Pacing and leading, Processing fluency, Rapport matching.
 
@@ -10828,9 +11708,11 @@ Overload by rate: a single stream delivered so quickly that the listener can fol
 
 **Spot it by:** stage directions: [fast], [rapid], [no pauses], [quickly]; run of five or more clauses of one to three words; commas or nothing where full stops would normally go; 'don't think, just', 'quickly now', 'keep up'; marked slowdown or pause directly after the run.
 
-**Not to be confused with:** Small physical tasks (trivial bodily instructions mark micro-compliance; add rapid delivery only when speed is heard or explicitly directed); Shortening sentences (shortening sentences changes their length; rapid delivery requires audible speed or an explicit speed direction); And... and... and (repeated conjunctions can be delivered at any speed); Cognitive overload (overload presents multiple things to track; rapid delivery names the speed of one stream, though both may occur together).
+**Not to be confused with:** Small physical tasks (trivial bodily instructions mark micro-compliance; add rapid delivery only when speed is heard or explicitly directed); Shortening sentences (shortening sentences changes their length; rapid delivery requires audible speed or an explicit speed direction); Polysyndeton (repeated conjunctions can be delivered at any speed); Cognitive overload (overload presents multiple things to track; rapid delivery names the speed of one stream, though both may occur together).
 
 **Evidence:** contested. Faster speech raised persuasion and perceived credibility in some studies (Miller et al. 1976) and later work found it mainly cuts scrutiny, helping weak arguments and hurting strong ones; there is no controlled evidence for its use in hypnosis.
+
+**Aims at:** accepting without arguing, doing what is asked now.
 
 **Why it works:** Cognitive load, Counterarguing, Distraction-induced persuasion, Elaboration likelihood model.
 
@@ -10855,6 +11737,8 @@ Speech that is slower than conversation, usually slowing further by degrees acro
 
 **Evidence:** clinical-tradition. Slowed, paced delivery is standard in clinical hypnosis teaching; its separate contribution to depth has not been isolated in controlled work.
 
+**Aims at:** relaxation, feeling deeper.
+
 **Why it works:** Habituation, Pacing and leading, Rapport matching.
 
 
@@ -10878,6 +11762,8 @@ A change of vocal register held over a passage or section: the voice turns lower
 
 **Evidence:** practitioner-lore. Using a distinct lower or firmer voice for trance and for commands is widely taught; no controlled studies isolate the effect of the change of voice on hypnotic response.
 
+**Aims at:** absorbed attention, doing what is asked now.
+
 **Why it works:** Analog marking, Attentional capture, Habituation, Orienting response.
 
 
@@ -10899,6 +11785,8 @@ Whispered or close-miked delivery held over a passage or a whole track. It creat
 
 **Evidence:** practitioner-lore. ASMR responses to whispering are reported and have some survey and physiological study, but whether whisper deepens hypnotic response is untested.
 
+**Aims at:** attachment to the speaker, relaxation.
+
 **Why it works:** Attentional capture, Parasocial interaction.
 
 
@@ -10919,6 +11807,8 @@ Several recorded voice tracks overlap: a main voice with background whispers, tw
 **Not to be confused with:** Double induction (double induction is a named recipe of two full inductions; layering is any multitrack voice); Subliminal track (a subliminal track is mixed to be barely audible; layered voices are audible); Concurrent task (dual task gives the listener a task; layering only presents competing input).
 
 **Evidence:** practitioner-lore. Overlapping speech raises cognitive load, which is well studied; its effect on hypnotic depth or suggestion uptake in recordings is untested.
+
+**Aims at:** confusion.
 
 **Why it works:** Cognitive load, Distraction-induced persuasion, Manufactured consensus, Working-memory interference.
 
@@ -10943,12 +11833,14 @@ Speech recorded at very low volume, sped up, masked by noise or music, or otherw
 
 **Evidence:** contested. A double-blind test of commercial subliminal self-help tapes (Greenwald, Spangenberg, Pratkanis & Eskenazi, Psychological Science, 1991) found no effect of the hidden content; listeners improved according to what the label told them the tape was for. The popular claim far outruns the evidence.
 
+**Aims at:** accepting without arguing.
+
 **Why it works:** Placebo effect, Priming, Response expectancy theory.
 
 **Consent:** Works only if unnoticed by design; always disclose that a hidden track exists and publish what it says.
 
 
-### Binaural / isochronic tones *(delivery)*
+### Binaural beats *(delivery)*
 
 Also called: binaural, brainwave entrainment, isochronic tones, monaural beats.
 
@@ -10962,11 +11854,13 @@ Binaural beats are two slightly different tones, one per ear, heard as a beat at
 
 **Spot it by:** stage directions: '[binaural]', '[isochronic]', 'Hz', 'theta', 'delta'; listening notes: 'headphones required'; titles or tags: 'brainwave', 'entrainment'.
 
-**Not to be confused with:** Metronome / steady beat (a metronome is an audible beat the listener can count; tones are a carrier aimed at entrainment); Music bed (a music bed is ordinary music or drone, not tuned beat frequencies).
+**Not to be confused with:** Metronome (a metronome is an audible beat the listener can count; tones are a carrier aimed at entrainment); Music bed (a music bed is ordinary music or drone, not tuned beat frequencies).
 
 **Evidence:** contested. The beat percept is real, but studies of entrainment and of effects on mood, relaxation or hypnotic response are mixed and often small or null. Source: Lina Papadatou, Konstantinos Pastiadis, Georgios Papadelis and Vasilios Kimiskidis, Amplitude Modulated Audio Signals in Brainwave Entrainment: Effects on Psychophysiological Functions—A Scoping Review, Auditory Perception & Cognition (2026).
 
-**Why it works:** Placebo effect, Response expectancy theory.
+**Aims at:** relaxation, feeling deeper.
+
+**Why it works:** Placebo effect.
 
 
 ### Panning *(delivery)*
@@ -10983,14 +11877,16 @@ A spatial placement choice: the voice sweeps from ear to ear, sits in one ear, o
 
 **Spot it by:** stage directions: '[pan left]', '[L]', '[R]', 'ear to ear', 'circling'; scripts in two channels labeled left and right; words about where the voice is: 'in this ear', 'all around you'.
 
-**Not to be confused with:** Layered voices (layering stacks simultaneous voices; panning moves placement); Left-right confusion (left-right confusion is a verbal confusion device; panning is audio placement); Conscious / unconscious split (the split is a verbal frame; one voice per ear is one way to voice it).
+**Not to be confused with:** Layered voices (layering stacks simultaneous voices; panning moves placement); Left-right confusion (left-right confusion is a verbal confusion device; panning is audio placement); Conscious-unconscious split (the split is a verbal frame; one voice per ear is one way to voice it).
 
 **Evidence:** practitioner-lore. Sound movement captures attention in general; no studies isolate its effect on trance.
+
+**Aims at:** absorbed attention, confusion.
 
 **Why it works:** Attentional capture, Orienting response.
 
 
-### Metronome / steady beat *(delivery)*
+### Metronome *(delivery)*
 
 Also called: ticking, clock, pulse, steady beat.
 
@@ -11004,9 +11900,11 @@ An audible regular beat beneath speech: a clock tick, metronome or soft pulse. T
 
 **Spot it by:** stage directions: '[metronome]', '[tick]', 'bpm'; phrases like 'with each tick', 'every beat', 'the clock'; notes on beat tempo changes.
 
-**Not to be confused with:** Binaural / isochronic tones (binaural, monaural or isochronic tones are specified for a target beat frequency and proposed brainwave entrainment; a metronome supplies a regular tick or pulse for audible pacing); Sound effects (an effect is a sound placed at one moment; a tick or pulse that runs on at a regular rate under the voice is a metronome); Rhythm and meter (meter is rhythm in the wording; a metronome is a separate sound); Countdown deepener (a countdown deepens by spoken numbers; a beat runs without numbers).
+**Not to be confused with:** Binaural beats (binaural, monaural or isochronic tones are specified for a target beat frequency and proposed brainwave entrainment; a metronome supplies a regular tick or pulse for audible pacing); Sound effects (an effect is a sound placed at one moment; a tick or pulse that runs on at a regular rate under the voice is a metronome); Rhythm and meter (meter is rhythm in the wording; a metronome is a separate sound); Countdown deepener (a countdown deepens by spoken numbers; a beat runs without numbers).
 
 **Evidence:** practitioner-lore. Metronome sounds have been used in hypnosis and relaxation settings; there is no clear evidence of an effect beyond focus and monotony.
+
+**Aims at:** absorbed attention, relaxation.
 
 **Why it works:** Habituation, Pacing and leading.
 
@@ -11025,16 +11923,18 @@ A continuous bed of music, drone, nature sound or ambient texture beneath speech
 
 **Spot it by:** stage directions: '[music]', '[bed fades in/out]', '[drone]', '[ambient]'; credits for music or soundscapes; words about the music: 'let the music carry you'.
 
-**Not to be confused with:** Binaural / isochronic tones (tones are tuned to a beat frequency; a music bed is ordinary music or drone); Sound effects (effects are discrete cue sounds; a bed is continuous); Subliminal track (a subliminal track hides speech; a bed carries none).
+**Not to be confused with:** Binaural beats (tones are tuned to a beat frequency; a music bed is ordinary music or drone); Sound effects (effects are discrete cue sounds; a bed is continuous); Subliminal track (a subliminal track hides speech; a bed carries none).
 
 **Evidence:** practitioner-lore. Relaxing music has modest experimental support for lowering arousal and anxiety in general settings; its specific effect on hypnotic response is not established.
+
+**Aims at:** a feeling, relaxation.
 
 **Why it works:** Mere-exposure effect, State-dependent memory.
 
 
 ### Sound effects *(delivery)*
 
-Also called: snap, bell, chime, click, SFX.
+Also called: snap, bell, chime, SFX.
 
 Discrete non-speech sounds placed at points in the recording to mark events: a snap at a drop, a bell at a wake, a chime after praise. This entry covers placing the sound. When the sound is deliberately trained to evoke a response it is also a sound trigger.
 
@@ -11049,6 +11949,8 @@ Discrete non-speech sounds placed at points in the recording to mark events: a s
 **Not to be confused with:** Sound trigger (a sound trigger is a trained association; a sound effect is the sound itself, trained or not); Marker signal (a marker signal is a specific conditioning use of one sound); Music bed (music is continuous; effects are discrete).
 
 **Evidence:** practitioner-lore. Sounds can be conditioned as cues, which is well established in general; their use in recorded hypnosis is untested.
+
+**Aims at:** a cue firing.
 
 **Why it works:** Attentional capture, Classical conditioning, Orienting response.
 
@@ -11067,9 +11969,11 @@ An audio effect applied to selected words or passages: a delayed repeat of a wor
 
 **Spot it by:** stage directions: '[echo]', '[reverb]', '[delay]'; a word written repeatedly with a fading or echo mark; notes on effect settings.
 
-**Not to be confused with:** Immediate repetition (immediate repetition is spoken by the voice and written as repeated words; echo is a production effect named in a direction); Analog marking (analog marking sets words apart with the voice itself (pitch, pause, volume); echo does it with an added effect, so label echo only where an effect is named); Tone shift (tone shift changes the speaker's register for a passage; echo and reverb are processing added to the recording).
+**Not to be confused with:** Epizeuxis (immediate repetition is spoken by the voice and written as repeated words; echo is a production effect named in a direction); Analog marking (analog marking sets words apart with the voice itself (pitch, pause, volume); echo does it with an added effect, so label echo only where an effect is named); Tone shift (tone shift changes the speaker's register for a passage; echo and reverb are processing added to the recording).
 
 **Evidence:** practitioner-lore. There are no studies of echo effects in hypnosis recordings; the practice rests on community use.
+
+**Aims at:** remembering the suggestion.
 
 **Why it works:** Analog marking, Attentional capture.
 
@@ -11092,6 +11996,8 @@ The speaker times phrases to breathing: live to the listener's breath in person,
 
 **Evidence:** clinical-tradition. Speaking on the client's exhale is common clinical teaching; its separate effect has not been tested.
 
+**Aims at:** relaxation.
+
 **Why it works:** Pacing and leading, Rapport matching.
 
 
@@ -11109,9 +12015,11 @@ A video or visual track that runs with the session. Common forms are rotating sp
 
 **Spot it by:** stage directions: '[on screen]', '[spiral]', '[caption]', '[flash]'; video production notes with frame or duration markings; listening notes mentioning photosensitivity.
 
-**Not to be confused with:** Spiral fixation (spiral fixation is the spoken instruction to watch; visuals are the production track, labeled from the direction that calls for it); Visual trigger (a visual trigger is an image given a stated response; visuals may or may not train one); Subliminal track (a subliminal track is hidden speech in the audio; words flashed on screen too fast to read are labeled visuals and carry the same duty to disclose); Gaze capture (gaze capture is the instruction to fix on the speaker's eyes, imagined or shown; visuals is the direction that puts anything on screen).
+**Not to be confused with:** Spiral fixation (spiral fixation is the spoken instruction to watch; visuals are the production track, labeled from the direction that calls for it); Visual trigger (a visual trigger is an image given a stated response; visuals may or may not train one); Subliminal track (a subliminal track is hidden speech in the audio; words flashed on screen too fast to read are labeled visuals and carry the same duty to disclose); Hypnotic gaze (hypnotic gaze is the instruction to fix on the speaker's eyes, imagined or shown; visuals is the direction that puts anything on screen).
 
 **Evidence:** practitioner-lore. Visual fixation is part of standard induction practice, but spiral and flash videos are community practice without controlled study.
+
+**Aims at:** absorbed attention.
 
 **Why it works:** Attentional capture, Attentional tunneling.
 
@@ -11132,9 +12040,11 @@ A planned gap in the audio: no voice, and often no added sound. Short silences g
 
 **Spot it by:** a gap direction with a duration: '[silence, 20 seconds]', '(pause, 5 seconds)', '[30s]'; directions for an extended gap: '[long pause]', '[long silence]', '[no voice, music only]'; timed gaps listed in production notes.
 
-**Not to be confused with:** Silence / pause deepener (if the words before the gap say that depth grows during the quiet, label the silence deepener; a gap with any other job, or none stated, is silence); Written pause (an ellipsis, dash, line break or untimed '[pause]' or '[beat]' inside running speech is a written pause; label silence when the direction gives a duration or calls for a long gap); Slowing pace (slowing pace is a tempo held across many lines; silence is one discrete gap).
+**Not to be confused with:** Silence deepener (if the words before the gap say that depth grows during the quiet, label the silence deepener; a gap with any other job, or none stated, is silence); Written pause (an ellipsis, dash, line break or untimed '[pause]' or '[beat]' inside running speech is a written pause; label silence when the direction gives a duration or calls for a long gap); Slowing pace (slowing pace is a tempo held across many lines; silence is one discrete gap).
 
 **Evidence:** clinical-tradition. Pauses for processing are standard clinical practice; their effect has not been measured separately.
+
+**Aims at:** quiet mind, vivid imagery.
 
 **Why it works:** Cognitive load, Hypnotic induction.
 
@@ -11210,7 +12120,7 @@ A planned gap in the audio: no voice, and often no added sound. Short silences g
 
 ### Narrative
 
-**Narrative transportation** (empirical). Transported readers lose track of their surroundings, form vivid images and feel for the characters. Transportation is associated with story-consistent beliefs and less counterarguing. It depends on story quality and on the reader's general tendency to become absorbed. Well supported by experiments and meta-analysis; effects on beliefs are modest to moderate and depend on how they are measured. *For writers:* This construct underlies the device 'Story absorption'; vivid, coherent, concrete stories absorb more than abstract ones.
+**Narrative transportation** (empirical). Transported readers lose track of their surroundings, form vivid images and feel for the characters. Transportation is associated with story-consistent beliefs and less counterarguing. It depends on story quality and on the reader's general tendency to become absorbed. Well supported by experiments and meta-analysis; effects on beliefs are modest to moderate and depend on how they are measured. *For writers:* This construct underlies the device 'Immersive story'; vivid, coherent, concrete stories absorb more than abstract ones.
 
 **Narrative persuasion** (empirical). Narratives influence beliefs through absorption, identification and lowered resistance rather than through evidence. They can shift attitudes on matters the story only implies. Some studies find effects that persist or grow over time. Meta-analyses show small to moderate effects; delayed or growing effects are less consistent. *For writers:* When direct suggestion meets resistance, carry the message in a story and let a character's change make the point.
 
@@ -11321,7 +12231,7 @@ A planned gap in the audio: no voice, and often no added sound. Short silences g
 
 **Embedded commands** (practitioner). Embedded commands are imperative phrases placed inside a longer sentence, often marked by tone. Practitioners claim they bypass conscious evaluation. This duplicates the devices embedded command and analog marking. Controlled evidence that embedded commands act outside awareness is weak; any effect is likely through ordinary suggestion and repetition. *For writers:* Use the device entries; do not expect a hidden command to work where an open one would not.
 
-**Conversational hypnosis** (practitioner). Conversational hypnosis refers to using Ericksonian language patterns in everyday conversation to produce absorption and responsiveness. It duplicates the conversational and unannounced induction devices. Commercial courses often overstate its power to influence unwilling people. Research on nonhypnotic suggestibility shows suggestion can work without the label; claims of covert control over others are not supported. *For writers:* Use the induction device entries; absorption still depends on the listener's engagement.
+**Conversational hypnosis** (practitioner). Conversational hypnosis refers to using Ericksonian language patterns in everyday conversation to produce absorption and responsiveness. It duplicates the conversational and covert induction devices. Commercial courses often overstate its power to influence unwilling people. Research on nonhypnotic suggestibility shows suggestion can work without the label; claims of covert control over others are not supported. *For writers:* Use the induction device entries; absorption still depends on the listener's engagement.
 
 **Utilization** (practitioner). Erickson's utilization principle treats the listener's behavior, beliefs, resistance and surroundings as material for the process rather than obstacles. Distractions become deepeners and resistance becomes participation. It duplicates the device utilization and its variants. A practice principle supported by clinical reports rather than controlled tests. *For writers:* Use the device entries; name likely distractions in advance and give each one a role.
 

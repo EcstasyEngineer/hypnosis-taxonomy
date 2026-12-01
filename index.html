@@ -107,7 +107,9 @@ const GRADE = {
   "practitioner-lore":"Practitioner lore: taught in NLP, stage or community practice without independent validation.",
   "rhetorical-tradition":"Rhetorical tradition: a classical figure of style.",
   "contested":"Contested: studied, with mixed or failed replication."};
-let D, by = {}, kids = {}, tby = {}, idx = [];
+const NEEDS = {passage: "seen across a passage", relationship: "needs context the script does not hold", response: "depends on the listener's response"};
+const TESTED = {"hypnosis": "Tested in hypnosis research.", "other-setting": "Tested in another setting (persuasion, learning or memory research) and borrowed.", "effect-only": "The effect is established; this way of producing it has not been tested."};
+let D, by = {}, kids = {}, tby = {}, rby = {}, idx = [];
 
 // Published, the data sits next to this page. In the working repo it is in ../dist/.
 let BASE = "";
@@ -117,9 +119,10 @@ load("").catch(() => load("../dist/")).then(d => { D = d; init(); }).catch(e => 
 function init() {
   for (const e of D.entries) { by[e.id] = e; (kids[e.parent || ""] = kids[e.parent || ""] || []).push(e); }
   for (const t of D.theory) tby[t.id] = t;
+  for (const r of D.responses || []) rby[r.id] = r;
   for (const e of D.entries) idx.push({e, name: norm(e.name), id: norm(e.id), aka: (e.aliases || []).map(norm), text: norm(e.summary + " " + (e.cues || []).join(" ")), more: norm([e.definition, e.how_to, e.why, (e.evidence || {}).note, ...(e.not_this || []).map(n => n.why)].filter(Boolean).join(" "))});
   for (const t of D.theory) idx.push({t, name: norm(t.name), id: norm(t.id), aka: [], text: norm(t.summary), more: norm([t.claim, t.evidence_note, t.writer_takeaway].filter(Boolean).join(" "))});
-  $("#topnav").innerHTML = [["#/","Devices"],["#/stages","By stage"],["#/theory","Theory"],["#/label","Label a script"],["#/about","About"]].map(([h, l]) => `<a href="${h}">${l}</a>`).join("");
+  $("#topnav").innerHTML = [["#/","Devices"],["#/stages","By stage"],["#/aims","By aim"],["#/theory","Theory"],["#/label","Label a script"],["#/about","About"]].map(([h, l]) => `<a href="${h}">${l}</a>`).join("");
   buildTree();
   $("#q").addEventListener("input", search);
   $("#menu").addEventListener("click", () => $("#side").classList.toggle("open"));
@@ -167,14 +170,15 @@ function entryPage(e) {
   const chList = ch.length ? `<ul class="plain">${ch.map(c => `<li><a href="#/e/${c.id}"><b>${esc(c.name)}</b></a> <span class="badge">${KIND[c.kind]}</span><small>${esc(c.summary)}</small></li>`).join("")}</ul>` : "";
   const ev = e.evidence || {}, src = (e.origin || {}).source, srcUrl = /^https?:\/\//.test((e.origin || {}).url || "") ? e.origin.url : null;
   let h = crumbs(e) + `<h1>${esc(e.name)}</h1><div><span class="badge k">${KIND[e.kind]}</span>` +
-    (e.text_detectable && e.text_detectable !== "yes" ? `<span class="badge">${e.text_detectable === "no" ? "heard, not read" : "partly visible in text"}</span>` : "") +
+    (NEEDS[e.detectable_from] ? `<span class="badge">${NEEDS[e.detectable_from]}</span>` : "") +
     (e.stages || []).filter(s => s !== "any").map(s => `<span class="badge">${esc((STAGES.find(x => x[0] === s) || [s, s])[1])}</span>`).join("") + `</div>`;
   if ((e.aliases || []).length) h += `<p class="aka">Also called: ${e.aliases.map(esc).join(", ")}</p>`;
   h += `<p class="lead">${esc(e.summary)}</p><p>${esc(e.definition)}</p>`;
   const notThis = sec("Not to be confused with", (e.not_this || []).length ? `<ul class="plain">${e.not_this.map(x => `<li>${link(x.id)}<small>${esc(x.why)}</small></li>`).join("")}</ul>` : "");
-  const whyIt = sec("Why it works", (e.why || []).length ? `<div class="chips">${e.why.filter(w => tby[w]).map(w => `<a href="#/t/${w}">${esc(tby[w].name)}</a>`).join("")}</div>` : "");
+  const whyIt = sec("Offered explanations", (e.why || []).length ? `<div class="chips">${e.why.filter(w => tby[w]).map(w => `<a href="#/t/${w}">${esc(tby[w].name)}</a>`).join("")}</div>` : "");
   const consent = e.consent_note ? sec("Consent", `<div class="note">${esc(e.consent_note)}</div>`) : "";
-  if (e.kind === "family") h += sec("Choosing among them", `<p>${esc(e.how_to)}</p>`) + sec("In this family", chList) + notThis + whyIt + consent;
+  const aims = sec("Aims at", (e.aims_at || []).length ? `<div class="chips">${e.aims_at.filter(r => rby[r]).map(r => `<a href="#/aims/${r}">${esc(rby[r].name)}</a>`).join("")}</div><p class="aka">What a writer uses it for. Not a promise of what a listener will do.</p>` : "");
+  if (e.kind === "family") h += sec("Choosing among them", `<p>${esc(e.how_to)}</p>`) + sec("In this family", chList) + notThis + aims + whyIt + consent;
   else {
     h += sec("How to write it", `<p>${esc(e.how_to)}</p>`);
     if ((e.steps || []).length) h += sec("Steps", `<ol class="steps">${e.steps.map(s => `<li>${esc(s.text)}${by[s.device] ? ` <span class="aka">(${link(s.device)})</span>` : ""}</li>`).join("")}</ol>`);
@@ -183,8 +187,8 @@ function entryPage(e) {
     h += notThis;
     h += sec("Named variants", chList);
     h += sec("Often used with", (e.related || []).length ? `<div class="chips">${e.related.map(r => `<a href="#/e/${r}">${esc(by[r] ? by[r].name : r)}</a>`).join("")}</div>` : "");
-    h += sec("Evidence", `<div class="ev"><b>${esc((ev.grade || "").replace("-", " "))}.</b> ${esc(ev.note || "")}${src ? `<br><span class="aka">Source: ${srcUrl ? `<a href="${esc(srcUrl)}" rel="noopener">${esc(src)}</a>` : esc(src)}</span>` : ""}<br><span class="aka">${esc(GRADE[ev.grade] || "")}</span></div>`);
-    h += whyIt + consent;
+    h += sec("Evidence", `<div class="ev"><b>${esc((ev.grade || "").replace("-", " "))}.</b> ${esc(ev.note || "")}${TESTED[ev.tested_in] ? ` <i>${TESTED[ev.tested_in]}</i>` : ""}${src ? `<br><span class="aka">Source: ${srcUrl ? `<a href="${esc(srcUrl)}" rel="noopener">${esc(src)}</a>` : esc(src)}</span>` : ""}<br><span class="aka">${esc(GRADE[ev.grade] || "")}</span></div>`);
+    h += aims + whyIt + consent;
   }
   h += `<details class="fold"><summary>Label id</summary><p><code>${esc(e.id)}</code></p></details>`;
   return h;
@@ -194,7 +198,7 @@ function theoryPage(t) {
   const used = D.entries.filter(e => (e.why || []).includes(t.id));
   return `<div class="crumb"><a href="#/theory">Theory</a> / ${esc(t.section)}</div><h1>${esc(t.name)}</h1><div><span class="badge k">Theory</span><span class="badge">${st}</span></div>
     <p class="lead">${esc(t.summary)}</p><p>${esc(t.claim)}</p>${sec("How well supported", `<p>${esc(t.evidence_note)}</p>${t.source ? `<p class="aka">Source: ${/^https?:\/\//.test(t.source_url || "") ? `<a href="${esc(t.source_url)}" rel="noopener">${esc(t.source)}</a>` : esc(t.source)}</p>` : ""}`)}
-    ${sec("For writers", `<p>${esc(t.writer_takeaway)}</p>`)}${sec("Devices it helps explain", used.length ? `<div class="chips">${used.map(e => `<a href="#/e/${e.id}">${esc(e.name)}</a>`).join("")}</div>` : "")}`;
+    ${sec("For writers", `<p>${esc(t.writer_takeaway)}</p>`)}${sec("Offered as an explanation for", (t.responses || []).length ? `<div class="chips">${t.responses.filter(r => rby[r]).map(r => `<a href="#/aims/${r}">${esc(rby[r].name)}</a>`).join("")}</div>` : "")}${sec("Devices it helps explain", used.length ? `<div class="chips">${used.map(e => `<a href="#/e/${e.id}">${esc(e.name)}</a>`).join("")}</div>` : "")}`;
 }
 function home() {
   const k = D.meta.kinds || {};
@@ -212,6 +216,16 @@ function stagesPage(s) {
   const g = {}; for (const e of list) (g[e.family] = g[e.family] || []).push(e);
   return `<div class="crumb"><a href="#/stages">By stage</a></div><h1>${esc(lab)}</h1>` + Object.keys(g).map(f => `<h2>${esc(by[f].name)}</h2><ul class="plain">${g[f].map(e => `<li>${link(e.id)} <span class="badge">${KIND[e.kind]}</span><small>${esc(e.summary)}</small></li>`).join("")}</ul>`).join("");
 }
+function aimsPage(r) {
+  const R = D.responses || [];
+  if (!r || !rby[r]) return `<h1>By aim</h1><p class="lead">What a writer is trying to get from the listener. Each device is listed under the one to three responses it is mainly used for.</p><p class="aka">These are aims, not results. Whether a listener responds is a separate question; see each device's evidence note.</p><div class="cards">${R.map(x => `<a class="card" href="#/aims/${x.id}"><b>${esc(x.name)}</b><small>${esc(x.description)}</small><span class="n">${D.entries.filter(e => e.kind !== "family" && (e.aims_at || []).includes(x.id)).length} entries</span></a>`).join("")}</div>`;
+  const list = D.entries.filter(e => e.kind !== "family" && (e.aims_at || []).includes(r));
+  const g = {}; for (const e of list) (g[e.family] = g[e.family] || []).push(e);
+  const th = D.theory.filter(t => (t.responses || []).includes(r));
+  return `<div class="crumb"><a href="#/aims">By aim</a></div><h1>${esc(rby[r].name)}</h1><p class="lead">${esc(rby[r].description)}</p>` +
+    Object.keys(g).map(f => `<h2>${esc(by[f].name)}</h2><ul class="plain">${g[f].map(e => `<li>${link(e.id)} <span class="badge">${KIND[e.kind]}</span><small>${esc(e.summary)}</small></li>`).join("")}</ul>`).join("") +
+    sec("Offered explanations", th.length ? `<div class="chips">${th.map(t => `<a href="#/t/${t.id}">${esc(t.name)}</a>`).join("")}</div>` : "");
+}
 function theoryIndex() {
   const g = {}; for (const t of D.theory) (g[t.section] = g[t.section] || []).push(t);
   return `<h1>Theory</h1><p class="lead">Why devices work. Background for writers; not something to label in a script.</p><p class="aka">E = empirical construct, T = theoretical framework, P = practitioner vocabulary.</p>` +
@@ -220,6 +234,8 @@ function theoryIndex() {
 function about() {
   return `<h1>About this reference</h1><p class="lead">A device is listed here only if it is one move, has a plain name, works whatever the theme, and can be pointed at in the text.</p>
   <h2>Kinds of entry</h2><table><tr><td><b>Device</b></td><td>One thing a writer does.</td></tr><tr><td><b>Variant</b></td><td>A named, narrower form of one device. A yes set is a variant of the compliance ladder.</td></tr><tr><td><b>Recipe</b></td><td>A named, ordered combination of devices.</td></tr><tr><td><b>Structure</b></td><td>A session-scale part or shape. Where devices go.</td></tr><tr><td><b>Delivery</b></td><td>A voice or audio choice: heard, not read.</td></tr><tr><td><b>Theory</b></td><td>Why devices work. Not labelable.</td></tr></table>
+  <h2>Technique, explanation, response</h2><p>Three different things are kept apart. A <b>device</b> is what the writer does. A <b>theory note</b> is an explanation someone has offered for why it works. A <b>response</b> is what the listener may then show. Each device page says which responses it <a href="#/aims">aims at</a> and which explanations have been offered. Neither is a claim that the response will happen.</p>
+  <h2>What it takes to spot one</h2><p>Most devices can be seen in a sentence or a few lines. Some are marked as needing more: the surrounding passage, knowledge the script does not hold (history between speaker and listener), or the listener's response. The last two cannot be labeled from a script alone.</p>
   <h2>Evidence grades</h2><table>${Object.entries(GRADE).map(([k, v]) => `<tr><td><b>${k.replace("-", " ")}</b></td><td>${esc(v.split(": ")[1])}</td></tr>`).join("")}</table><p class="aka">A grade rates what is known about the device. It is never a promise that a line will work on a given listener.</p>
   <h2>Consent</h2><p>This is a reference for consensual hypnosis and for recognizing influence. Entries that depend on the listener not noticing, that persist after a session, or that come from coercive-control research carry a consent note. Used on someone who has not agreed, those are abuse.</p>
   <h2>Licence</h2><p>Content: CC BY-SA 4.0.</p>`;
@@ -228,6 +244,7 @@ function labelPage() {
   return `<h1>Label a script</h1><p class="lead">The catalog is built so an agent or a person can mark up a script device by device.</p>
   <p>Give a labeling agent <a href="${BASE}catalog.md">catalog.md</a> (or <a href="${BASE}catalog.json">catalog.json</a>) and the script. For each span it should return the line range, the exact quote, the device id, a confidence, and one sentence saying which cue it matched. A variant label also counts as its parent. Spans may overlap: a single line can be a presupposition inside a yes set.</p>
   <h2>Rules that keep labels honest</h2><ul><li>Label only what is in the wording. Themes and plot are not devices.</li><li>Use the most specific id that fits; fall back to the parent when unsure.</li><li>Quote exactly, so a checker can find the span.</li><li>If nothing fits, say so. Do not stretch a device to cover a line.</li></ul>
+  <p>A worked example on an invented script: <a href="${BASE}example_script.txt">example_script.txt</a> and its labels, <a href="${BASE}example_script.labels.json">example_script.labels.json</a>.</p>
   <p>Files: <a href="${BASE}catalog.md">catalog.md</a>, <a href="${BASE}catalog.json">catalog.json</a>, <a href="${BASE}devices.json">devices.json</a> (everything), <a href="${BASE}book.md">book.md</a> (long form).</p>`;
 }
 function route() {
@@ -236,11 +253,11 @@ function route() {
   if (p[0] === "e" && by[p[1]]) { h = entryPage(by[p[1]]); id = p[1]; document.title = by[p[1]].name + " - Hypnotic Devices"; }
   else if (p[0] === "t" && tby[p[1]]) { h = theoryPage(tby[p[1]]); document.title = tby[p[1]].name + " - Hypnotic Devices"; }
   else {
-    h = p[0] === "theory" ? theoryIndex() : p[0] === "stages" ? stagesPage(p[1]) : p[0] === "about" ? about() : p[0] === "label" ? labelPage() : home();
-    document.title = ({theory: "Theory - ", stages: "By stage - ", about: "About - ", label: "Label a script - "}[p[0]] || "") + "Hypnotic Devices";
+    h = p[0] === "theory" ? theoryIndex() : p[0] === "aims" ? aimsPage(p[1]) : p[0] === "stages" ? stagesPage(p[1]) : p[0] === "about" ? about() : p[0] === "label" ? labelPage() : home();
+    document.title = ({theory: "Theory - ", aims: "By aim - ", stages: "By stage - ", about: "About - ", label: "Label a script - "}[p[0]] || "") + "Hypnotic Devices";
   }
   $("#view").innerHTML = h;
-  document.querySelectorAll("#topnav a").forEach(a => a.classList.toggle("on", a.getAttribute("href") === "#/" + (["theory", "stages", "about", "label"].includes(p[0]) ? p[0] : "")));
+  document.querySelectorAll("#topnav a").forEach(a => a.classList.toggle("on", a.getAttribute("href") === "#/" + (["theory", "stages", "aims", "about", "label"].includes(p[0]) ? p[0] : "")));
   if (!$("#q").value) mark(id);
   $("#side").classList.remove("open");
   scrollTo(0, 0);
