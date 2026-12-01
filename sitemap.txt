@@ -201,6 +201,7 @@ https://ecstasyengineer.github.io/hypnosis-taxonomy/e/imagined-substance.html
 https://ecstasyengineer.github.io/hypnosis-taxonomy/e/sensory-overlap.html
 https://ecstasyengineer.github.io/hypnosis-taxonomy/e/imagining-to-doing.html
 https://ecstasyengineer.github.io/hypnosis-taxonomy/e/externalize-and-release.html
+https://ecstasyengineer.github.io/hypnosis-taxonomy/e/guide-in-character.html
 https://ecstasyengineer.github.io/hypnosis-taxonomy/e/dissociation.html
 https://ecstasyengineer.github.io/hypnosis-taxonomy/e/dissociation-suggestion.html
 https://ecstasyengineer.github.io/hypnosis-taxonomy/e/observer-self.html
@@ -219,7 +220,6 @@ https://ecstasyengineer.github.io/hypnosis-taxonomy/e/practice-schedule.html
 https://ecstasyengineer.github.io/hypnosis-taxonomy/e/habit-cue.html
 https://ecstasyengineer.github.io/hypnosis-taxonomy/e/overlearning.html
 https://ecstasyengineer.github.io/hypnosis-taxonomy/e/mantra.html
-https://ecstasyengineer.github.io/hypnosis-taxonomy/e/opaque-mantra.html
 https://ecstasyengineer.github.io/hypnosis-taxonomy/e/repeat-after-me.html
 https://ecstasyengineer.github.io/hypnosis-taxonomy/e/classical-conditioning.html
 https://ecstasyengineer.github.io/hypnosis-taxonomy/e/stimulus-pairing.html
@@ -302,7 +302,6 @@ https://ecstasyengineer.github.io/hypnosis-taxonomy/e/testimonial.html
 https://ecstasyengineer.github.io/hypnosis-taxonomy/e/manufactured-consensus.html
 https://ecstasyengineer.github.io/hypnosis-taxonomy/e/authority.html
 https://ecstasyengineer.github.io/hypnosis-taxonomy/e/borrowed-authority.html
-https://ecstasyengineer.github.io/hypnosis-taxonomy/e/higher-power-voice.html
 https://ecstasyengineer.github.io/hypnosis-taxonomy/e/liking.html
 https://ecstasyengineer.github.io/hypnosis-taxonomy/e/parasocial-intimacy.html
 https://ecstasyengineer.github.io/hypnosis-taxonomy/e/self-disclosure.html
@@ -312,6 +311,7 @@ https://ecstasyengineer.github.io/hypnosis-taxonomy/e/exclusivity.html
 https://ecstasyengineer.github.io/hypnosis-taxonomy/e/unity.html
 https://ecstasyengineer.github.io/hypnosis-taxonomy/e/in-group-language.html
 https://ecstasyengineer.github.io/hypnosis-taxonomy/e/modeling.html
+https://ecstasyengineer.github.io/hypnosis-taxonomy/e/vicarious-punishment.html
 https://ecstasyengineer.github.io/hypnosis-taxonomy/e/framing.html
 https://ecstasyengineer.github.io/hypnosis-taxonomy/e/contrast-principle.html
 https://ecstasyengineer.github.io/hypnosis-taxonomy/e/expectation-setting.html
@@ -337,6 +337,7 @@ https://ecstasyengineer.github.io/hypnosis-taxonomy/e/as-if-frame.html
 https://ecstasyengineer.github.io/hypnosis-taxonomy/e/title-and-description-priming.html
 https://ecstasyengineer.github.io/hypnosis-taxonomy/e/fiction-into-life.html
 https://ecstasyengineer.github.io/hypnosis-taxonomy/e/hidden-change-claim.html
+https://ecstasyengineer.github.io/hypnosis-taxonomy/e/credit-the-listener.html
 https://ecstasyengineer.github.io/hypnosis-taxonomy/e/convincers.html
 https://ecstasyengineer.github.io/hypnosis-taxonomy/e/convincer.html
 https://ecstasyengineer.github.io/hypnosis-taxonomy/e/eye-catalepsy.html
@@ -380,7 +381,6 @@ https://ecstasyengineer.github.io/hypnosis-taxonomy/e/renaming.html
 https://ecstasyengineer.github.io/hypnosis-taxonomy/e/role-assignment.html
 https://ecstasyengineer.github.io/hypnosis-taxonomy/e/old-self-new-self.html
 https://ecstasyengineer.github.io/hypnosis-taxonomy/e/inner-voice.html
-https://ecstasyengineer.github.io/hypnosis-taxonomy/e/changed-inner-voice.html
 https://ecstasyengineer.github.io/hypnosis-taxonomy/e/values-linking.html
 https://ecstasyengineer.github.io/hypnosis-taxonomy/e/desire-attribution.html
 https://ecstasyengineer.github.io/hypnosis-taxonomy/e/ownership-language.html
@@ -434,6 +434,7 @@ https://ecstasyengineer.github.io/hypnosis-taxonomy/e/hyperbole.html
 https://ecstasyengineer.github.io/hypnosis-taxonomy/e/synesthesia.html
 https://ecstasyengineer.github.io/hypnosis-taxonomy/e/present-tense.html
 https://ecstasyengineer.github.io/hypnosis-taxonomy/e/countdown-structure.html
+https://ecstasyengineer.github.io/hypnosis-taxonomy/e/borrowed-form.html
 https://ecstasyengineer.github.io/hypnosis-taxonomy/e/coercive.html
 https://ecstasyengineer.github.io/hypnosis-taxonomy/e/love-bombing.html
 https://ecstasyengineer.github.io/hypnosis-taxonomy/e/gaslighting.html
