@@ -15556,43 +15556,6 @@
    {
     "id": "recap-structure",
     "why": "restates suggestions already given rather than giving them"
-   },
-   {
-    "id": "convincer-section",
-    "why": "stages proof of trance or control, not the change itself"
-   }
-  ],
-  "detectable_from": "passage"
- },
- {
-  "id": "convincer-section",
-  "kind": "structure",
-  "parent": "structure",
-  "name": "Convincer section",
-  "aliases": [
-   "test phase",
-   "proof section",
-   "convincer phase"
-  ],
-  "summary": "A span set aside to stage one or more convincers, so the listener experiences proof that trance or control is real before or after the main work.",
-  "cues": [
-   "'go ahead and try', 'try to', 'you'll find you can't'",
-   "a lock, stuck, rigid or forgotten phenomenon followed by a test",
-   "explicit cancellation: 'stop trying', 'let it go', 'back to normal'",
-   "a bridge line using the success as evidence for later suggestions"
-  ],
-  "not_this": [
-   {
-    "id": "convincer",
-    "why": "the single device; this is the span that stages one or more of them"
-   },
-   {
-    "id": "suggestibility-test",
-    "why": "done before induction, in waking state, to show responsiveness"
-   },
-   {
-    "id": "suggestion-section",
-    "why": "delivers the file's content rather than proof of trance"
    }
   ],
   "detectable_from": "passage"
