@@ -950,7 +950,7 @@ A count in which every number is tied to an increase in depth, with a stated end
 
 **Spot it by:** a descending number series (ten, nine, eight / 5, 4, 3) inside an established trance; 'with each number', 'with every number I say'; 'by the time I reach one', 'when I reach zero'; number followed directly by a depth word: 'Seven. Deeper.'; 'twice as deep', 'ten times deeper' attached to a count.
 
-**Not to be confused with:** Counting induction (same form used to start trance; choose this entry only when trance has already been declared before the count begins); Counted passage (numbers only pace other content; here the script says each number itself takes the listener deeper. A count takes one of the two, never both); Losing the numbers (there the listener does the counting and the numbers are made to disappear); Stepwise doubling (labels the stated multiplier ('twice as deep' per count); add it to this label when a count carries one, and use this label alone when the numbers bring only 'deeper').
+**Not to be confused with:** Counting induction (same form used to start trance; choose this entry only when trance has already been declared before the count begins); Counted passage (numbers only pace other content; here the script says each number itself takes the listener deeper. A count takes one of the two, never both); Losing the numbers (there the listener does the counting and the numbers are made to disappear); Stepwise doubling (labels the stated multiplier ('twice as deep' per count); add it to this label when a count carries one, and use this label alone when the numbers bring only 'deeper'); Contingent suggestion (that is the sentence form 'with each X, Y'; this is the count that uses it. A sentence stating the rule takes both labels); Direct suggestion (that is how a sentence is built; a command inside the count takes both labels).
 
 **Evidence:** clinical-tradition. Found in nearly every clinical and stage script; no controlled study shows counting deepens more than any other credible instruction, and its effect is best explained by expectancy.
 
@@ -973,7 +973,7 @@ An imagined downward movement in which distance travelled stands for depth of tr
 
 **Spot it by:** 'staircase', 'steps leading down', 'elevator', 'escalator', 'lift'; 'down, and down', 'sinking', 'drifting down', 'descending'; 'each step takes you deeper', 'floor by floor'; 'at the bottom you find', 'when you reach the bottom'; a count paired with steps or floors.
 
-**Not to be confused with:** Countdown deepener (a bare count with no imagined movement; a counted staircase takes both labels); Visualization induction (a scene used to start trance, not built on descent); Heaviness / floating (a body sensation of weight, with no journey or scene).
+**Not to be confused with:** Countdown deepener (a bare count with no imagined movement; a counted staircase takes both labels); Visualization induction (a scene used to start trance, not built on descent); Heaviness / floating (a body sensation of weight, with no journey or scene); Contingent suggestion (that is the sentence form 'with each X, Y'; a sentence tying each step to depth takes both labels).
 
 **Evidence:** clinical-tradition. A stock deepener in clinical texts; imagery raises reported depth in people who absorb easily, but nothing shows descent imagery beats other deepeners.
 
@@ -1604,7 +1604,7 @@ A direct suggestion names the response openly and tells the listener to produce 
 
 **Spot it by:** second-person imperative: 'close', 'relax', 'let go', 'sink'; unhedged declaratives: 'you are', 'you will', 'your X is becoming'; no modal softeners ('may', 'might', 'perhaps', 'can') in the sentence; 'now' attached to a command; one named response per short sentence.
 
-**Not to be confused with:** Permissive suggestion (permissive wording offers the response ('you may'); direct wording tells); Indirect suggestion (indirect suggestion never states the wanted response as an instruction); Embedded command (an embedded command is an imperative hidden inside a sentence about something else); Shortening sentences (shortening is about the length of a run of lines, not what they say; a run of short commands takes both labels).
+**Not to be confused with:** Permissive suggestion (permissive wording offers the response ('you may'); direct wording tells); Indirect suggestion (indirect suggestion never states the wanted response as an instruction); Embedded command (an embedded command is an imperative hidden inside a sentence about something else); Shortening sentences (shortening is about the length of a run of lines, not what they say; a run of short commands takes both labels); Suggestion repetition (repetition is about a suggestion coming back; direct suggestion is how the sentence is built. A repeated command takes both labels); Countdown deepener (the deepener is what the count does; a command or flat statement inside the count is still a direct suggestion and takes both labels).
 
 **Evidence:** experimental. Direct verbal suggestions are the items on the standard hypnotizability scales and reliably produce responses in a proportion of people; response depends far more on the listener's suggestibility and expectancy than on wording.
 
@@ -1675,7 +1675,7 @@ A contingent suggestion makes the response depend on an ongoing or inevitable ev
 
 **Spot it by:** 'as you ..., you ...'; 'while', 'when', 'as soon as' joining an ongoing act to a response; 'each time', 'every time', 'with every breath/word/number'; first clause is a verifiable or inevitable event; second clause is the suggested response; 'and as it does', 'and when that happens'.
 
-**Not to be confused with:** Compound suggestion (compound suggestion joins with plain 'and' and states no dependence between the halves); Cause-effect link (cause-effect claim asserts that X makes or causes Y; contingent wording only ties them in time); Time-clause presupposition (there the time clause holds a trance response (relaxing, sinking, obeying) as a given; here it holds something the listener can check without being in trance, and the main clause is the suggestion).
+**Not to be confused with:** Compound suggestion (compound suggestion joins with plain 'and' and states no dependence between the halves); Cause-effect link (cause-effect claim asserts that X makes or causes Y; contingent wording only ties them in time); Time-clause presupposition (there the time clause holds a trance response (relaxing, sinking, obeying) as a given; here it holds something the listener can check without being in trance, and the main clause is the suggestion); Countdown deepener ('with each number, deeper' is the deepener's rule and is also built as a contingent suggestion; label both); Descent imagery ('with each step down, deeper' is descent imagery and is also built as a contingent suggestion; label both).
 
 **Evidence:** clinical-tradition. A standard clinical form; the linking has not been tested in isolation, though tying a response to a cue is well supported in other fields. Source: Erickson & Rossi, Hypnotherapy: An Exploratory Casebook (1979).
 
