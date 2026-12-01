@@ -1306,7 +1306,7 @@
    },
    {
     "id": "countdown-structure",
-    "why": "numbers only pace other content; here the script says each number itself takes the listener deeper"
+    "why": "numbers only pace other content; here the script says each number itself takes the listener deeper. A count takes one of the two, never both"
    },
    {
     "id": "losing-numbers",
@@ -1678,6 +1678,14 @@
    {
     "id": "body-dissociation",
     "why": "the body is made distant, numb or not one's own, beyond a feeling of weight"
+   },
+   {
+    "id": "sensory-specific-language",
+    "why": "sense wording given to a suggestion about something else; weight or floating words about the whole body take this label alone"
+   },
+   {
+    "id": "suggested-sensation",
+    "why": "a local feeling in a named place with no depth claim; whole-body weight or floating is this entry"
    }
   ],
   "text_detectable": "yes"
@@ -1905,6 +1913,10 @@
    {
     "id": "self-paced-emergence",
     "why": "the listener sets the timing there; here the count does"
+   },
+   {
+    "id": "countdown-structure",
+    "why": "numbers that only mark off content, with no return to alertness; a count that wakes takes this label alone and not counted passage as well"
    }
   ],
   "text_detectable": "yes"
@@ -2281,6 +2293,10 @@
    {
     "id": "embedded-command",
     "why": "an embedded command is an imperative hidden inside a sentence about something else"
+   },
+   {
+    "id": "sentence-shortening",
+    "why": "shortening is about the length of a run of lines, not what they say; a run of short commands takes both labels"
    }
   ],
   "text_detectable": "yes"
@@ -2386,7 +2402,7 @@
    },
    {
     "id": "temporal-presupposition",
-    "why": "there the time clause holds the suggested thing as a given; here the time clause holds the real event and the main clause the suggestion"
+    "why": "there the time clause holds a trance response (relaxing, sinking, obeying) as a given; here it holds something the listener can check without being in trance, and the main clause is the suggestion"
    }
   ],
   "text_detectable": "yes"
@@ -3488,7 +3504,6 @@
   "summary": "Word the suggestion in concrete terms of sight, sound, touch, smell and taste so the listener simulates it.",
   "cues": [
    "concrete sense words: warm, heavy, soft, bright, dim, hum, smooth, cool",
-   "body locations paired with a sensation ('across your shoulders', 'behind your eyes')",
    "sensory similes: 'like warm water', 'like sun through a window'",
    "verbs of perceiving: see, hear, feel, smell, taste",
    "abstract state nouns are absent or immediately given a physical form"
@@ -3504,7 +3519,7 @@
    },
    {
     "id": "guided-imagery",
-    "why": "guided imagery leads through a scene step by step; sensory language is the vocabulary it is written in"
+    "why": "guided imagery leads through a scene step by step and is already written in sense words; a scene takes that label and not this one as well"
    },
    {
     "id": "synesthesia",
@@ -3512,7 +3527,15 @@
    },
    {
     "id": "suggested-sensation",
-    "why": "that is the suggested phenomenon of a felt sensation; this is a way of wording any suggestion"
+    "why": "there the listener is told they feel something in a named part of their own body now, and it takes that label alone; this entry is sense wording given to a suggestion about something else"
+   },
+   {
+    "id": "heaviness-lightness",
+    "why": "weight or floating words about the whole body take that label alone"
+   },
+   {
+    "id": "travelling-sensation",
+    "why": "a sensation described moving through the body takes that label alone"
    }
   ],
   "text_detectable": "yes"
@@ -3676,6 +3699,10 @@
    {
     "id": "double-bind",
     "why": "a bind is the offer of options; presupposition is the mechanism that makes each option assume the outcome"
+   },
+   {
+    "id": "contingent-suggestion",
+    "why": "a clause holding something already true or checkable assumes nothing new; label a presupposition only when what is assumed is a response the script wants and has not shown to be there"
    }
   ],
   "text_detectable": "yes"
@@ -3702,7 +3729,7 @@
   "not_this": [
    {
     "id": "contingent-suggestion",
-    "why": "there the clause holds a fact already true and the main clause is the suggestion; here the suggestion is in the clause"
+    "why": "there the clause holds something the listener can check without being in trance (breathing, hearing the voice, a number being said) and the main clause is the suggestion; here the clause holds a trance response (relaxing, sinking, obeying), whether or not it was suggested earlier"
    },
    {
     "id": "time-bind",
@@ -3711,6 +3738,10 @@
    {
     "id": "implied-directive",
     "why": "an implied directive adds an internal response and a signal that it has happened"
+   },
+   {
+    "id": "change-of-state-presupposition",
+    "why": "a phase verb inside a time clause ('as you begin to sink') takes this label alone"
    }
   ],
   "text_detectable": "yes"
@@ -3782,6 +3813,10 @@
    {
     "id": "embedded-question",
     "why": "'I wonder whether you notice' is an embedded question; label both when the object is an assumed response"
+   },
+   {
+    "id": "adverb-presupposition",
+    "why": "'notice how easily' has both triggers; the awareness verb governs, so the sentence takes this label alone"
    }
   ],
   "text_detectable": "yes"
@@ -3817,7 +3852,11 @@
    },
    {
     "id": "presupposed-completion",
-    "why": "'already' alone overlaps; label already-happened framing when the whole clause reports the effect as done"
+    "why": "'already' with a past or perfect verb ('has already begun') is already-happened framing alone; 'already' with a present verb ('you are already relaxing') stays here"
+   },
+   {
+    "id": "awareness-presupposition",
+    "why": "'notice how easily' has both triggers; the awareness verb governs, so the sentence takes that label alone"
    }
   ],
   "text_detectable": "yes"
@@ -3853,6 +3892,10 @@
    {
     "id": "present-tense",
     "why": "progressive tense is a tense choice; this needs a phase verb"
+   },
+   {
+    "id": "temporal-presupposition",
+    "why": "a phase verb inside a time clause ('as you begin to sink') takes the time-clause label alone"
    }
   ],
   "text_detectable": "yes"
@@ -3898,6 +3941,10 @@
    {
     "id": "time-progression",
     "why": "future progression moves the listener to a later date to look back; this stays in the present"
+   },
+   {
+    "id": "adverb-presupposition",
+    "why": "'already' with a present verb ('you are already relaxing') comments on a response in progress; with a past or perfect verb it is this entry alone"
    }
   ],
   "text_detectable": "yes"
@@ -6312,6 +6359,22 @@
    {
     "id": "narrative-transportation",
     "why": "story absorption needs events and stakes, not just a place to be in"
+   },
+   {
+    "id": "sensory-specific-language",
+    "why": "sense words are what a scene is made of; do not add that label to a scene"
+   },
+   {
+    "id": "suggested-sensation",
+    "why": "a feeling claimed in the listener's actual body with no imagined place or object; a sensation inside the scene stays with the scene"
+   },
+   {
+    "id": "travelling-sensation",
+    "why": "a sensation moving through the listener's own body is not a scene, even when the sentence begins 'imagine'"
+   },
+   {
+    "id": "sensory-detail-immersion",
+    "why": "add that label to a scene only when three or more senses come within a few sentences"
    }
   ],
   "text_detectable": "yes"
@@ -11798,7 +11861,11 @@
    },
    {
     "id": "sensory-specific-language",
-    "why": "sensory language describes a scene in sense terms; a suggested sensation tells the listener they feel it in their own body now"
+    "why": "sense wording given to a suggestion about something else; when the listener is told they feel a sensation in a named part of their own body, label this entry alone"
+   },
+   {
+    "id": "guided-imagery",
+    "why": "a sensation that belongs to an imagined scene (sand underfoot, sun on the face) is part of the scene; this entry is a feeling claimed in the listener's actual body with no scene"
    }
   ],
   "text_detectable": "yes"
@@ -11905,6 +11972,10 @@
    {
     "id": "embodied-metaphor",
     "why": "state-as-substance describes the state itself as a material (fog, honey, light); a travelling sensation is a literal bodily feeling with no substance image"
+   },
+   {
+    "id": "guided-imagery",
+    "why": "an imagined place or object outside the body; a sensation moving through the listener's own body is this entry, even when the sentence begins 'imagine'"
    }
   ],
   "text_detectable": "yes"
@@ -13034,7 +13105,7 @@
    },
    {
     "id": "countdown-structure",
-    "why": "a counted passage uses numbers to pace, not to index rules"
+    "why": "a counted passage counts through a sequence; here each number names a rule. Numbered rules take this label alone"
    },
    {
     "id": "tricolon",
@@ -13844,14 +13915,14 @@
   ],
   "summary": "Write successive clauses or sentences in the same grammatical shape so they read as a set.",
   "cues": [
-   "consecutive clauses with matching word order and part-of-speech sequence",
+   "two or more consecutive clauses, each with its own verb, with matching word order and different words",
    "repeated 'As X, Y' or 'The X verbs your Y' templates",
    "balanced clauses of similar length joined by semicolons"
   ],
   "not_this": [
    {
     "id": "anaphora",
-    "why": "anaphora repeats the same opening words, not only the shape"
+    "why": "lines that share their opening words are anaphora alone; parallelism is matching shape with no shared opening"
    },
    {
     "id": "tricolon",
@@ -13859,11 +13930,15 @@
    },
    {
     "id": "antithesis",
-    "why": "antithesis is parallel form used to set opposed ideas against each other"
+    "why": "matching clauses that set opposites against each other are antithesis alone"
    },
    {
     "id": "mantra",
     "why": "identical lines repeat the words, not only the shape; parallelism needs lines with the same grammar and different words"
+   },
+   {
+    "id": "sentence-shortening",
+    "why": "a run of one- to three-word fragments is shortening; parallelism needs full clauses, each with its own verb"
    }
   ],
   "text_detectable": "yes"
@@ -14311,7 +14386,7 @@
   "summary": "Shrink sentences to fragments and single words as the state deepens.",
   "cues": [
    "average sentence length falling across a passage",
-   "a run of one- to three-word lines or fragments",
+   "four or more consecutive lines or sentences of one to three words",
    "verbless lines near the end of a deepener"
   ],
   "not_this": [
@@ -14326,6 +14401,14 @@
    {
     "id": "cognitive-quieting",
     "why": "cognitive quieting suggests thoughts stopping; shortening is the stylistic reduction that can accompany it"
+   },
+   {
+    "id": "parallelism",
+    "why": "parallelism needs full clauses, each with its own verb, in matching order; a run of one- to three-word fragments is shortening and not parallelism"
+   },
+   {
+    "id": "direct-suggestion",
+    "why": "a short command is still a direct suggestion; shortening is one span over the whole run, on top of whatever each line says"
    }
   ],
   "text_detectable": "partial"
@@ -14495,7 +14578,7 @@
   "not_this": [
    {
     "id": "countdown-deepener",
-    "why": "label the deepener when a rule is stated or plain that each number means deeper ('with each number, deeper'); label counted passage when the numbers only mark off the content and nothing is said to happen because of the number"
+    "why": "label the deepener when a rule is stated or plain that each number means deeper ('with each number, deeper'); label counted passage when the numbers only mark off the content and nothing is said to happen because of the number. A count takes one of the two, never both"
    },
    {
     "id": "counting-induction",
@@ -14503,7 +14586,7 @@
    },
    {
     "id": "count-up-emergence",
-    "why": "a count upward in which each number restores alertness is the wake-up"
+    "why": "a count that ends in alertness is the wake and takes that label alone, whichever way the numbers run"
    },
    {
     "id": "countdown-finale",
@@ -14512,6 +14595,10 @@
    {
     "id": "losing-numbers",
     "why": "losing the numbers makes the count disappear"
+   },
+   {
+    "id": "numbered-rules",
+    "why": "numbers that each name a rule or law are numbered rules; a counted passage counts through a sequence"
    }
   ],
   "text_detectable": "yes"

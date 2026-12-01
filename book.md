@@ -950,7 +950,7 @@ A count in which every number is tied to an increase in depth, with a stated end
 
 **Spot it by:** a descending number series (ten, nine, eight / 5, 4, 3) inside an established trance; 'with each number', 'with every number I say'; 'by the time I reach one', 'when I reach zero'; number followed directly by a depth word: 'Seven. Deeper.'; 'twice as deep', 'ten times deeper' attached to a count.
 
-**Not to be confused with:** Counting induction (same form used to start trance; choose this entry only when trance has already been declared before the count begins); Counted passage (numbers only pace other content; here the script says each number itself takes the listener deeper); Losing the numbers (there the listener does the counting and the numbers are made to disappear); Stepwise doubling (labels the stated multiplier ('twice as deep' per count); add it to this label when a count carries one, and use this label alone when the numbers bring only 'deeper').
+**Not to be confused with:** Counting induction (same form used to start trance; choose this entry only when trance has already been declared before the count begins); Counted passage (numbers only pace other content; here the script says each number itself takes the listener deeper. A count takes one of the two, never both); Losing the numbers (there the listener does the counting and the numbers are made to disappear); Stepwise doubling (labels the stated multiplier ('twice as deep' per count); add it to this label when a count carries one, and use this label alone when the numbers bring only 'deeper').
 
 **Evidence:** clinical-tradition. Found in nearly every clinical and stage script; no controlled study shows counting deepens more than any other credible instruction, and its effect is best explained by expectancy.
 
@@ -1186,7 +1186,7 @@ A suggested change in felt body weight, used as both a deepener and a marker. He
 
 **Spot it by:** 'heavy', 'heavier', 'like lead', 'limp', 'loose'; 'sinking into the bed / chair / floor'; 'floating', 'weightless', 'light as', 'drifting'; 'too heavy to move', 'too much effort to lift'; weight word linked to depth: 'the heavier ... the deeper'.
 
-**Not to be confused with:** Progressive relaxation (works through body regions in order; this names one whole-body weight feeling); Descent imagery (sinking down through levels, steps or floors is descent imagery; sinking into the surface under the body, with no levels and no distance travelled, is this entry); Book and balloon (a convincer where the arms visibly drift apart as proof); Body detachment (the body is made distant, numb or not one's own, beyond a feeling of weight).
+**Not to be confused with:** Progressive relaxation (works through body regions in order; this names one whole-body weight feeling); Descent imagery (sinking down through levels, steps or floors is descent imagery; sinking into the surface under the body, with no levels and no distance travelled, is this entry); Book and balloon (a convincer where the arms visibly drift apart as proof); Body detachment (the body is made distant, numb or not one's own, beyond a feeling of weight); Sensory language (sense wording given to a suggestion about something else; weight or floating words about the whole body take this label alone); Suggested sensation (a local feeling in a named place with no depth claim; whole-body weight or floating is this entry).
 
 **Evidence:** clinical-tradition. Limb heaviness is a standard item in autogenic training and suggestibility scales and most people can produce it; its value as a deepener rests on practice, not controlled tests.
 
@@ -1347,7 +1347,7 @@ A counted exit in which each number is tied to a named piece of waking: energy r
 
 **Spot it by:** ascending number sequence near the end of the script (one... two... three... four... five); 'I will count from one to', 'on the count of five', 'when I reach five'; 'wide awake', 'fully alert', 'eyes open' on or after the last number; each number followed by a returning-alertness clause ('energy returning', 'more awake with each number'); 'coming up', 'coming back', 'all the way up'.
 
-**Not to be confused with:** Countdown deepener (counts toward depth, not toward alertness, whatever direction the numbers run); Fractionation (a count-up followed by another drop is one cycle of fractionation, not the ending); Self-paced wake (the listener sets the timing there; here the count does).
+**Not to be confused with:** Countdown deepener (counts toward depth, not toward alertness, whatever direction the numbers run); Fractionation (a count-up followed by another drop is one cycle of fractionation, not the ending); Self-paced wake (the listener sets the timing there; here the count does); Counted passage (numbers that only mark off content, with no return to alertness; a count that wakes takes this label alone and not counted passage as well).
 
 **Evidence:** clinical-tradition. Counted termination is standard in clinical scripts and research scales; no studies show a count wakes better than a plain instruction to wake, and the direction of the count is convention.
 
@@ -1604,7 +1604,7 @@ A direct suggestion names the response openly and tells the listener to produce 
 
 **Spot it by:** second-person imperative: 'close', 'relax', 'let go', 'sink'; unhedged declaratives: 'you are', 'you will', 'your X is becoming'; no modal softeners ('may', 'might', 'perhaps', 'can') in the sentence; 'now' attached to a command; one named response per short sentence.
 
-**Not to be confused with:** Permissive suggestion (permissive wording offers the response ('you may'); direct wording tells); Indirect suggestion (indirect suggestion never states the wanted response as an instruction); Embedded command (an embedded command is an imperative hidden inside a sentence about something else).
+**Not to be confused with:** Permissive suggestion (permissive wording offers the response ('you may'); direct wording tells); Indirect suggestion (indirect suggestion never states the wanted response as an instruction); Embedded command (an embedded command is an imperative hidden inside a sentence about something else); Shortening sentences (shortening is about the length of a run of lines, not what they say; a run of short commands takes both labels).
 
 **Evidence:** experimental. Direct verbal suggestions are the items on the standard hypnotizability scales and reliably produce responses in a proportion of people; response depends far more on the listener's suggestibility and expectancy than on wording.
 
@@ -1675,7 +1675,7 @@ A contingent suggestion makes the response depend on an ongoing or inevitable ev
 
 **Spot it by:** 'as you ..., you ...'; 'while', 'when', 'as soon as' joining an ongoing act to a response; 'each time', 'every time', 'with every breath/word/number'; first clause is a verifiable or inevitable event; second clause is the suggested response; 'and as it does', 'and when that happens'.
 
-**Not to be confused with:** Compound suggestion (compound suggestion joins with plain 'and' and states no dependence between the halves); Cause-effect link (cause-effect claim asserts that X makes or causes Y; contingent wording only ties them in time); Time-clause presupposition (there the time clause holds the suggested thing as a given; here the time clause holds the real event and the main clause the suggestion).
+**Not to be confused with:** Compound suggestion (compound suggestion joins with plain 'and' and states no dependence between the halves); Cause-effect link (cause-effect claim asserts that X makes or causes Y; contingent wording only ties them in time); Time-clause presupposition (there the time clause holds a trance response (relaxing, sinking, obeying) as a given; here it holds something the listener can check without being in trance, and the main clause is the suggestion).
 
 **Evidence:** clinical-tradition. A standard clinical form; the linking has not been tested in isolation, though tying a response to a cue is well supported in other fields. Source: Erickson & Rossi, Hypnotherapy: An Exploratory Casebook (1979).
 
@@ -2358,9 +2358,9 @@ The suggestion is phrased in specific sensory terms instead of abstract ones: 'a
 
 > Your hands rest heavy and loose, palms warm against the fabric.
 
-**Spot it by:** concrete sense words: warm, heavy, soft, bright, dim, hum, smooth, cool; body locations paired with a sensation ('across your shoulders', 'behind your eyes'); sensory similes: 'like warm water', 'like sun through a window'; verbs of perceiving: see, hear, feel, smell, taste; abstract state nouns are absent or immediately given a physical form.
+**Spot it by:** concrete sense words: warm, heavy, soft, bright, dim, hum, smooth, cool; sensory similes: 'like warm water', 'like sun through a window'; verbs of perceiving: see, hear, feel, smell, taste; abstract state nouns are absent or immediately given a physical form.
 
-**Not to be confused with:** Sensory immersion (immersion is a passage with three or more senses within a few sentences, written to hold attention; with fewer senses, or inside a single suggestion, label this entry); Nominalization (nominalization is the opposite choice: an abstract noun the listener fills in); Guided imagery (guided imagery leads through a scene step by step; sensory language is the vocabulary it is written in); Sense crossing (sense crossing describes one sense in terms of another; this stays within each sense); Suggested sensation (that is the suggested phenomenon of a felt sensation; this is a way of wording any suggestion).
+**Not to be confused with:** Sensory immersion (immersion is a passage with three or more senses within a few sentences, written to hold attention; with fewer senses, or inside a single suggestion, label this entry); Nominalization (nominalization is the opposite choice: an abstract noun the listener fills in); Guided imagery (guided imagery leads through a scene step by step and is already written in sense words; a scene takes that label and not this one as well); Sense crossing (sense crossing describes one sense in terms of another; this stays within each sense); Suggested sensation (there the listener is told they feel something in a named part of their own body now, and it takes that label alone; this entry is sense wording given to a suggestion about something else); Heaviness / floating (weight or floating words about the whole body take that label alone); Travelling sensation (a sensation described moving through the body takes that label alone).
 
 **Evidence:** clinical-tradition. Imagery-rich suggestions are standard and concrete language is easier to imagine and remember; the NLP claim that people have a preferred representational system to be matched has failed controlled tests.
 
@@ -2469,7 +2469,7 @@ A presupposition is what a sentence takes for granted in order to mean anything.
 
 **Spot it by:** target response sits in a subordinate clause or noun phrase, not the main verb; the claim survives if the sentence is negated or turned into a question; definite or possessive noun phrase for a state not yet established: 'the heaviness', 'your trance', 'that calm'; cleft or pseudo-cleft: 'it's the ... that ...', 'what you'll find is ...'; no variant trigger carries the claim; if before/after/when, first/another/again, notice/realize, already/still/easily, begin/continue/stop or 'or' does, label the variant; a direct question (with a question mark) that carries the assumption is a loaded question, not this unit.
 
-**Not to be confused with:** Implication (an implication is inferred and can be denied; a presupposition is required by the grammar and survives negation); Direct suggestion (direct suggestion states the response as the main point); Loaded question (when the assumption rides on a direct question the listener is expected to answer, label loaded question; this unit covers statements); Embedded question ('I wonder how/when/which' is the embedded question; add a presupposition label only for the trigger inside it, by variant); Double bind (a bind is the offer of options; presupposition is the mechanism that makes each option assume the outcome).
+**Not to be confused with:** Implication (an implication is inferred and can be denied; a presupposition is required by the grammar and survives negation); Direct suggestion (direct suggestion states the response as the main point); Loaded question (when the assumption rides on a direct question the listener is expected to answer, label loaded question; this unit covers statements); Embedded question ('I wonder how/when/which' is the embedded question; add a presupposition label only for the trigger inside it, by variant); Double bind (a bind is the offer of options; presupposition is the mechanism that makes each option assume the outcome); Contingent suggestion (a clause holding something already true or checkable assumes nothing new; label a presupposition only when what is assumed is a response the script wants and has not shown to be there).
 
 **Evidence:** experimental. Experiments on question wording and memory show presupposed content is accepted and later recalled as fact; no controlled work shows it raises hypnotic responding over plain suggestion. Source: Bandler & Grinder, Patterns of the Hypnotic Techniques of Milton H. Erickson, M.D., Volume 1 (1975).
 
@@ -2494,7 +2494,7 @@ A time clause locates one event relative to another and takes the event in the c
 
 **Spot it by:** 'before you ...'; 'after you ...' / 'once you have ...'; 'while you ...' / 'during ...'; 'when you ...' / 'as you ...' followed by a response not yet established; 'until you ...' / 'since you began ...'; wanted response in the time clause, minor instruction in the main clause.
 
-**Not to be confused with:** Contingent suggestion (there the clause holds a fact already true and the main clause is the suggestion; here the suggestion is in the clause); Time bind (a time bind offers a choice of when; a time clause offers no choice); Implied directive (an implied directive adds an internal response and a signal that it has happened).
+**Not to be confused with:** Contingent suggestion (there the clause holds something the listener can check without being in trance (breathing, hearing the voice, a number being said) and the main clause is the suggestion; here the clause holds a trance response (relaxing, sinking, obeying), whether or not it was suggested earlier); Time bind (a time bind offers a choice of when; a time clause offers no choice); Implied directive (an implied directive adds an internal response and a signal that it has happened); Change-of-state verb (a phase verb inside a time clause ('as you begin to sink') takes this label alone).
 
 **Evidence:** clinical-tradition. Time clauses are established presupposition triggers in linguistics and standard in Ericksonian texts; their specific effect on hypnotic response has not been tested on its own. Source: Bandler & Grinder, Patterns of the Hypnotic Techniques of Milton H. Erickson, M.D., Volume 1 (1975).
 
@@ -2544,7 +2544,7 @@ Awareness verbs such as notice, realize, discover and be aware are factive: they
 
 **Spot it by:** 'notice how/that ...'; 'realize', 'discover', 'find that', 'recognize'; 'be aware of', 'become aware that', 'are you aware'; 'you may not have noticed yet ...'; 'know that', 'remember that', 'it's nice to know that' followed by the target claim; awareness verb in the main clause, target response in its object clause.
 
-**Not to be confused with:** Pacing trance signs (that names an observable sign and calls it evidence; this assumes the response and asks only for attention); Mind reading (mind reading claims knowledge of the listener's thoughts; this directs their attention to an assumed fact); Embedded question ('I wonder whether you notice' is an embedded question; label both when the object is an assumed response).
+**Not to be confused with:** Pacing trance signs (that names an observable sign and calls it evidence; this assumes the response and asks only for attention); Mind reading (mind reading claims knowledge of the listener's thoughts; this directs their attention to an assumed fact); Embedded question ('I wonder whether you notice' is an embedded question; label both when the object is an assumed response); Adverb / adjective presupposition ('notice how easily' has both triggers; the awareness verb governs, so the sentence takes this label alone).
 
 **Evidence:** clinical-tradition. Factive presupposition is well established in linguistics and the pattern is standard in clinical scripts; its effect on hypnotic response has not been isolated experimentally. Source: Bandler & Grinder, Patterns of the Hypnotic Techniques of Milton H. Erickson, M.D., Volume 1 (1975).
 
@@ -2569,7 +2569,7 @@ A sentence that asks or comments on how a response happens takes for granted tha
 
 **Spot it by:** 'how easily / quickly / deeply / completely you ...'; 'already', 'still', 'yet', 'anymore' with a response verb; 'even more', 'even deeper', 'so much more'; sentence-opening evaluative word: 'fortunately', 'luckily', 'happily', 'curiously', 'interestingly'; 'it's interesting / nice / surprising how ...'; question or wonder-clause whose only open element is a manner or degree word.
 
-**Not to be confused with:** Comparative deletion ('more relaxed' with no standard is comparative deletion; it need not assume a response is under way); Lost performative ('it's good to let go' is a value judgment with no judge; it does not assume the letting go is happening); Already-happened framing ('already' alone overlaps; label already-happened framing when the whole clause reports the effect as done).
+**Not to be confused with:** Comparative deletion ('more relaxed' with no standard is comparative deletion; it need not assume a response is under way); Lost performative ('it's good to let go' is a value judgment with no judge; it does not assume the letting go is happening); Already-happened framing ('already' with a past or perfect verb ('has already begun') is already-happened framing alone; 'already' with a present verb ('you are already relaxing') stays here); Awareness predicate ('notice how easily' has both triggers; the awareness verb governs, so the sentence takes that label alone).
 
 **Evidence:** practitioner-lore. Phase words (already, still) and commentary adverbs are recognized triggers in linguistics. Manner and degree adverbs background the verb only when they are the open element of a question or 'how' clause; in a plain statement the verb is asserted. The claim that any of these improves hypnotic response is NLP teaching without independent tests. Source: Bandler & Grinder, Patterns of the Hypnotic Techniques of Milton H. Erickson, M.D., Volume 1 (1975).
 
@@ -2594,7 +2594,7 @@ Verbs of starting, continuing and stopping take a prior state for granted. 'Cont
 
 **Spot it by:** 'begin to', 'start to', 'starting to'; 'continue to', 'keep', 'keep on', 'go on', 'carry on'; 'stop', 'quit', 'no longer', 'not anymore'; 'return to', 'go back to', 'resume'; 'become', 'change into', 'turn into' with a state.
 
-**Not to be confused with:** Already-happened framing (that reports the effect itself as present or finished; a phase verb assumes only the state before it); Direct suggestion ('relax' asserts; 'continue to relax' assumes relaxing and instructs only its continuation); Present tense and progressive (progressive tense is a tense choice; this needs a phase verb).
+**Not to be confused with:** Already-happened framing (that reports the effect itself as present or finished; a phase verb assumes only the state before it); Direct suggestion ('relax' asserts; 'continue to relax' assumes relaxing and instructs only its continuation); Present tense and progressive (progressive tense is a tense choice; this needs a phase verb); Time-clause presupposition (a phase verb inside a time clause ('as you begin to sink') takes the time-clause label alone).
 
 **Evidence:** clinical-tradition. Phase verbs are textbook presupposition triggers and routine in clinical scripts; no study isolates their effect on hypnotic response. Source: Bandler & Grinder, Patterns of the Hypnotic Techniques of Milton H. Erickson, M.D., Volume 1 (1975).
 
@@ -2619,7 +2619,7 @@ The writer uses past or perfect tense, 'already', or a result state to report th
 
 **Spot it by:** 'already' with perfect or past tense: 'has already begun', 'you've already'; 'it's done', 'that's settled', 'the decision is made', 'that change is made'; 'all that's left is to ...', 'the only thing left is ...'; past or perfect tense for a response the script never requested; 'somewhere back there', 'at some point', 'in the last few breaths' locating the effect in the session's past; 'by the time you notice, it has ...'.
 
-**Not to be confused with:** Direct suggestion (direct suggestion states the response in the present or future ('your eyes are closing', 'you will relax'); this reports it in the past or perfect and leaves only noticing it); Change-of-state verb ('continue' assumes a prior state; this states the effect itself as accomplished); Inevitability (inevitability says it will happen; this says it has); It was always so (retroactive framing says the trait was always true, across the listener's life; this covers the session's recent past); Future progression (future progression moves the listener to a later date to look back; this stays in the present).
+**Not to be confused with:** Direct suggestion (direct suggestion states the response in the present or future ('your eyes are closing', 'you will relax'); this reports it in the past or perfect and leaves only noticing it); Change-of-state verb ('continue' assumes a prior state; this states the effect itself as accomplished); Inevitability (inevitability says it will happen; this says it has); It was always so (retroactive framing says the trait was always true, across the listener's life; this covers the session's recent past); Future progression (future progression moves the listener to a later date to look back; this stays in the present); Adverb / adjective presupposition ('already' with a present verb ('you are already relaxing') comments on a response in progress; with a past or perfect verb it is this entry alone).
 
 **Evidence:** clinical-tradition. Common in Ericksonian and clinical scripts and consistent with expectancy research, but not tested as a separate technique.
 
@@ -4281,7 +4281,7 @@ The writer narrates a scene in the second person and the listener builds it in i
 
 **Spot it by:** 'imagine', 'picture', 'see yourself', 'find yourself', 'in your mind's eye'; second-person present-tense description of a place the listener is not in; sequential movement words: 'as you walk', 'ahead of you', 'now you come to'; sense verbs applied to imagined things: 'feel the', 'hear the', 'notice the colour'; open slots: 'a place of your choosing', 'whatever it looks like to you'.
 
-**Not to be confused with:** Visualization induction (same technique; label that only when the scene is the script's first trance-producing passage, with no completed induction before it, and guided-imagery for any later scene); Second-person narration (that has events, other characters or a goal for 'you'; guided imagery has a place and things to notice, and nothing happens that changes the situation); Metaphor (a metaphor's scene stands for something else; guided imagery is taken at face value); Story absorption (story absorption needs events and stakes, not just a place to be in).
+**Not to be confused with:** Visualization induction (same technique; label that only when the scene is the script's first trance-producing passage, with no completed induction before it, and guided-imagery for any later scene); Second-person narration (that has events, other characters or a goal for 'you'; guided imagery has a place and things to notice, and nothing happens that changes the situation); Metaphor (a metaphor's scene stands for something else; guided imagery is taken at face value); Story absorption (story absorption needs events and stakes, not just a place to be in); Sensory language (sense words are what a scene is made of; do not add that label to a scene); Suggested sensation (a feeling claimed in the listener's actual body with no imagined place or object; a sensation inside the scene stays with the scene); Travelling sensation (a sensation moving through the listener's own body is not a scene, even when the sentence begins 'imagine'); Sensory immersion (add that label to a scene only when three or more senses come within a few sentences).
 
 **Evidence:** experimental. Guided imagery has controlled trials for relaxation, pain and anxiety, with modest effects and variable study quality; vividness of imagery differs a great deal between people.
 
@@ -7988,7 +7988,7 @@ A suggestion for something felt in the body that nothing outside is causing. It 
 
 **Spot it by:** 'tingling', 'warmth', 'coolness', 'pressure', 'buzzing' tied to a named body part; 'notice a sensation', 'you may begin to feel'; 'as if a hand', 'like a touch', 'a breath on your skin'; a sensation stated with no outside cause and no instruction to imagine a scene.
 
-**Not to be confused with:** Positive hallucination (positive hallucination is perception of an absent sight, sound, smell or taste; suggested sensation is a feeling in the body); Relabeling sensation (relabeling renames a feeling already there; this creates one); Heaviness / floating (heaviness or floating is a whole-body weight feeling tied to depth; this is a local feeling in a named place with no depth claim); Pleasure as reward (a sensation stated as the result of the listener's response is a reward; one simply suggested is this); Sensory language (sensory language describes a scene in sense terms; a suggested sensation tells the listener they feel it in their own body now).
+**Not to be confused with:** Positive hallucination (positive hallucination is perception of an absent sight, sound, smell or taste; suggested sensation is a feeling in the body); Relabeling sensation (relabeling renames a feeling already there; this creates one); Heaviness / floating (heaviness or floating is a whole-body weight feeling tied to depth; this is a local feeling in a named place with no depth claim); Pleasure as reward (a sensation stated as the result of the listener's response is a reward; one simply suggested is this); Sensory language (sense wording given to a suggestion about something else; when the listener is told they feel a sensation in a named part of their own body, label this entry alone); Guided imagery (a sensation that belongs to an imagined scene (sand underfoot, sun on the face) is part of the scene; this entry is a feeling claimed in the listener's actual body with no scene).
 
 **Evidence:** clinical-tradition. Suggested warmth and tingling are routine in clinical scripts and autogenic training; attention alone produces mild versions, so success says little about trance.
 
@@ -8061,7 +8061,7 @@ The form of suggested sensation in which a single feeling (warmth, heaviness, ti
 
 **Spot it by:** one sensation noun as the subject of motion verbs: 'spreads', 'flows', 'moves', 'travels', 'rolls', 'rises', 'washes'; 'a wave of ...' followed by body regions; body regions named in order with path prepositions: 'up through', 'down into', 'across', 'all the way to'; a start point: 'begins in', 'starting at'; an arrival effect: 'wherever it goes', 'everything it touches', 'as it reaches', 'it leaves ... behind'; the same sensation carried through three or more regions.
 
-**Not to be confused with:** Progressive relaxation (progressive relaxation instructs each region in turn to relax; here a sensation travels and the regions change because it arrives); Sensation transfer (transfer declares an established sensation moved from one area to another, usually by touch; a travelling sensation is described moving continuously along a path); State-as-substance (state-as-substance describes the state itself as a material (fog, honey, light); a travelling sensation is a literal bodily feeling with no substance image).
+**Not to be confused with:** Progressive relaxation (progressive relaxation instructs each region in turn to relax; here a sensation travels and the regions change because it arrives); Sensation transfer (transfer declares an established sensation moved from one area to another, usually by touch; a travelling sensation is described moving continuously along a path); State-as-substance (state-as-substance describes the state itself as a material (fog, honey, light); a travelling sensation is a literal bodily feeling with no substance image); Guided imagery (an imagined place or object outside the body; a sensation moving through the listener's own body is this entry, even when the sentence begins 'imagine').
 
 **Evidence:** clinical-tradition. Spreading warmth and waves of relaxation are routine in clinical relaxation scripts; attention to a body part produces mild sensation in most people, and no study separates the travelling form from plain region-by-region relaxation.
 
@@ -8817,7 +8817,7 @@ A belief statement given as an ordered, numbered set ('Rule one... Rule two...')
 
 **Spot it by:** 'rule one' / 'the first rule' / 'law number'; ordinal or cardinal numbers before short imperative or declarative lines; 'repeat the rules'; 'there are N rules'.
 
-**Not to be confused with:** Recap (a recap restates suggestions already given; numbered rules are presented as a code); Counted passage (a counted passage uses numbers to pace, not to index rules); Rule of three (a tricolon is three parallel items, not a numbered code).
+**Not to be confused with:** Recap (a recap restates suggestions already given; numbered rules are presented as a code); Counted passage (a counted passage counts through a sequence; here each number names a rule. Numbered rules take this label alone); Rule of three (a tricolon is three parallel items, not a numbered code).
 
 **Evidence:** practitioner-lore. Numbered lists aid recall in general, but no study tests numbered rules as a hypnotic device.
 
@@ -9409,9 +9409,9 @@ Parallelism repeats a grammatical pattern across clauses or sentences while the 
 
 > The chair holds your body. The quiet holds your thoughts. My voice holds your attention.
 
-**Spot it by:** consecutive clauses with matching word order and part-of-speech sequence; repeated 'As X, Y' or 'The X verbs your Y' templates; balanced clauses of similar length joined by semicolons.
+**Spot it by:** two or more consecutive clauses, each with its own verb, with matching word order and different words; repeated 'As X, Y' or 'The X verbs your Y' templates; balanced clauses of similar length joined by semicolons.
 
-**Not to be confused with:** Anaphora (anaphora repeats the same opening words, not only the shape); Rule of three (a tricolon is parallelism fixed at three members); Antithesis (antithesis is parallel form used to set opposed ideas against each other); Mantra (identical lines repeat the words, not only the shape; parallelism needs lines with the same grammar and different words).
+**Not to be confused with:** Anaphora (lines that share their opening words are anaphora alone; parallelism is matching shape with no shared opening); Rule of three (a tricolon is parallelism fixed at three members); Antithesis (matching clauses that set opposites against each other are antithesis alone); Mantra (identical lines repeat the words, not only the shape; parallelism needs lines with the same grammar and different words); Shortening sentences (a run of one- to three-word fragments is shortening; parallelism needs full clauses, each with its own verb).
 
 **Evidence:** rhetorical-tradition. A classical figure; parallel structure eases comprehension, but no study ties it to hypnotic response.
 
@@ -9705,9 +9705,9 @@ This is a trend across a passage: full sentences give way to phrases, then to si
 
 > You can let your mind go quiet now. Quieter. Still. Empty. Gone.
 
-**Spot it by:** average sentence length falling across a passage; a run of one- to three-word lines or fragments; verbless lines near the end of a deepener.
+**Spot it by:** average sentence length falling across a passage; four or more consecutive lines or sentences of one to three words; verbless lines near the end of a deepener.
 
-**Not to be confused with:** Lengthening sentences (the opposite trend); Immediate repetition (epizeuxis repeats one word back to back; shortening reduces length over a run); Mind-blanking (cognitive quieting suggests thoughts stopping; shortening is the stylistic reduction that can accompany it).
+**Not to be confused with:** Lengthening sentences (the opposite trend); Immediate repetition (epizeuxis repeats one word back to back; shortening reduces length over a run); Mind-blanking (cognitive quieting suggests thoughts stopping; shortening is the stylistic reduction that can accompany it); Parallelism (parallelism needs full clauses, each with its own verb, in matching order; a run of one- to three-word fragments is shortening and not parallelism); Direct suggestion (a short command is still a direct suggestion; shortening is one span over the whole run, on top of whatever each line says).
 
 **Evidence:** practitioner-lore. A common stylistic choice in recorded scripts; no study of its effect.
 
@@ -9810,7 +9810,7 @@ A counted passage uses numbers as a scaffold: each count marks a beat, and mater
 
 **Spot it by:** numbers in sequence as their own sentences or line openings; sentences of content between consecutive numbers; 'ten... nine... eight' or 'one... two... three' spread over a passage.
 
-**Not to be confused with:** Countdown deepener (label the deepener when a rule is stated or plain that each number means deeper ('with each number, deeper'); label counted passage when the numbers only mark off the content and nothing is said to happen because of the number); Counting induction (counting induction ties each number to going into trance); Count-up wake (a count upward in which each number restores alertness is the wake-up); Countdown finale (the finale is the session's closing count toward a release on the last number); Losing the numbers (losing the numbers makes the count disappear).
+**Not to be confused with:** Countdown deepener (label the deepener when a rule is stated or plain that each number means deeper ('with each number, deeper'); label counted passage when the numbers only mark off the content and nothing is said to happen because of the number. A count takes one of the two, never both); Counting induction (counting induction ties each number to going into trance); Count-up wake (a count that ends in alertness is the wake and takes that label alone, whichever way the numbers run); Countdown finale (the finale is the session's closing count toward a release on the last number); Losing the numbers (losing the numbers makes the count disappear); Numbered rules (numbers that each name a rule or law are numbered rules; a counted passage counts through a sequence).
 
 **Evidence:** clinical-tradition. Counting is a long-standing clinical pacing tool; its role as pure scaffold, apart from depth suggestion, is not separately studied.
 
