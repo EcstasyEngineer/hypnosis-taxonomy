@@ -2261,7 +2261,8 @@
    "'only my voice can wake you', 'only when I count', 'only I can bring you back'",
    "'you stay in trance until' followed by a task, a count, a word or the end of the session",
    "'trying to wake only takes you deeper'",
-   "a wake condition stated in the induction, deepening or suggestion section, well before the emergence section"
+   "a wake condition stated in the induction, deepening or suggestion section, well before the emergence section",
+   "a timer, alarm or stated clock time as the condition: 'when the alarm sounds, you wake'"
   ],
   "not_this": [
    {
@@ -5407,7 +5408,8 @@
    "long sentence with nested clauses that does not resolve to a clear claim",
    "short plain imperative directly after a dense passage",
    "'it doesn't matter', 'you don't need to work it out', 'just let ...' closing the passage",
-   "mixed tenses, directions or negations in one sentence"
+   "mixed tenses, directions or negations in one sentence",
+   "a count whose direction has been tied to depth and is then reversed or mixed, so the listener loses track of which way is down"
   ],
   "not_this": [
    {
@@ -6793,6 +6795,10 @@
    {
     "id": "character-identification",
     "why": "A story can assign actions to 'you' without offering another character's viewpoint or inviting the listener to share that character's experience."
+   },
+   {
+    "id": "guide-in-character",
+    "why": "that is the speaker stepping into the scene and directing from inside it; this entry is about whose actions are narrated"
    }
   ],
   "detectable_from": "wording"
@@ -7148,6 +7154,46 @@
    }
   ],
   "detectable_from": "passage"
+ },
+ {
+  "id": "guide-in-character",
+  "kind": "unit",
+  "parent": "imagery-story",
+  "name": "Guide in character",
+  "aliases": [
+   "speaker inside the story"
+  ],
+  "summary": "Put the speaker into the imagined scene as a figure who is physically there, and keep giving the listener instructions from that position.",
+  "cues": [
+   "the speaker ('I') as subject of a physical action inside the imagined place: 'I walk over', 'I sit beside you', 'I open the door'",
+   "an object handed over or a touch given by the speaker within the scene: 'I place it in your hand', 'I take your hand'",
+   "the speaker's position in the scene named: 'I'm standing by the window', 'here beside you', 'behind you now'",
+   "an instruction that follows from that position, often in the same sentence: 'as I hold the door, step through'",
+   "the speaker shown in a role in the scene (guide, keeper, teacher) while still giving the session's instructions"
+  ],
+  "not_this": [
+   {
+    "id": "second-person-narrative",
+    "why": "that marks 'you' as the protagonist of the story; label this as well only when the speaker also acts inside the scene and directs from there"
+   },
+   {
+    "id": "story-frame-structure",
+    "why": "that sets the whole session inside a scene; a frame where the speaker only narrates is the story frame alone, and this marks the lines where the speaker acts in the scene and directs from that spot"
+   },
+   {
+    "id": "character-identification",
+    "why": "that has the listener take on a character's point of view; here it is the speaker who becomes a figure in the scene"
+   },
+   {
+    "id": "my-friend-john",
+    "why": "that aims the instructions at a third person for the listener to follow; here the speaker, as a figure in the scene, instructs the listener directly"
+   },
+   {
+    "id": "guided-imagery",
+    "why": "that tells the listener what to notice from outside the scene; once the speaker appears in it, acts, and directs from there, it is this"
+   }
+  ],
+  "detectable_from": "wording"
  },
  {
   "id": "dissociation-suggestion",
@@ -7735,7 +7781,8 @@
    "one identical line recurring densely within a passage",
    "'your mantra', 'chant', 'keep repeating', 'over and over'",
    "repeated lines set as their own block or list",
-   "stage directions such as [mantra loops under voice] or [x10]"
+   "stage directions such as [mantra loops under voice] or [x10]",
+   "a recited phrase in words with no stated meaning: 'you don't need to know what it means'"
   ],
   "not_this": [
    {
@@ -7772,46 +7819,6 @@
    }
   ],
   "detectable_from": "passage"
- },
- {
-  "id": "opaque-mantra",
-  "kind": "variant",
-  "parent": "mantra",
-  "name": "Mantra in unknown words",
-  "aliases": [
-   "Opaque mantra"
-  ],
-  "summary": "Have the listener recite a phrase in words they cannot understand, so they commit to something only the speaker can interpret.",
-  "cues": [
-   "a phrase in foreign-sounding or invented words that the listener is told to repeat",
-   "'you don't need to know what it means', 'its meaning will come later', 'only I know what it says'",
-   "the meaning given only after the repetitions, or never",
-   "the phrase called a promise, vow or dedication without its content stated",
-   "repetition instructions as for any mantra: 'again', 'keep saying it'"
-  ],
-  "not_this": [
-   {
-    "id": "semantic-satiation",
-    "why": "that repeats a known word until its meaning blurs; here the words never had a meaning the listener knew"
-   },
-   {
-    "id": "pre-agreement",
-    "why": "that openly asks the listener to accept content before hearing it; here nothing is asked, and the words themselves keep the content hidden"
-   },
-   {
-    "id": "low-ball",
-    "why": "revealing a weightier meaning after the listener has said the phrase is low-ball; label both when the meaning comes afterwards"
-   },
-   {
-    "id": "in-group-language",
-    "why": "that uses words shared within a group, which members understand; here the listener does not understand them"
-   },
-   {
-    "id": "repeat-after-me",
-    "why": "that instructs the listener to say supplied words, any words; label this variant as well when the words cannot be understood"
-   }
-  ],
-  "detectable_from": "wording"
  },
  {
   "id": "repeat-after-me",
@@ -8186,7 +8193,7 @@
   "not_this": [
    {
     "id": "craving-framing",
-    "why": "need, craving or addiction words about the session, file or voice are the craving frame; label absence ache when a felt unease is tied to a named cue being missing. If the voice is the cue and only craving words are used ('you'll ache for it'), it is the craving frame"
+    "why": "a growing urge to come back, with nothing else stated, is the craving frame; label this entry when the cue's absence is said to bring a specific unpleasant feeling apart from wanting it back"
    },
    {
     "id": "phobia-of-leaving",
@@ -8194,7 +8201,7 @@
    },
    {
     "id": "punishment",
-    "why": "punishment follows a named lapse of the listener's; absence ache follows only from the cue being gone"
+    "why": "ask whether the discomfort would start if the cue vanished while the listener did everything asked: if yes, it is this entry; if it depends on skipping or resisting a required act, it is punishment"
    },
    {
     "id": "negative-reinforcement",
@@ -8503,6 +8510,10 @@
    {
     "id": "phobia-of-leaving",
     "why": "fear of leaving attaches dread to stopping the relationship or practice, not to one specified response"
+   },
+   {
+    "id": "absence-ache",
+    "why": "that is discomfort from a cue being absent, whatever the listener does; punishment depends on something the listener did or failed to do"
    }
   ],
   "detectable_from": "wording"
@@ -10659,7 +10670,8 @@
    "'doctors', 'psychologists', 'researchers', 'experts' as the subject of a claim",
    "'for centuries', 'ancient', 'traditional', 'monks have long'",
    "a named expert, school or institution cited in support",
-   "technical vocabulary (brainwaves, neurons, the nervous system) used as backing"
+   "technical vocabulary (brainwaves, neurons, the nervous system) used as backing",
+   "the speaker as a go-between: 'I only pass on what ... wants', 'this comes from above me'"
   ],
   "not_this": [
    {
@@ -10673,37 +10685,6 @@
    {
     "id": "social-proof",
     "why": "social proof cites many ordinary peers, not an expert or a body of knowledge"
-   }
-  ],
-  "detectable_from": "wording"
- },
- {
-  "id": "higher-power-voice",
-  "kind": "variant",
-  "parent": "borrowed-authority",
-  "name": "Speaking for a higher power",
-  "aliases": [
-   "Relayed authority"
-  ],
-  "summary": "Present the instructions as passed on from a higher, benevolent power that the speaker only serves.",
-  "cues": [
-   "the speaker as messenger: 'I only pass on', 'I am just the voice', 'I serve', 'it isn't me who decides'",
-   "a higher power named or described (a guide, a plan, a designer, a goddess, 'the one above me') as the source of the instructions",
-   "'it wants', 'it asks', 'it was meant for you' with the higher power as subject",
-   "the power described as kind, wise or caring toward the listener"
-  ],
-  "not_this": [
-   {
-    "id": "authority",
-    "why": "authority is the speaker's own standing ('trust me', 'I know'); here the speaker disclaims standing and points upward"
-   },
-   {
-    "id": "role-assignment",
-    "why": "that tells the listener what role they hold; this says where the speaker's instructions come from"
-   },
-   {
-    "id": "prestige-framing",
-    "why": "that praises the strength of the method or recording; this credits the instructions to a power above the speaker"
    }
   ],
   "detectable_from": "wording"
@@ -11056,6 +11037,46 @@
    {
     "id": "testimonial",
     "why": "a testimonial is an earlier listener's report of a finished result, offered as evidence; a model is shown in the act"
+   }
+  ],
+  "detectable_from": "passage"
+ },
+ {
+  "id": "vicarious-punishment",
+  "kind": "variant",
+  "parent": "modeling",
+  "name": "Vicarious punishment",
+  "aliases": [
+   "shown punishment"
+  ],
+  "summary": "Show another person suffering a consequence for not complying or for a lapse, so the listener learns the rule by watching.",
+  "cues": [
+   "a third person, or unnamed others, shown failing to comply, resisting or breaking a rule",
+   "an unpleasant consequence for that person stated right after the lapse: 'and then', 'so she', 'by the end'",
+   "warning framing aimed at the listener: 'don't be like', 'you saw what happened to', 'learn from'",
+   "no reward shown for the person in the passage",
+   "no consequence applied to the listener in the passage"
+  ],
+  "not_this": [
+   {
+    "id": "modeling",
+    "why": "label the parent when the person shown is rewarded for the wanted response; label this when they are shown paying for a lapse"
+   },
+   {
+    "id": "punishment",
+    "why": "that applies the consequence to the listener; here it falls on someone the listener only watches"
+   },
+   {
+    "id": "fear-then-relief",
+    "why": "that raises an alarm, removes it and places a request in the relief; here the consequence stays with the other person and nothing is relieved"
+   },
+   {
+    "id": "social-proof",
+    "why": "that reports what other people do as a guide; when what is reported is a penalty others suffered for not complying, it is this"
+   },
+   {
+    "id": "phobia-of-leaving",
+    "why": "that tells the listener what will happen to them if they leave; this shows it having happened to someone else"
    }
   ],
   "detectable_from": "passage"
@@ -11932,6 +11953,50 @@
    }
   ],
   "detectable_from": "wording"
+ },
+ {
+  "id": "credit-the-listener",
+  "kind": "unit",
+  "parent": "framing",
+  "name": "Credit the listener",
+  "aliases": [
+   "it came from you"
+  ],
+  "summary": "Supply specific content yourself, then say the listener came up with it.",
+  "cues": [
+   "'you made', 'you created', 'your mind came up with', 'your imagination built' applied to something the speaker just described",
+   "a detail supplied by the speaker followed by a possessive credit: 'that's your lantern', 'your own rule'",
+   "a rule, instruction or note in the speaker's wording said to have been written or chosen by the listener",
+   "a first-person line in the listener's voice claiming authorship: 'I thought of this myself'",
+   "no earlier prompt for the listener to supply the content, and no statement about what they will remember"
+  ],
+  "not_this": [
+   {
+    "id": "source-amnesia",
+    "why": "that claims what the listener will remember or believe about the source afterward; this credits the listener now and makes no memory claim"
+   },
+   {
+    "id": "symptom-utilization",
+    "why": "that builds on content the listener really supplied; this credits them with content the speaker supplied"
+   },
+   {
+    "id": "desire-attribution",
+    "why": "that claims the listener wants the response; this claims the listener authored a specific image, rule or phrase"
+   },
+   {
+    "id": "inner-voice",
+    "why": "that says the speaker's voice is becoming the listener's thoughts in general; this credits one specific piece of content to the listener"
+   },
+   {
+    "id": "choice-as-ownership",
+    "why": "that points at a real choice the listener made as proof of what they want; this credits them with making content they did not make"
+   },
+   {
+    "id": "permissive-suggestion",
+    "why": "leaving the listener free to pick their own image ('whatever place comes to mind') hands the content to them, and calling it theirs is then accurate; that is not this"
+   }
+  ],
+  "detectable_from": "passage"
  },
  {
   "id": "convincer",
@@ -12830,6 +12895,10 @@
    {
     "id": "inner-voice",
     "why": "suggests the speaker's voice becomes the listener's thinking voice from now on; source amnesia concerns the origin of one suggested idea"
+   },
+   {
+    "id": "credit-the-listener",
+    "why": "that credits the listener with coming up with something the speaker supplied and says nothing about memory; this entry is a claim about what the listener will remember or believe about the source afterward"
    }
   ],
   "detectable_from": "wording"
@@ -13424,7 +13493,8 @@
    "'your thoughts' + 'my words' in the same sentence",
    "'inside your head' / 'the voice you think with'",
    "'you won't hear me as me' / 'as if you had thought it yourself'",
-   "'my words sound like your own thinking'"
+   "'my words sound like your own thinking'",
+   "a claim that the listener's own inner voice now sounds different: 'your thoughts come out softer now'"
   ],
   "not_this": [
    {
@@ -13442,45 +13512,6 @@
    {
     "id": "thought-replacement",
     "why": "thought replacement swaps one thought for another; this changes whose voice thinks"
-   }
-  ],
-  "detectable_from": "wording"
- },
- {
-  "id": "changed-inner-voice",
-  "kind": "variant",
-  "parent": "inner-voice",
-  "name": "Changed inner voice",
-  "aliases": [
-   "Retuning the inner voice"
-  ],
-  "summary": "Suggest that the listener's own inner voice now sounds different, so every later thought arrives in that voice.",
-  "cues": [
-   "'your inner voice', 'the voice you think in', 'your thoughts sound' with a new quality: 'softer', 'higher', 'slower', 'like mine'",
-   "an instruction to think a word or sentence and notice how it sounds",
-   "'every thought', 'from now on your thoughts', with the sound of the voice, not the content, as what changes",
-   "a dare to hear the old voice: 'try to think in your old voice', 'no matter how hard you try'"
-  ],
-  "not_this": [
-   {
-    "id": "thought-replacement",
-    "why": "that swaps the content of a thought; this changes how all thoughts sound, whatever their content"
-   },
-   {
-    "id": "first-person-scripting",
-    "why": "that supplies 'I' lines for the listener to think; this changes the voice any thought is heard in"
-   },
-   {
-    "id": "alter-persona",
-    "why": "that installs a separate self switched in by a cue; a changed inner voice is the listener's one voice, retuned"
-   },
-   {
-    "id": "positive-hallucination",
-    "why": "that has the listener hear an outside sound that is not there; this changes the sound of their own thinking"
-   },
-   {
-    "id": "challenge-suggestion",
-    "why": "the dare to find the old voice is a challenge; label it as well when the listener is told to try and fail"
    }
   ],
   "detectable_from": "wording"
@@ -14285,7 +14316,7 @@
    },
    {
     "id": "absence-ache",
-    "why": "that attaches a bad feeling to an arbitrary cue being absent; the craving frame describes wanting the content or the voice"
+    "why": "that names a specific unpleasant feeling for when a cue is absent; a growing urge to return, by itself, is this entry"
    }
   ],
   "detectable_from": "wording"
@@ -15261,6 +15292,46 @@
    {
     "id": "numbered-rules",
     "why": "numbers that each name a rule or law are numbered rules; a counted passage counts through a sequence"
+   }
+  ],
+  "detectable_from": "passage"
+ },
+ {
+  "id": "borrowed-form",
+  "kind": "unit",
+  "parent": "rhetoric-sound",
+  "name": "Borrowed form",
+  "aliases": [
+   "borrowed ritual"
+  ],
+  "summary": "Keep the shape of a pattern the listener already knows, such as a pledge, a prayer, a folktale or a broadcast, and put the session's content into it.",
+  "cues": [
+   "a recognizable opening formula from a known form: 'and now the forecast', 'I pledge', 'once upon a time', 'goodnight to'",
+   "the original's fixed structure kept (a set sequence, a call and response, a list of greetings) with session words in the slots",
+   "stock phrases from the source left intact around substituted content",
+   "a stage direction or line naming the form or tune being followed",
+   "the form held across several lines, not a single passing allusion"
+  ],
+  "not_this": [
+   {
+    "id": "symbolic-ritual",
+    "why": "that has the listener perform an act that marks a change; this copies the wording of a known pattern, and a ceremony with no recoverable source wording is not this"
+   },
+   {
+    "id": "habit-cue",
+    "why": "that ties a new behavior to a daily routine as its trigger; this uses a familiar form to carry content within the session"
+   },
+   {
+    "id": "parallelism",
+    "why": "that repeats a grammatical shape the writer made up; when the shape is recognizably taken from an outside form, it is this, and both can apply"
+   },
+   {
+    "id": "story-frame-structure",
+    "why": "that sets the session inside a fictional scene; this borrows a known text pattern, not a place or plot"
+   },
+   {
+    "id": "metaphor",
+    "why": "that tells something whose structure the listener maps onto their own situation; here the content is stated plainly and the form only carries it"
    }
   ],
   "detectable_from": "passage"

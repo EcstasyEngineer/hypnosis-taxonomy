@@ -1690,7 +1690,7 @@ A suggestion about the exit, given before the exit: waking is made to depend on 
 
 > If anything needs your attention, you wake at once. Otherwise you stay under until the task is done and I tell you to come back.
 
-**Spot it by:** 'until I say', 'until I wake you', 'until you hear', 'not before' attached to waking or coming up; 'you cannot wake', 'you can't come up', 'no way out', 'locked in', 'held here'; 'only my voice can wake you', 'only when I count', 'only I can bring you back'; 'you stay in trance until' followed by a task, a count, a word or the end of the session; 'trying to wake only takes you deeper'; a wake condition stated in the induction, deepening or suggestion section, well before the emergence section.
+**Spot it by:** 'until I say', 'until I wake you', 'until you hear', 'not before' attached to waking or coming up; 'you cannot wake', 'you can't come up', 'no way out', 'locked in', 'held here'; 'only my voice can wake you', 'only when I count', 'only I can bring you back'; 'you stay in trance until' followed by a task, a count, a word or the end of the session; 'trying to wake only takes you deeper'; a wake condition stated in the induction, deepening or suggestion section, well before the emergence section; a timer, alarm or stated clock time as the condition: 'when the alarm sounds, you wake'.
 
 **Not to be confused with:** Partial wake (that returns eyes, movement or speech while trance continues; this returns nothing and makes the full wake depend on a condition); Eyelid lock (that locks one movement and stages a test of it; this locks the state and usually stages no test); Fear of leaving (that attaches dread to stopping; a conditional wake asserts the listener cannot stop yet, with no threat attached).
 
@@ -3938,7 +3938,7 @@ Wording that sounds as if it should make sense but resists being worked out, fol
 
 > The thought you were about to think is not the thought you think it was, and as it slips away, you can simply rest.
 
-**Spot it by:** one word repeated in shifting senses within a sentence (know, think, part, right); long sentence with nested clauses that does not resolve to a clear claim; short plain imperative directly after a dense passage; 'it doesn't matter', 'you don't need to work it out', 'just let ...' closing the passage; mixed tenses, directions or negations in one sentence.
+**Spot it by:** one word repeated in shifting senses within a sentence (know, think, part, right); long sentence with nested clauses that does not resolve to a clear claim; short plain imperative directly after a dense passage; 'it doesn't matter', 'you don't need to work it out', 'just let ...' closing the passage; mixed tenses, directions or negations in one sentence; a count whose direction has been tied to depth and is then reversed or mixed, so the listener loses track of which way is down.
 
 **Not to be confused with:** Cognitive overload (overload is too much to track; confusion is content that will not resolve); Confusion induction (that is a whole induction built on this device; this is the device wherever it appears); Disrupt then reframe (that is one odd phrase plus a reframe in a request; this is a sustained passage plus a suggestion).
 
@@ -4896,7 +4896,7 @@ The story's main character is addressed as 'you', so there is no separate charac
 
 **Spot it by:** 'you' as subject of narrative action verbs in a fictional setting: 'you walk', 'you open', 'you turn'; other characters speaking to or acting on 'you'; events that change the situation: 'the door opens', 'then', 'suddenly', 'when you turn back'; a role, errand or goal given to 'you' inside the story: 'you have come to', 'you are the new apprentice'; decisions and reactions narrated as story facts: 'you decide', 'you find yourself answering'.
 
-**Not to be confused with:** Direct address (that is any use of 'you'; this needs a story in which 'you' is the protagonist); Guided imagery (that places 'you' in a scene to notice things; this has plot, other characters and events happening to 'you'); Immersive story (that marks sustained plotted narration in any person; this marks the point of view, and a long second-person story takes both); Direct suggestion (that tells the real listener what to do or feel now, outside any story world); Character identification (A story can assign actions to 'you' without offering another character's viewpoint or inviting the listener to share that character's experience.).
+**Not to be confused with:** Direct address (that is any use of 'you'; this needs a story in which 'you' is the protagonist); Guided imagery (that places 'you' in a scene to notice things; this has plot, other characters and events happening to 'you'); Immersive story (that marks sustained plotted narration in any person; this marks the point of view, and a long second-person story takes both); Direct suggestion (that tells the real listener what to do or feel now, outside any story world); Character identification (A story can assign actions to 'you' without offering another character's viewpoint or inviting the listener to share that character's experience.); Guide in character (that is the speaker stepping into the scene and directing from inside it; this entry is about whose actions are narrated).
 
 **Evidence:** practitioner-lore. Self-referent wording aids memory and second-person text can raise reported immersion in reading studies, but results are mixed and nothing tests it against third-person stories in hypnosis.
 
@@ -5141,6 +5141,31 @@ The first step takes something inside the listener (a worry, a doubt, a habit, a
 **Intent:** dissociation, changed belief, a feeling.
 
 **Why it works:** Cognitive decoupling, Event segmentation theory, Self-perception theory.
+
+
+### Guide in character *(unit)*
+
+Also called: speaker inside the story.
+
+The speaker stops describing the scene from outside and appears in it: walking across the room, sitting down beside the listener, handing over an object, taking the listener's hand. From that position the speaker goes on directing, so the next instruction comes from someone standing in the scene rather than from a voice above it. Two things are needed: an action by the speaker inside the scene, and direction given from there. It can take up only two lines of a longer scene. It differs from second-person narration, which says whose actions are narrated, in saying where the instructions come from. A character in a story who turns outward to address the audience is the reverse move and is not this.
+
+**How:** Describe the scene first, then bring yourself into it with one plain physical action in the first person: I step out, I sit down, I hand you. Give the next instruction straight after, tied to that action, so the listener feels it coming from someone close by. Keep the figure consistent with how you have spoken so far; a sudden change of manner breaks the scene. Touch and closeness carry weight here, so keep them to what the listener has agreed to. When the scene ends, step back out the same way you came in.
+
+> I step out from between the shelves and put a small brass key in your palm. Close your fingers around it. Now breathe out slowly while I turn you toward the door.
+
+> I sit down on the bench beside you and point at the water. Watch the ripples where I'm pointing, and let each one slow your breathing a little more.
+
+> I take your hand at the top of the stairs. Step down with me now, one stair for every breath, and don't hurry.
+
+**Spot it by:** the speaker ('I') as subject of a physical action inside the imagined place: 'I walk over', 'I sit beside you', 'I open the door'; an object handed over or a touch given by the speaker within the scene: 'I place it in your hand', 'I take your hand'; the speaker's position in the scene named: 'I'm standing by the window', 'here beside you', 'behind you now'; an instruction that follows from that position, often in the same sentence: 'as I hold the door, step through'; the speaker shown in a role in the scene (guide, keeper, teacher) while still giving the session's instructions.
+
+**Not to be confused with:** Second-person narration (that marks 'you' as the protagonist of the story; label this as well only when the speaker also acts inside the scene and directs from there); Story frame (that sets the whole session inside a scene; a frame where the speaker only narrates is the story frame alone, and this marks the lines where the speaker acts in the scene and directs from that spot); Character identification (that has the listener take on a character's point of view; here it is the speaker who becomes a figure in the scene); My friend John (that aims the instructions at a third person for the listener to follow; here the speaker, as a figure in the scene, instructs the listener directly); Guided imagery (that tells the listener what to notice from outside the scene; once the speaker appears in it, acts, and directs from there, it is this).
+
+**Evidence:** practitioner-lore. Common in guided scenes in recorded scripts; nothing compares instructions given from inside a scene with the same instructions given from outside it.
+
+**Intent:** absorbed attention, vivid imagery, attachment to the speaker.
+
+**Why it works:** Narrative transportation, Parasocial interaction, Suspension of disbelief.
 
 
 ## Dissociation and parts
@@ -5591,7 +5616,7 @@ A drill is a block of repeated cue-response-reset cycles inside a single session
 
 Also called: mantra repetition, chant, repeated phrase, looped phrase.
 
-A mantra is a short phrase with fixed wording, or a fixed set of two to four short lines cycled in the same order, repeated in a sustained block or dense clusters, beyond a few repetitions for emphasis. The fixed phrase and its recurrence are the device; it can carry a suggestion or serve as an attention focus. A repeated phrase used to induce trance may also be a repetition induction. A refrain returns at wider intervals, while immediate repetition (epizeuxis) can be brief emphasis rather than a sustained block. Ordinary suggestion repetition may vary the wording and need not form a repeated phrase.
+A mantra is a short phrase with fixed wording, or a fixed set of two to four short lines cycled in the same order, repeated in a sustained block or dense clusters, beyond a few repetitions for emphasis. The fixed phrase and its recurrence are the device; it can carry a suggestion or serve as an attention focus. A repeated phrase used to induce trance may also be a repetition induction. A refrain returns at wider intervals, while immediate repetition (epizeuxis) can be brief emphasis rather than a sustained block. Ordinary suggestion repetition may vary the wording and need not form a repeated phrase. The words need not be understood: a mantra in a language or coinage the listener cannot read still counts, and commits them to a meaning only the speaker holds.
 
 **How:** Keep the phrase under about eight words, rhythmic, and easy to say on one breath. Fix the wording and do not vary it. Introduce it once, slowly, then repeat it in a block of at least five; later blocks can be longer or layered under other speech. Decide who voices it: if the listener is to join in, say so, and say whether aloud or silently. It fails when the phrase is long, changes between repetitions, or is repeated too few times to set a rhythm.
 
@@ -5601,7 +5626,7 @@ A mantra is a short phrase with fixed wording, or a fixed set of two to four sho
 
 > Repeat it with me, silently, on every breath out: I listen, I relax. I listen, I relax. I listen, I relax. I listen, I relax.
 
-**Spot it by:** the same short fixed phrase, or the same few short lines in the same order, repeated as a sustained block, typically five or more times; one identical line recurring densely within a passage; 'your mantra', 'chant', 'keep repeating', 'over and over'; repeated lines set as their own block or list; stage directions such as [mantra loops under voice] or [x10].
+**Spot it by:** the same short fixed phrase, or the same few short lines in the same order, repeated as a sustained block, typically five or more times; one identical line recurring densely within a passage; 'your mantra', 'chant', 'keep repeating', 'over and over'; repeated lines set as their own block or list; stage directions such as [mantra loops under voice] or [x10]; a recited phrase in words with no stated meaning: 'you don't need to know what it means'.
 
 **Not to be confused with:** Repetition induction (uses sustained repetition to lead into trance; label mantra as well when the same short fixed phrase forms a sustained repeated block); Epizeuxis (one word or short phrase said back to back inside ordinary prose; a mantra is a whole line, or a fixed set of two to four, repeated five or more times as a block. A passage takes one of the two); Refrain (one fixed line that comes back three or more times with other text between; a mantra is a dense block with nothing between); Suggestion repetition (the same idea in different words, or the same words only two to four times; a block of five or more identical lines is a mantra and does not take that label as well); Repeat after me (instructs the listener to say supplied words, even once; a mantra is the repeated phrase, whoever voices it, and both labels can apply); Drill (a drill fires a cue, gets the response and resets, round after round; when the repeated lines are those rounds, label the drill and not a mantra); Anaphora (lines that share an opening and then differ; identical whole lines are a mantra); Rhyme (a line repeated word for word is not rhyme, alliteration or meter; label a sound device only when it is inside the phrase itself).
 
@@ -5610,33 +5635,6 @@ A mantra is a short phrase with fixed wording, or a fixed set of two to four sho
 **Intent:** absorbed attention, remembering the suggestion.
 
 **Why it works:** Cognitive fluency of rhyme (rhyme-as-reason), Cognitive load, Habituation, Illusory truth effect, Mere-exposure effect, Processing fluency.
-
-
-#### Mantra in unknown words *(variant)*
-
-Also called: Opaque mantra.
-
-The listener repeats a phrase in a language they do not know, in invented words, or in words whose meaning is withheld until after they have said them. They have spoken a commitment whose content they cannot check, agree with or refuse, and the speaker alone says what it means. It is a mantra in which not understanding is the point. It differs from semantic satiation, which repeats a known word until its meaning blurs; from pre-agreement, which openly asks the listener to accept content in advance; and from low-ball, the later step of revealing a meaning after the listener has said the words.
-
-**How:** Give a short phrase in unfamiliar sounds, set off clearly, and have the listener repeat it many times, aloud or silently. Say that it means something without saying what, or explain it only after the repetitions. The device works by keeping the meaning from the listener, so the honest version gives the translation before the first repetition.
-
-> Repeat after me: 'Ama vesh tolu.' Again. You don't need to know what it means. Your mouth knows.
-
-> Say these old words silently with each breath: 'sena ru, sena ru.' Later I'll tell you what you have been promising.
-
-> The phrase is in a language you have never learned, and still it settles a little deeper each time you say it.
-
-**Spot it by:** a phrase in foreign-sounding or invented words that the listener is told to repeat; 'you don't need to know what it means', 'its meaning will come later', 'only I know what it says'; the meaning given only after the repetitions, or never; the phrase called a promise, vow or dedication without its content stated; repetition instructions as for any mantra: 'again', 'keep saying it'.
-
-**Not to be confused with:** Semantic satiation (that repeats a known word until its meaning blurs; here the words never had a meaning the listener knew); Advance agreement (that openly asks the listener to accept content before hearing it; here nothing is asked, and the words themselves keep the content hidden); Low-ball (revealing a weightier meaning after the listener has said the phrase is low-ball; label both when the meaning comes afterwards); In-group language (that uses words shared within a group, which members understand; here the listener does not understand them); Repeat after me (that instructs the listener to say supplied words, any words; label this variant as well when the words cannot be understood).
-
-**Evidence:** practitioner-lore. Saying something aloud tends to strengthen commitment to it, but that work concerns statements people understand. Commitment to words the speaker cannot understand has not been studied.
-
-**Intent:** going along further, attachment to the speaker.
-
-**Why it works:** Commitment and consistency, Epistemic vigilance, Low-ball.
-
-**Consent:** The listener commits to words they cannot read, so they cannot refuse what the words say. Give the meaning before the first repetition, and do not use it to have the listener promise something they would refuse if they understood it.
 
 
 ### Repeat after me *(unit)*
@@ -5911,7 +5909,7 @@ The writer picks a cue (a colour, a word, an object, a sound) and attaches a bad
 
 **Spot it by:** a bad feeling ('uneasy', 'empty', 'hollow', 'wrong', 'off', 'restless') tied to a cue being absent: 'without', 'when there is no', 'when you can't see or hear'; a named, arbitrary cue (a colour, object, word or sound) as the thing whose absence is felt; 'something missing', 'something's not right' lasting until the cue returns; relief stated when the cue is back ('it settles', 'it lifts'); no lapse or act of the listener's named as the cause of the bad feeling.
 
-**Not to be confused with:** Craving frame (need, craving or addiction words about the session, file or voice are the craving frame; label absence ache when a felt unease is tied to a named cue being missing. If the voice is the cue and only craving words are used ('you'll ache for it'), it is the craving frame); Fear of leaving (that attaches dread to stopping, leaving or deleting; absence ache attaches unease to a cue being missing on an ordinary day, with no exit involved); Punishment (punishment follows a named lapse of the listener's; absence ache follows only from the cue being gone); Negative reinforcement (that needs an unpleasant state already present and a response of the listener's that ends it; label absence ache for the line attaching the bad feeling to the missing cue. If a later line says an act of the listener's ends it, that line is negative reinforcement); Deprivation (deprivation withholds a reward in advance to raise its value and says nothing about how the absence feels; absence ache suggests that the absence itself hurts); Pleasure pairing (that attaches pleasure to the cue being present; this attaches a bad feeling to its being absent. Both on one cue in one passage is the two-sided anchor).
+**Not to be confused with:** Craving frame (a growing urge to come back, with nothing else stated, is the craving frame; label this entry when the cue's absence is said to bring a specific unpleasant feeling apart from wanting it back); Fear of leaving (that attaches dread to stopping, leaving or deleting; absence ache attaches unease to a cue being missing on an ordinary day, with no exit involved); Punishment (ask whether the discomfort would start if the cue vanished while the listener did everything asked: if yes, it is this entry; if it depends on skipping or resisting a required act, it is punishment); Negative reinforcement (that needs an unpleasant state already present and a response of the listener's that ends it; label absence ache for the line attaching the bad feeling to the missing cue. If a later line says an act of the listener's ends it, that line is negative reinforcement); Deprivation (deprivation withholds a reward in advance to raise its value and says nothing about how the absence feels; absence ache suggests that the absence itself hurts); Pleasure pairing (that attaches pleasure to the cue being present; this attaches a bad feeling to its being absent. Both on one cue in one passage is the two-sided anchor).
 
 **Evidence:** practitioner-lore. Behavioural research describes distress when an expected reward fails to arrive, but attaching an ache to a cue's absence by verbal suggestion has not been studied. Any effect is most likely through expectancy, and how long it lasts is unknown.
 
@@ -6143,7 +6141,7 @@ Punishment is a consequence that reduces the response it follows. In its plain f
 
 **Spot it by:** 'if you ..., then' followed by an unpleasant consequence; 'you will be corrected', 'there are consequences', 'you'll regret'; extra work added after a named lapse: 'do it again', assigned lines or chores (nothing the listener holds is taken away); suggested unpleasant sensation tied to a named lapse; scolding after a lapse: 'no', 'bad', 'wrong', 'I'm disappointed'.
 
-**Not to be confused with:** Negative reinforcement (negative reinforcement increases a response by ending something unpleasant; punishment decreases a response by adding it); Differential reinforcement (there the unwanted response only goes unrewarded; punishment adds something unpleasant for it); Humiliation (humiliation uses shame as emotional charge and need not be contingent on any lapse); Fear of leaving (fear of leaving attaches dread to stopping the relationship or practice, not to one specified response).
+**Not to be confused with:** Negative reinforcement (negative reinforcement increases a response by ending something unpleasant; punishment decreases a response by adding it); Differential reinforcement (there the unwanted response only goes unrewarded; punishment adds something unpleasant for it); Humiliation (humiliation uses shame as emotional charge and need not be contingent on any lapse); Fear of leaving (fear of leaving attaches dread to stopping the relationship or practice, not to one specified response); Absence ache (that is discomfort from a cue being absent, whatever the listener does; punishment depends on something the listener did or failed to do).
 
 **Evidence:** experimental. Punishment suppresses behavior in controlled studies, but with known side effects (avoidance, emotional responding, recovery when it stops); suggested or self-applied punishment from a script is unstudied. Tested in another setting (persuasion, learning or memory research) and borrowed. Source: Azrin & Holz, Punishment, in Honig (ed.), Operant Behavior: Areas of Research and Application (1966).
 
@@ -7749,7 +7747,7 @@ Authority is any statement or stance that sets up the speaker's standing: traini
 
 Also called: science says, studies show, appeal to tradition, appeal to authority, expert citation.
 
-Borrowed authority supports a claim by pointing to a source outside the speaker: research, medicine, an old practice, a named figure. The source does the persuading; the speaker only reports it. It differs from authority, where the standing is the speaker's own, and from giving a reason, where any 'because' clause will do whether or not a source is named.
+Borrowed authority supports a claim by pointing to a source outside the speaker: research, medicine, an old practice, a named figure. The source does the persuading; the speaker only reports it. It differs from authority, where the standing is the speaker's own, and from giving a reason, where any 'because' clause will do whether or not a source is named. It also covers the messenger form: the speaker presents their instructions as passed on from a higher power they only serve.
 
 **How:** Use one citation, in the pre-talk, attached to the specific response you are about to ask for. Be accurate and proportionate: 'relaxation slows the heart rate' can be said plainly; claims about the unconscious mind cannot. A vague 'studies show' is weaker than a concrete, true statement and is easy for a skeptical listener to dismiss. Avoid it in deep trance, where citations invite analysis.
 
@@ -7759,7 +7757,7 @@ Borrowed authority supports a claim by pointing to a source outside the speaker:
 
 > Researchers who study attention say it narrows when you give it one thing to hold. So give it my voice.
 
-**Spot it by:** 'studies show', 'research shows', 'science tells us', 'it's been proven'; 'doctors', 'psychologists', 'researchers', 'experts' as the subject of a claim; 'for centuries', 'ancient', 'traditional', 'monks have long'; a named expert, school or institution cited in support; technical vocabulary (brainwaves, neurons, the nervous system) used as backing.
+**Spot it by:** 'studies show', 'research shows', 'science tells us', 'it's been proven'; 'doctors', 'psychologists', 'researchers', 'experts' as the subject of a claim; 'for centuries', 'ancient', 'traditional', 'monks have long'; a named expert, school or institution cited in support; technical vocabulary (brainwaves, neurons, the nervous system) used as backing; the speaker as a go-between: 'I only pass on what ... wants', 'this comes from above me'.
 
 **Not to be confused with:** Authority (authority is the speaker's own expertise or role, not an outside source); Giving a reason (reason-giving attaches any 'because'; borrowed authority needs a cited source); Social proof (social proof cites many ordinary peers, not an expert or a body of knowledge).
 
@@ -7770,31 +7768,6 @@ Borrowed authority supports a claim by pointing to a source outside the speaker:
 **Why it works:** Authority principle, Elaboration likelihood model, Epistemic trust, Placebo effect, Trust calibration.
 
 **Consent:** Citing science or experts that do not support the claim is deception; cite only what is true.
-
-
-#### Speaking for a higher power *(variant)*
-
-Also called: Relayed authority.
-
-The speaker claims no standing of their own: what they say comes from something above them, such as a guide, a plan, a goddess or 'the one who sent me', and they are only its messenger. To refuse the instruction is to refuse the higher power. It is borrowed authority in which the source is not science, tradition or an expert but a power the listener cannot question or check. It differs from authority, where the speaker's own standing does the work, and from role assignment, which defines the listener's role rather than where the speaker's words come from.
-
-**How:** Name or describe the higher power once, early, and make it kind: it wants good things for the listener. Place the speaker below it ('I only carry its words'). Then credit key instructions to it: 'it asks that you', 'this was meant for you'. Keep the speaker modest; the more the speaker claims for themselves, the more it reads as plain authority.
-
-> I don't decide these things. I only pass on what the Gardener wants for you, and the Gardener wants you rested.
-
-> These words were given to me for you. I am just the voice they travel through.
-
-> The plan has a place for you. My part is only to tell you the next step.
-
-**Spot it by:** the speaker as messenger: 'I only pass on', 'I am just the voice', 'I serve', 'it isn't me who decides'; a higher power named or described (a guide, a plan, a designer, a goddess, 'the one above me') as the source of the instructions; 'it wants', 'it asks', 'it was meant for you' with the higher power as subject; the power described as kind, wise or caring toward the listener.
-
-**Not to be confused with:** Authority (authority is the speaker's own standing ('trust me', 'I know'); here the speaker disclaims standing and points upward); Role assignment (that tells the listener what role they hold; this says where the speaker's instructions come from); Potency claim (that praises the strength of the method or recording; this credits the instructions to a power above the speaker).
-
-**Evidence:** practitioner-lore. Leaders of high-demand groups are often described as speaking for a higher power, but the device has not been studied in scripts, and its effect likely depends on whether the listener already believes in such a power.
-
-**Intent:** accepting without arguing, doing what is asked now.
-
-**Why it works:** Authority principle, Epistemic trust.
 
 
 ### Liking *(unit)*
@@ -8015,7 +7988,7 @@ In-group language is unity carried by vocabulary. The script uses terms of art, 
 
 Also called: vicarious learning, observational learning, demonstration, vicarious reinforcement, showing a model.
 
-The script presents a model: one person who performs the response, and what they get for it. The listener is given no instruction; they watch, and the shown consequence does the persuading. It differs from social proof, which reports that many people do something, in showing one performance and its outcome. It differs from My friend John, where the third person is a channel for live suggestions the listener carries out as they are given. Modeling here is the social-learning sense; the NLP use of the word, copying an expert's strategy, is a different thing.
+The script presents a model: one person who performs the response, and what they get for it. The listener is given no instruction; they watch, and the shown consequence does the persuading. It differs from social proof, which reports that many people do something, in showing one performance and its outcome. It differs from My friend John, where the third person is a channel for live suggestions the listener carries out as they are given. Modeling here is the social-learning sense; the NLP use of the word, copying an expert's strategy, is a different thing. Its named variant, vicarious punishment, shows the other person losing out instead.
 
 **How:** Choose a model the listener can see themselves in, close to them in age, doubts and starting point. Show the response in concrete steps, including a moment of hesitation that the model gets past, then show the reward clearly and at once. Leave out 'and you will too'; the comparison is the listener's to make. A model who succeeds too easily or is too unlike the listener is dismissed. In video or live work the model is an actual demonstration; in a script it is a described person. The modeled response can be a sound: a sigh, a moan or a whimper placed right after a line supplies the reaction the listener is meant to have.
 
@@ -8036,6 +8009,33 @@ The script presents a model: one person who performs the response, and what they
 **Why it works:** Character identification, Descriptive norms, Moral exemplification, Social learning theory, Social proof.
 
 **Consent:** The listener is not told that the model is there to be copied; a model presented as a real past listener should be one.
+
+
+#### Vicarious punishment *(variant)*
+
+Also called: shown punishment.
+
+The script presents someone else, named or unnamed, who broke a rule, resisted or slipped, and then shows what happened to them as a result. The listener is not punished and may not be told to do anything; they watch the consequence fall on the other person and draw the lesson. It is the mirror of modeling, where the person shown is rewarded. It differs from punishment, which falls on the listener, and from social proof, which reports what people do rather than what happened to someone who did not.
+
+**How:** Give the other person a clear lapse and a consequence that follows it closely, so the link is plain. Keep the consequence proportionate and concrete; a vague threat reads as bluster. The comparison with the listener is often left unstated, or made in one short line such as 'you don't need to learn it that way'. Do not mix in a reward for the same person, or the scene becomes ordinary modeling.
+
+> The last person who sat in this chair fought it the whole way. She left with a headache and nothing to show for it. You don't need to learn it that way.
+
+> He skipped the evening practice twice. The third night the calm wouldn't come at all, and he lay awake until dawn wishing he hadn't.
+
+> Everyone saw what happened to the new clerk who talked out of turn: sent to sort the back room, alone, for the rest of the week.
+
+**Spot it by:** a third person, or unnamed others, shown failing to comply, resisting or breaking a rule; an unpleasant consequence for that person stated right after the lapse: 'and then', 'so she', 'by the end'; warning framing aimed at the listener: 'don't be like', 'you saw what happened to', 'learn from'; no reward shown for the person in the passage; no consequence applied to the listener in the passage.
+
+**Not to be confused with:** Modeling (label the parent when the person shown is rewarded for the wanted response; label this when they are shown paying for a lapse); Punishment (that applies the consequence to the listener; here it falls on someone the listener only watches); Fear then relief (that raises an alarm, removes it and places a request in the relief; here the consequence stays with the other person and nothing is relieved); Social proof (that reports what other people do as a guide; when what is reported is a penalty others suffered for not complying, it is this); Fear of leaving (that tells the listener what will happen to them if they leave; this shows it having happened to someone else).
+
+**Evidence:** experimental. In Bandura's 1965 study, children who saw a model punished copied the model's behavior less than children who saw it rewarded or left alone, while still having learned it; a punished person who is only described in a recording has not been tested. Tested in another setting (persuasion, learning or memory research) and borrowed. Source: Bandura, Influence of models' reinforcement contingencies on the acquisition of imitative responses (1965).
+
+**Intent:** doing what is asked now, going along further.
+
+**Why it works:** Injunctive norms, Operant conditioning, Social learning theory.
+
+**Consent:** It works through fear of a consequence the listener only watches; keep the shown penalty proportionate, and do not use it to suggest that stopping or leaving the session brings harm.
 
 
 ## Expectation and framing
@@ -8633,6 +8633,33 @@ The writer says the listener will look, act and talk as usual, friends and famil
 **Why it works:** Confirmation bias, Diagnosticity, Epistemic vigilance.
 
 **Consent:** It removes the chance for friends, partners or a therapist to notice an unwanted change; use it only for changes the listener chose, and not together with secrecy about the session itself.
+
+
+### Credit the listener *(unit)*
+
+Also called: it came from you.
+
+The speaker provides an image, a rule, a phrase or a wish in their own words, and then credits the listener with having made it: your mind built that, that rule is yours, you wrote this. Nothing was asked of the listener first; the content arrived in the speaker's words. Memory is left alone: the script makes no claim about what the listener will remember or believe about the source later. It differs from source amnesia, which predicts that the source will be forgotten, and from using the listener's own material, where the content really did come from them.
+
+**How:** Describe the content in concrete detail first, so it is clearly yours. Then credit it in a short, matter-of-fact line: that's your lantern, you made it. Keep the credit specific to what you just supplied; a general claim about the listener's wishes is a different device. It reads most naturally where the listener has been imagining along, since they did build some picture. Do not combine it with a memory claim unless you also mean to use source amnesia.
+
+> Picture a small lantern with a green flame. That's your lantern. You made it, and it burns the way you decided it would.
+
+> Here is the rule you wrote for yourself: shoulders down every time the phone rings. Your rule, in your own handwriting.
+
+> A slow, low tune starts up somewhere in the back of your mind. Your mind chose that tune, and it knows why.
+
+**Spot it by:** 'you made', 'you created', 'your mind came up with', 'your imagination built' applied to something the speaker just described; a detail supplied by the speaker followed by a possessive credit: 'that's your lantern', 'your own rule'; a rule, instruction or note in the speaker's wording said to have been written or chosen by the listener; a first-person line in the listener's voice claiming authorship: 'I thought of this myself'; no earlier prompt for the listener to supply the content, and no statement about what they will remember.
+
+**Not to be confused with:** Source amnesia (that claims what the listener will remember or believe about the source afterward; this credits the listener now and makes no memory claim); Using the listener's own material (that builds on content the listener really supplied; this credits them with content the speaker supplied); It's what you want (that claims the listener wants the response; this claims the listener authored a specific image, rule or phrase); Inner-voice suggestion (that says the speaker's voice is becoming the listener's thoughts in general; this credits one specific piece of content to the listener); You chose this (that points at a real choice the listener made as proof of what they want; this credits them with making content they did not make); Permissive suggestion (leaving the listener free to pick their own image ('whatever place comes to mind') hands the content to them, and calling it theirs is then accurate; that is not this).
+
+**Evidence:** practitioner-lore. Research on source monitoring finds people can mistake imagined or suggested content for their own, but the scripted credit line itself has not been tested.
+
+**Intent:** changed belief, accepting without arguing.
+
+**Why it works:** Generation effect, Self-perception theory, Source-monitoring error.
+
+**Consent:** The line misstates where the content came from; use it where the listener has agreed to that kind of play with ownership, and not to pass off content they would refuse if it were offered as yours.
 
 
 ## Convincers and tests
@@ -9290,7 +9317,7 @@ A suggestion about where a suggested idea will seem to have come from. The conte
 
 **Spot it by:** 'feel like your own idea', 'your own choice', 'your own thought' said of a suggestion just given; 'you won't remember where the idea came from', 'you won't remember being told it'; 'as if you decided it yourself' said of a decision the script has just suggested; a prediction that the listener will later attribute the suggested thought or action to themselves rather than to the speaker.
 
-**Not to be confused with:** It was always so (says the trait was always there; source amnesia says a newly suggested idea will lose its origin or seem self-made); Amnesia suggestion (removes the content itself, not only its source); It's what you want (claims the listener wants the response now or already; source amnesia predicts how a suggested idea will be experienced later); You chose this (cites a choice the listener has already made as proof of wanting; source amnesia makes no appeal to a past choice); Inner-voice suggestion (suggests the speaker's voice becomes the listener's thinking voice from now on; source amnesia concerns the origin of one suggested idea).
+**Not to be confused with:** It was always so (says the trait was always there; source amnesia says a newly suggested idea will lose its origin or seem self-made); Amnesia suggestion (removes the content itself, not only its source); It's what you want (claims the listener wants the response now or already; source amnesia predicts how a suggested idea will be experienced later); You chose this (cites a choice the listener has already made as proof of wanting; source amnesia makes no appeal to a past choice); Inner-voice suggestion (suggests the speaker's voice becomes the listener's thinking voice from now on; source amnesia concerns the origin of one suggested idea); Credit the listener (that credits the listener with coming up with something the speaker supplied and says nothing about memory; this entry is a claim about what the listener will remember or believe about the source afterward).
 
 **Evidence:** practitioner-lore. Posthypnotic source amnesia for facts learned during hypnosis has been demonstrated experimentally. That does not establish that a scripted suggestion can make a newly suggested idea feel self-generated. Source: Frederick J. Evans and William A. Thorn, Two Types of Posthypnotic Amnesia: Recall Amnesia and Source Amnesia, International Journal of Clinical and Experimental Hypnosis (1966).
 
@@ -9726,7 +9753,7 @@ The script splits the listener's identity in time: an old self with the unwanted
 
 Also called: my voice becomes your thoughts, internal voice, voice in your head, internalized voice.
 
-A suggestion about the source of the listener's thoughts: the speaker's voice moves inside, blends with or replaces the inner voice. It differs from source amnesia, which only removes memory of where an idea came from, and from voice focus, which narrows attention onto the voice without moving it inside.
+A suggestion about the source of the listener's thoughts: the speaker's voice moves inside, blends with or replaces the inner voice. It differs from source amnesia, which only removes memory of where an idea came from, and from voice focus, which narrows attention onto the voice without moving it inside. A related form changes how the listener's own inner voice sounds (softer, higher, like the speaker's), so later thoughts arrive in that voice.
 
 **How:** Start by noticing the listener's own inner voice, then describe the speaker's voice coming closer, joining it, and speaking from the same place. Shift to first-person lines the listener can hear as their own. It lands after strong voice focus; it fails if introduced before the listener has attended to their inner voice at all.
 
@@ -9736,7 +9763,7 @@ A suggestion about the source of the listener's thoughts: the speaker's voice mo
 
 > My voice becomes your voice, and your voice says: I relax.
 
-**Spot it by:** 'my voice becomes your ...' (thoughts, inner voice, own voice); 'your thoughts' + 'my words' in the same sentence; 'inside your head' / 'the voice you think with'; 'you won't hear me as me' / 'as if you had thought it yourself'; 'my words sound like your own thinking'.
+**Spot it by:** 'my voice becomes your ...' (thoughts, inner voice, own voice); 'your thoughts' + 'my words' in the same sentence; 'inside your head' / 'the voice you think with'; 'you won't hear me as me' / 'as if you had thought it yourself'; 'my words sound like your own thinking'; a claim that the listener's own inner voice now sounds different: 'your thoughts come out softer now'.
 
 **Not to be confused with:** First-person suggestion (first-person suggestion writes the thoughts directly as 'I' lines; this entry is the claim, made in the second person, that the speaker's words are or become the listener's thoughts); Source amnesia (source amnesia removes the memory of the source; this suggests the speaker becomes the inner voice); Voice focus (voice focus narrows attention onto the voice without placing it inside); Thought replacement (thought replacement swaps one thought for another; this changes whose voice thinks).
 
@@ -9747,33 +9774,6 @@ A suggestion about the source of the listener's thoughts: the speaker's voice mo
 **Why it works:** Self-reference effect, Source-monitoring error.
 
 **Consent:** This device aims to make suggested content feel self-generated, so it should only be used where the listener has agreed to that blurring and it is bounded to the session or a scope.
-
-
-#### Changed inner voice *(variant)*
-
-Also called: Retuning the inner voice.
-
-Instead of placing particular words in the listener's head, the writer changes how the inner voice sounds: higher, softer, slower, sing-song, or like the speaker's. Whatever the listener thinks afterwards is heard in that voice. It is inner-voice suggestion in which the change is to the sound of thinking, not to whose words the thoughts are. It differs from thought replacement, which swaps one thought for another, and from an alternate persona, which installs a separate self switched in by cue. It is often sealed with a dare to think in the old voice, which only makes the listener listen for the new one.
-
-**How:** Describe the new voice by two or three concrete qualities: pitch, pace, warmth. Have the listener think a simple word or sentence and notice it in that voice. Then say it stays: 'every thought you have now'. A dare ('try to hear your old voice') works because checking means listening to the inner voice. Give the change an end or a way back, since the listener cannot step outside their own thinking to get away from it.
-
-> Think the word 'hello' to yourself, and notice it comes out softer now, slower, as if spoken across a quiet room.
-
-> Your thoughts have taken on my rhythm. Even this thought, the one you're having now, moves at my pace.
-
-> Try to find your old inner voice. Listen for it. And notice that the one doing the listening is the new voice.
-
-**Spot it by:** 'your inner voice', 'the voice you think in', 'your thoughts sound' with a new quality: 'softer', 'higher', 'slower', 'like mine'; an instruction to think a word or sentence and notice how it sounds; 'every thought', 'from now on your thoughts', with the sound of the voice, not the content, as what changes; a dare to hear the old voice: 'try to think in your old voice', 'no matter how hard you try'.
-
-**Not to be confused with:** Thought replacement (that swaps the content of a thought; this changes how all thoughts sound, whatever their content); First-person suggestion (that supplies 'I' lines for the listener to think; this changes the voice any thought is heard in); Persona (that installs a separate self switched in by a cue; a changed inner voice is the listener's one voice, retuned); Positive hallucination (that has the listener hear an outside sound that is not there; this changes the sound of their own thinking); Challenge suggestion (the dare to find the old voice is a challenge; label it as well when the listener is told to try and fail).
-
-**Evidence:** practitioner-lore. No study of the device. People differ widely in how much they experience inner speech, and some report little or none, so the suggestion will not fit every listener.
-
-**Intent:** changed perception, changed self-image.
-
-**Why it works:** Ironic process theory, Self-reference effect, Source-monitoring error.
-
-**Consent:** It aims to change how every thought sounds after the session; say so beforehand and give a clear way to restore the listener's own voice.
 
 
 ### Linking to values *(unit)*
@@ -10384,7 +10384,7 @@ The writer names the listener's wish to return as a need that grows, aches when 
 
 **Spot it by:** 'need', 'crave', 'craving', 'hooked', 'addicted', 'ache' applied to the session, file, voice or state; 'come back', 'press play again', 'listen again' described as an urge or pull the listener feels; the urge described as growing between listens ('a little more each day'); 'can't resist coming back', 'can't get enough', with no statement of what stopping would cost.
 
-**Not to be confused with:** Sole-source claim (claims the speaker is the only source ('only I can', 'not on your own'); the craving frame names a need without claiming a monopoly); Fear of leaving (attaches dread or loss to stopping; the craving frame describes the pull to return and says nothing about what quitting costs); It's what you want (says the listener wants the response; no need, craving or addiction vocabulary); Repeat listening (prescribes repeat listening as a plan, not as a need); Absence ache (that attaches a bad feeling to an arbitrary cue being absent; the craving frame describes wanting the content or the voice).
+**Not to be confused with:** Sole-source claim (claims the speaker is the only source ('only I can', 'not on your own'); the craving frame names a need without claiming a monopoly); Fear of leaving (attaches dread or loss to stopping; the craving frame describes the pull to return and says nothing about what quitting costs); It's what you want (says the listener wants the response; no need, craving or addiction vocabulary); Repeat listening (prescribes repeat listening as a plan, not as a need); Absence ache (that names a specific unpleasant feeling for when a cue is absent; a growing urge to return, by itself, is this entry).
 
 **Evidence:** practitioner-lore. Common in community scripts; whether labeling an urge as craving increases relistening has not been studied.
 
@@ -11064,6 +11064,31 @@ A counted passage uses numbers as a scaffold: each count marks a beat, and mater
 **Evidence:** clinical-tradition. Counting is a long-standing clinical pacing tool; its role as pure scaffold, apart from depth suggestion, is not separately studied.
 
 **Intent:** absorbed attention, expecting it to work.
+
+
+### Borrowed form *(unit)*
+
+Also called: borrowed ritual.
+
+The writer takes a familiar form and swaps in new content while keeping enough of the original that a listener can recognize it: its opening formula, its fixed sequence, its stock phrases. The known form carries the new content, so it arrives with the rhythm and the feel of something heard many times. The source pattern must be recoverable from the wording; a ceremonial setting or a solemn tone alone is not enough. It differs from parallelism, where the writer invents the repeated shape, and from an imagined ritual, where an act marks a change.
+
+**How:** Pick a form the listener is likely to know well, and keep its most recognizable parts: the opening words, the number of steps, the closing line. Change only the slots. Hold the form for several lines so it is clearly being followed, not just echoed once. A form that carries strong feeling for some people, such as a prayer, carries that feeling into the session too, for better or worse; choose with the audience in mind.
+
+> And now the forecast for the hours ahead: calm across the whole body, light winds in the shoulders, and a steady drift toward sleep by midnight.
+
+> Hand on heart, repeat after me: I pledge to rest when I am tired, to breathe when I am rushed, and to stop when I have done enough.
+
+> Goodnight to the shoulders. Goodnight to the hands. Goodnight to the busy thoughts that are quietly leaving the room.
+
+**Spot it by:** a recognizable opening formula from a known form: 'and now the forecast', 'I pledge', 'once upon a time', 'goodnight to'; the original's fixed structure kept (a set sequence, a call and response, a list of greetings) with session words in the slots; stock phrases from the source left intact around substituted content; a stage direction or line naming the form or tune being followed; the form held across several lines, not a single passing allusion.
+
+**Not to be confused with:** Imagined ritual (that has the listener perform an act that marks a change; this copies the wording of a known pattern, and a ceremony with no recoverable source wording is not this); Implementation intention (that ties a new behavior to a daily routine as its trigger; this uses a familiar form to carry content within the session); Parallelism (that repeats a grammatical shape the writer made up; when the shape is recognizably taken from an outside form, it is this, and both can apply); Story frame (that sets the session inside a fictional scene; this borrows a known text pattern, not a place or plot); Metaphor (that tells something whose structure the listener maps onto their own situation; here the content is stated plainly and the form only carries it).
+
+**Evidence:** practitioner-lore. Familiar wording is processed more easily in general research, but putting session content into a borrowed form has not been tested against the same content in plain wording.
+
+**Intent:** remembering the suggestion, accepting without arguing.
+
+**Why it works:** Familiarity heuristic, Priming, Processing fluency.
 
 
 ## Coercive-control patterns
