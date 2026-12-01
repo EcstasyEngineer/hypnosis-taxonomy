@@ -1173,7 +1173,7 @@
     "why": "a trigger test fires any trigger in-session to prove it; this fires the trance cue as the session's opening"
    }
   ],
-  "detectable_from": "relationship"
+  "detectable_from": "passage"
  },
  {
   "id": "induction-by-reading",
@@ -4965,7 +4965,7 @@
     "why": "values linking ties a suggestion to what the listener cares about as a reason; this uses their material as the form of the suggestion"
    }
   ],
-  "detectable_from": "relationship"
+  "detectable_from": "passage"
  },
  {
   "id": "resistance-utilization",
