@@ -5903,7 +5903,7 @@ The writer picks a cue (a colour, a word, an object, a sound) and attaches a bad
 
 **How:** Name the cue exactly. Describe its absence as a feeling the listener has now, in the body, in strong and specific words: hollow, cold, restless, wrong. Tie the feeling to the cue being out of sight, out of hearing or out of reach, never to anything the listener did. Then bring the cue back and state the relief. A hedged version ('you might miss it') suggests nothing and does not count.
 
-> Now there is no blue anywhere in the room. Feel that. Something is wrong, hollow and cold, and it does not settle. There: blue again. And everything is right.
+> Now there is no blue anywhere in the room. Feel that. The air goes thin and cold, your chest will not settle, and nothing you look at helps. There: blue again. And you can breathe.
 
 > In the silence after the chime, a restlessness starts under your ribs, an ache with nowhere to go. It stays exactly as long as the silence does.
 
@@ -5933,7 +5933,7 @@ One cue carries two pairings at once: when it is there, the listener feels good;
 1. Present the cue while a pleasant state is felt, and say the two belong together. (Pleasure pairing)
 1. Within a few lines, say that when the same cue is missing a mild unease or emptiness comes, lifting when it returns. (Absence ache)
 
-> Gold is warmth. When gold is in front of you, everything sits right and your chest loosens. Now it is gone. Feel how flat the room goes, how something in you keeps reaching. And here it is again. Gold. Relief, all at once. That is how much you need it.
+> The lamp is on, and its amber light is warmth itself; your chest loosens just to see it. Now it is off. Feel how flat the room goes, how something in you keeps reaching for it. On again. Amber. Ease, all at once. That is how much you need it.
 
 > The bell is comfort, clear and certain. And in the quiet after it, notice the ache: a cold, restless wrongness that will not settle. Until it rings again, and everything is whole.
 
