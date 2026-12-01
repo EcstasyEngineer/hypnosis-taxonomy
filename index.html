@@ -311,6 +311,7 @@ function about() {
   <p>Some words name two things. "Induction" is a stage (when in the session) and a family (whole methods for doing it). A device page says which it means: "a way to do" induction, or "used during" one.</p>
   <h2>Evidence grades</h2><table>${Object.entries(GRADE).map(([k, v]) => `<tr><td><b>${k.replace("-", " ")}</b></td><td>${esc(v.split(": ")[1])}</td></tr>`).join("")}</table><p class="aka">A grade rates what is known about the device. It is never a promise that a line will work on a given listener.</p>
   <h2>Consent</h2><p>This is a reference for consensual hypnosis and for recognizing influence. Entries that depend on the listener not noticing, that persist after a session, or that come from coercive-control research carry a consent note. Used on someone who has not agreed, those are abuse.</p>
+  <h2>Version</h2><p>Catalog ${esc(D.meta.catalog || "")}, build <code>${esc(D.meta.version || "")}</code>. Earlier generations of this reference were organised differently and their ids do not carry over.</p>
   <h2>Licence</h2><p>Content: CC BY-SA 4.0.</p>`;
 }
 function labelPage() {

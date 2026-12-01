@@ -9149,6 +9149,35 @@ A convincer placed after emergence. The script asks the listener to check someth
 **Why it works:** Confirmation bias, Confounding variable, Diagnosticity, Misinformation effect, Self-perception theory, Trust calibration.
 
 
+### Resistance as proof *(recipe)*
+
+Also called: the harder you try.
+
+The script first builds a felt sensation in a named place: warmth, tingling, pressure. It then dares the listener to push it away, and says that each effort to do so only increases it. The dare is aimed at the sensation just built, and the strengthening claim turns the listener's effort into evidence. Without the sensation there is nothing concrete to test; without the dare there is no effort to turn; without the claim the test can simply fail. It differs from a convincer, which tests an inability and then releases it, and from resistance deepens alone, which links resisting to depth with no named sensation to test.
+
+**How:** Spend several lines on the sensation so it is likely to be felt before the dare. Make the dare short and specific ('try to make the warmth go away'). Put the strengthening claim in the same breath as the dare, so any effort is already accounted for. End the test quickly and settle the sensation, or lift it, before moving on.
+
+1. Build a felt sensation in a named part of the body. (Suggested sensation)
+1. Invite the listener to try to make it go away. (Challenge suggestion)
+1. Say that each effort against it makes it stronger. (The harder you resist)
+
+> Feel the warmth gathering in your palms, spreading into each finger. Now try to cool them down. Go on, try. And notice how trying only makes the warmth grow.
+
+> There's a light tingle across your forehead. See if you can push it away. The harder you push, the stronger it gets. That's fine; stop trying now and let it settle.
+
+> Your feet feel heavy and warm against the floor. Try to ignore that feeling. Every time you try, it gets a little more noticeable.
+
+**Spot it by:** several lines building a sensation in a named body part; a dare aimed at that sensation: 'try to make it go', 'see if you can push it away'; the effort tied to the opposite result: 'the harder you try, the stronger', 'trying only makes it grow'; a short test, then 'stop trying' or settling.
+
+**Not to be confused with:** Suggested sensation (a suggested sensation alone is simply stated; here it is then dared and the effort is said to feed it); Challenge suggestion (a challenge alone tests a suggested inability; here the test is aimed at a sensation and the effort is said to make it stronger); The harder you resist (that links resisting the whole process to depth; here a concrete sensation is built first and the dare is aimed at it); Convincer (a convincer stages a test of an inability and treats the result as proof; this tests a sensation and builds the proof into the dare, so the label is this recipe rather than the general convincer).
+
+**Evidence:** practitioner-lore. Not tested as a combination. Attention to a body area often makes a mild sensation easier to notice, which may be why the claim seems to come true.
+
+**Intent:** changed body sensation, feeling it happen by itself, changed belief.
+
+**Why it works:** Ironic process theory, Response expectancy theory, Self-perception theory.
+
+
 ## Memory and time
 
 Also called: memory play, time play.

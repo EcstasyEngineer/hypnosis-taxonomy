@@ -12643,6 +12643,41 @@
   "detectable_from": "passage"
  },
  {
+  "id": "resistance-as-proof",
+  "kind": "recipe",
+  "parent": "convincers",
+  "name": "Resistance as proof",
+  "aliases": [
+   "the harder you try"
+  ],
+  "summary": "Build a body sensation, invite the listener to fight it, and say every effort makes it stronger.",
+  "cues": [
+   "several lines building a sensation in a named body part",
+   "a dare aimed at that sensation: 'try to make it go', 'see if you can push it away'",
+   "the effort tied to the opposite result: 'the harder you try, the stronger', 'trying only makes it grow'",
+   "a short test, then 'stop trying' or settling"
+  ],
+  "not_this": [
+   {
+    "id": "suggested-sensation",
+    "why": "a suggested sensation alone is simply stated; here it is then dared and the effort is said to feed it"
+   },
+   {
+    "id": "challenge-suggestion",
+    "why": "a challenge alone tests a suggested inability; here the test is aimed at a sensation and the effort is said to make it stronger"
+   },
+   {
+    "id": "resistance-deepens",
+    "why": "that links resisting the whole process to depth; here a concrete sensation is built first and the dare is aimed at it"
+   },
+   {
+    "id": "convincer",
+    "why": "a convincer stages a test of an inability and treats the result as proof; this tests a sensation and builds the proof into the dare, so the label is this recipe rather than the general convincer"
+   }
+  ],
+  "detectable_from": "passage"
+ },
+ {
   "id": "amnesia-suggestion",
   "kind": "unit",
   "parent": "memory-time",
