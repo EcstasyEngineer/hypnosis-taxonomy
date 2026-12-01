@@ -3476,7 +3476,7 @@ A run of pacing statements is followed, in the same tone and grammar, by a state
 **How:** Start with more paces than leads (three to one is the usual teaching ratio) and reverse the ratio as the session goes on. Join pace to lead with 'and', 'as' or 'which means' so there is no seam. Keep the first leads small and close to what is likely anyway (a slower breath, a little more comfort) so they come true and become paces for the next round. It fails when a pace is false for the listener or when the lead jumps too far from the paces.
 
 1. State two or three things the listener can verify right now. (Pacing)
-1. Add the suggested change in the same tone, as one more observation.
+1. Add the suggested change in the same tone, as one more observation. (Direct suggestion)
 
 > You're sitting there, hearing my voice, feeling the chair beneath you, and you can begin to feel a little more settled.
 
@@ -5088,6 +5088,61 @@ The writer describes the scene first in the sense that comes easily to the liste
 **Why it works:** Absorption (trait), Pacing and leading, Spreading activation.
 
 
+### From imagining to doing *(unit)*
+
+Also called: Imagine-then-is.
+
+A passage starts as imagination ('imagine', 'picture yourself', 'in the dream') and over a few sentences drops the marker: the verbs become plain statements that the act is happening, and the scene is no longer called imagined. No sentence announces the change. The move is the unmarked slide. It differs from mental rehearsal and guided imagery, where the content stays imagined throughout; from already-happened framing, which reports a response as done with no imagined lead-in; and from the as-if frame, which openly asks the listener to suppose something is true.
+
+**How:** Open with a clear imagination marker and a detailed scene. Keep the same act and the same viewpoint, then replace 'imagine yourself' with 'you' and a present-tense verb, and finally add a line that treats it as real ('here, now'). Make the slide over two to five sentences and do not mark it. It works by not being noticed, so it is easy to misuse: a listener asked only to imagine an act may find it spoken of as done.
+
+> Imagine yourself standing up to speak. You see the room, the faces turning. You take a breath. You begin, and your voice is steady.
+
+> Picture your hand reaching for the glass of water. Your fingers close around it. You lift it now, and drink.
+
+> In the dream you walk toward the door. You open it. And you are stepping through, here, now, for real.
+
+**Spot it by:** an imagination marker ('imagine', 'picture', 'in your mind', 'in the dream') at the start of a passage that later drops away; the same act moving from 'imagine yourself + -ing' to plain 'you + present verb'; 'for real', 'really', 'here', 'now' added after the imagination marker has gone; no sentence saying the imagining has ended or that the listener should now act.
+
+**Not to be confused with:** Mental rehearsal (rehearsal keeps the task imagined, as practice ('see yourself doing it'); label this when the wording drops the imagining and states the act as happening); Guided imagery (the scene stays a scene the listener is picturing; label this only where the imagination marker falls away and the act is stated as real); Already-happened framing (that reports a response as already done, with no imagined lead-in; here the act begins as imagined and slides into being stated); As-if frame (that openly asks the listener to suppose and explore; here no supposition is announced and the change from imagined to real is hidden); Second-person narration (narration of events for 'you' from the start, with no imagination marker, is second-person narrative; this needs the marker first and then its silent loss).
+
+**Evidence:** practitioner-lore. Imagining an event can raise confidence that it happened, and imagining an act can raise intention to do it, but the unmarked slide from imagining to doing has not been studied as a script device.
+
+**Intent:** vivid imagery, acting on it later.
+
+**Why it works:** Imagination inflation, Source-monitoring error.
+
+**Consent:** It relies on the change going unnoticed. Do not use it to move a listener from imagining an act to treating it as done when they have not agreed to the act itself.
+
+
+### Externalize and release *(recipe)*
+
+Also called: hold it, drop it.
+
+The first step takes something inside the listener (a worry, a doubt, a habit, a belief) and gives it a shape outside them: a stone, a balloon, a bubble, a bag. The second step is one imagined act that gets rid of that object and is said to mark the change as done. The release needs the object, since nothing can be dropped until it is held; and the object alone is only a picture until something is done with it. It differs from container imagery, which stores the thing rather than ending it, and from pleasant blankness, which removes content by forgetting rather than by an act on an object.
+
+**How:** Make the object concrete and give it a weight, size or color so it can be felt in the hands. Let the listener notice it is theirs before letting go. Then make the release one clear act with a before and after ('open your hand', 'let it float up and pop'), and say what is different now that it is gone. It fails when the release is rushed before the object is felt, or when the object is put away for later, which turns it into storage.
+
+1. Turn the thing to be removed into an object the listener holds or sees in front of them. (Externalization)
+1. Have the listener drop, burst or blow away that object, and say the change is done. (Imagined ritual)
+
+> Let that worry gather into a small grey stone in your palm. Feel how heavy it is. Now turn your hand over and let it fall, and notice how much lighter your arm is.
+
+> Picture the old doubt as a bubble floating just in front of you. You can see right through it. Reach out one finger and touch it, and watch it vanish.
+
+> Gather the tension from your shoulders into a balloon you hold by its string. When you're ready, open your fingers. It rises, gets smaller, and is gone.
+
+**Spot it by:** an inner state given a physical form: 'gather it into', 'let it become a stone, a bubble, a ball'; the object placed in or near the listener's hands, with weight, size or color; one release act on that same object: 'drop', 'let go', 'burst', 'blow away', 'open your hand'; a done statement after: 'it's gone', 'lighter now', 'you've let it go'.
+
+**Not to be confused with:** Externalization (externalization alone makes the inner thing an object; label the recipe when that object is then got rid of in one marked act); Imagined ritual (a ritual alone can be any marking act, such as stepping through a door; here the act is done to an object just made from the inner thing); Container imagery (a container stores the thing for later; here it is dropped or destroyed); State-as-substance (there the state flows, fills or drains through the body as a substance; here one discrete object is held and released); Pleasant blankness (that removes thoughts by suggesting they are forgotten and praising the gap; this removes one thing by an imagined act on an object).
+
+**Evidence:** practitioner-lore. Common in therapeutic and recreational scripts. The combination has not been tested; any benefit is plausibly that of the imagery and the sense of an ending, not of the particular object.
+
+**Intent:** dissociation, changed belief, a feeling.
+
+**Why it works:** Cognitive decoupling, Event segmentation theory, Self-perception theory.
+
+
 ## Dissociation and parts
 
 Also called: dissociative suggestion, parts language.
@@ -5557,6 +5612,33 @@ A mantra is a short phrase with fixed wording, or a fixed set of two to four sho
 **Why it works:** Cognitive fluency of rhyme (rhyme-as-reason), Cognitive load, Habituation, Illusory truth effect, Mere-exposure effect, Processing fluency.
 
 
+#### Mantra in unknown words *(variant)*
+
+Also called: Opaque mantra.
+
+The listener repeats a phrase in a language they do not know, in invented words, or in words whose meaning is withheld until after they have said them. They have spoken a commitment whose content they cannot check, agree with or refuse, and the speaker alone says what it means. It is a mantra in which not understanding is the point. It differs from semantic satiation, which repeats a known word until its meaning blurs; from pre-agreement, which openly asks the listener to accept content in advance; and from low-ball, the later step of revealing a meaning after the listener has said the words.
+
+**How:** Give a short phrase in unfamiliar sounds, set off clearly, and have the listener repeat it many times, aloud or silently. Say that it means something without saying what, or explain it only after the repetitions. The device works by keeping the meaning from the listener, so the honest version gives the translation before the first repetition.
+
+> Repeat after me: 'Ama vesh tolu.' Again. You don't need to know what it means. Your mouth knows.
+
+> Say these old words silently with each breath: 'sena ru, sena ru.' Later I'll tell you what you have been promising.
+
+> The phrase is in a language you have never learned, and still it settles a little deeper each time you say it.
+
+**Spot it by:** a phrase in foreign-sounding or invented words that the listener is told to repeat; 'you don't need to know what it means', 'its meaning will come later', 'only I know what it says'; the meaning given only after the repetitions, or never; the phrase called a promise, vow or dedication without its content stated; repetition instructions as for any mantra: 'again', 'keep saying it'.
+
+**Not to be confused with:** Semantic satiation (that repeats a known word until its meaning blurs; here the words never had a meaning the listener knew); Advance agreement (that openly asks the listener to accept content before hearing it; here nothing is asked, and the words themselves keep the content hidden); Low-ball (revealing a weightier meaning after the listener has said the phrase is low-ball; label both when the meaning comes afterwards); In-group language (that uses words shared within a group, which members understand; here the listener does not understand them); Repeat after me (that instructs the listener to say supplied words, any words; label this variant as well when the words cannot be understood).
+
+**Evidence:** practitioner-lore. Saying something aloud tends to strengthen commitment to it, but that work concerns statements people understand. Commitment to words the speaker cannot understand has not been studied.
+
+**Intent:** going along further, attachment to the speaker.
+
+**Why it works:** Commitment and consistency, Epistemic vigilance, Low-ball.
+
+**Consent:** The listener commits to words they cannot read, so they cannot refuse what the words say. Give the meaning before the first repetition, and do not use it to have the listener promise something they would refuse if they understood it.
+
+
 ### Repeat after me *(unit)*
 
 Also called: say it, say it with me, echo instruction.
@@ -5811,6 +5893,92 @@ Extinction weakens a conditioned response by presenting its cue without the stat
 **Why it works:** Classical conditioning, Habituation, Prediction error.
 
 **Consent:** Tell the listener an extinguished response can return after a break or a new pairing, so they do not treat it as permanently removed.
+
+
+#### Absence ache *(unit)*
+
+Also called: Suggested withdrawal.
+
+The writer picks a cue (a colour, a word, an object, a sound) and attaches a bad feeling to its absence: when it is not there, the listener feels uneasy, empty or off. The cue is arbitrary, and the feeling is tied to the cue being gone, not to anything the listener does. It differs from punishment and negative reinforcement, which hang on a response of the listener's; from the craving frame, which describes a pull toward the session or the voice; and from fear of leaving, which attaches dread to quitting. Set beside pleasure on the same cue, in the same passage, it is the two-sided anchor.
+
+**How:** Name the cue exactly. Describe its absence as a feeling the listener has now, in the body, in strong and specific words: hollow, cold, restless, wrong. Tie the feeling to the cue being out of sight, out of hearing or out of reach, never to anything the listener did. Then bring the cue back and state the relief. A hedged version ('you might miss it') suggests nothing and does not count.
+
+> Now there is no blue anywhere in the room. Feel that. Something is wrong, hollow and cold, and it does not settle. There: blue again. And everything is right.
+
+> In the silence after the chime, a restlessness starts under your ribs, an ache with nowhere to go. It stays exactly as long as the silence does.
+
+> Without the stone in your hand the afternoon goes flat and grey, and your fingers keep closing on nothing. Nothing else fills that space.
+
+**Spot it by:** a bad feeling ('uneasy', 'empty', 'hollow', 'wrong', 'off', 'restless') tied to a cue being absent: 'without', 'when there is no', 'when you can't see or hear'; a named, arbitrary cue (a colour, object, word or sound) as the thing whose absence is felt; 'something missing', 'something's not right' lasting until the cue returns; relief stated when the cue is back ('it settles', 'it lifts'); no lapse or act of the listener's named as the cause of the bad feeling.
+
+**Not to be confused with:** Craving frame (need, craving or addiction words about the session, file or voice are the craving frame; label absence ache when a felt unease is tied to a named cue being missing. If the voice is the cue and only craving words are used ('you'll ache for it'), it is the craving frame); Fear of leaving (that attaches dread to stopping, leaving or deleting; absence ache attaches unease to a cue being missing on an ordinary day, with no exit involved); Punishment (punishment follows a named lapse of the listener's; absence ache follows only from the cue being gone); Negative reinforcement (that needs an unpleasant state already present and a response of the listener's that ends it; label absence ache for the line attaching the bad feeling to the missing cue. If a later line says an act of the listener's ends it, that line is negative reinforcement); Deprivation (deprivation withholds a reward in advance to raise its value and says nothing about how the absence feels; absence ache suggests that the absence itself hurts); Pleasure pairing (that attaches pleasure to the cue being present; this attaches a bad feeling to its being absent. Both on one cue in one passage is the two-sided anchor).
+
+**Evidence:** practitioner-lore. Behavioural research describes distress when an expected reward fails to arrive, but attaching an ache to a cue's absence by verbal suggestion has not been studied. Any effect is most likely through expectancy, and how long it lasts is unknown.
+
+**Intent:** a feeling, acting on it later.
+
+**Why it works:** Classical conditioning, Motivating operations, Response expectancy theory.
+
+**Consent:** It is built to make the listener feel bad outside the session whenever a cue is missing. Say what the cue is, keep the feeling mild, give a way to remove it, and never attach it to a wake word, a safeword or stopping the file.
+
+
+#### Two-sided anchor *(recipe)*
+
+Also called: Presence and absence anchor.
+
+One cue carries two pairings at once: when it is there, the listener feels good; when it is gone, they feel uneasy or empty. The two halves are pleasure pairing and absence ache applied to the same cue within a few lines, in either order. The listener does not only like the cue; its absence now costs something, so they seek it to avoid the ache as well as for the pleasure. It is not 'obeying feels good, disobeying feels bad': that is pleasure as reward and punishment on two behaviours, not the presence and absence of one cue.
+
+**How:** Choose one cue and keep its wording identical throughout. Give its presence a vivid, felt pleasure. Then take it away and describe the absence just as vividly, as an ache felt now. Bring the cue back so the relief lands on its return, and alternate: present, gone, present again. Both poles must be strong and on the same cue. 'This feels good, and you might miss it' is not this recipe.
+
+1. Present the cue while a pleasant state is felt, and say the two belong together. (Pleasure pairing)
+1. Within a few lines, say that when the same cue is missing a mild unease or emptiness comes, lifting when it returns. (Absence ache)
+
+> Gold is warmth. When gold is in front of you, everything sits right and your chest loosens. Now it is gone. Feel how flat the room goes, how something in you keeps reaching. And here it is again. Gold. Relief, all at once. That is how much you need it.
+
+> The bell is comfort, clear and certain. And in the quiet after it, notice the ache: a cold, restless wrongness that will not settle. Until it rings again, and everything is whole.
+
+> With the ring on, you feel held. Slip it off and the hollowness arrives at once, sharp and hard to bear. On again, and you are whole. You are never neutral about it now.
+
+**Spot it by:** one cue named with strong pleasure words while present and, within a few lines, strong distress words for its absence ('hollow', 'wrong', 'ache', 'void', 'cold'); paired contrasts on the same cue: 'with it ... without it', 'when it's there ... when it's gone'; alternation: the cue is given, taken away and given back, with relief stated on its return; a need claim that follows from both halves: 'you need this', 'you are never neutral about it'; no act of the listener's required for either the pleasure or the ache.
+
+**Not to be confused with:** Pleasure pairing (pleasure on the cue alone, with nothing said in the passage about its absence, is pleasure pairing only); Absence ache (the ache on the missing cue alone, with no pleasure tied to its presence in the same passage, is absence ache only); Pleasure as reward ('obey and it feels good' gives pleasure for a response; label the recipe only when pleasure comes from the cue being present, with nothing required); Punishment ('disobey and it feels bad' follows a lapse; label the recipe only when the bad feeling comes from the cue being absent); Sole-source claim (that claims the speaker is the only source of a need; when the cue is the speaker's voice and both halves are present, label both).
+
+**Evidence:** practitioner-lore. Each half has some basis in laboratory conditioning with real stimuli. The combination as done in scripts, by verbal suggestion alone, has not been studied.
+
+**Intent:** a cue firing, acting on it later.
+
+**Why it works:** Classical conditioning, Contrast effect, Evaluative conditioning.
+
+**Consent:** It is built to create need outside the session: the listener is meant to seek the cue to escape an ache. Say what the cue is and how to remove both halves. Attaching the ache to the listener's wake word or safety signal is unsafe, because it makes them avoid the thing that ends the session.
+
+
+#### Pleasant blankness *(recipe)*
+
+Also called: make forgetting feel good.
+
+The script first removes something: memories fade, thoughts stop, the mind goes blank. Then, in the next lines, it pairs that very gap with pleasure or comfort. The listener is invited to notice the absence and to feel it as relief or delight rather than as something wrong. The pleasure needs the gap to attach to, and the gap without the pleasure is the kind of thing a listener may notice and push against. It differs from empty, then fill, which puts the speaker's words into the emptied space, and from a pleasure deepener, which ties pleasure to depth rather than to the loss.
+
+**How:** Suggest the forgetting or the quiet first, and get it stated as done. Then point straight at the gap ('that empty space where the thought was') and say it feels good. Keep the pleasure mild and bodily: warm, soft, light. If the forgetting should not last, lift it before the end and say the good feeling can stay.
+
+1. Suggest that memories or thoughts are fading or gone. (Amnesia suggestion)
+1. State that the mind is now blank or quiet where they were. (Mind-blanking)
+1. Say that this emptiness itself feels good. (Pleasure pairing)
+
+> The details of your day fade, one by one, until there's nothing left to sort through. And that empty space feels so good, warm and easy, like setting down a heavy bag.
+
+> Notice there's nothing to think about now. Your mind is blank. And blank feels wonderful, doesn't it? Soft and light and simple.
+
+> Whatever you were trying to remember is gone for now. Let it be gone. The gap where it was is comfortable, and the more you notice it, the nicer it feels.
+
+**Spot it by:** forgetting or blankness stated as happening or done: 'fading', 'gone', 'blank', 'nothing there'; a pointer to that gap: 'that empty space', 'where the thought was', 'that blankness'; pleasure words attached to the gap itself: 'feels good', 'so nice', 'warm', 'relief', 'wonderful'; sometimes a growth link: 'the emptier, the better it feels'.
+
+**Not to be confused with:** Amnesia suggestion (amnesia alone suggests forgetting; here the gap left by the forgetting is then called pleasant); Mind-blanking (quieting alone slows or stops thought; here the resulting blankness is explicitly paired with pleasure); Pleasure pairing (pairing alone ties pleasure to any target; here the target is the absence just created); Pleasure as deepener (that ties pleasure to going deeper; this ties it to having forgotten or gone blank); Empty, then fill (that fills the emptied mind with the speaker's words; this leaves it empty and makes the emptiness feel good).
+
+**Evidence:** practitioner-lore. No studies of the combination. Pairing a state with pleasure can change how it is felt, but whether this lowers resistance to suggested forgetting is untested.
+
+**Intent:** quiet mind, forgetting, a feeling.
+
+**Why it works:** Evaluative conditioning, Hypnotic amnesia, Misattribution of arousal.
 
 
 ### Operant conditioning
@@ -7604,6 +7772,31 @@ Borrowed authority supports a claim by pointing to a source outside the speaker:
 **Consent:** Citing science or experts that do not support the claim is deception; cite only what is true.
 
 
+#### Speaking for a higher power *(variant)*
+
+Also called: Relayed authority.
+
+The speaker claims no standing of their own: what they say comes from something above them, such as a guide, a plan, a goddess or 'the one who sent me', and they are only its messenger. To refuse the instruction is to refuse the higher power. It is borrowed authority in which the source is not science, tradition or an expert but a power the listener cannot question or check. It differs from authority, where the speaker's own standing does the work, and from role assignment, which defines the listener's role rather than where the speaker's words come from.
+
+**How:** Name or describe the higher power once, early, and make it kind: it wants good things for the listener. Place the speaker below it ('I only carry its words'). Then credit key instructions to it: 'it asks that you', 'this was meant for you'. Keep the speaker modest; the more the speaker claims for themselves, the more it reads as plain authority.
+
+> I don't decide these things. I only pass on what the Gardener wants for you, and the Gardener wants you rested.
+
+> These words were given to me for you. I am just the voice they travel through.
+
+> The plan has a place for you. My part is only to tell you the next step.
+
+**Spot it by:** the speaker as messenger: 'I only pass on', 'I am just the voice', 'I serve', 'it isn't me who decides'; a higher power named or described (a guide, a plan, a designer, a goddess, 'the one above me') as the source of the instructions; 'it wants', 'it asks', 'it was meant for you' with the higher power as subject; the power described as kind, wise or caring toward the listener.
+
+**Not to be confused with:** Authority (authority is the speaker's own standing ('trust me', 'I know'); here the speaker disclaims standing and points upward); Role assignment (that tells the listener what role they hold; this says where the speaker's instructions come from); Potency claim (that praises the strength of the method or recording; this credits the instructions to a power above the speaker).
+
+**Evidence:** practitioner-lore. Leaders of high-demand groups are often described as speaking for a higher power, but the device has not been studied in scripts, and its effect likely depends on whether the listener already believes in such a power.
+
+**Intent:** accepting without arguing, doing what is asked now.
+
+**Why it works:** Authority principle, Epistemic trust.
+
+
 ### Liking *(unit)*
 
 Also called: rapport, warmth, similarity, compliments.
@@ -8386,6 +8579,60 @@ Framing carried in the material around the script rather than in it: the file na
 **Intent:** expecting it to work.
 
 **Why it works:** Algorithmic amplification, Demand characteristics, Placebo effect, Pre-suasion, Priming, Response expectancy theory.
+
+
+### Fiction into life *(unit)*
+
+Also called: No fiction boundary.
+
+The writer removes the line between the scene and the listener's life. Either the scene is said to be no less real than waking life, or waking life is described as part of the same story, or the story is simply never closed: the listener is woken but not told the scene has ended, and its claims are spoken of as continuing. It is the reverse of the fantasy boundary, which says the scene's claims end with the session. It differs from the fiction frame, which calls content play during the session; from the story frame, which is the layout of the scene itself; and from the permanence claim, which says an effect lasts without saying anything about fiction.
+
+**How:** Near the end, instead of stepping out of the scene, put the scene and waking life side by side as equals ('as real as this room'), or carry a detail of the scene into the wake ('the ribbon is still on your wrist when you open your eyes'). Leave out any 'it was only a story'. If stories were nested, the outer ones can be left unclosed. Because it is designed to carry roleplay claims into the listener's life, say so before the session, and do not use it with claims the listener accepted only as fiction.
+
+> And when you wake, the garden doesn't go anywhere. It is no less real than the room around you; you simply carry it with you.
+
+> Open your eyes now, the gate still at your back, the keeper still expecting you tomorrow.
+
+> This dream and your day are two rooms of the same house, and you will move between them as easily as walking down a hall.
+
+**Spot it by:** 'just as real', 'no less real', 'as real as this room' said of the scene and waking life together; waking life described as part of the scene, or the scene described as going on after the wake; a scene object, role or rule carried into the wake description ('still', 'when you open your eyes, it is there'); a wake with no line closing the story and no out-of-role statement; stories opened earlier in the file that are not closed before the wake.
+
+**Not to be confused with:** Fantasy boundary (that says the scene's claims end with the session; this says they do not, or leaves them open on purpose); Fiction frame (that calls the content play or pretend during the session, which lowers its stakes; this denies the scene was only fiction); Story frame (that is the scene the file is built on, with the wake as a story event; label this only where the wake leaves the scene's claims standing or calls the scene real); Permanence claim (that says an effect lasts, with no mention of fiction; this removes the line between the fiction and waking life. 'Forever' said of a role from the scene takes both labels); Suggestion sealing (sealing says the session's suggestions stay after waking; this says the scene itself goes on, or that it was real); Nested loops (nested loops close the stories in reverse order before the end; leaving the outer stories open at the wake is this entry).
+
+**Evidence:** practitioner-lore. Research on persuasion through stories finds that fiction can shift real-world beliefs after the story ends; whether declaring a scene real, or leaving it open at the wake, adds to that has not been studied.
+
+**Intent:** changed belief, acting on it later.
+
+**Why it works:** Cognitive decoupling, Narrative persuasion, Suspension of disbelief.
+
+**Consent:** It is designed to carry the scene's claims (a role, a rule, a relationship) into the listener's waking life. Say so before the session; a listener who accepted those claims as fiction has not agreed to them as fact.
+
+
+### No one will notice *(unit)*
+
+Also called: Hidden change claim.
+
+The writer says the listener will look, act and talk as usual, friends and family will notice nothing, and yet the change is there underneath. This places the change where no outside feedback can contradict it: if no one notices, that is what was predicted. It differs from the conscious-unconscious split, which addresses a second mind but says nothing about others seeing the change; from the permanence claim, which is about how long the change lasts; from covert induction, which hides the procedure from the listener during the session; and from amnesia suggestion, which hides the session from the listener's own memory.
+
+**How:** State that ordinary life goes on unchanged on the surface: work, conversation, how the listener looks. Then place the change beneath it: 'underneath', 'deep inside', 'only you will know'. Say that others will see nothing. The claim cannot be checked, which also removes the usual way a listener learns that something is wrong, so use it only for changes the listener has chosen.
+
+> You'll go to work, laugh at the usual jokes, answer the usual emails. No one will see a thing. But underneath, the calm stays.
+
+> From the outside, you're exactly the same. Only you will know what has quietly shifted.
+
+> Your friends won't notice anything different, and that is how you'll know it's working.
+
+**Spot it by:** 'no one will notice', 'no one will know', 'nobody can tell', 'only you will know'; 'on the surface', 'from the outside', 'as normal' set against 'underneath', 'deep inside', 'beneath'; a list of ordinary activities said to go on unchanged; others not noticing offered as a sign that the change is working.
+
+**Not to be confused with:** Conscious-unconscious split (that addresses the unconscious as a second listener; label this when the claim is that others will not see the change, whether or not the unconscious is mentioned); Permanence claim (that says how long the change lasts; this says who can see it); Covert induction (that hides the procedure from the listener while it is done; this tells the listener openly that the change will be hidden from others); Amnesia suggestion (that hides the session from the listener's own memory; here the listener knows and only other people do not); Scope limits (scope limits say where and when the suggestions apply; this says they apply but stay out of sight).
+
+**Evidence:** practitioner-lore. No study of the device. The claim is built so that no observation counts against it, which is how it works and also why it cannot be tested from inside.
+
+**Intent:** changed belief, acting on it later.
+
+**Why it works:** Confirmation bias, Diagnosticity, Epistemic vigilance.
+
+**Consent:** It removes the chance for friends, partners or a therapist to notice an unwanted change; use it only for changes the listener chose, and not together with secrecy about the session itself.
 
 
 ## Convincers and tests
@@ -9235,6 +9482,96 @@ A suggestion of improved recall of named material: a past event, study material,
 **Consent:** Hypnotic memory enhancement can increase confidence in inaccurate recollections; say beforehand if the script suggests clearer recall, and do not treat recalled material as verified.
 
 
+### Forget all but one *(recipe)*
+
+Also called: keep one thing.
+
+Forgetting and keeping are defined against each other. The script says most of the session will fade, and in the same stretch names one thing that does not fade: a feeling, a word, a rule, a change. The amnesia clears away the reasons and the details that could be questioned; the sealing keeps one result in place without them. Either alone does less: amnesia alone removes everything, and sealing alone keeps everything in plain view. The two can come in either order. It differs from forgotten command, which removes the memory that a command was given, and from screen memory, which supplies a substitute account for the forgotten time.
+
+**How:** Name the kept thing exactly, in a short phrase, so it stands out against the vague forgetting around it. Put the two in the same sentence or the next one ('you won't remember much of this, but this one thing stays'). Say where the kept thing goes ('underneath', 'in the background') so it is not expected to be recalled on purpose. Lift the amnesia or make it permissive if the listener may want to remember.
+
+1. Suggest that the session, or most of it, will be forgotten. (Amnesia suggestion)
+1. Name one thing that is kept and keeps working underneath after waking. (Suggestion sealing)
+
+> Most of what we did today will slip away as you wake, like a dream in the morning. But the calm you found here stays, quietly working underneath.
+
+> You don't need to remember the words or the order. Let them go. Only one thing remains: the feeling of ease when you sit down to study.
+
+> Keep just this one phrase, 'one step at a time'. Everything else from this session can fade, and that phrase goes on doing its job in the background.
+
+**Spot it by:** forgetting stated for the session or most of it: 'slip away', 'fade', 'you won't remember'; a contrast marker next to it: 'but', 'except', 'only', 'just this one'; one named item kept, with persistence words: 'stays', 'remains', 'goes on working'; a location below awareness for the kept item: 'underneath', 'in the background', 'deep down'.
+
+**Not to be confused with:** Amnesia suggestion (amnesia alone forgets; this sets one named item against the forgetting and keeps it working); Suggestion sealing (sealing alone keeps all the suggestions with nothing forgotten; here one item is kept and the rest is to be forgotten); Amnesia on waking (that ties forgetting to the wake and keeps nothing named; label it as well when the forgetting is part of the exit); Forgotten command (that forgets that a later command was given so it feels self-made; this forgets the session and openly keeps one item); Screen memory (that fills the forgotten time with a substitute account; this leaves the gap and keeps one item from inside it).
+
+**Evidence:** practitioner-lore. Suggested amnesia is well studied on its own, but nothing tests whether forgetting the rest makes one kept suggestion last longer or meet less doubt.
+
+**Intent:** forgetting, remembering the suggestion, acting on it later.
+
+**Why it works:** Counterarguing, Hypnotic amnesia, Posthypnotic suggestion.
+
+**Consent:** The listener is meant to keep an effect while losing the memory of how it was given; say beforehand what will be kept.
+
+
+### Forgotten command *(recipe)*
+
+Also called: make it their idea.
+
+The first step is a posthypnotic suggestion: a response for after the session, often with a cue. The second step removes the memory that the suggestion was given, or says the later act will feel like the listener's own decision. The forgetting is aimed at that very command. The later act needs the command, and the forgetting needs something to hide; together they produce an action the listener experiences as self-chosen. It differs from forget all but one, which openly keeps a named effect, and from source amnesia alone, which can be applied to an idea that has no later act attached.
+
+**How:** State the later response clearly first, with its cue and what the listener will do. Then, within a few lines, refer back to that response and say the instruction itself will not be remembered, or that doing it will feel like their own choice. Keep the reference specific ('this suggestion', 'what I just told you'). In ethical use the listener agrees to the response beforehand and is told the file uses this.
+
+1. Give the response the listener is to carry out later, with its cue. (Posthypnotic suggestion)
+1. Say the listener will not remember being told, so the act will feel like their own idea. (Source amnesia)
+
+> Tomorrow morning, when you see your running shoes by the door, you'll put them on. And you won't remember hearing me say that. It will simply feel like a good idea.
+
+> Next time you sit down to write, you'll start with one easy sentence. That instruction slips away as you wake, and starting easy will feel like your own habit.
+
+> When the phone rings this evening, you'll take a slow breath before answering. You won't recall where that came from; it will just seem like something you do.
+
+**Spot it by:** a later response with a cue: 'tomorrow', 'next time', 'when you see', 'whenever'; the forgetting aimed back at that instruction: 'you won't remember hearing this', 'that instruction slips away'; the later act framed as self-chosen: 'it will feel like your idea', 'you'll just want to', 'as if you decided'; the two within a few lines, the second pointing back at the first.
+
+**Not to be confused with:** Posthypnotic suggestion (a posthypnotic suggestion alone can be remembered; here the memory of being told is removed); Source amnesia (source amnesia alone removes the origin of any suggested idea; here it is aimed at a command for a later act); Amnesia on waking (that forgets the session as part of the wake; this forgets one command specifically so its later act feels self-made); It's what you want (that claims the listener wants the response now; this predicts the later act will feel self-chosen because the command is forgotten); Forget all but one (that openly keeps one named effect while the rest is forgotten; this hides the fact that the command was given at all).
+
+**Evidence:** practitioner-lore. Stage and clinical writers describe carrying out a forgotten posthypnotic suggestion and explaining it as one's own choice, but the scripted combination has not been tested as such.
+
+**Intent:** acting on it later, forgetting.
+
+**Why it works:** Hypnotic amnesia, Posthypnotic suggestion, Source-monitoring error.
+
+**Consent:** This works by keeping the listener from knowing a later act was suggested; agree on the act beforehand and say in the description that the file does this.
+
+
+### Screen memory *(recipe)*
+
+Also called: forget and replace, cover memory.
+
+The script suggests forgetting, and in the same passage supplies what the listener will remember instead: a plain relaxation session, a nap, an ordinary afternoon. The suggested memory covers the gap the forgetting makes, so there is no blank to notice and wonder about. Forgetting alone leaves a hole the listener can find; a suggested memory alone adds an event but hides nothing. It differs from forget all but one, which leaves the gap and keeps one item from it, and from gaslighting, which tells the listener their existing memory is wrong.
+
+**How:** Say what is to be forgotten, then at once give the replacement in ordinary, specific detail: what it was, how long, how it felt. Keep the replacement dull and believable. In consensual use, tell the listener beforehand that the file does this and lift it at the end or in a later file.
+
+1. Suggest that a stretch of the session will be forgotten. (Amnesia suggestion)
+1. Give the listener a substitute account of that same time to remember instead. (Suggested memory)
+
+> When you open your eyes, this part fades. What you'll remember is simply resting for a while, listening to some calm music, and feeling refreshed.
+
+> You won't recall the details of the last few minutes. As far as you know, you just closed your eyes and took a short, pleasant break.
+
+> Let this whole conversation drift out of reach. In its place there's only a quiet memory of sitting by the window, watching the light change.
+
+**Spot it by:** forgetting stated for a stretch of time: 'this part fades', 'you won't recall the last few minutes'; a substitute account of that same time: 'what you'll remember is', 'as far as you know', 'in its place'; plain, ordinary content in the substitute: rest, music, a nap, a break; the two in close sequence, the substitute pointing at the forgotten time.
+
+**Not to be confused with:** Amnesia suggestion (amnesia alone leaves a gap; here the gap is filled with a substitute account); Suggested memory (a suggested memory alone adds an event; here it is offered as what replaces a forgotten stretch); Gaslighting (gaslighting denies a memory the listener already has; here the memory is first suggested away, then replaced. A replacement that contradicts what the listener insists on takes both labels); Structured amnesia (that gets forgetting by picking up the earlier conversation, with nothing said; here both forgetting and replacement are stated); Forget all but one (that leaves the forgotten time empty and keeps one item from it; this fills the time with something else).
+
+**Evidence:** practitioner-lore. The term is Freud's: in the clinical concept a screen memory is a real, often trivial memory that covers another, more important one. Here it is borrowed for a suggested memory that covers a forgotten stretch. The scripted combination has not been studied; research on misinformation and imagined events bears on the second step only. Source: Sigmund Freud, 'Screen Memories' (Über Deckerinnerungen), Monatsschrift für Psychiatrie und Neurologie 6 (1899); Standard Edition vol. 3, pp. 303-322 (the term only).
+
+**Intent:** forgetting, changed belief.
+
+**Why it works:** Hypnotic amnesia, Misinformation effect, Source-monitoring error.
+
+**Consent:** It hides from the listener that something was forgotten; tell them beforehand that the file does this, and lift it if they ask.
+
+
 ## Identity and belief
 
 Also called: identity work, self-concept suggestion, belief change.
@@ -9381,6 +9718,33 @@ A suggestion about the source of the listener's thoughts: the speaker's voice mo
 **Why it works:** Self-reference effect, Source-monitoring error.
 
 **Consent:** This device aims to make suggested content feel self-generated, so it should only be used where the listener has agreed to that blurring and it is bounded to the session or a scope.
+
+
+#### Changed inner voice *(variant)*
+
+Also called: Retuning the inner voice.
+
+Instead of placing particular words in the listener's head, the writer changes how the inner voice sounds: higher, softer, slower, sing-song, or like the speaker's. Whatever the listener thinks afterwards is heard in that voice. It is inner-voice suggestion in which the change is to the sound of thinking, not to whose words the thoughts are. It differs from thought replacement, which swaps one thought for another, and from an alternate persona, which installs a separate self switched in by cue. It is often sealed with a dare to think in the old voice, which only makes the listener listen for the new one.
+
+**How:** Describe the new voice by two or three concrete qualities: pitch, pace, warmth. Have the listener think a simple word or sentence and notice it in that voice. Then say it stays: 'every thought you have now'. A dare ('try to hear your old voice') works because checking means listening to the inner voice. Give the change an end or a way back, since the listener cannot step outside their own thinking to get away from it.
+
+> Think the word 'hello' to yourself, and notice it comes out softer now, slower, as if spoken across a quiet room.
+
+> Your thoughts have taken on my rhythm. Even this thought, the one you're having now, moves at my pace.
+
+> Try to find your old inner voice. Listen for it. And notice that the one doing the listening is the new voice.
+
+**Spot it by:** 'your inner voice', 'the voice you think in', 'your thoughts sound' with a new quality: 'softer', 'higher', 'slower', 'like mine'; an instruction to think a word or sentence and notice how it sounds; 'every thought', 'from now on your thoughts', with the sound of the voice, not the content, as what changes; a dare to hear the old voice: 'try to think in your old voice', 'no matter how hard you try'.
+
+**Not to be confused with:** Thought replacement (that swaps the content of a thought; this changes how all thoughts sound, whatever their content); First-person suggestion (that supplies 'I' lines for the listener to think; this changes the voice any thought is heard in); Persona (that installs a separate self switched in by a cue; a changed inner voice is the listener's one voice, retuned); Positive hallucination (that has the listener hear an outside sound that is not there; this changes the sound of their own thinking); Challenge suggestion (the dare to find the old voice is a challenge; label it as well when the listener is told to try and fail).
+
+**Evidence:** practitioner-lore. No study of the device. People differ widely in how much they experience inner speech, and some report little or none, so the suggestion will not fit every listener.
+
+**Intent:** changed perception, changed self-image.
+
+**Why it works:** Ironic process theory, Self-reference effect, Source-monitoring error.
+
+**Consent:** It aims to change how every thought sounds after the session; say so beforehand and give a clear way to restore the listener's own voice.
 
 
 ### Linking to values *(unit)*
@@ -9618,6 +9982,61 @@ A suggestion targeting what the listener can do (think, calculate, concentrate, 
 **Why it works:** Direct verbal suggestion, Placebo effect.
 
 **Consent:** Suggested reductions in ability should be scoped to the session and explicitly reversed at emergence.
+
+
+### Category drift *(unit)*
+
+Also called: Sliding into the category.
+
+The writer talks about a kind of person ('patient people', 'good learners', 'girls like that') in the third person and, with no stated step, begins applying the same description to the listener: 'they' becomes 'you', or a pivot such as 'just like you' joins the two. No sentence claims the listener belongs; the grammar has already placed them there. It differs from the identity statement, which says 'you are X' outright; from labeling, which assigns a trait in order to ask for behaviour; from pronoun shift, which changes the pronoun used for the listener; and from character identification, which openly invites the listener to be a character.
+
+**How:** Describe the kind of person in general third-person sentences, with traits and habits. Then let the subject drift: an unannounced 'you' in the next sentence, an aside such as 'just like you', or 'they' and 'you' alternating for the same description. Never write 'you are one'; the listener has to apply each line to themselves. Where an unchanged word is to point at something new, keep the word fixed and change only what surrounds it.
+
+> Patient people don't rush. They let the queue move at its own pace and notice small things while they wait. And you notice them too, standing there easy.
+
+> Good learners ask one more question. They like not knowing yet. Just like you, the moment something puzzles you.
+
+> You watch the swimmer at the edge of the pool, toes curled over the tiles. You dive. The cool water closes over you.
+
+**Spot it by:** generic third-person sentences about a kind of person ('people who', 'they', a role noun) followed by 'you' with the same traits; pivots that join the two without a claim: 'just like you', 'like you do', 'don't you'; 'they' and 'you' alternating for the same description; no 'you are a/an X' sentence for the category anywhere in the passage.
+
+**Not to be confused with:** Pronoun shift (that changes the pronoun used for the listener ('you' to 'I', 'we' or 'it') at a switch point; category drift moves the listener into a third-person group, or moves what an unchanged word points to); Identity statement (that says 'you are X' outright; label category drift when membership is never stated and only the wording carries the listener in. A passage that does both takes both labels); Labeling (labeling assigns a trait openly and then asks for behaviour that fits; drift assigns nothing in so many words and asks for nothing); Character identification (a single story character the listener is invited to be ('step into her', 'what she feels, you feel') is character identification; label drift when the listener is slid into a general kind of person, or an unchanged word's referent moves, with no invitation); Unspecified referent (that uses a vague 'people' or 'a person' with 'can' or 'may' so the listener applies it if they wish; drift names a definite kind of person and then treats the listener as one).
+
+**Evidence:** practitioner-lore. No study of the device. Research on labeling and self-reference concerns traits stated to the listener openly, not traits applied by a drift in grammar.
+
+**Intent:** changed self-image.
+
+**Why it works:** Equivocation, Labeling effect, Presupposition accommodation, Self-reference effect.
+
+**Consent:** It places the listener in a category without asking and works by not being noticed; say in the description what kind of person the script is written to make the listener feel they are.
+
+
+### Empty, then fill *(recipe)*
+
+Also called: clear and refill.
+
+Two steps that depend on each other. First the script empties the mind: thoughts slow, drift off, stop. Then it says that the space now left is being filled by the speaker's words, and that those words are the listener's thoughts. The emptying gives the filling claim somewhere to go; without it, the claim competes with whatever the listener is already thinking. Without the filling claim, the quiet is only a deepener. It differs from voice handover, which goes on to speak the lines in the first person, and from pleasant blankness, which praises the emptiness and puts nothing into it.
+
+**How:** Spend several lines on the emptying and get a clear arrival ('nothing there now, just quiet'). Then refer back to that same space in the next lines ('and into that quiet...') so the link is visible. Keep the filling words simple and few at first. It fails when the fill comes before the mind has been called empty, or when it names a different place than the one just cleared.
+
+1. Slow the listener's thoughts until the mind is called empty or quiet. (Mind-blanking)
+1. Say the speaker's words now fill that same space and are the listener's own thoughts. (Inner-voice suggestion)
+
+> Each thought drifts a little further off, until there is only a soft, open quiet. And into that quiet my words settle, one by one, and they feel like your own thinking.
+
+> Let the busy part of your mind go still. Nothing to hold, nothing to follow. Now, in that stillness, the only thoughts that come are the ones I give you, and they are yours.
+
+> Your mind is clear now, like a clean page. As I speak, the words write themselves onto that page, and you read them back as your own ideas.
+
+**Spot it by:** a run of quieting lines ending in an emptiness word: 'blank', 'quiet', 'empty', 'clear', 'nothing there'; a pointer back to that same space: 'into that quiet', 'in that empty space', 'on that clean page'; the speaker's words named as what fills it: 'my words', 'my voice', 'what I say'; the fill called the listener's own: 'your thoughts', 'your own thinking', 'as if you thought it'.
+
+**Not to be confused with:** Mind-blanking (quieting alone empties the mind and stops; here the emptiness is then filled with the speaker's words as the listener's thoughts); Inner-voice suggestion (the inner-voice claim alone can be made at any point; this recipe makes it right after the mind has been emptied and puts the words into that space); Pleasant blankness (pleasant blankness says the emptiness feels good and leaves it empty; this fills it).
+
+**Evidence:** practitioner-lore. A pattern found in recorded hypnosis scripts. Neither the combination nor the claim that an emptied mind takes on suggested thoughts more readily has been tested.
+
+**Intent:** quiet mind, changed belief, accepting without arguing.
+
+**Why it works:** Ironic process theory, Self-reference effect, Source-monitoring error.
 
 
 ## Resistance handling
@@ -9936,7 +10355,7 @@ The writer names the listener's wish to return as a need that grows, aches when 
 
 **Spot it by:** 'need', 'crave', 'craving', 'hooked', 'addicted', 'ache' applied to the session, file, voice or state; 'come back', 'press play again', 'listen again' described as an urge or pull the listener feels; the urge described as growing between listens ('a little more each day'); 'can't resist coming back', 'can't get enough', with no statement of what stopping would cost.
 
-**Not to be confused with:** Sole-source claim (claims the speaker is the only source ('only I can', 'not on your own'); the craving frame names a need without claiming a monopoly); Fear of leaving (attaches dread or loss to stopping; the craving frame describes the pull to return and says nothing about what quitting costs); It's what you want (says the listener wants the response; no need, craving or addiction vocabulary); Repeat listening (prescribes repeat listening as a plan, not as a need).
+**Not to be confused with:** Sole-source claim (claims the speaker is the only source ('only I can', 'not on your own'); the craving frame names a need without claiming a monopoly); Fear of leaving (attaches dread or loss to stopping; the craving frame describes the pull to return and says nothing about what quitting costs); It's what you want (says the listener wants the response; no need, craving or addiction vocabulary); Repeat listening (prescribes repeat listening as a plan, not as a need); Absence ache (that attaches a bad feeling to an arbitrary cue being absent; the craving frame describes wanting the content or the voice).
 
 **Evidence:** practitioner-lore. Common in community scripts; whether labeling an urge as craving increases relistening has not been studied.
 
@@ -11191,7 +11610,7 @@ A fantasy boundary marks the claims made inside a scene (ownership, identity, ru
 
 **Spot it by:** 'part of the fantasy'; 'when the session ends, it ends'; 'outside of this recording you are'; 'leave it here'; out-of-role statement about scene claims.
 
-**Not to be confused with:** Fiction frame (says the content is a story or game and stops there; the boundary says the scene's claims end, naming the session's end or life outside it); Scope limits (bounds where suggestions apply rather than declaring a scene's claims fictional); Reorientation check (cancels session-only sensations and states (heaviness, numbness, lost time); the boundary declares the scene's claims about the listener (a name, ownership, rules) to be fiction); Story frame (the session-scale scene itself, not the statement that bounds it).
+**Not to be confused with:** Fiction frame (says the content is a story or game and stops there; the boundary says the scene's claims end, naming the session's end or life outside it); Scope limits (bounds where suggestions apply rather than declaring a scene's claims fictional); Reorientation check (cancels session-only sensations and states (heaviness, numbness, lost time); the boundary declares the scene's claims about the listener (a name, ownership, rules) to be fiction); Story frame (the session-scale scene itself, not the statement that bounds it); Fiction into life (that is the reverse move: it says the fiction carries on after the session; this entry says where it ends).
 
 **Evidence:** practitioner-lore. Common community practice; no study shows whether an end-of-session disclaimer reduces carryover of identity suggestions.
 
