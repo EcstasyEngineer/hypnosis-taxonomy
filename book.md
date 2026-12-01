@@ -9530,7 +9530,7 @@ A belief statement given as an ordered, numbered set ('Rule one... Rule two...')
 
 **Spot it by:** 'rule one' / 'the first rule' / 'law number'; ordinal or cardinal numbers before short imperative or declarative lines; 'repeat the rules'; 'there are N rules'.
 
-**Not to be confused with:** Recap (a recap restates suggestions already given; numbered rules are presented as a code); Counted passage (a counted passage counts through a sequence; here each number names a rule. Numbered rules take this label alone); Rule of three (a tricolon is three parallel items, not a numbered code).
+**Not to be confused with:** Recap (a recap restates suggestions already given; numbered rules are presented as a code); Counted passage (a counted passage counts through a sequence; here each number names a rule. Numbered rules take this label alone); Tricolon (a tricolon is three parallel items, not a numbered code).
 
 **Evidence:** practitioner-lore. Numbered lists aid recall in general, but no study tests numbered rules as a hypnotic device.
 
@@ -10082,7 +10082,7 @@ Also called: rhetorical figures, hypnotic language texture, figures of speech.
 
 This family holds the stylistic figures of rhetoric and poetics as they appear in scripts: repeated words, balanced clause shapes, rhyme and beat, questions asked for effect, written pauses, sentence-length trends and a few tropes. They do not carry a suggestion by themselves; they carry the rhythm, emphasis and memorability of whatever suggestion they hold. A span can carry a figure from this family and a suggestion-form device at the same time.
 
-**Choosing:** Pick by the job. For emphasis and memory, use the repetition figures: anaphora, epistrophe, epizeuxis, refrain. For momentum and a sense of completeness, use the shape figures: tricolon, parallelism, polysyndeton, gradatio, antithesis, chiasmus. For a lulling, chant-like surface, use rhyme, meter and alliteration, and pace the page with written pauses, lengthening or shortening sentences, counted passages and the present tense. Questions for effect (rhetorical question, hypophora) and tropes (euphemism, hyperbole, synaesthetic metaphor) change how a claim is received; use them sparingly. These are choices in the wording; their spoken counterparts (tempo, silence, whisper) are in the delivery family.
+**Choosing:** Pick by the job. For emphasis and memory, use the repetition figures: anaphora, epistrophe, epizeuxis, refrain. For momentum and a sense of completeness, use the shape figures: tricolon, parallelism, polysyndeton, anadiplosis, antithesis, chiasmus. For a lulling, chant-like surface, use rhyme, meter and alliteration, and pace the page with written pauses, lengthening or shortening sentences, counted passages and the present tense. Questions for effect (rhetorical question, hypophora) and tropes (euphemism, hyperbole, synaesthetic metaphor) change how a claim is received; use them sparingly. These are choices in the wording; their spoken counterparts (tempo, silence, whisper) are in the delivery family.
 
 **Not to be confused with:** Delivery and production (delivery entries are heard in the voice or audio, not read in the wording); Suggestion forms (suggestion forms phrase what is suggested; these figures shape how it sounds).
 
@@ -10162,7 +10162,7 @@ Epizeuxis is repetition of a single word or short phrase back to back, with no i
 
 ### Parallelism *(unit)*
 
-Also called: parallel structure, isocolon.
+Also called: parallel structure.
 
 Parallelism repeats a grammatical pattern across clauses or sentences while the words change. The shared shape lets the listener predict the structure and attend to the changing content, or stop attending at all. It differs from anaphora and epistrophe, which repeat the words themselves.
 
@@ -10174,7 +10174,7 @@ Parallelism repeats a grammatical pattern across clauses or sentences while the 
 
 **Spot it by:** two or more consecutive clauses, each with its own verb, with matching word order and different words; repeated 'As X, Y' or 'The X verbs your Y' templates; balanced clauses of similar length joined by semicolons.
 
-**Not to be confused with:** Anaphora (lines that share their opening words are anaphora alone; parallelism is matching shape with no shared opening); Rule of three (a tricolon is parallelism fixed at three members); Antithesis (matching clauses that set opposites against each other are antithesis alone); Mantra (identical lines repeat the words, not only the shape; parallelism needs lines with the same grammar and different words); Shortening sentences (a run of one- to three-word fragments is shortening; parallelism needs full clauses, each with its own verb).
+**Not to be confused with:** Anaphora (lines that share their opening words are anaphora alone; parallelism is matching shape with no shared opening); Tricolon (a tricolon is parallelism fixed at three members); Antithesis (matching clauses that set opposites against each other are antithesis alone); Mantra (identical lines repeat the words, not only the shape; parallelism needs lines with the same grammar and different words); Shortening sentences (a run of one- to three-word fragments is shortening; parallelism needs full clauses, each with its own verb).
 
 **Evidence:** rhetorical-tradition. A classical figure; parallel structure eases comprehension, but no study ties it to hypnotic response.
 
@@ -10183,9 +10183,9 @@ Parallelism repeats a grammatical pattern across clauses or sentences while the 
 **Why it works:** Cognitive fluency of rhyme (rhyme-as-reason), Processing fluency.
 
 
-### Rule of three *(unit)*
+### Tricolon *(unit)*
 
-Also called: tricolon, triad, three-part list.
+Also called: triad, three-part list, rule of three.
 
 A tricolon is a series of three parallel items, words or clauses. The third item closes the pattern and is usually the stress point, often the longest or the one that carries the suggestion. It is a special case of parallelism defined by the count of three.
 
@@ -10229,11 +10229,11 @@ Polysyndeton uses a conjunction, usually 'and', before every item or clause inst
 **Why it works:** Cognitive load.
 
 
-### Gradatio *(unit)*
+### Anadiplosis *(unit)*
 
-Also called: climax, anadiplosis, chain linking.
+Also called: chain linking, gradatio.
 
-Gradatio is a chain of anadiplosis: each clause picks up the last word or phrase of the previous clause and extends it, so the passage climbs by linked steps. The linking makes each new step feel like it follows from the last. Plain anadiplosis without the climb is labeled here too.
+Anadiplosis picks up the last word or phrase of one clause at the start of the next. Chained over three or more clauses (the form called gradatio), the passage climbs by linked steps, and the linking makes each new step feel as if it follows from the last. A single link and a full chain are both labeled here.
 
 **How:** End a clause on the term you want to carry forward, start the next clause with that term, and push one notch further. Three or four links is usually enough. It fails if a step does not actually follow, because the chain then sounds like a trick.
 
@@ -10243,7 +10243,7 @@ Gradatio is a chain of anadiplosis: each clause picks up the last word or phrase
 
 **Spot it by:** the last word of one clause repeated as the first word of the next; chains of 'X brings Y, Y brings Z'; a progression of three or more linked terms rising in intensity.
 
-**Not to be confused with:** The more... the more (that ties two increases together in one comparison, without the linked chain); Contingent suggestion (contingent suggestion attaches a response to an ongoing event; gradatio is the repeated-word chain); Cause-effect link (cause-effect is the assertion that X makes or brings Y; gradatio is the carrying of the last term of one clause into the start of the next. A chain of 'X brings Y, Y brings Z' takes both labels); Parallelism (parallelism repeats the clause shape with new words; gradatio needs the end word of one clause repeated at the head of the next).
+**Not to be confused with:** The more... the more (that ties two increases together in one comparison, without the linked chain); Contingent suggestion (contingent suggestion attaches a response to an ongoing event; anadiplosis is the repeated-word chain); Cause-effect link (cause-effect is the assertion that X makes or brings Y; anadiplosis is the carrying of the last term of one clause into the start of the next. A chain of 'X brings Y, Y brings Z' takes both labels); Parallelism (parallelism repeats the clause shape with new words; anadiplosis needs the end word of one clause repeated at the head of the next).
 
 **Evidence:** rhetorical-tradition. A classical figure; no study of its effect in hypnosis.
 
@@ -10346,7 +10346,7 @@ Meter is a regular beat built into the wording itself, through syllable count an
 
 ### Alliteration *(unit)*
 
-Also called: soft sounds, s sounds, sibilance, consonance.
+Also called: soft sounds, s sounds, sibilance.
 
 Alliteration repeats a consonant sound at the start of nearby words; sibilance fills a line with s, sh and z sounds. In scripts the choice is usually soft sounds (s, sh, m, l) for a lulling surface, or hard stops (d, k) for a firmer edge. It is a figure of sound, separate from rhyme (end sounds) and meter (beat).
 
