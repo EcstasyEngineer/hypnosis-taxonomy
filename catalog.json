@@ -1315,6 +1315,14 @@
    {
     "id": "stepwise-doubling",
     "why": "labels the stated multiplier ('twice as deep' per count); add it to this label when a count carries one, and use this label alone when the numbers bring only 'deeper'"
+   },
+   {
+    "id": "contingent-suggestion",
+    "why": "that is the sentence form 'with each X, Y'; this is the count that uses it. A sentence stating the rule takes both labels"
+   },
+   {
+    "id": "direct-suggestion",
+    "why": "that is how a sentence is built; a command inside the count takes both labels"
    }
   ],
   "text_detectable": "yes"
@@ -1353,6 +1361,10 @@
    {
     "id": "heaviness-lightness",
     "why": "a body sensation of weight, with no journey or scene"
+   },
+   {
+    "id": "contingent-suggestion",
+    "why": "that is the sentence form 'with each X, Y'; a sentence tying each step to depth takes both labels"
    }
   ],
   "text_detectable": "yes"
@@ -2297,6 +2309,14 @@
    {
     "id": "sentence-shortening",
     "why": "shortening is about the length of a run of lines, not what they say; a run of short commands takes both labels"
+   },
+   {
+    "id": "repetition-of-suggestion",
+    "why": "repetition is about a suggestion coming back; direct suggestion is how the sentence is built. A repeated command takes both labels"
+   },
+   {
+    "id": "countdown-deepener",
+    "why": "the deepener is what the count does; a command or flat statement inside the count is still a direct suggestion and takes both labels"
    }
   ],
   "text_detectable": "yes"
@@ -2403,6 +2423,14 @@
    {
     "id": "temporal-presupposition",
     "why": "there the time clause holds a trance response (relaxing, sinking, obeying) as a given; here it holds something the listener can check without being in trance, and the main clause is the suggestion"
+   },
+   {
+    "id": "countdown-deepener",
+    "why": "'with each number, deeper' is the deepener's rule and is also built as a contingent suggestion; label both"
+   },
+   {
+    "id": "staircase-deepener",
+    "why": "'with each step down, deeper' is descent imagery and is also built as a contingent suggestion; label both"
    }
   ],
   "text_detectable": "yes"
