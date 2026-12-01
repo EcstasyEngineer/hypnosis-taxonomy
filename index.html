@@ -31,8 +31,7 @@ aside{border-right:1px solid var(--line);background:var(--panel);position:sticky
 .search input{width:100%;padding:9px 11px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink);font:inherit}
 .search input:focus{outline:2px solid var(--accent);outline-offset:1px}
 nav.top{display:flex;flex-wrap:wrap;gap:6px;padding:0 16px 10px;border-bottom:1px solid var(--line)}
-nav.top a{font-size:13px;padding:3px 9px;border-radius:999px;background:var(--chip);color:var(--ink)}
-nav.top a.on{background:var(--accent);color:var(--accent-ink)}
+nav.top a{font-size:13px;padding:3px 9px;border-radius:999px}
 .tree{overflow:auto;padding:8px 8px 24px;flex:1}
 .tree details{margin:0}
 .tree summary{cursor:pointer;padding:5px 8px;border-radius:6px;font-weight:600;font-size:14.5px;list-style:none;display:flex;justify-content:space-between;gap:8px}
@@ -52,19 +51,19 @@ h2{font:600 13px var(--font);letter-spacing:.08em;text-transform:uppercase;color
 .crumb{font-size:13.5px;color:var(--muted)}
 .lead{font:400 19px/1.5 var(--serif);margin:.3em 0 .8em}
 .badge{display:inline-block;font-size:12px;padding:2px 9px;border-radius:999px;background:var(--chip);margin-right:6px;vertical-align:middle}
-.badge.k{background:var(--accent);color:var(--accent-ink)}
-a.badge{color:var(--ink)}a.badge.k{color:var(--accent-ink)}
-:root{--stage:#2d5c8f;--intent:#2f6b4f;--grade:#8a4b12;--theory:#2c6e73}
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--stage:#93bdea;--intent:#8fd0ae;--grade:#f0c079;--theory:#86cdd2}}
-:root[data-theme="dark"]{--stage:#93bdea;--intent:#8fd0ae;--grade:#f0c079;--theory:#86cdd2}
-.badge.s,.badge.i,.badge.g,.badge.t{background:transparent;border:1px solid currentColor}
-a.badge.s{color:var(--stage)}a.badge.i{color:var(--intent)}a.badge.g{color:var(--grade);text-transform:capitalize}a.badge.t{color:var(--theory)}
+/* Facets. Each has one colour, set here and nowhere else; tags and the browse buttons both read it. */
+:root{--family:#4a443c;--kind:#7a3b6b;--stage:#2d5c8f;--intent:#2f6b4f;--grade:#8a4b12;--theory:#2c6e73}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--family:#d8d0c4;--kind:#d49ac6;--stage:#93bdea;--intent:#8fd0ae;--grade:#f0c079;--theory:#86cdd2}}
+:root[data-theme="dark"]{--family:#d8d0c4;--kind:#d49ac6;--stage:#93bdea;--intent:#8fd0ae;--grade:#f0c079;--theory:#86cdd2}
+.f{--c:var(--family)}.k{--c:var(--kind)}.s{--c:var(--stage)}.i{--c:var(--intent)}.g{--c:var(--grade)}.t{--c:var(--theory)}
+.badge.f,.badge.k,.badge.s,.badge.i,.badge.g,.badge.t,nav.top a{color:var(--c);background:color-mix(in srgb,var(--c) 13%,transparent)}
+nav.top a.on,.badge.on{background:var(--c);color:var(--bg)}
+a.badge:hover,nav.top a:hover{text-decoration:none;outline:2px solid var(--c);outline-offset:1px}
+.badge.g{text-transform:capitalize}
 dl.tags{display:grid;grid-template-columns:max-content 1fr;gap:5px 12px;margin:.5em 0 1em;align-items:baseline}
 dl.tags dt{font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
 dl.tags dd{margin:0;display:flex;flex-wrap:wrap;gap:5px 0}
 .brand .links{display:block;margin-top:6px;font:400 12.5px var(--font)}.brand .links a{color:var(--muted);margin-right:12px}
-nav.top a.t{background:transparent;border:1px solid var(--theory);color:var(--theory);margin-left:auto}
-nav.top a.t.on{background:var(--theory);color:var(--bg)}
 a.badge:hover{text-decoration:none;outline:2px solid var(--accent);outline-offset:1px}
 .kindnote{font-size:13.5px;color:var(--muted);border-left:3px solid var(--accent);padding:2px 0 2px 10px;margin:.2em 0 1em}
 body[data-mode="theory"]{--accent:var(--theory);--quote:#e6efee}
@@ -124,8 +123,10 @@ const GRADE = {
   "practitioner-lore":"Practitioner lore: taught in NLP, stage or community practice without independent validation.",
   "rhetorical-tradition":"Rhetorical tradition: a classical figure of style.",
   "contested":"Contested: studied, with mixed or failed replication."};
+// Every way of slicing the entries: where it lives, what it is called, and its colour class (see the CSS).
+const FACETS = [["#/", "Families", "f"], ["#/stages", "Stage", "s"], ["#/intent", "Intent", "i"], ["#/kind", "Kind", "k"], ["#/evidence", "Evidence", "g"], ["#/theory", "Theory", "t"]];
 const KINDS = {family: "A group of devices. Families nest.", unit: "One thing a writer does.", variant: "A named, narrower form of one device.", recipe: "A named, ordered combination of devices.", structure: "A session-scale part or shape: where devices go.", delivery: "A voice or audio choice: heard, not read."};
-const kindTag = (k, cls) => `<a class="badge${cls || ""}" href="#/kind/${k}">${KIND[k]}</a>`;
+const kindTag = k => `<a class="badge k" href="#/kind/${k}">${KIND[k]}</a>`;
 const stageTag = s => s === "any" ? `<a class="badge s" href="#/stages/throughout">Throughout</a>` : `<a class="badge s" href="#/stages/${s}">${esc((STAGES.find(x => x[0] === s) || [s, s])[1])}</a>`;
 const intentTag = r => rby[r] ? `<a class="badge i" href="#/intent/${r}">${esc(rby[r].name)}</a>` : "";
 const gradeTag = g => g ? `<a class="badge g" href="#/evidence/${esc(g)}">${esc(g.replace("-", " "))}</a>` : "";
@@ -149,7 +150,7 @@ function init() {
   for (const r of D.responses || []) rby[r.id] = r;
   for (const e of D.entries) idx.push({e, name: norm(e.name), id: norm(e.id), aka: (e.aliases || []).map(norm), text: norm(e.summary + " " + (e.cues || []).join(" ")), more: norm([e.definition, e.how_to, e.why, (e.evidence || {}).note, ...(e.not_this || []).map(n => n.why)].filter(Boolean).join(" "))});
   for (const t of D.theory) idx.push({t, name: norm(t.name), id: norm(t.id), aka: [], text: norm(t.summary), more: norm([t.claim, t.evidence_note, t.writer_takeaway].filter(Boolean).join(" "))});
-  $("#topnav").innerHTML = [["#/","Families"],["#/stages","Stage"],["#/intent","Intent"],["#/kind","Kind"],["#/evidence","Evidence"],["#/theory","Theory","t"]].map(([h, l, c]) => `<a href="${h}"${c ? ` class="${c}"` : ""}>${l}</a>`).join("");
+  $("#topnav").innerHTML = FACETS.map(([h, l, c]) => `<a href="${h}" class="${c}">${l}</a>`).join("");
   buildTree();
   $("#q").addEventListener("input", search);
   $("#menu").addEventListener("click", () => $("#side").classList.toggle("open"));
@@ -177,8 +178,8 @@ function search() {
   }
   hits.sort((a, b) => b[0] - a[0] || a[1].name.localeCompare(b[1].name));
   $("#tree").innerHTML = `<div class="hits">${hits.slice(0, 60).map(([, r]) => r.e
-    ? `<a href="#/e/${r.e.id}"><b>${esc(r.e.name)}</b> <span class="badge">${KIND[r.e.kind]}</span><small>${esc(r.e.summary)}</small></a>`
-    : `<a href="#/t/${r.t.id}"><b>${esc(r.t.name)}</b> <span class="badge">Theory</span><small>${esc(r.t.summary)}</small></a>`).join("") || "<p style='padding:8px;color:var(--muted)'>Nothing found.</p>"}</div>`;
+    ? `<a href="#/e/${r.e.id}"><b>${esc(r.e.name)}</b> <span class="badge k">${KIND[r.e.kind]}</span><small>${esc(r.e.summary)}</small></a>`
+    : `<a href="#/t/${r.t.id}"><b>${esc(r.t.name)}</b> <span class="badge t">Theory</span><small>${esc(r.t.summary)}</small></a>`).join("") || "<p style='padding:8px;color:var(--muted)'>Nothing found.</p>"}</div>`;
 }
 function mark(id) {
   document.querySelectorAll(".tree .on").forEach(x => x.classList.remove("on"));
@@ -197,7 +198,7 @@ function entryPage(e) {
   const chList = ch.length ? `<ul class="plain">${ch.map(c => `<li><a href="#/e/${c.id}"><b>${esc(c.name)}</b></a> ${kindTag(c.kind)}<small>${esc(c.summary)}</small></li>`).join("")}</ul>` : "";
   const ev = e.evidence || {}, src = (e.origin || {}).source, srcUrl = /^https?:\/\//.test((e.origin || {}).url || "") ? e.origin.url : null;
   let h = crumbs(e) + `<h1>${esc(e.name)}</h1>` + tagBlock([
-    ["Kind", kindTag(e.kind, " k")],
+    ["Kind", kindTag(e.kind)],
     ["Stage", (e.stages || []).map(stageTag).join("")],
     ["Intent", (e.aims_at || []).map(intentTag).join("")],
     ["Evidence", e.kind === "family" ? "" : gradeTag((e.evidence || {}).grade)]]);
@@ -225,7 +226,7 @@ function entryPage(e) {
 function theoryPage(t) {
   const st = STATUS[t.status] || t.status;
   const used = D.entries.filter(e => (e.why || []).includes(t.id));
-  return `<div class="crumb"><a href="#/theory">Theory</a> / ${esc(t.section)}</div><h1>${esc(t.name)}</h1>${tagBlock([["Kind", `<a class="badge k" href="#/theory">Theory</a>`], ["Standing", `<a class="badge t" href="#/theory/${t.status}">${st}</a>`], ["Offered for", (t.responses || []).map(intentTag).join("")]])}
+  return `<div class="crumb"><a href="#/theory">Theory</a> / ${esc(t.section)}</div><h1>${esc(t.name)}</h1>${tagBlock([["Kind", `<a class="badge t" href="#/theory">Theory</a>`], ["Standing", `<a class="badge t" href="#/theory/${t.status}">${st}</a>`], ["Offered for", (t.responses || []).map(intentTag).join("")]])}
     <p class="kindnote">An explanation that has been offered for why some devices work. Not a device, and not something to label.</p>
     <p class="lead">${esc(t.summary)}</p><p>${esc(t.claim)}</p>${sec("How well supported", `<p>${esc(t.evidence_note)}</p>${t.source ? `<p class="aka">Source: ${/^https?:\/\//.test(t.source_url || "") ? `<a href="${esc(t.source_url)}" rel="noopener">${esc(t.source)}</a>` : esc(t.source)}</p>` : ""}`)}
     ${sec("For writers", `<p>${esc(t.writer_takeaway)}</p>`)}${sec("Devices it helps explain", used.length ? `<div class="chips">${used.map(e => `<a href="#/e/${e.id}">${esc(e.name)}</a>`).join("")}</div>` : "")}`;
@@ -263,7 +264,10 @@ function listPage(crumb, title, lead, list) {
 function kindPage(k) {
   const home = `<a href="#/">Devices</a>`;
   if (!KINDS[k]) return `<div class="crumb">${home}</div><h1>By kind</h1><div class="cards">${Object.keys(KINDS).map(x => `<a class="card" href="#/kind/${x}"><b>${KIND[x]}</b><small>${KINDS[x]}</small><span class="n">${D.entries.filter(e => e.kind === x).length} entries</span></a>`).join("")}</div>`;
-  return listPage(`${home} / <a href="#/kind">By kind</a>`, KIND[k], KINDS[k], D.entries.filter(e => e.kind === k));
+  const page = listPage(`${home} / <a href="#/kind">By kind</a>`, KIND[k], KINDS[k], D.entries.filter(e => e.kind === k));
+  if (k !== "structure") return page;
+  const parts = Object.entries(STAGE_PART).map(([st, id]) => `${link(id)} (${stageTag(st)})`).join(", ");
+  return page + `<h2>Parts and shapes</h2><p>Six of these are session parts: the stretch of a script a labeler marks. Five of them are a stage seen from the script's side: ${parts}. The sixth, ${link("convincer-section")}, is a part but not a stage, because a test can sit anywhere in the work. The rest are shapes a whole session or passage can take (a loop, a series, a story frame) and belong to no one stage.</p>`;
 }
 function evidencePage(g) {
   const home = `<a href="#/">Devices</a>`;
@@ -285,15 +289,16 @@ function theoryIndex(status) {
   const g = {}; for (const t of D.theory) if (!on || t.status === on) (g[t.section] = g[t.section] || []).push(t);
   return (on ? `<div class="crumb"><a href="#/theory">Theory</a></div><h1>${STATUS[on]}</h1>` : `<h1>Theory</h1>`) +
     `<p class="lead">Explanations that have been offered for why devices work. Background for writers; not devices, and not something to label in a script.</p>
-    <div>${Object.keys(STATUS).map(k => `<a class="badge${k === on ? " k" : ""}" href="#/theory/${k}">${STATUS[k]}</a>`).join("")}${on ? `<a class="badge" href="#/theory">All</a>` : ""}</div>` +
-    Object.keys(g).map(s => `<h2>${esc(s)}</h2><ul class="plain">${g[s].map(t => `<li><a href="#/t/${t.id}"><b>${esc(t.name)}</b></a> <a class="badge" href="#/theory/${t.status}">${STATUS[t.status] || t.status}</a><small>${esc(t.summary)}</small></li>`).join("")}</ul>`).join("");
+    <div>${Object.keys(STATUS).map(k => `<a class="badge t${k === on ? " on" : ""}" href="#/theory/${k}">${STATUS[k]}</a>`).join("")}${on ? `<a class="badge t" href="#/theory">All</a>` : ""}</div>` +
+    Object.keys(g).map(s => `<h2>${esc(s)}</h2><ul class="plain">${g[s].map(t => `<li><a href="#/t/${t.id}"><b>${esc(t.name)}</b></a> <a class="badge t" href="#/theory/${t.status}">${STATUS[t.status] || t.status}</a><small>${esc(t.summary)}</small></li>`).join("")}</ul>`).join("");
 }
 function about() {
   return `<h1>About this reference</h1><p class="lead">A device is listed here only if it is one move, has a plain name, works whatever the theme, and can be pointed at in the text.</p>
   <h2>Kinds of entry</h2><table><tr><td><b>Device</b></td><td>One thing a writer does.</td></tr><tr><td><b>Variant</b></td><td>A named, narrower form of one device. A yes set is a variant of the compliance ladder.</td></tr><tr><td><b>Recipe</b></td><td>A named, ordered combination of devices.</td></tr><tr><td><b>Structure</b></td><td>A session-scale part or shape. Where devices go.</td></tr><tr><td><b>Delivery</b></td><td>A voice or audio choice: heard, not read.</td></tr><tr><td><b>Theory</b></td><td>Why devices work. Not labelable.</td></tr></table>
   <h2>Technique, explanation, response</h2><p>Three different things are kept apart. A <b>device</b> is what the writer does. A <b>theory note</b> is an explanation someone has offered for why it works. A <b>response</b> is what the listener may then show. Each device page says which responses it is <a href="#/intent">intended</a> to get and which explanations have been offered. Neither is a claim that the response will happen.</p>
   <p>Theory is not a family. A family groups things a writer does; a theory note is a reason someone has given for why they work, so it has its own section and its own colour.</p>
-  <h2>Tags</h2><p>Each device has one home, its family. Everything else is a tag, and every tag is a link to everything that carries it. The colours say what kind of tag it is: <a class="badge k" href="#/kind">kind</a> what sort of entry, <a class="badge s" href="#/stages">stage</a> when in a session, <a class="badge i" href="#/intent">intent</a> what it is for, <a class="badge g" href="#/evidence">evidence</a> how well supported, <a class="badge t" href="#/theory">theory</a> an explanation.</p>
+  <h2>Tags</h2><p>Each device has one home, its family. Everything else is a tag, and every tag is a link to everything that carries it. The colours say what kind of tag it is, and the buttons under the search use the same ones: ${FACETS.map(([h, l, c]) => `<a class="badge ${c}" href="${h}">${l}</a>`).join("")}</p>
+  <p>Families: where a device lives. Stage: when in a session. Intent: what it is for. Kind: what sort of entry. Evidence: how well supported. Theory: an explanation, not a device.</p>
   <p>Some words name more than one thing. "Induction" is a stage (when), a family (whole methods for doing it) and a session part a labeler marks. The stage page shows all three and keeps them apart.</p>
   <h2>Evidence grades</h2><table>${Object.entries(GRADE).map(([k, v]) => `<tr><td><b>${k.replace("-", " ")}</b></td><td>${esc(v.split(": ")[1])}</td></tr>`).join("")}</table><p class="aka">A grade rates what is known about the device. It is never a promise that a line will work on a given listener.</p>
   <h2>Consent</h2><p>This is a reference for consensual hypnosis and for recognizing influence. Entries that depend on the listener not noticing, that persist after a session, or that come from coercive-control research carry a consent note. Used on someone who has not agreed, those are abuse.</p>
