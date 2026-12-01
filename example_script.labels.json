@@ -1,0 +1,164 @@
+{
+ "script": "example_script",
+ "sections": [
+  {
+   "line_start": 1,
+   "line_end": 5,
+   "structure": "induction-section"
+  },
+  {
+   "line_start": 7,
+   "line_end": 14,
+   "structure": "deepener-section"
+  },
+  {
+   "line_start": 16,
+   "line_end": 20,
+   "structure": "suggestion-section"
+  },
+  {
+   "line_start": 22,
+   "line_end": 23,
+   "structure": "emergence-section"
+  }
+ ],
+ "spans": [
+  {
+   "line_start": 1,
+   "line_end": 1,
+   "quote": "let your hands rest in your lap",
+   "device": "direct-suggestion",
+   "confidence": "high",
+   "cue": "second-person imperative"
+  },
+  {
+   "line_start": 2,
+   "line_end": 2,
+   "quote": "You are sitting, you can hear my voice, and you can begin to relax.",
+   "device": "pacing-and-leading",
+   "confidence": "high",
+   "cue": "two verifiable statements, then a suggested one in the same tone"
+  },
+  {
+   "line_start": 2,
+   "line_end": 2,
+   "quote": "You are sitting, you can hear my voice",
+   "device": "pacing",
+   "confidence": "high",
+   "cue": "statements the listener can check right now"
+  },
+  {
+   "line_start": 3,
+   "line_end": 3,
+   "quote": "as you breathe out, let your shoulders drop",
+   "device": "contingent-suggestion",
+   "confidence": "high",
+   "cue": "'as you ..., ...' joining something checkable to a response",
+   "note": "Breathing out can be checked without trance, so this is contingent and not a time-clause presupposition."
+  },
+  {
+   "line_start": 4,
+   "line_end": 4,
+   "quote": "You may notice your breathing slowing, or you may not notice it yet.",
+   "device": "covering-all-possibilities",
+   "confidence": "high",
+   "cue": "every outcome named, including no response"
+  },
+  {
+   "line_start": 4,
+   "line_end": 4,
+   "quote": "You may notice your breathing slowing",
+   "device": "awareness-presupposition",
+   "confidence": "high",
+   "cue": "'notice' with the response in its object"
+  },
+  {
+   "line_start": 5,
+   "line_end": 5,
+   "quote": "That's right.",
+   "device": "ratification",
+   "confidence": "high",
+   "cue": "short acknowledgment after a response"
+  },
+  {
+   "line_start": 7,
+   "line_end": 13,
+   "quote": "With each number, you can drift a little deeper.",
+   "device": "countdown-deepener",
+   "confidence": "high",
+   "cue": "'with each number' and a descending count after trance is established"
+  },
+  {
+   "line_start": 8,
+   "line_end": 8,
+   "quote": "With each number, you can drift a little deeper.",
+   "device": "contingent-suggestion",
+   "confidence": "high",
+   "cue": "'with each number' tying an event to a response"
+  },
+  {
+   "line_start": 8,
+   "line_end": 8,
+   "quote": "you can drift a little deeper",
+   "device": "permissive-suggestion",
+   "confidence": "medium",
+   "cue": "'can' offering the response"
+  },
+  {
+   "line_start": 9,
+   "line_end": 13,
+   "quote": "Five. Deeper.",
+   "device": "sentence-shortening",
+   "confidence": "high",
+   "cue": "four or more consecutive sentences of one to three words"
+  },
+  {
+   "line_start": 14,
+   "line_end": 14,
+   "quote": "the deeper you go, the easier it is to listen",
+   "device": "the-more-the-more",
+   "confidence": "high",
+   "cue": "paired comparatives"
+  },
+  {
+   "line_start": 16,
+   "line_end": 17,
+   "quote": "Imagine a quiet room with a single window.",
+   "device": "guided-imagery",
+   "confidence": "high",
+   "cue": "'imagine' and a place the listener is not in",
+   "note": "The sense words in line 17 belong to the scene, so sensory language is not added."
+  },
+  {
+   "line_start": 18,
+   "line_end": 18,
+   "quote": "Each time you hear the word \"settle\", your shoulders loosen a little more.",
+   "device": "trigger-word",
+   "confidence": "high",
+   "cue": "a word is given a response by a stated rule"
+  },
+  {
+   "line_start": 19,
+   "line_end": 20,
+   "quote": "Settle.",
+   "device": "trigger-test",
+   "confidence": "medium",
+   "cue": "the installed word said alone straight after the rule"
+  },
+  {
+   "line_start": 22,
+   "line_end": 23,
+   "quote": "at five you will be wide awake",
+   "device": "count-up-emergence",
+   "confidence": "high",
+   "cue": "a count with alertness on the last number"
+  }
+ ],
+ "unlabeled": [],
+ "made_by": {
+  "model": "written by hand as an example",
+  "effort": "",
+  "catalog": "131186e75d38",
+  "date": "2026-11-30"
+ }
+}
