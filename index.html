@@ -233,10 +233,11 @@ function entryPage(e) {
 function theoryPage(t) {
   const st = STATUS[t.status] || t.status;
   const used = D.entries.filter(e => (e.why || []).includes(t.id));
-  return `<div class="crumb"><a href="#/theory">Theory</a> / ${esc(t.section)}</div><h1>${esc(t.name)}</h1>${tagBlock([["Kind", `<a class="badge t" href="#/theory">Theory</a>`], ["Standing", `<a class="badge t" href="#/theory/${t.status}">${st}</a>`], ["Offered for", (t.responses || []).map(intentTag).join("")]])}
+  const stagesFor = (D.stages || []).filter(s => (s.why || []).includes(t.id));
+  return `<div class="crumb"><a href="#/theory">Theory</a> / ${esc(t.section)}</div><h1>${esc(t.name)}</h1>${tagBlock([["Is a", `<a class="badge t" href="#/theory">Theory note</a>`], ["Standing", `<a class="badge t" href="#/theory/${t.status}">${st}</a>`], ["Offered for", (t.responses || []).map(intentTag).join("")]])}
     <p class="kindnote">An explanation that has been offered for why some devices work. Not a device, and not something to label.</p>
     <p class="lead">${esc(t.summary)}</p><p>${esc(t.claim)}</p>${sec("How well supported", `<p>${esc(t.evidence_note)}</p>${t.source ? `<p class="aka">Source: ${/^https?:\/\//.test(t.source_url || "") ? `<a href="${esc(t.source_url)}" rel="noopener">${esc(t.source)}</a>` : esc(t.source)}</p>` : ""}`)}
-    ${sec("For writers", `<p>${esc(t.writer_takeaway)}</p>`)}${sec("Devices it helps explain", used.length ? `<div class="chips">${used.map(e => `<a href="#/e/${e.id}">${esc(e.name)}</a>`).join("")}</div>` : "")}`;
+    ${sec("For writers", `<p>${esc(t.writer_takeaway)}</p>`)}${sec("Stages it bears on", stagesFor.length ? `<div>${stagesFor.map(x => stageTag(x.id)).join("")}</div>` : "")}${sec("Devices it helps explain", used.length ? `<div class="chips">${used.map(e => `<a href="#/e/${e.id}">${esc(e.name)}</a>`).join("")}</div>` : "")}`;
 }
 function home() {
   const k = D.meta.kinds || {};
@@ -262,6 +263,7 @@ function stagesPage(s) {
     sec("How to write it", st.how_to ? `<p>${esc(st.how_to)}</p>` : "") +
     sec("Spot it by", (st.cues || []).length ? `<div class="chips">${st.cues.map(c => `<span>${esc(c)}</span>`).join("")}</div>` : "") +
     (st.consent_note ? sec("Consent", `<div class="note">${esc(st.consent_note)}</div>`) : "") +
+    sec("Offered explanations", (st.why || []).filter(w => tby[w]).length ? `<div class="chips">${st.why.filter(w => tby[w]).map(w => `<a href="#/t/${w}">${esc(tby[w].name)}</a>`).join("")}</div>` : "") +
     (own.length ? `<h2>Ways to do it (${own.length})</h2><p class="aka">Each of these is a whole method for the ${low}.</p>${rows(own)}` : "") +
     (s === "throughout" ? `<h2>Devices (${rest.length})</h2>${grouped(rest)}` :
       `<h2>Used during ${low} (${mainly.length})</h2><p class="aka">Devices that belong to this stage, or to this and one other.</p>${grouped(mainly)}` +

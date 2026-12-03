@@ -434,6 +434,7 @@ https://ecstasyengineer.github.io/hypnosis-taxonomy/e/hyperbole.html
 https://ecstasyengineer.github.io/hypnosis-taxonomy/e/synesthesia.html
 https://ecstasyengineer.github.io/hypnosis-taxonomy/e/present-tense.html
 https://ecstasyengineer.github.io/hypnosis-taxonomy/e/countdown-structure.html
+https://ecstasyengineer.github.io/hypnosis-taxonomy/e/countdown-finale.html
 https://ecstasyengineer.github.io/hypnosis-taxonomy/e/borrowed-form.html
 https://ecstasyengineer.github.io/hypnosis-taxonomy/e/coercive.html
 https://ecstasyengineer.github.io/hypnosis-taxonomy/e/love-bombing.html
@@ -464,7 +465,6 @@ https://ecstasyengineer.github.io/hypnosis-taxonomy/e/loop-structure.html
 https://ecstasyengineer.github.io/hypnosis-taxonomy/e/series-structure.html
 https://ecstasyengineer.github.io/hypnosis-taxonomy/e/story-frame-structure.html
 https://ecstasyengineer.github.io/hypnosis-taxonomy/e/call-and-response-structure.html
-https://ecstasyengineer.github.io/hypnosis-taxonomy/e/countdown-finale.html
 https://ecstasyengineer.github.io/hypnosis-taxonomy/e/fractionated-structure.html
 https://ecstasyengineer.github.io/hypnosis-taxonomy/e/instructional-structure.html
 https://ecstasyengineer.github.io/hypnosis-taxonomy/e/recap-structure.html

@@ -603,7 +603,7 @@ Revivification used to induce. The listener is asked to remember the last time t
 
 **Intent:** absorbed attention.
 
-**Why it works:** Absorption (trait), Familiarity heuristic, State-dependent memory.
+**Why it works:** Absorption (trait), Processing fluency, State-dependent memory.
 
 
 ### Pretend induction *(unit)*
@@ -883,7 +883,7 @@ A sensation-focus induction in which the chosen sensation is arousal. The writer
 
 Also called: instant re-induction, drop trigger, sleep trigger, re-induction cue.
 
-The firing, as an induction, of a posthypnotic cue for trance: a word, phrase, snap or gesture that was set up in an earlier session or earlier in the same one. The cue stands in for the whole induction. It works only for listeners who have the cue, and it is distinct from installing the cue, which is trigger installation.
+The firing, as an induction, of a posthypnotic cue for trance: a word, phrase, snap or gesture that was set up in an earlier session or earlier in the same one. The cue stands in for the whole induction. It works only for listeners who have the cue, and it is distinct from installing the cue, which is trigger installation. It depends on trigger installation having been done earlier, in this file or a previous one; without that, the cue is only a word.
 
 **How:** Name or briefly remind the listener of the cue before firing it, and say who it works for; a file that opens with an unexplained 'drop' does nothing for a new listener and startles them. Fire it once, clearly, and follow with a short deepener. Keep the cue's wording exactly as installed. State its limits in the installing session: who may use it, and that it does not work when the listener needs to be alert.
 
@@ -1892,7 +1892,7 @@ A truism is a general statement the listener cannot reasonably dispute: about ho
 
 **Intent:** accepting without arguing.
 
-**Why it works:** Cognitive ease, Common ground, Counter-attitudinal processing, Counterarguing, Epistemic vigilance, Familiarity heuristic, Mere-agreement effect / acquiescence, Pacing and leading, Priming, Processing fluency, Trust calibration.
+**Why it works:** Common ground, Counter-attitudinal processing, Counterarguing, Epistemic vigilance, Mere-agreement effect / acquiescence, Pacing and leading, Priming, Processing fluency, Trust calibration.
 
 
 ### Embedded command *(unit)*
@@ -1944,7 +1944,7 @@ Interspersal threads suggestion words (comfort, ease, resting, letting go) at in
 
 **Intent:** accepting without arguing.
 
-**Why it works:** Analog marking, Distraction-induced persuasion, Embedded commands, Extended Elaboration Likelihood Model, Interspersal technique, Narrative transportation, Priming, Spreading activation, Transportation-induced counterarguing reduction.
+**Why it works:** Analog marking, Distraction-induced persuasion, Embedded commands, Extended Elaboration Likelihood Model, Interspersal technique, Narrative transportation, Priming, Spreading activation.
 
 **Consent:** It is designed to be missed, so the listener should have agreed beforehand to what is being suggested.
 
@@ -2464,7 +2464,7 @@ The writer returns to one suggestion more than once within the session, either v
 
 **Intent:** remembering the suggestion, changed belief.
 
-**Why it works:** Agenda-setting, Cognitive ease, Cognitive fluency of rhyme (rhyme-as-reason), Elaboration likelihood model, Familiarity heuristic, Illusory truth effect, Manufactured consensus, Mere-exposure effect, Processing fluency.
+**Why it works:** Agenda-setting, Cognitive fluency of rhyme (rhyme-as-reason), Elaboration likelihood model, Illusory truth effect, Manufactured consensus, Mere-exposure effect, Processing fluency.
 
 
 ### Deeper and deeper *(unit)*
@@ -2968,7 +2968,7 @@ The writer attaches a marker of shared knowledge ('of course', 'as you know', 'w
 
 **Intent:** accepting without arguing.
 
-**Why it works:** Common ground, Common-ground manipulation, Epistemic vigilance, Familiarity heuristic, Illusory truth effect, Presupposition, Presupposition accommodation, Presuppositional framing.
+**Why it works:** Common ground, Common-ground manipulation, Epistemic vigilance, Illusory truth effect, Presupposition, Presupposition accommodation, Presuppositional framing, Processing fluency.
 
 **Consent:** It tells the listener they already agreed to something they did not, which shades into rewriting their history; use it only for things actually established with them.
 
@@ -3464,7 +3464,7 @@ Pacing is describing the listener's present experience in terms they can check a
 
 **Intent:** attachment to the speaker.
 
-**Why it works:** Attitude bolstering, Cognitive ease, Common ground, Counter-attitudinal processing, Epistemic trust, Epistemic vigilance, Familiarity heuristic, Mere-agreement effect / acquiescence, Pacing and leading, Processing fluency, Rapport matching, Trust calibration.
+**Why it works:** Attitude bolstering, Common ground, Counter-attitudinal processing, Epistemic trust, Epistemic vigilance, Mere-agreement effect / acquiescence, Pacing and leading, Processing fluency, Rapport matching, Trust calibration.
 
 
 ### Pacing and leading *(recipe)*
@@ -3644,7 +3644,7 @@ The writer names familiar absorbed states (driving a known route without remembe
 
 **Intent:** expecting it to work.
 
-**Why it works:** Absorption (trait), Descriptive norms, Familiarity heuristic, Sociocognitive theory of hypnosis.
+**Why it works:** Absorption (trait), Descriptive norms, Processing fluency, Sociocognitive theory of hypnosis.
 
 
 ### Permission *(unit)*
@@ -4223,7 +4223,7 @@ A sustained stretch in which nothing new happens: same rhythm, same sentence sha
 
 **Intent:** quiet mind, relaxation.
 
-**Why it works:** Cognitive ease, Epistemic vigilance, Habituation, Orienting response, Processing fluency.
+**Why it works:** Epistemic vigilance, Habituation, Orienting response, Processing fluency.
 
 
 ### Occupying the conscious mind *(unit)*
@@ -4248,7 +4248,7 @@ An explicit assignment of something for the 'conscious mind' to attend to or thi
 
 **Intent:** accepting without arguing.
 
-**Why it works:** Cognitive load, Counterarguing, Critical faculty (Elman), Distraction-induced persuasion, Elaboration likelihood model, Metacognitive monitoring, Transportation-induced counterarguing reduction.
+**Why it works:** Cognitive load, Counterarguing, Critical faculty (Elman), Distraction-induced persuasion, Elaboration likelihood model, Extended Elaboration Likelihood Model, Metacognitive monitoring.
 
 
 ### Concurrent task *(unit)*
@@ -4821,7 +4821,7 @@ Story A is begun and broken off, story B is begun and broken off, sometimes a th
 
 **Intent:** absorbed attention, forgetting.
 
-**Why it works:** Metaphorical suggestion, Narrative closure, Narrative persuasion, Transportation-induced counterarguing reduction, Working-memory interference, Zeigarnik effect.
+**Why it works:** Extended Elaboration Likelihood Model, Metaphorical suggestion, Narrative closure, Narrative persuasion, Working-memory interference, Zeigarnik effect.
 
 **Consent:** The form is meant to make the central suggestions hard to notice or recall; use it only for goals the listener has already agreed to.
 
@@ -4844,11 +4844,11 @@ The writer uses narrative craft (a character who wants something, a sequence of 
 
 **Not to be confused with:** Metaphor (that is labelled for the parallel between a story and the wanted change, at any length; this is labelled for sustained in-scene narration with events, whether or not it stands for anything. A long story with a parallel takes both); Second-person narration (that marks the point of view ('you' as protagonist); this marks sustained plotted narration in any person. A long second-person story takes both); Story frame (that is the session-level choice to set everything inside a scene; this is the absorbing narration itself); Multi-sensory description (that is dense description without plot; it supports transportation but is not a story).
 
-**Evidence:** experimental. Transportation reliably predicts story-consistent belief change in experiments and meta-analyses; effects are modest, and it has not been studied as a hypnotic procedure. Source: Green & Brock, The role of transportation in the persuasiveness of public narratives (2000).
+**Evidence:** experimental. Transportation reliably predicts story-consistent belief change in experiments and meta-analyses; effects are modest, and it has not been studied as a hypnotic procedure. Tested in another setting (persuasion, learning or memory research) and borrowed. Source: Green & Brock, The role of transportation in the persuasiveness of public narratives (2000).
 
 **Intent:** absorbed attention, accepting without arguing, changed belief.
 
-**Why it works:** Absorption (trait), Entertainment Overcoming Resistance Model, Extended Elaboration Likelihood Model, Metaphorical suggestion, Narrative persuasion, Narrative transportation, Suspension of disbelief, Transportation-induced counterarguing reduction.
+**Why it works:** Absorption (trait), Entertainment Overcoming Resistance Model, Extended Elaboration Likelihood Model, Metaphorical suggestion, Narrative persuasion, Narrative transportation, Suspension of disbelief.
 
 **Consent:** It works by reducing scrutiny of what the story implies; the listener should know the session uses story to carry suggestions.
 
@@ -4871,7 +4871,7 @@ The script supplies a character and invites the listener to take that character'
 
 **Not to be confused with:** My friend John (that describes a third person being hypnotised for the listener to follow; no invitation to be that person); Vicarious deepening (there the listener watches someone go under and follows from outside; label this entry only when the script invites the listener to take the character's viewpoint or merges the two); Modeling (a model is watched performing the response and being rewarded; the listener is not asked to be them); Role assignment (that states the listener's role directly, outside any story); Persona (that installs a named alternate self to be switched in by cue after the story ends).
 
-**Evidence:** experimental. Identification with story characters predicts attitude and self-concept shifts in media experiments; its use as a carrier for hypnotic suggestion is practice, not tested. Source: Cohen, Defining identification: a theoretical look at the identification of audiences with media characters (2001).
+**Evidence:** experimental. Identification with story characters predicts attitude and self-concept shifts in media experiments; its use as a carrier for hypnotic suggestion is practice, not tested. Tested in another setting (persuasion, learning or memory research) and borrowed. Source: Cohen, Defining identification: a theoretical look at the identification of audiences with media characters (2001).
 
 **Intent:** a feeling, absorbed attention.
 
@@ -5008,7 +5008,7 @@ An explicit comparison between the target experience and a familiar one, with a 
 
 **Intent:** expecting it to work.
 
-**Why it works:** Familiarity heuristic, Metaphorical suggestion, Processing fluency, Spreading activation.
+**Why it works:** Metaphorical suggestion, Processing fluency, Spreading activation.
 
 
 ### Personification *(unit)*
@@ -5261,7 +5261,7 @@ The writer words a response so that the listener is not its agent: the hand lift
 
 **Intent:** feeling it happen by itself.
 
-**Why it works:** Automaticity, Cold control theory, Direct verbal suggestion, Dissociated control theory, Higher-order thought theory, Ideomotor effect, Metacognitive monitoring, Neodissociation theory, Sociocognitive theory of hypnosis.
+**Why it works:** Automaticity, Cold control theory, Direct verbal suggestion, Dissociated control theory, Ideomotor effect, Metacognitive monitoring, Neodissociation theory, Sociocognitive theory of hypnosis.
 
 **Consent:** It lowers the listener's sense of authorship over what they do; it should not be used to carry responses the listener has not agreed to.
 
@@ -5288,7 +5288,7 @@ The writer treats 'your unconscious' (or 'subconscious') as a second listener wi
 
 **Intent:** accepting without arguing.
 
-**Why it works:** Dissociated control theory, Higher-order thought theory, Milton Model, Neodissociation theory, Sociocognitive theory of hypnosis.
+**Why it works:** Cold control theory, Dissociated control theory, Milton Model, Neodissociation theory, Sociocognitive theory of hypnosis.
 
 **Consent:** It tells the listener their conscious attention is not needed, so say beforehand what the suggestions will cover.
 
@@ -7206,7 +7206,7 @@ The writer cites the listener's earlier commitment, in the session or before it,
 
 **Not to be confused with:** Your actions prove it (that infers a trait or desire from what the listener did; this requests the next behavior from what they said); Low-ball (low-ball adds a previously undisclosed cost or condition to an agreed request; this cites a prior commitment to support matching behavior); Sunk-cost appeal (sunk cost cites effort already spent, not a promise made); You chose this (that treats the choice to be here as proof of wanting the result; this cites a specific commitment and asks for follow-through).
 
-**Evidence:** experimental. The pull toward consistency with active, freely made commitments is well supported; its strength varies between people and it is weaker for commitments felt as coerced. Source: Cialdini, Influence (1984).
+**Evidence:** experimental. The pull toward consistency with active, freely made commitments is well supported; its strength varies between people and it is weaker for commitments felt as coerced. Tested in another setting (persuasion, learning or memory research) and borrowed. Source: Cialdini, Influence (1984).
 
 **Intent:** going along further.
 
@@ -7734,7 +7734,7 @@ Authority is any statement or stance that sets up the speaker's standing: traini
 
 **Not to be confused with:** Borrowed authority (borrowed authority cites an outside source; authority is the speaker's own standing); Potency claim (the potency claim is about how strong the recording or technique is, not who the speaker is); Role assignment (role assignment tells the listener what they are and how that role behaves; authority states the speaker's standing or right to direct. 'I lead' is authority; 'you are my student' is role assignment); Direct suggestion (a direct suggestion is the command itself; authority is the standing that makes commands acceptable).
 
-**Evidence:** experimental. Obedience to authority and source-credibility effects are well documented; perceived prestige of the hypnotist raises expectancy, but its separate effect on hypnotic response is modest and mixed. Source: Cialdini, Influence (1984).
+**Evidence:** experimental. Obedience to authority and source-credibility effects are well documented; perceived prestige of the hypnotist raises expectancy, but its separate effect on hypnotic response is modest and mixed. Tested in another setting (persuasion, learning or memory research) and borrowed. Source: Cialdini, Influence (1984).
 
 **Intent:** accepting without arguing.
 
@@ -7813,7 +7813,7 @@ Parasocial intimacy simulates a personal relationship in a one-way medium. The s
 
 **Not to be confused with:** Liking (liking shows warmth and similarity; parasocial intimacy claims a private ongoing relationship); Isolation (isolation runs down or replaces the listener's other people ('they wouldn't understand'); intimacy says only that speaker and listener are alone together now, with no claim about anyone else); Love bombing (love bombing is overwhelming approval used to bind; this is the simulated one-to-one frame at any intensity); Direct address (direct address is second-person wording; intimacy adds the claim of closeness); Mind reading (mind reading claims to know the listener's inner state; this claims presence and relationship).
 
-**Evidence:** experimental. Parasocial relationships are well documented and can raise a source's persuasive pull; nothing shows they raise hypnotic response, and effects on lonely listeners are a known concern. Source: Donald Horton and R. Richard Wohl, Mass Communication and Para-Social Interaction: Observations on Intimacy at a Distance, Psychiatry (1956).
+**Evidence:** experimental. Parasocial relationships are well documented and can raise a source's persuasive pull; nothing shows they raise hypnotic response, and effects on lonely listeners are a known concern. Tested in another setting (persuasion, learning or memory research) and borrowed. Source: Donald Horton and R. Richard Wohl, Mass Communication and Para-Social Interaction: Observations on Intimacy at a Distance, Psychiatry (1956).
 
 **Intent:** attachment to the speaker.
 
@@ -7948,7 +7948,7 @@ Unity invokes a shared identity: speaker and listener, or listener and a communi
 
 **Not to be confused with:** Liking (liking is similarity and warmth between two individuals; unity is membership in one group); Social proof (social proof cites what others do; unity makes the listener one of them); Labeling (labeling gives the listener alone a trait and then asks for behavior that fits; unity puts speaker and listener, or listener and a group, in one category); Exclusivity (exclusivity says the listener was let in to something restricted; unity says the listener and the speaker are the same kind); Pronoun shift (pronoun shift is the change of pronoun as a device; unity is the membership claim, whatever the pronoun).
 
-**Evidence:** experimental. In-group favoritism and greater influence from in-group sources are well established; unity as a distinct principle is Cialdini's later synthesis and is untested in hypnosis. Source: Cialdini, Pre-Suasion (2016).
+**Evidence:** experimental. In-group favoritism and greater influence from in-group sources are well established; unity as a distinct principle is Cialdini's later synthesis and is untested in hypnosis. Tested in another setting (persuasion, learning or memory research) and borrowed. Source: Cialdini, Pre-Suasion (2016).
 
 **Intent:** accepting without arguing, attachment to the speaker.
 
@@ -8934,7 +8934,7 @@ A suggested loss of feeling in a named area. Glove anesthesia, the classic form,
 
 **Not to be confused with:** Negative hallucination (negative hallucination blocks an outside percept; numbness blocks body feeling); Body detachment (dissociation detaches from the body; numbness removes feeling in it); Sensation transfer (transfer moves an established numbness; this creates it).
 
-**Evidence:** experimental. Suggested analgesia reliably reduces reported pain in controlled laboratory and clinical studies, more so in high scorers. That evidence concerns pain relief; the use of a numb hand as proof of trance has not been studied separately. Source: Hilgard & Hilgard, Hypnosis in the Relief of Pain (1975).
+**Evidence:** experimental. Suggested analgesia reliably reduces reported pain in controlled laboratory and clinical studies, more so in high scorers. That evidence concerns pain relief; the use of a numb hand as proof of trance has not been studied separately. Tested in hypnosis research. Source: Hilgard & Hilgard, Hypnosis in the Relief of Pain (1975).
 
 **Intent:** changed body sensation.
 
@@ -10184,7 +10184,7 @@ A direct statement that the evaluating part of the mind is off duty: it can rest
 
 **Intent:** accepting without arguing.
 
-**Why it works:** Counterarguing, Critical faculty (Elman), Dual-process theory, Epistemic vigilance, Transportation-induced counterarguing reduction.
+**Why it works:** Counterarguing, Critical faculty (Elman), Dual-process theory, Epistemic vigilance, Extended Elaboration Likelihood Model.
 
 **Consent:** It works by asking the listener to stop evaluating; pair it with clear scope limits so what passes the lowered guard was agreed in advance.
 
@@ -10417,7 +10417,7 @@ Plain reassurance of safety and ease: no danger, no threat, no judgment, the bod
 
 **Intent:** a feeling.
 
-**Why it works:** Affective priming, Attachment theory, Cognitive ease, Epistemic trust, Psychological reactance.
+**Why it works:** Affective priming, Attachment theory, Epistemic trust, Processing fluency, Psychological reactance.
 
 
 ### Timing to the peak *(unit)*
@@ -10789,7 +10789,7 @@ Meter is a regular beat built into the wording itself, through syllable count an
 
 **Intent:** absorbed attention.
 
-**Why it works:** Cognitive ease, Cognitive fluency of rhyme (rhyme-as-reason), Habituation, Processing fluency.
+**Why it works:** Cognitive fluency of rhyme (rhyme-as-reason), Habituation, Processing fluency.
 
 
 ### Alliteration *(unit)*
@@ -11059,11 +11059,38 @@ A counted passage uses numbers as a scaffold: each count marks a beat, and mater
 
 **Spot it by:** numbers in sequence as their own sentences or line openings; sentences of content between consecutive numbers; 'ten... nine... eight' or 'one... two... three' spread over a passage.
 
-**Not to be confused with:** Countdown deepener (label the deepener when a rule is stated or plain that each number means deeper ('with each number, deeper'); label counted passage when the numbers only mark off the content and nothing is said to happen because of the number. A count takes one of the two, never both); Counting induction (counting induction ties each number to going into trance); Counted wake (a count that ends in alertness is the wake and takes that label alone, whichever way the numbers run); Countdown finale (the finale is the session's closing count toward a release on the last number); Losing the numbers (losing the numbers makes the count disappear); Numbered rules (numbers that each name a rule or law are numbered rules; a counted passage counts through a sequence).
+**Not to be confused with:** Countdown deepener (label the deepener when a rule is stated or plain that each number means deeper ('with each number, deeper'); label counted passage when the numbers only mark off the content and nothing is said to happen because of the number. A count takes one of the two, never both); Counting induction (counting induction ties each number to going into trance); Counted wake (a count that ends in alertness is the wake and takes that label alone, whichever way the numbers run); Losing the numbers (losing the numbers makes the count disappear); Numbered rules (numbers that each name a rule or law are numbered rules; a counted passage counts through a sequence).
 
 **Evidence:** clinical-tradition. Counting is a long-standing clinical pacing tool; its role as pure scaffold, apart from depth suggestion, is not separately studied.
 
 **Intent:** absorbed attention, expecting it to work.
+
+
+#### Countdown finale *(variant)*
+
+Also called: JOI countdown, final countdown, counted climax, climax countdown.
+
+A countdown finale is a session shape in which the main build of the file resolves in a counted sequence ending on a release: a burst of pleasure, a trigger firing, a let-go of tension that has been built up on purpose. The count is the climax of the content, and what happens on the last number is the payoff the file has been building toward. The test against a countdown deepener or counted wake is what follows the last number: if further suggestions follow that rely on the depth reached, the count was a deepener; if the last number brings alertness, it was a wake; if the last number is itself the payoff and only settling or the wake follows, it is a finale. It is common in erotic audio, where the release is often permission to climax.
+
+**How:** Build anticipation through the session so the count lands on something the listener wants. Announce the count and what happens at zero before starting. Let the gaps between numbers lengthen toward the end, and allow pauses, holds or restarts if the file uses denial. Put the release on the final number exactly, then give a short settling passage before any wake.
+
+> When I reach zero, all of that built-up tension lets go at once.
+
+> Five. Four. Holding it. Three...
+
+> Two. One. Zero. Let it all go, now.
+
+**Spot it by:** a descending or ascending count in the last part of the file, after the main build; 'when I reach zero', 'on one', 'at the end of the count' tied to a release; lengthening gaps, holds or restarts between numbers; 'now' or 'let go' on the final number, followed by settling language.
+
+**Not to be confused with:** Countdown deepener (counts toward depth, and suggestions that use that depth follow; after a finale's last number only settling or the wake follows); Counted wake (the last number brings alertness; a finale's last number brings a release inside trance, and any wake comes separately afterward).
+
+**Evidence:** practitioner-lore. A community convention from erotic audio; anticipation and delayed release raise arousal in general, but no study has examined counted finales.
+
+**Intent:** arousal or pleasure.
+
+**Why it works:** Motivating operations, Prediction error.
+
+**Consent:** If the finale ends in sexual release or fires a trigger installed earlier, that should be in the file's content note.
 
 
 ### Borrowed form *(unit)*
@@ -11088,7 +11115,7 @@ The writer takes a familiar form and swaps in new content while keeping enough o
 
 **Intent:** remembering the suggestion, accepting without arguing.
 
-**Why it works:** Familiarity heuristic, Priming, Processing fluency.
+**Why it works:** Priming, Processing fluency.
 
 
 ## Coercive-control patterns
@@ -11238,7 +11265,7 @@ A brief, memorable, repeatable phrase deployed at the moment of doubt to end inq
 
 **Intent:** accepting without arguing.
 
-**Why it works:** Cognitive ease, Epistemic vigilance, Processing fluency.
+**Why it works:** Epistemic vigilance, Processing fluency.
 
 **Consent:** Training the listener to shut down their own questions works by the listener not noticing; keep real doubts answerable outside the fantasy.
 
@@ -11785,7 +11812,7 @@ A story frame is a whole-file shape in which the session is narrated as a scene:
 
 **Intent:** absorbed attention.
 
-**Why it works:** Character identification, Narrative coherence, Narrative persuasion, Narrative transportation, Transportation-induced counterarguing reduction.
+**Why it works:** Character identification, Extended Elaboration Likelihood Model, Narrative coherence, Narrative persuasion, Narrative transportation.
 
 **Consent:** Suggestions delivered as plot can persist outside the story; say in the description what is meant to stay after the fiction ends.
 
@@ -11813,33 +11840,6 @@ Call and response is a whole-session shape in which the speaker's lines are inte
 **Intent:** doing what is asked now.
 
 **Why it works:** Commitment and consistency, Generation effect, Self-perception theory.
-
-
-### Countdown finale *(unit)*
-
-Also called: JOI countdown, final countdown, counted climax, climax countdown.
-
-A countdown finale is a session shape in which the main build of the file resolves in a counted sequence ending on a release: a burst of pleasure, a trigger firing, a let-go of tension that has been built up on purpose. The count is the climax of the content, and what happens on the last number is the payoff the file has been building toward. The test against a countdown deepener or counted wake is what follows the last number: if further suggestions follow that rely on the depth reached, the count was a deepener; if the last number brings alertness, it was a wake; if the last number is itself the payoff and only settling or the wake follows, it is a finale. It is common in erotic audio, where the release is often permission to climax.
-
-**How:** Build anticipation through the session so the count lands on something the listener wants. Announce the count and what happens at zero before starting. Let the gaps between numbers lengthen toward the end, and allow pauses, holds or restarts if the file uses denial. Put the release on the final number exactly, then give a short settling passage before any wake.
-
-> When I reach zero, all of that built-up tension lets go at once.
-
-> Five. Four. Holding it. Three...
-
-> Two. One. Zero. Let it all go, now.
-
-**Spot it by:** a descending or ascending count in the last part of the file, after the main build; 'when I reach zero', 'on one', 'at the end of the count' tied to a release; lengthening gaps, holds or restarts between numbers; 'now' or 'let go' on the final number, followed by settling language.
-
-**Not to be confused with:** Countdown deepener (counts toward depth, and suggestions that use that depth follow; after a finale's last number only settling or the wake follows); Counted wake (the last number brings alertness; a finale's last number brings a release inside trance, and any wake comes separately afterward); Counted passage (numbers used to pace any passage; label both when the paced passage is the end-of-session climax).
-
-**Evidence:** practitioner-lore. A community convention from erotic audio; anticipation and delayed release raise arousal in general, but no study has examined counted finales.
-
-**Intent:** arousal or pleasure.
-
-**Why it works:** Motivating operations, Prediction error.
-
-**Consent:** If the finale ends in sexual release or fires a trigger installed earlier, that should be in the file's content note.
 
 
 ### Multi-drop session *(unit)*
@@ -12375,50 +12375,50 @@ A planned gap in the audio: no voice, and often no added sound. Short silences g
 
 **Presupposition** (empirical). Some sentences carry content they do not state: 'when you notice the heaviness' assumes the heaviness is there. Presupposed content is treated as already settled and survives negation and questioning ('do you notice the heaviness?' still assumes it). Listeners tend to evaluate the assertion and let the presupposition pass. A core, well-established notion in linguistics with several competing formal theories. Psycholinguistic work suggests presupposed content is checked less carefully than asserted content, though how much less varies with task and attention. *For writers:* Put what you want accepted in the background clause and make the foreground claim about something trivial or obviously true.
 
-**Presuppositional framing** (theoretical). Beyond single sentences, a speaker can keep many presuppositions consistent so that a passage assumes one view of the situation. Responses then address details within that view. Questioning the frame itself means stepping outside the exchange, which feels effortful or rude. Built from well-supported parts (presupposition, framing), but there is little direct experimental work on frame-level stacking as such. *For writers:* Keep presuppositions consistent across a section so they reinforce one picture; a single contradiction invites the listener to examine the whole frame.
+**Presuppositional framing** (theoretical). Beyond single sentences, a speaker can keep many presuppositions consistent so that a passage assumes one view of the situation. Responses may then address details within that view. Questioning the frame itself means stepping outside the exchange, which can feel effortful or rude. Built from well-supported parts (presupposition, framing), but there is little direct experimental work on frame-level stacking as such. *For writers:* Keep presuppositions consistent across a section so they reinforce one picture; a single contradiction invites the listener to examine the whole frame.
 
 **Presupposition accommodation** (empirical). When a sentence presupposes something the listener did not already accept, the listener usually just updates their picture to include it. Objecting ('wait, what heaviness?') is possible but interrupts the flow and carries a social cost. Accommodation is what lets a presupposition introduce new content. Well established in formal pragmatics and supported by experimental work. Accommodation is easier for plausible, low-stakes content and harder for surprising or contested content. *For writers:* Presuppose things plausible enough to be accommodated without a jolt; save bolder content until smaller presuppositions have been accepted.
 
 **Common ground** (empirical). Conversation builds a running record of mutually accepted information. Assertions propose additions to it; presuppositions assume content is already in it. What counts is what is treated as accepted, not what either party privately believes. A foundational, widely accepted construct in pragmatics, also studied experimentally in psycholinguistic work on grounding and audience design. *For writers:* Track what the script has actually established; refer back to it as shared only when it has been given, or when you deliberately mean to presuppose it.
 
-**Common-ground manipulation** (theoretical). A speaker can add content to the common ground by acting as though it is already there, with phrasing like 'as we both know' or definite descriptions of things never introduced. The listener has to actively reject the content to keep it out. This is the mechanism behind many covert persuasion moves and some coercive ones. A framing from philosophy of language and rhetoric built on well-supported components (presupposition, accommodation); it has no separate experimental literature of its own. *For writers:* Recognize this as the engine of assumed-agreement lines; use it on content the listener has consented to, and treat it as a warning sign when it rewrites the listener's own experience.
+**Common-ground manipulation** (theoretical). A speaker can add content to the common ground by acting as though it is already there, with phrasing like 'as we both know' or definite descriptions of things never introduced. The listener has to actively reject the content to keep it out. The same moves can be used deliberately, which is how this framing is applied to covert persuasion. A framing from philosophy of language and rhetoric built on well-supported components (presupposition, accommodation); it has no separate experimental literature of its own. *For writers:* Recognize this as the engine of assumed-agreement lines; use it on content the listener has consented to, and treat it as a warning sign when it rewrites the listener's own experience.
 
 **Pragmatic enrichment** (empirical). Literal meaning usually underdetermines what is communicated: 'you're ready' is heard as ready for something in particular, and 'something is beginning to change' as a specific change in the listener. Listeners supply the missing object, scope, time and reference from context. This happens quickly and mostly without awareness. Well supported in linguistics. Theorists disagree about how much enrichment belongs to 'what is said' versus implicature, but the phenomenon itself is not in dispute. *For writers:* Vague wording lets the listener enrich it with their own specifics, which then feel personal; be precise only where you need one specific reading.
 
 **Conversational implicature** (empirical). Listeners assume speakers are informative, truthful, relevant and clear, and they draw inferences that keep that assumption intact. 'Some people notice their hands getting lighter' implies the listener might. Implicatures can be cancelled, which gives the speaker deniability. A foundational and well-supported account. Specific types, such as scalar implicatures, have large experimental literatures, with variation across contexts and listeners. *For writers:* Use implication when you want the listener to reach the conclusion themselves; what they infer feels like their own thought and is harder to argue with.
 
-**Conventional implicature** (empirical). Some words add content that is not up for debate in the way the main claim is: 'even you can do this' asserts ability while implying low expectations. Unlike conversational implicature, this content is tied to the words and hard to cancel. It tends to survive negation and questioning. An established but contested category in semantics. Its boundary with presupposition and expressive meaning is debated: 'still', 'already' and 'finally' are usually treated as presupposition triggers, 'even' is analysed both ways, and some theorists argue the category should be dissolved. The observation that these words add content outside the main claim is not in dispute. *For writers:* Watch the small words; 'finally', 'still', 'already', 'even' and 'but' carry attitudes and assumptions the listener absorbs without examining.
+**Conventional implicature** (empirical). Some words add content that is not up for debate in the way the main claim is: 'even you can do this' asserts ability while implying low expectations. Unlike conversational implicature, this content is tied to the words and hard to cancel. It tends to survive negation and questioning. Which words belong here is contested: 'still', 'already' and 'finally' are usually treated as presupposition triggers. An established but contested category in semantics. Its boundary with presupposition and expressive meaning is debated: 'still', 'already' and 'finally' are usually treated as presupposition triggers, 'even' is analysed both ways, and some theorists argue the category should be dissolved. The observation that these words add content outside the main claim is not in dispute. *For writers:* Watch the small words; 'even' and 'but' carry attitudes the listener absorbs without examining, and 'finally', 'still' and 'already' carry assumptions in the same way.
 
 **Factive presupposition** (empirical). Factive verbs take a clause whose truth is assumed: 'you may realize you are relaxing' presupposes that you are relaxing, whether or not you realize it. The open question becomes awareness, not truth. This is the linguistic basis of awareness predicates in hypnotic language. A classic, well-supported observation in semantics; factivity judgments are robust, though some verbs are borderline and context can weaken the inference. *For writers:* Wrap the content you want accepted inside 'notice', 'realize', 'discover' or 'become aware', and make the question about awareness.
 
-**Projective content** (empirical). Presuppositions and some implications 'project': 'you don't have to go deeper just yet' still implies that you will. This makes such content resistant to the listener's usual ways of declining a suggestion. How strongly content projects varies by trigger and by what the speaker is taken to be addressing. A well-documented phenomenon with active experimental research; the projection strength of different triggers is still being mapped. *For writers:* Phrase permissive or negated lines so the suggestion projects through them; the negation softens the tone without removing the content.
+**Projective content** (empirical). Presuppositions and some implications 'project': 'you don't have to go deeper just yet' still implies that you will. The implied content stays in force when the sentence is negated, questioned or made conditional. How strongly content projects varies by trigger and by what the speaker is taken to be addressing. A well-documented phenomenon with active experimental research; the projection strength of different triggers is still being mapped. *For writers:* Phrase permissive or negated lines so the suggestion projects through them; the negation softens the tone without removing the content.
 
-**Loaded question** (empirical). 'How deep have you already gone?' cannot be answered directly without granting that you have gone deep. The listener can reject the premise only by refusing the question. Argumentation theory classes this as the fallacy of many questions; eyewitness research shows question wording shifts what people report. The logical point is uncontroversial. Experimental work on leading questions shows wording effects on answers and memory reports, with effect sizes that vary across studies. *For writers:* This construct duplicates the device of the same name; use the device where the presupposed content is something the listener has agreed to.
+**Loaded question** (empirical). 'How deep have you already gone?' cannot be answered directly without granting that you have gone deep, at least for the exchange. A listener may privately doubt the premise, and can reject it openly only by refusing the question. Argumentation theory classes this as the fallacy of many questions; eyewitness research shows question wording shifts what people report. The logical point is uncontroversial. Experimental work on leading questions shows wording effects on answers and memory reports, with effect sizes that vary across studies. *For writers:* This construct duplicates the device of the same name; use the device where the presupposed content is something the listener has agreed to.
 
 **Conversational framing** (theoretical). People interpret utterances through a shared definition of what kind of activity is going on. The same words mean different things under 'this is a game' and 'this is serious'. Cues that set or shift the frame change how everything after them is heard. An influential sociological framework that is descriptive and interpretive rather than a tested model; frame effects on interpretation are widely observed. *For writers:* Set the frame explicitly near the start (fiction, practice, play) and signal clearly when it changes, including on the way out.
 
 **Metalinguistic negotiation** (theoretical). Speakers can push a definition by using a term as if the new meaning were standard, for example calling surrender 'freedom' or doubt 'a sign of trance'. A listener who goes along accepts the redefinition implicitly. Such disputes look factual but are really about word use. A recent, active topic in philosophy of language; a conceptual framework rather than an empirically tested model. *For writers:* When redefining a term, use it consistently in its new sense rather than arguing for it; repeated use does the work that argument would invite resistance to.
 
-**Illocutionary force** (empirical). 'You might want to close your eyes' is grammatically a statement about possibility but functions as a request. Force can be direct or indirect, and listeners respond to the force rather than the grammar. Indirect forms soften directives while keeping their effect. A foundational concept in pragmatics; research on indirect requests supports that listeners readily recover the intended force. *For writers:* Choose the grammatical form for tone but keep the force clear; indirect phrasing lowers resistance only if the listener still knows what is being asked.
+**Illocutionary force** (empirical). 'You might want to close your eyes' is grammatically a statement about possibility but functions as a request. Force can be direct or indirect, and listeners respond to the force rather than the grammar. Research on indirect requests shows listeners readily recover the intended force. A foundational concept in pragmatics; research on indirect requests supports that listeners readily recover the intended force. *For writers:* Choose the grammatical form for tone but keep the force clear; indirect phrasing works only if the listener still knows what is being asked.
 
 **Speech-act theory** (theoretical). Utterances perform acts: naming, declaring, promising, commanding. Some acts, like renaming, take effect by being said if the right conditions hold, such as standing to make the declaration and uptake by the hearer. The theory classifies acts and the conditions under which they succeed. A long-standing, widely used framework in philosophy of language; it is a classification scheme rather than a predictive model. *For writers:* When the script declares a change (a new name, a role, a rule), set up the conditions that make the declaration feel valid: the listener's consent and the speaker's standing.
 
 
 ### Argumentation and manufactured consensus
 
-**Begging the question** (empirical). The conclusion appears, usually reworded, as a premise: 'you are going deep because your mind is sinking deeper'. The reasoning looks complete but adds no support. Circularity is easy to miss when the restatement uses different words. A long-recognized fallacy and uncontroversial as a logical point. Experimental work on circular reasoning is limited; it suggests that how acceptable a circular argument seems depends on the dialogue context and on whether the repeated claim has already been granted, not simply on rewording. *For writers:* A circular 'because' can make a suggestion feel justified at no cost, but it is fragile under scrutiny; it works best when the listener is absorbed rather than evaluating.
+**Begging the question** (empirical). The conclusion appears, usually reworded, as a premise: 'you are going deep because your mind is sinking deeper'. The reasoning looks complete but adds no support. How acceptable it seems depends on the dialogue context and on whether the repeated claim has already been granted, not simply on rewording. A long-recognized fallacy and uncontroversial as a logical point. Experimental work on circular reasoning is limited; it suggests that how acceptable a circular argument seems depends on the dialogue context and on whether the repeated claim has already been granted, not simply on rewording. *For writers:* A circular 'because' can make a suggestion feel justified at no cost, but it is fragile under scrutiny; it works best when the listener is absorbed rather than evaluating.
 
-**Enthymeme** (empirical). Classical rhetoric's enthymeme omits a premise the audience is expected to fill in: 'you're relaxing, so you're ready'. Because the listener supplies the missing step, they rarely examine it. The step they supply is usually one they already believe. A classical concept accepted in modern argumentation theory, though what exactly counts as an enthymeme is debated. *For writers:* This construct duplicates the device 'Unstated premise'; leave out a premise only when the listener will reliably supply the one you intend.
+**Enthymeme** (empirical). Classical rhetoric's enthymeme omits a premise the audience is expected to fill in: 'you're relaxing, so you're ready'. The listener supplies the missing step. A classical concept accepted in modern argumentation theory, though what exactly counts as an enthymeme is debated. *For writers:* This construct duplicates the device 'Unstated premise'; leave out a premise only when the listener will reliably supply the one you intend.
 
-**Enthymematic persuasion** (theoretical). When people supply a missing premise, the conclusion feels partly self-generated, and people counterargue less against their own contributions. This links the classical enthymeme to research on self-generated arguments and self-persuasion. The idea is plausible but the persuasion research does not favor it in general: reviews of studies comparing stated and unstated conclusions mostly find the stated conclusion at least as persuasive. Any advantage for leaving the step out appears limited to engaged listeners who actually draw the inference, and it fails when they do not. *For writers:* Leave gaps only where the listener will fill them the way you intend; otherwise state the conclusion outright.
+**Enthymematic persuasion** (theoretical). When listeners supply a missing premise, the conclusion may feel partly self-generated, and people may counterargue less against their own contributions. This links the classical enthymeme to research on self-generated arguments and self-persuasion, but stated conclusions are usually at least as persuasive. The idea is plausible but the persuasion research does not favor it in general: reviews of studies comparing stated and unstated conclusions mostly find the stated conclusion at least as persuasive. Any advantage for leaving the step out appears limited to engaged listeners who actually draw the inference, and it fails when they do not. *For writers:* Leave gaps only where the listener will fill them the way you intend; otherwise state the conclusion outright.
 
-**Argument from consensus** (empirical). 'Everyone who listens to this goes deeper' offers numbers as evidence. As a logical argument it is weak, but as a heuristic it often works because consensus correlates with truth. People lean on it most when they are uncertain. Uncontroversial as a fallacy. The underlying social-proof effect is well supported, though some classic demonstrations are smaller than popular accounts suggest. *For writers:* Consensus claims work best when the listener is unsure; specifics that make the claimed group feel real make them land harder.
+**Argument from consensus** (empirical). 'Everyone who listens to this goes deeper' offers numbers as evidence. As a logical argument it is weak, but as a heuristic it often works because consensus correlates with truth. Uncontroversial as a fallacy. The underlying social-proof effect is well supported, though some classic demonstrations are smaller than popular accounts suggest. *For writers:* Specifics that make the claimed group feel real make a consensus claim land harder.
 
 **False dilemma** (empirical). A false dilemma narrows the choice so both offered options serve the speaker. It is a classic informal fallacy. In hypnotic language the same structure appears as the double bind and the illusion of choice. Uncontroversial as a logical point; research on choice sets supports that which options are presented shapes what people choose. *For writers:* This construct duplicates the device of the same name; make both offered options acceptable outcomes and leave the constraint unspoken.
 
-**Motte-and-bailey** (theoretical). The speaker holds an ambitious position (the bailey) and, when pressed, substitutes a modest, defensible version (the motte). Once the challenge passes, the ambitious claim returns. Both versions share a name, which hides the switch. A named pattern from philosophy, popularized online; it is an analytic tool rather than an experimentally studied effect. *For writers:* Recognize the pattern in material that alternates 'this is just relaxation' with strong transformation claims; keep what you claim consistent across the pre-talk and the body.
+**Motte-and-bailey** (theoretical). The speaker holds an ambitious position (the bailey) and, when pressed, substitutes a modest, defensible version (the motte). Once the challenge passes, the ambitious claim returns. Both versions share a name, which can make the switch easy to miss. A named pattern from philosophy, popularized online; it is an analytic tool rather than an experimentally studied effect. *For writers:* Recognize the pattern in material that alternates 'this is just relaxation' with strong transformation claims; keep what you claim consistent across the pre-talk and the body.
 
-**Equivocation** (empirical). A word shifts meaning partway through: 'deep' as relaxed, then 'deep' as changed. Each step looks valid, but the conclusion depends on the shift. Words with two common senses make the shift easy to miss. A classic fallacy, uncontroversial as a logical point, with little distinct experimental work. *For writers:* Words with two senses let you carry a listener from an accepted meaning to a stronger one; this is also exactly what a critical listener catches.
+**Equivocation** (empirical). A word shifts meaning partway through: 'deep' as relaxed, then 'deep' as changed. Each step looks valid, but the conclusion depends on the shift. Words with two common senses give the shift room to happen. A classic fallacy, uncontroversial as a logical point, with little distinct experimental work. *For writers:* Words with two senses let you carry a listener from an accepted meaning to a stronger one; this is also exactly what a critical listener catches.
 
 **Moral reframing** (empirical). People are more receptive to arguments framed in values they hold. Recasting a position in the listener's terms (care, loyalty, freedom, fairness) reduces the sense that it comes from an opposing camp. Supported by experiments in political psychology; effects are modest, and replications have found them smaller or inconsistent in some settings. *For writers:* Tie suggestions to values the listener already holds, stated in their words, rather than to the values that motivate you.
 
@@ -12434,7 +12434,7 @@ A planned gap in the audio: no voice, and often no added sound. Short silences g
 
 **False balance** (theoretical). Giving equal time to a fringe view signals that the question is open. Audiences infer uncertainty from the structure of the presentation, not just its content. This can make weak claims seem credible. Supported by content analyses of news coverage and some experimental work on how balance affects perceived consensus. *For writers:* 'Some say, others say' structure creates the impression of open debate; use it only where you mean the question to be open.
 
-**Manufactured consensus** (theoretical). A source can simulate agreement with repeated voices, staged testimonials or selective quotation. Listeners infer a real consensus and adjust their own view. The appearance works through the same channel as genuine social proof. The component effects (social proof, the illusory-truth effect of repetition) are well supported in laboratory work, including findings that one source repeating a claim can raise its perceived prevalence. Whether staged or coordinated fake consensus shifts beliefs outside the lab is less clear; studies of real campaigns report mixed and often small effects. *For writers:* This construct duplicates the variant of the same name; layered voices and 'so many others' framing simulate a crowd.
+**Manufactured consensus** (theoretical). A source can simulate agreement with repeated voices, staged testimonials or selective quotation. Listeners may infer a real consensus, and some adjust their own view. Repetition and social proof work in the lab; whether staged consensus does so outside it is less clear. The component effects (social proof, the illusory-truth effect of repetition) are well supported in laboratory work, including findings that one source repeating a claim can raise its perceived prevalence. Whether staged or coordinated fake consensus shifts beliefs outside the lab is less clear; studies of real campaigns report mixed and often small effects. *For writers:* This construct duplicates the variant of the same name; layered voices and 'so many others' framing simulate a crowd.
 
 
 ### Narrative
@@ -12443,9 +12443,9 @@ A planned gap in the audio: no voice, and often no added sound. Short silences g
 
 **Narrative persuasion** (empirical). Narratives influence beliefs through absorption, identification and lowered resistance rather than through evidence. They can shift attitudes on matters the story only implies. Some studies find effects that persist or grow over time. Meta-analyses show small to moderate effects; delayed or growing effects are less consistent. *For writers:* When direct suggestion meets resistance, carry the message in a story and let a character's change make the point.
 
-**Extended Elaboration Likelihood Model** (theoretical). It extends the elaboration likelihood model to narrative: absorption and identification reduce counterarguing, so persuasive content embedded in a story meets less resistance. Stories whose persuasive intent is less obvious do this best. A widely cited framework with partial support; reduced counterarguing appears in some tests and not others. *For writers:* Keep the persuasive point inside the plot rather than stating it as a moral; an overt message breaks the absorption it relies on.
+**Extended Elaboration Likelihood Model** (theoretical). It extends the elaboration likelihood model to narrative: it proposes that absorption and identification reduce counterarguing, so persuasive content embedded in a story may meet less resistance. The model also predicts this works best when the persuasive intent is less obvious. Tests find the reduction in some cases and not others. A widely cited framework with partial support; reduced counterarguing appears in some tests and not others. *For writers:* Keeping the persuasive point inside the plot rather than stating it as a moral is one thing to try; an overt message may break the absorption the model relies on.
 
-**Entertainment Overcoming Resistance Model** (theoretical). Engagement with characters and plot weakens the defenses people use against persuasion: feeling pushed, arguing back, and dismissing the message as irrelevant. Identification, liking and parasocial bonds are named mechanisms. A synthesis framework with some supporting experiments; individual pathways are inconsistently supported. *For writers:* Give the listener a character to like and identify with, so the message arrives as that character's experience rather than your demand.
+**Entertainment Overcoming Resistance Model** (theoretical). Engagement with characters and plot may weaken the defenses people use against persuasion: feeling pushed, arguing back, and dismissing the message as irrelevant. Identification, liking and parasocial bonds are proposed mechanisms, and support for each pathway is inconsistent. A synthesis framework with some supporting experiments; individual pathways are inconsistently supported. *For writers:* Give the listener a character to like and identify with, so the message arrives as that character's experience rather than your demand.
 
 **Character identification** (empirical). Identification involves empathy, sharing the character's goals and a temporary loss of self-awareness. Readers who identify adopt the character's view more readily. Similarity helps but is not required. Supported by survey and experimental work; its measures overlap with transportation, and effects vary across studies. *For writers:* This construct duplicates the device of the same name; give the character the listener's situation so stepping into them is easy.
 
@@ -12453,21 +12453,19 @@ A planned gap in the audio: no voice, and often no added sound. Short silences g
 
 **Suspension of disbelief** (theoretical). People accept impossible premises within a fiction to enjoy it. The classic account treats this as a willing choice. Later psychological work suggests people do not actively suspend disbelief so much as fail to engage it while absorbed. A literary concept rather than a tested theory; related experimental work favors the not-engaging account over active suspension. *For writers:* Frame impossible content as fiction or play so the listener has no reason to evaluate it as fact.
 
-**Transportation-induced counterarguing reduction** (theoretical). When attention is occupied with following and imagining a story, less is left for critical evaluation of its claims. Reduced counterarguing is proposed as one route from transportation to belief change. Some experiments find counterarguing mediates transportation effects; others find the mediation weak. *For writers:* Place suggestions while the listener is most absorbed in the story, not at the moment you bring them out of it.
-
 **Narrative coherence** (empirical). People judge accounts by whether they fit together and match what they already know, not only by evidence. In legal settings, jurors build competing stories and favor the most coherent one. Coherence can outweigh accuracy. Fisher's narrative paradigm, which names coherence and fidelity as the tests people apply to stories, is a rhetorical framework and not an experimental finding. Empirical support comes from the story model of juror decision-making and from narrative comprehension research, where more coherent accounts are judged more credible. *For writers:* Keep the story's internal logic consistent; gaps and contradictions break belief faster than an implausible premise does.
 
-**Narrative closure** (theoretical). Stories that withhold resolution create tension and curiosity. Resolution signals that the meaning is settled and releases attention. A concept from narrative theory and media studies with limited direct testing; the psychological need-for-closure literature is related but distinct. *For writers:* Withhold closure to hold attention through a section; close loops deliberately when you want the listener to settle.
+**Narrative closure** (theoretical). Stories that withhold resolution are thought to create tension and curiosity. Resolution is thought to signal that the meaning is settled and to release attention. A concept from narrative theory and media studies with limited direct testing; the psychological need-for-closure literature is related but distinct. *For writers:* Withhold closure to hold attention through a section; close loops deliberately when you want the listener to settle.
 
-**Zeigarnik effect** (theoretical). Early studies reported that interrupted tasks were recalled more often than completed ones. The effect is widely cited to explain why open loops in stories and scripts hold attention. Replication is weak and inconsistent, and the effect as popularly stated is not reliably found; related findings on unfinished goals staying active have more support. *For writers:* Do not count on open loops to make content memorable; their attention-holding value is easier to defend than any memory benefit.
+**Zeigarnik effect** (theoretical). Early studies reported that interrupted tasks were recalled more often than completed ones. The effect is often cited to explain why open loops hold attention, but the original finding concerns recall, not attention. Replication is weak and inconsistent, and the effect as popularly stated is not reliably found; related findings on unfinished goals staying active have more support. *For writers:* Do not count on open loops to make content memorable; the recall finding is weak, and it does not show that open loops hold attention.
 
 **Expectation violation** (empirical). Unexpected events trigger orienting and closer processing. Mild violations within an established pattern draw attention; large ones can disrupt or alarm. Well supported in attention and memory research; effects depend on the size of the violation and the context. *For writers:* Establish a pattern first, then break it once at the moment you most need full attention.
 
-**Event segmentation theory** (theoretical). Perceivers keep a model of the current event and update it when predictions fail. Boundaries are moments of updating and tend to be well remembered, while content inside one event is bound together. Crossing a boundary can make material from the previous event harder to access. Segmentation and better memory for event boundaries are supported by behavioral and neuroimaging studies. The finding that crossing a boundary makes earlier material harder to access is less secure: it has replicated unevenly and appears mainly when memory is already under load. Its use to explain hypnotic amnesia is an extrapolation. *For writers:* Mark section changes clearly; content within a section binds together, and a strong boundary can help loosen access to what came before.
+**Event segmentation theory** (theoretical). Perceivers keep a model of the current event and update it when predictions fail. Boundaries are moments of updating and tend to be well remembered, while content inside one event is bound together. Crossing a boundary may sometimes make material from the previous event harder to access, mainly when memory is under load. Segmentation and better memory for event boundaries are supported by behavioral and neuroimaging studies. The finding that crossing a boundary makes earlier material harder to access is less secure: it has replicated unevenly and appears mainly when memory is already under load. Its use to explain hypnotic amnesia is an extrapolation. *For writers:* Mark section changes clearly; content within a section binds together. Do not count on a boundary to make earlier material hard to reach.
 
 **Situation-model updating** (empirical). Readers track time, place, characters, goals and causes. A shift on any of these costs processing effort and forces an update of the model. Models include sensory detail as well as facts. Well supported in reading research; dimensions vary in how closely readers track them. *For writers:* Change one dimension at a time when guiding imagery; too many shifts at once break the listener's picture.
 
-**Moral exemplification** (theoretical). Audiences learn norms from seeing behavior and its consequences in narratives, much as in observational learning. A concrete exemplar carries more weight than an abstract statement of the rule. Builds on well-supported observational learning research; evidence for specific narrative effects on values is mixed. *For writers:* Show a character rewarded for the behavior you want rather than stating the rule.
+**Moral exemplification** (theoretical). Audiences may learn norms from seeing behavior and its consequences in narratives, much as in observational learning. Evidence for effects on values specifically is mixed. Builds on well-supported observational learning research; evidence for specific narrative effects on values is mixed. *For writers:* Showing a character rewarded for the behavior you want is one way to model it; do not assume it works better than stating the rule.
 
 
 ### Attention, confusion, overload
@@ -12488,8 +12486,6 @@ A planned gap in the audio: no voice, and often no added sound. Short silences g
 
 **Processing fluency** (empirical). Processing fluency is the subjective ease of perceiving or understanding something. People use that ease as a cue, judging fluent statements as more likely true and fluent things as more pleasant. Repetition, clear wording, rhyme and familiarity all raise fluency. The core effects, including the repetition-truth effect, are well replicated; some specific findings, such as rhyme-as-reason, rest on fewer studies. *For writers:* Simple, repeated, rhythmic wording makes a suggestion feel more true; hard wording invites scrutiny.
 
-**Cognitive ease** (theoretical). Cognitive ease names the felt state of easy processing. On this account, ease signals that all is well, so effortful checking is not engaged, while strain mobilizes it. It overlaps almost entirely with processing fluency. Rests on the fluency research; it is a popular framing rather than a separate construct, and some priming studies cited alongside it have failed to replicate. *For writers:* Treat this as processing fluency: keep the key suggestion easy to take in.
-
 **Dual-process theory** (theoretical). Dual-process theories divide cognition into fast, intuitive processes and slow, effortful ones that need working memory. Deliberate checking is limited and is skipped when people are distracted, tired or unmotivated. Persuasion models built on this predict that surface cues matter more when deliberate processing is low. Widely used and supported in broad outline, but the clean two-system division is criticized as an oversimplification. *For writers:* Surface cues such as authority, repetition and confidence carry more weight when the listener is not analyzing; the content itself matters more when they are.
 
 **Cognitive dissonance** (empirical). Cognitive dissonance is the discomfort of inconsistency between cognitions, especially between action and attitude. People reduce it by changing the attitude, adding justifications, or discounting the conflict. The effect is strongest when the act feels freely chosen and is not explained by outside reward. A foundational and much-replicated idea, though some classic paradigms have had mixed recent replications and rival explanations such as self-perception exist. *For writers:* When the listener freely does a small thing, point it out; their wish to be consistent does more than added reasons would.
@@ -12498,7 +12494,7 @@ A planned gap in the audio: no voice, and often no added sound. Short silences g
 
 **Attentional tunneling** (empirical). Attentional tunneling is the narrowing of attention onto a single source or task, with neglect of other cues. High arousal, high workload and compelling displays promote it. People in it often fail to notice even salient events outside the focus. Well documented in applied attention research such as aviation, and related to older findings that arousal narrows the range of cues used. *For writers:* Narrow focus on the voice or one sensation crowds out the room; describe the narrowing as it happens rather than demanding it.
 
-**Task-set inertia** (empirical). Switching between tasks has a cost: the previous task set persists for a time and interferes with the new one. Responses right after a switch are slower and more error-prone. Preparation time reduces this switch cost but does not remove it. Task-switch costs are robust, but they are measured as brief slowing on simple laboratory tasks, and the inertia account competes with other explanations of those costs. Whether a switch creates a window of heightened suggestibility has not been established. *For writers:* An abrupt switch can interrupt an expected response; if you put an instruction after it, keep the instruction short and clear. Any added persuasive effect from the timing is untested.
+**Task-set inertia** (empirical). Switching between tasks has a cost: responses right after a switch are slower and more error-prone, and preparation time reduces this cost but does not remove it. One account is that the previous task set persists for a time and interferes with the new one; other accounts compete. Task-switch costs are robust, but they are measured as brief slowing on simple laboratory tasks, and the inertia account competes with other explanations of those costs. Whether a switch creates a window of heightened suggestibility has not been established. *For writers:* An abrupt switch can interrupt an expected response; if you put an instruction after it, keep the instruction short and clear. Any added persuasive effect from the timing is untested.
 
 **Pattern interruption** (practitioner). In hypnosis and NLP practice, interrupting an over-learned sequence such as a handshake is said to leave the person briefly without a next step and open to direction. This duplicates the device pattern interrupt and its rapid-induction variants. The research analogues are task-switch costs and the orienting response. Supported mainly by demonstration; the underlying switch-cost and orienting effects are real, but the size of any window of heightened suggestibility has not been measured. *For writers:* Use the device entries; deliver the instruction immediately and keep it to one or two words.
 
@@ -12509,7 +12505,7 @@ A planned gap in the audio: no voice, and often no added sound. Short silences g
 
 **Hypnotizability** (empirical). Hypnotizability is measured with standardized scales that give a series of suggestions and count the responses. Scores are spread across the population, with a minority highly responsive and a minority barely responsive. Scores are highly stable over long periods. Trait stability over decades is among the best-established findings in hypnosis research. Skills-training programs have reported sizeable gains in scale scores, but whether those gains reflect genuinely changed experience or compliance is contested. *For writers:* Write so that low responders still have a good experience; no-fail framing and covering all possibilities protect them.
 
-**Hypnotic suggestibility** (empirical). Hypnotic suggestibility is the degree to which a person experiences suggested changes after an induction. It correlates strongly with responsiveness to the same suggestions given without induction. The induction adds a modest increment. Well supported; the strong correlation with nonhypnotic suggestibility is a central finding. *For writers:* Much of what a script does would work without the word hypnosis; the label mainly adds expectation.
+**Hypnotic suggestibility** (empirical). Hypnotic suggestibility is the degree to which a person experiences suggested changes after an induction. It correlates strongly with responsiveness to the same suggestions given without induction. The induction adds a modest increment. Well supported; the strong correlation with nonhypnotic suggestibility is a central finding. *For writers:* Much of what a script does would work without the word hypnosis; the induction adds only a modest increment on top.
 
 **Nonhypnotic suggestibility** (empirical). People respond to suggestions for changes in movement, sensation and perception even when hypnosis is not mentioned. This imaginative suggestibility correlates strongly with hypnotic suggestibility. It shows that the capacity to respond lies mostly in the person and the suggestion, not the trance label. Well supported. *For writers:* Waking and conversational suggestion can work for responsive listeners; an announced induction is optional.
 
@@ -12520,8 +12516,6 @@ A planned gap in the audio: no voice, and often no added sound. Short silences g
 **Response expectancy theory** (theoretical). Response expectancies are expectations about one's own automatic responses, such as pain relief or relaxation. The theory holds that such expectations are self-confirming and are a main cause of hypnotic and placebo effects. Changing the expectation changes the response. Well supported for placebo and hypnosis; expectancy explains a substantial share, but not all, of the variation in hypnotic response. *For writers:* Tell the listener specifically what they will experience, and give early easy successes that confirm the expectation.
 
 **Cold control theory** (theoretical). Cold control theory says hypnotic response uses normal executive control but lacks the higher-order thought that one is intending it. The action happens; the awareness of willing it is missing. Highly hypnotizable people are proposed to be good at this selective lack of awareness. A cognitive theory with some supporting experiments; it is one of several competing accounts. *For writers:* Describe responses as happening by themselves; drawing attention to doing them works against the effect.
-
-**Higher-order thought theory** (theoretical). Higher-order thought theory holds that a state becomes conscious when accompanied by a thought about that state. Applied to hypnosis, it underlies accounts in which suggested actions are performed without awareness of intending them. It is a general theory of consciousness, not a hypnosis theory as such. A respected but contested philosophical position; its application to hypnosis is developed mainly through cold control theory. *For writers:* Treat it as background for cold control: the response is real, and the sense of doing it is what the suggestion removes.
 
 **Dissociated control theory** (theoretical). Dissociated control theory proposes that in hypnosis, subsystems of control can be set off directly by suggestion with weaker top-down oversight. This would explain why responses feel effortless and automatic. It differs from accounts in which only the awareness of control is altered. Influential but with mixed support; some predictions, such as reduced executive involvement, have not held up consistently. *For writers:* Same practical advice as other automaticity accounts: frame responses as happening on their own.
 
@@ -12540,9 +12534,9 @@ A planned gap in the audio: no voice, and often no added sound. Short silences g
 
 **Ericksonian confusion technique** (practitioner). Erickson described piling up ambiguous, contradictory or irrelevant statements until the listener wants clarity, then giving a simple suggestion that resolves the confusion. This duplicates the device confusion technique and its variants. The proposed mechanism is the drive to escape uncertainty. Supported mainly by case reports and practice; laboratory work on the related disrupt-then-reframe effect gives indirect support. *For writers:* Use the device entries; the relief only works if the closing instruction is truly simple.
 
-**Confusion-restructuring** (practitioner). Confusion-restructuring pairs a disruption of understanding with an immediate new interpretation. The listener, wanting coherence, takes the offered frame. It overlaps with disrupt-then-reframe in persuasion research and with the confusion technique. Disrupt-then-reframe has laboratory and field support, almost all of it from brief sales and donation requests; whether it carries over to a hypnotic script has not been tested. The practitioner version is unmeasured. *For writers:* Treat it as confusion technique or disrupt then reframe; the new frame must come immediately after the disruption.
+**Confusion-restructuring** (practitioner). Confusion-restructuring pairs a disruption of understanding with an immediate new interpretation. The proposed idea is that a listener wanting coherence may take the offered frame. Its tested relative, disrupt-then-reframe, comes almost entirely from brief sales and donation requests. Disrupt-then-reframe has laboratory and field support, almost all of it from brief sales and donation requests; whether it carries over to a hypnotic script has not been tested. The practitioner version is unmeasured. *For writers:* Treat it as confusion technique or disrupt then reframe; the new frame must come immediately after the disruption.
 
-**Milton Model** (practitioner). The Milton Model collects language patterns observed in Erickson's work: nominalizations, unspecified verbs, presuppositions, embedded commands, binds and ambiguities. Vagueness lets the listener fill in content from their own experience. Here it is a collection, not a device; each pattern has its own entry. The patterns are real linguistic forms; claims that the set is especially hypnotic have little controlled evidence. *For writers:* Use the individual device entries; vagueness should leave room for the listener, not hide what is being suggested.
+**Milton Model** (practitioner). The Milton Model collects language patterns observed in Erickson's work: nominalizations, unspecified verbs, presuppositions, embedded commands, binds and ambiguities. Here it is a collection, not a device; each pattern has its own entry. The patterns are real linguistic forms; claims that the set is especially hypnotic have little controlled evidence. *For writers:* Use the individual device entries; vagueness should leave room for the listener, not hide what is being suggested.
 
 **Meta Model** (practitioner). The Meta Model sorts vague language into deletions, generalizations and distortions and pairs each form with a question that recovers the specifics. It was built as a therapy tool, loosely on transformational grammar, and came first; the Milton Model was later presented as its inverse, using the same forms deliberately. It names the forms listed here under artful vagueness. Its categories are drawn from linguistics; the therapeutic claims are not well tested. *For writers:* Use it as an editing checklist: each vague form you keep should be kept on purpose.
 
@@ -12550,9 +12544,9 @@ A planned gap in the audio: no voice, and often no added sound. Short silences g
 
 **Embedded commands** (practitioner). Embedded commands are imperative phrases placed inside a longer sentence, often marked by tone. Practitioners claim they bypass conscious evaluation. This duplicates the devices embedded command and analog marking. Controlled evidence that embedded commands act outside awareness is weak; any effect is likely through ordinary suggestion and repetition. *For writers:* Use the device entries; do not expect a hidden command to work where an open one would not.
 
-**Conversational hypnosis** (practitioner). Conversational hypnosis refers to using Ericksonian language patterns in everyday conversation to produce absorption and responsiveness. It duplicates the conversational and covert induction devices. Commercial courses often overstate its power to influence unwilling people. Research on nonhypnotic suggestibility shows suggestion can work without the label; claims of covert control over others are not supported. *For writers:* Use the induction device entries; absorption still depends on the listener's engagement.
+**Conversational hypnosis** (practitioner). Conversational hypnosis refers to using Ericksonian language patterns in everyday conversation, with the aim of producing absorption and responsiveness. It duplicates the conversational and covert induction devices. Commercial courses often overstate its power to influence unwilling people. Research on nonhypnotic suggestibility shows suggestion can work without the label; claims of covert control over others are not supported. *For writers:* Use the induction device entries; absorption still depends on the listener's engagement.
 
-**Utilization** (practitioner). Erickson's utilization principle treats the listener's behavior, beliefs, resistance and surroundings as material for the process rather than obstacles. Distractions become deepeners and resistance becomes participation. It duplicates the device utilization and its variants. A practice principle supported by clinical reports rather than controlled tests. *For writers:* Use the device entries; name likely distractions in advance and give each one a role.
+**Utilization** (practitioner). Erickson's utilization principle treats the listener's behavior, beliefs, resistance and surroundings as material for the process rather than obstacles. In this framing, distractions are recast as deepeners and resistance as participation. It duplicates the device utilization and its variants. A practice principle supported by clinical reports rather than controlled tests. *For writers:* Use the device entries; name likely distractions in advance and give each one a role.
 
 **Therapeutic double bind** (practitioner). The therapeutic double bind gives alternatives that all lead to the intended outcome, such as going into trance now or in a moment. It borrows the term from family-systems theory, where a double bind was a harmful contradictory demand. It is listed here as double bind with variants. The clinical form is practitioner-reported; controlled evidence that these constrained choices improve hypnotic responding is lacking. Studies of choice in other contexts offer indirect support at most. *For writers:* Use the device entries; a bind is easy to see through when the options are obviously equivalent.
 
@@ -12560,7 +12554,7 @@ A planned gap in the audio: no voice, and often no added sound. Short silences g
 
 **Metaphorical suggestion** (practitioner). Metaphorical suggestion delivers the target response through a story or image that parallels it, leaving the listener to draw the connection. It is said to avoid resistance and engage imagination. It is listed here as metaphor and its variants. Research on narrative transportation supports story-based persuasion in general; the specific therapeutic claims rest on practice. *For writers:* Use the device entries; the parallel should be close enough that the listener feels it without being told.
 
-**Analog marking** (practitioner). Analog marking uses nonverbal cues such as tone, pause or volume to set particular words apart. The marked words are said to be processed as a separate message. It is listed here as analog marking. Marking clearly draws attention to words; claims that the second message works outside awareness lack controlled support. *For writers:* Use the device entry; in a written script, mark the words with stage directions so the performer knows to set them apart.
+**Analog marking** (practitioner). Analog marking uses nonverbal cues such as tone, pause or volume to set particular words apart. Marking draws attention to those words; the idea that they are processed as a separate message is a practitioner claim. It is listed here as analog marking. Marking clearly draws attention to words; claims that the second message works outside awareness lack controlled support. *For writers:* Use the device entry; in a written script, mark the words with stage directions so the performer knows to set them apart.
 
 **Anchoring (NLP)** (practitioner). NLP anchoring captures an intense state and associates it with a touch, word or image, so the cue later recalls the state. Practitioners claim a single pairing can be enough. It is a form of classical conditioning and duplicates the devices anchoring and trigger installation. Conditioning itself is well established; NLP's claims of reliable one-trial anchors are not supported by controlled research. *For writers:* Use the device entries; rehearse the cue several times rather than relying on one pairing.
 
@@ -12599,7 +12593,7 @@ A planned gap in the audio: no voice, and often no added sound. Short silences g
 
 **Low-ball** (empirical). Once people commit to a decision, they tend to stay with it even after the terms get worse, because the commitment has generated its own supporting reasons. Replicated in lab and field settings; it runs on commitment and weakens when the change in terms feels deceptive. *For writers:* Secure agreement to the easy version, then add requirements; listeners who notice the move tend to resent it.
 
-**Pre-suasion** (theoretical). Directing attention to a concept before a request makes related responses more likely. The moment before the message is treated as part of the message. A popular synthesis of attention and priming research; some of the behavioral priming findings it relies on have not replicated well. *For writers:* Use the title, description and opening lines to point attention at the ideas that will make later suggestions feel natural.
+**Pre-suasion** (theoretical). Directing attention to a concept before a request is said to make related responses more likely. The moment before the message is treated as part of the message. A popular synthesis of attention and priming research; some of the behavioral priming findings it relies on have not replicated well. *For writers:* Use the title, description and opening lines to point attention at the ideas your later suggestions rest on. Some of the behavioral priming findings behind the idea have not replicated well.
 
 
 ### Belief formation and memory
@@ -12607,8 +12601,6 @@ A planned gap in the audio: no voice, and often no added sound. Short silences g
 **Illusory truth effect** (empirical). Repetition makes a statement easier to process, and people read that ease as a sign of truth. The effect occurs even for statements people could know are false. Robust and well replicated; relevant prior knowledge reduces the effect but does not remove it. *For writers:* Repeat the key beliefs across the script in recognizable wording so that by the end they feel familiar and therefore true.
 
 **Mere-exposure effect** (empirical). Simple repeated exposure, without any reward, raises liking for a stimulus. The effect appears even when the exposures are not consciously noticed. Well supported, though the gain levels off and can reverse with heavy repetition or boredom. *For writers:* Repeated listening and recurring phrases build fondness for the voice and its words; vary enough to avoid tedium.
-
-**Familiarity heuristic** (empirical). Familiarity is used as a shortcut for judging truth, safety and quality. The feeling of familiarity is easily credited to the content being right. Supported indirectly by fluency and mere-exposure research; the term itself is used loosely across studies. *For writers:* Make new ideas feel familiar by tying them to experiences the listener already knows before asking them to accept those ideas.
 
 **Availability heuristic** (empirical). Events that are easy to recall or imagine are judged more frequent or probable. Vivid, recent or emotional examples therefore count for more than they should. Well supported; one of the core heuristics in judgment and decision research. *For writers:* Make the target outcome vivid and easy to picture so it seems likely; a vague promise weighs less than a concrete image.
 
@@ -12632,7 +12624,7 @@ A planned gap in the audio: no voice, and often no added sound. Short silences g
 
 **Algorithmic amplification** (theoretical). Platforms that rank content by predicted engagement send certain material to wider audiences, which shapes what ideas seem common and familiar to viewers. Partly documented, but strong claims, for example about radicalization pathways, are disputed and evidence varies by platform. *For writers:* Titles, tags and descriptions decide who arrives and with what expectations; this acts on distribution, not on the script text.
 
-**Engagement-based selection bias** (theoretical). When selection favors attention-grabbing material, people encounter a skewed sample, which distorts their beliefs about what is typical. Not an established named effect; the label describes an inference from how ranked feeds are built, and it overlaps heavily with algorithmic amplification. There is some empirical support that ranked feeds over-represent provocative material, but how much this distorts beliefs about what is typical remains uncertain. *For writers:* Listeners who arrive through feeds may hold exaggerated expectations; manage them with explicit expectation setting early in the script.
+**Engagement-based selection bias** (theoretical). When selection favors attention-grabbing material, people may encounter a skewed sample. Whether this distorts their beliefs about what is typical is uncertain. Not an established named effect; the label describes an inference from how ranked feeds are built, and it overlaps heavily with algorithmic amplification. There is some empirical support that ranked feeds over-represent provocative material, but how much this distorts beliefs about what is typical remains uncertain. *For writers:* Listeners who arrive through feeds may hold exaggerated expectations; manage them with explicit expectation setting early in the script.
 
 
 ### Resistance and epistemic defense
@@ -12670,7 +12662,7 @@ A planned gap in the audio: no voice, and often no added sound. Short silences g
 
 ### Relational
 
-**Conditional regard** (empirical). When a parent, partner or authority gives warmth only after compliance and withdraws it after failure, the recipient learns that their worth is contingent. This tends to produce compliance driven by internal pressure (guilt, anxiety to earn approval) rather than by choice. The pattern produces short-term conformity alongside resentment and fragile self-esteem. Supported by a body of developmental studies on parental conditional regard, mostly self-report and correlational; the link to introjected (pressured) motivation replicates fairly consistently across cultures. *For writers:* Praise that is explicitly tied to obedience works as leverage but carries pressure, not warmth; know which you are writing. In consensual scripts, pair contingent approval with unconditional reassurance in aftercare so the contingency stays inside the fiction.
+**Conditional regard** (empirical). When a parent, partner or authority gives warmth only after compliance and withdraws it after failure, the recipient may learn that their worth is contingent. Studies, mostly of parents and mostly correlational, link this pattern to compliance driven by internal pressure (guilt, anxiety to earn approval) rather than by choice. Supported by a body of developmental studies on parental conditional regard, mostly self-report and correlational; the link to introjected (pressured) motivation replicates fairly consistently across cultures. *For writers:* Praise that is explicitly tied to obedience works as leverage but carries pressure, not warmth; know which you are writing. In consensual scripts, pair contingent approval with unconditional reassurance in aftercare so the contingency stays inside the fiction.
 
 **Attachment theory** (theoretical). Humans have an attachment system that seeks proximity to a protective figure under threat. Repeated experience with caregivers produces working models (secure, anxious, avoidant) that carry into adult relationships. Threat activates the system, so distress tends to increase clinging to whoever is available as a source of safety. Core claims about infant attachment and adult attachment styles are well supported, though styles measured by self-report are less stable than popular accounts suggest, and attachment-style typing is heavily over-popularized. *For writers:* Distress can prompt people to seek comfort from trusted others; this may help explain why comfort following tension can strengthen a bond. Whether a recorded voice can become an attachment figure in the technical sense is untested. Use the secure-base pattern for wellbeing scripts and treat its use to cultivate dependency as a coercive move.
 
@@ -12678,15 +12670,15 @@ A planned gap in the audio: no voice, and often no added sound. Short silences g
 
 **Intermittent reinforcement** (empirical). Behavior reinforced on a partial schedule is more resistant to extinction than behavior reinforced every time (the partial reinforcement extinction effect). In relationships, unpredictable alternation of warmth and coldness is proposed to strengthen attachment to the inconsistent partner. The relational extension builds on, but is less directly tested than, the laboratory finding. The laboratory partial-reinforcement effect is among the most robust findings in learning research; its application to traumatic bonding in relationships rests on fewer, mostly correlational studies. *For writers:* Rewarding every response teaches fast but fades fast; occasional, unpredictable reward keeps a habit going. Hot-and-cold alternation is the same mechanism applied to affection and belongs to the coercive patterns.
 
-**Investment model of commitment** (theoretical). Commitment to a relationship is predicted by three things: satisfaction, the perceived quality of alternatives, and the size of investments (time, effort, shared identity) that would be lost by leaving. Commitment can stay high even when satisfaction is low, if alternatives look worse and investments are large. Well supported by meta-analysis across romantic, work and other relationships; mostly correlational and self-report. *For writers:* Scripts that raise invested effort, belittle alternatives or cut the listener off from others are working the commitment levers, not satisfaction. Naming those moves helps a writer tell bonding from entrapment.
+**Investment model of commitment** (theoretical). Commitment to a relationship is predicted by three things: satisfaction, the perceived quality of alternatives, and the size of investments (time, effort, shared identity) that would be lost by leaving. Commitment can stay high even when satisfaction is low, if alternatives look worse and investments are large. Well supported by meta-analysis across romantic, work and other relationships; mostly correlational and self-report. *For writers:* The model is tested on relationships between people, so applying it to a recorded speaker is an inference. Scripts that raise invested effort, belittle alternatives or cut the listener off from others may be working the commitment levers, not satisfaction. Naming those moves helps a writer tell bonding from entrapment.
 
-**Equity theory** (theoretical). People compare their ratio of contributions to rewards with the other party's. Being under-benefited produces resentment; being over-benefited produces guilt. Both push people to restore balance, either by changing behavior or by reinterpreting what was given. Supported in workplace and relationship research, more clearly for people who feel under-benefited than for those who feel over-benefited, whose discomfort is weaker and more easily explained away. Individual differences in equity sensitivity are large, and the model predicts poorly in close relationships where people stop keeping score. *For writers:* A gift or favor creates a felt debt the listener wants to repay, which is why giving first precedes asking. Thanking and gratitude moves work partly by making the listener feel over-benefited.
+**Equity theory** (theoretical). People compare their ratio of contributions to rewards with the other party's. Being under-benefited tends to produce resentment; being over-benefited can produce guilt, though more weakly. Either can push people to restore balance, by changing behavior or by reinterpreting what was given. Supported in workplace and relationship research, more clearly for people who feel under-benefited than for those who feel over-benefited, whose discomfort is weaker and more easily explained away. Individual differences in equity sensitivity are large, and the model predicts poorly in close relationships where people stop keeping score. *For writers:* A gift or favor can create a felt debt the listener wants to repay, which is why giving first precedes asking. Thanking and gratitude moves may work partly by making the listener feel over-benefited, a weaker effect.
 
 **Self-determination theory** (theoretical). The theory holds that three basic needs, autonomy, competence and relatedness, support self-motivated behavior and wellbeing. It distinguishes controlled motivation (pressure, guilt, contingent reward) from autonomous motivation (choice, value, interest). Controlling rewards can undermine interest in an activity that was already enjoyed. A large, broadly supportive literature across education, health and work; the undermining effect of rewards on intrinsic motivation is debated and depends on reward type. *For writers:* Framing a response as the listener's choice and showing them they are capable increases follow-through after the session. Heavy pressure produces compliance in the moment but less lasting change.
 
-**Epistemic trust** (theoretical). People learn much of what they know by accepting what trusted others tell them. Cues such as being addressed by name, eye contact and being shown care (ostensive cues) are proposed to open epistemic trust, so information is taken as relevant and generalizable. The concept has been used to explain both learning in therapy and vulnerability to manipulation. Developmental studies show that children use cues about informants when deciding whom to learn from. The claim that ostensive cues such as eye contact and being addressed by name open a special channel for learning comes mainly from infant research and remains debated. Adult epistemic trust has been studied, but the specific claim that these cues make an adult listener accept a recorded voice's statements has not been established. Clinical extensions associated with Fonagy and colleagues remain under test. *For writers:* On this account, direct address, the listener's name and visible care are what mark statements as personally relevant knowledge and not just words; treat that as a reasonable working assumption, not a measured effect. Whatever openness a listener gives is exactly what makes an unreliable source dangerous, so do not spend it on false claims about the real world.
+**Epistemic trust** (theoretical). People learn much of what they know by accepting what trusted others tell them. Cues such as being addressed by name, eye contact and being shown care (ostensive cues) are proposed to open epistemic trust, so information is taken as relevant and generalizable. The evidence for this comes mainly from infant research and remains debated; it has not been shown for an adult listening to a recorded voice. The concept has been used to explain both learning in therapy and vulnerability to manipulation. Developmental studies show that children use cues about informants when deciding whom to learn from. The claim that ostensive cues such as eye contact and being addressed by name open a special channel for learning comes mainly from infant research and remains debated. Adult epistemic trust has been studied, but the specific claim that these cues make an adult listener accept a recorded voice's statements has not been established. Clinical extensions associated with Fonagy and colleagues remain under test. *For writers:* On this account, direct address, the listener's name and visible care are what mark statements as personally relevant knowledge and not just words; treat that as a reasonable working assumption, not a measured effect. Whatever openness a listener gives is exactly what makes an unreliable source dangerous, so do not spend it on false claims about the real world.
 
-**Trust calibration** (theoretical). People adjust trust in a source according to its track record and signals of competence. Trust is calibrated when it tracks actual reliability. Early accurate statements raise trust, which then carries over to later statements that cannot be checked. Developed mainly in research on trust in automation and in advice-taking; well supported in those settings, extended here by analogy. *For writers:* Several checkable true statements build trust that the next unverifiable one may borrow; this is the usual rationale offered for pacing and leading, by analogy and without direct test. A writer who overstates potency spends trust that later suggestions need.
+**Trust calibration** (theoretical). People adjust trust in a source according to its track record and signals of competence. Trust is calibrated when it tracks actual reliability. In automation and advice-taking, early accurate performance raises trust that carries over to later advice that cannot be checked; applying this to a speaker's statements is an extension by analogy. Developed mainly in research on trust in automation and in advice-taking; well supported in those settings, extended here by analogy. *For writers:* Several checkable true statements build trust that the next unverifiable one may borrow; this is the usual rationale offered for pacing and leading, by analogy and without direct test. A writer who overstates potency spends trust that later suggestions need.
 
 **Diagnosticity** (empirical). Evidence is diagnostic when it is much more likely under one hypothesis than under its alternative. People tend to treat any evidence consistent with their hypothesis as confirming it, even when the evidence would occur anyway. Ordinary relaxation signs, for example, are taken as proof of trance though they occur in any resting person. The concept comes from Bayesian reasoning; the failure to weigh diagnosticity (pseudodiagnosticity) is well documented in judgment research. *For writers:* Listeners will accept low-diagnostic evidence (heavy limbs, slower breathing, lost time) as proof of trance if the script calls it proof. Convincers built on things that happen anyway are cheap and effective; know that this is what they are.
 
@@ -12714,9 +12706,9 @@ A planned gap in the audio: no voice, and often no added sound. Short silences g
 
 **Self-perception theory** (theoretical). When inner states are weak or ambiguous, people read them off their own behavior, much as an outside observer would. Doing something without strong external pressure leads to the conclusion that one wanted to. The theory competes with cognitive dissonance theory as an explanation of attitude change after behavior. Supported by many studies, especially for weakly held attitudes; less applicable when attitudes are strong. Related facial-feedback findings have had replication trouble. *For writers:* Get a small act first, then point at it as evidence of what the listener is or wants. The less the script visibly pushed, the more the listener credits the act to themselves.
 
-**Misattribution of arousal** (empirical). Bodily arousal is ambiguous, and people label it using whatever explanation is at hand. Arousal from fear, exercise or excitement can be read as attraction, anger or excitement about a different target. Labels supplied by the setting therefore shape which emotion is felt. Classic studies (two-factor theory, the suspension-bridge study) are well known, but replications have been mixed and effects are smaller and less reliable than popular accounts suggest. *For writers:* Tell the listener what a sensation means while it is happening; ambiguous arousal takes the label it is given. Do not rely on it as a strong effect.
+**Misattribution of arousal** (empirical). Bodily arousal is ambiguous, and people sometimes label it using whatever explanation is at hand. Arousal from fear, exercise or excitement can be read as attraction, anger or excitement about a different target. Labels supplied by the setting can shape which emotion is felt, though replications are mixed and effects are smaller than popular accounts suggest. Classic studies (two-factor theory, the suspension-bridge study) are well known, but replications have been mixed and effects are smaller and less reliable than popular accounts suggest. *For writers:* Tell the listener what a sensation means while it is happening; ambiguous arousal takes the label it is given. Do not rely on it as a strong effect.
 
-**State-dependent memory** (empirical). Recall improves when the internal state at retrieval matches the state at learning, for example sobriety or intoxication, mood, or arousal. The context-dependent version applies to the external setting. Practitioners often invoke this to explain why material from one session comes back in the next, but hypnosis has not been shown to act as a state in this sense. Reliable for drug states; mood-dependent memory is weaker and inconsistent. Effects are generally modest and shrink when strong retrieval cues are present. Its use to explain hypnotic recall and posthypnotic amnesia is an extrapolation: suggested amnesia depends on the suggestion being given and lifts on a cue, which a state-dependency account does not predict. *For writers:* Reinstate the same wording, cues and setting used when a suggestion was given if you want it recalled; matching cues is the well-supported part. Do not count on the difference between trance and waking to produce forgetting; if you want amnesia, suggest it.
+**State-dependent memory** (empirical). Recall improves when the internal state at retrieval matches the state at learning, most reliably for drug states such as sobriety or intoxication. Mood and arousal effects are weaker and less consistent. The context-dependent version applies to the external setting. Practitioners often invoke this to explain why material from one session comes back in the next, but hypnosis has not been shown to act as a state in this sense. Reliable for drug states; mood-dependent memory is weaker and inconsistent. Effects are generally modest and shrink when strong retrieval cues are present. Its use to explain hypnotic recall and posthypnotic amnesia is an extrapolation: suggested amnesia depends on the suggestion being given and lifts on a cue, which a state-dependency account does not predict. *For writers:* Reinstate the same wording, cues and setting used when a suggestion was given if you want it recalled; matching cues is the well-supported part. Do not count on the difference between trance and waking to produce forgetting; if you want amnesia, suggest it.
 
 **Elaboration likelihood model** (empirical). When motivation and ability to process a message are high, attitudes change through careful evaluation of arguments (central route) and the change tends to last. When either is low, people rely on peripheral cues such as source attractiveness, number of arguments or mood, and the change is weaker and less stable. Distraction, fatigue and low involvement push processing toward the peripheral route. Influential and widely supported, though criticized as hard to falsify because route is often inferred from the outcome; the single-route unimodel is a competing account. *For writers:* Overload, distraction and relaxation lower scrutiny, which helps cues like authority and repetition work; but change made that way fades unless it is reinforced or later endorsed by the listener's own thinking.
 
@@ -12754,7 +12746,7 @@ A planned gap in the audio: no voice, and often no added sound. Short silences g
 
 **Anchoring effect (judgment)** (empirical). When people estimate a quantity after seeing a number, their estimate stays near that number and adjusts insufficiently. This happens even with arbitrary anchors. This is a different concept from NLP anchoring, which is a conditioned cue. One of the most replicated judgment effects, though effects with incidental anchors are smaller and less reliable than with considered anchors. *For writers:* A stated number for depth, duration or frequency sets the scale the listener judges by. Do not confuse this with installing an anchor as a trigger; they share a name and nothing else.
 
-**Cognitive fluency of rhyme (rhyme-as-reason)** (empirical). Easy processing (fluency) is misread as a sign of truth or familiarity. Rhyme, repetition, clear type and simple wording all increase fluency. McGlone and Tofighbakhsh found rhyming aphorisms rated more accurate than non-rhyming versions with the same meaning. The rhyme-as-reason study is a single well-known experiment with limited replication; the broader fluency and illusory-truth effects are well replicated. *For writers:* Repetition and easy wording reliably make a line feel more familiar and more true; rhyme may add to that, on thinner evidence. Put the core suggestion in the simplest, most fluent phrasing in the script and repeat it.
+**Cognitive fluency of rhyme (rhyme-as-reason)** (empirical). Rhyme may make a statement feel more true because it is easier to process. McGlone and Tofighbakhsh found rhyming aphorisms rated more accurate than non-rhyming versions with the same meaning. This rests on a single well-known experiment with limited replication. The rhyme-as-reason study is a single well-known experiment with limited replication; the broader fluency and illusory-truth effects are well replicated. *For writers:* Repetition and easy wording reliably make a line feel more familiar and more true; rhyme may add to that, on thinner evidence. Put the core suggestion in the simplest, most fluent phrasing in the script and repeat it.
 
 **Self-reference effect** (empirical). Judging whether a word describes oneself produces better recall than judging its meaning or sound. Self-relevant material gets richer encoding and connects to an organized body of self-knowledge. The effect extends to material framed as about 'you'. Robust and confirmed by meta-analysis. *For writers:* Frame suggestions as about the listener and in their own voice; first- and second-person phrasing is remembered better than general statements.
 

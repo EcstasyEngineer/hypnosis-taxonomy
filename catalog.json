@@ -15282,16 +15282,42 @@
     "why": "a count that ends in alertness is the wake and takes that label alone, whichever way the numbers run"
    },
    {
-    "id": "countdown-finale",
-    "why": "the finale is the session's closing count toward a release on the last number"
-   },
-   {
     "id": "losing-numbers",
     "why": "losing the numbers makes the count disappear"
    },
    {
     "id": "numbered-rules",
     "why": "numbers that each name a rule or law are numbered rules; a counted passage counts through a sequence"
+   }
+  ],
+  "detectable_from": "passage"
+ },
+ {
+  "id": "countdown-finale",
+  "kind": "variant",
+  "parent": "countdown-structure",
+  "name": "Countdown finale",
+  "aliases": [
+   "JOI countdown",
+   "final countdown",
+   "counted climax",
+   "climax countdown"
+  ],
+  "summary": "End the session's build-up with a counted run to a single peak moment, so tension accumulates over the numbers and releases on the last one.",
+  "cues": [
+   "a descending or ascending count in the last part of the file, after the main build",
+   "'when I reach zero', 'on one', 'at the end of the count' tied to a release",
+   "lengthening gaps, holds or restarts between numbers",
+   "'now' or 'let go' on the final number, followed by settling language"
+  ],
+  "not_this": [
+   {
+    "id": "countdown-deepener",
+    "why": "counts toward depth, and suggestions that use that depth follow; after a finale's last number only settling or the wake follows"
+   },
+   {
+    "id": "count-up-emergence",
+    "why": "the last number brings alertness; a finale's last number brings a release inside trance, and any wake comes separately afterward"
    }
   ],
   "detectable_from": "passage"
@@ -16257,40 +16283,6 @@
    {
     "id": "instructional-structure",
     "why": "practice rounds teach a skill; call and response uses recurring listener replies as the session rhythm"
-   }
-  ],
-  "detectable_from": "passage"
- },
- {
-  "id": "countdown-finale",
-  "kind": "unit",
-  "parent": "structure",
-  "name": "Countdown finale",
-  "aliases": [
-   "JOI countdown",
-   "final countdown",
-   "counted climax",
-   "climax countdown"
-  ],
-  "summary": "End the session's build-up with a counted run to a single peak moment, so tension accumulates over the numbers and releases on the last one.",
-  "cues": [
-   "a descending or ascending count in the last part of the file, after the main build",
-   "'when I reach zero', 'on one', 'at the end of the count' tied to a release",
-   "lengthening gaps, holds or restarts between numbers",
-   "'now' or 'let go' on the final number, followed by settling language"
-  ],
-  "not_this": [
-   {
-    "id": "countdown-deepener",
-    "why": "counts toward depth, and suggestions that use that depth follow; after a finale's last number only settling or the wake follows"
-   },
-   {
-    "id": "count-up-emergence",
-    "why": "the last number brings alertness; a finale's last number brings a release inside trance, and any wake comes separately afterward"
-   },
-   {
-    "id": "countdown-structure",
-    "why": "numbers used to pace any passage; label both when the paced passage is the end-of-session climax"
    }
   ],
   "detectable_from": "passage"
