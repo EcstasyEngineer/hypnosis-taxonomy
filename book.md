@@ -2458,7 +2458,7 @@ The writer returns to one suggestion more than once within the session, either v
 
 **Spot it by:** the same suggestion content appearing three or more times in a script; the same words two to four times, not as a block and not at regular points; paraphrase runs: 'in other words', 'again', 'once more'; restatement immediately after a pause or a ratification.
 
-**Not to be confused with:** Deeper and deeper (that repeats depth words to deepen trance; this repeats a content suggestion); Mantra (one fixed line, or a fixed set of two to four, repeated five or more times as a block; that block is a mantra and does not take this label as well); Refrain (one fixed line returning three or more times with other text between; label the refrain alone); Epizeuxis (epizeuxis is a single word repeated with nothing between); Drill (rounds of cue, response and reset; that is a drill, whatever words are repeated); Recap (a listing near the end of what the session already suggested); Anaphora (consecutive lines sharing only their opening words; this entry is for a suggestion's content coming back).
+**Not to be confused with:** Deeper and deeper (that repeats depth words to deepen trance; this repeats a content suggestion); Mantra (one fixed line, or a fixed set of two to four, repeated five or more times as a block; that block is a mantra and does not take this label as well); Refrain (one fixed line returning three or more times with other text between; label the refrain alone); Epizeuxis (epizeuxis is a single word repeated with nothing between); Drill (rounds of cue, response and reset; that is a drill, whatever words are repeated); Recap (a listing near the end of what the session already suggested); Anaphora (consecutive lines sharing only their opening words; this entry is for a suggestion's content coming back); Diacope (one word or short phrase twice inside a single sentence with a few words between is diacope and takes that label alone).
 
 **Evidence:** experimental. Repeated statements are judged more true and more familiar (illusory truth, mere exposure), and practice strengthens responses; the 'law of concentrated attention' is a teaching slogan, and how many repeats a hypnotic suggestion needs is not established. Tested in another setting (persuasion, learning or memory research) and borrowed. Source: Hasher, Goldstein & Toppino, Frequency and the conference of referential validity (1977).
 
@@ -2483,7 +2483,7 @@ Deepening by saturation: the direct suggestion 'deeper' is restated over and ove
 
 **Spot it by:** 'deeper and deeper', 'down and down', 'further and further'; high density of depth words (deeper, down, sink, drop, further) with no count or scene; 'deeper still', 'even deeper', 'deeper now'; short sentences or fragments ending in a depth word.
 
-**Not to be confused with:** Suggestion repetition (the general device of repeating any suggestion; this is its depth-word case, so label this one alone); Comparative deletion (labels 'deeper' when its comparison standard is omitted, even once; use this entry when depth words recur across a passage with no count, scene or contingency carrying them); Epizeuxis (a word repeated back to back as a figure; this is repetition spread across a passage); Repetition induction (a repeated phrase or loop used to start trance).
+**Not to be confused with:** Suggestion repetition (the general device of repeating any suggestion; this is its depth-word case, so label this one alone); Comparative deletion (labels 'deeper' when its comparison standard is omitted, even once; use this entry when depth words recur across a passage with no count, scene or contingency carrying them); Epizeuxis (a word repeated back to back as a figure; this is repetition spread across a passage); Repetition induction (a repeated phrase or loop used to start trance); Diacope (a single 'deeper, so much deeper' is diacope; this entry is depth words saturating a passage).
 
 **Evidence:** clinical-tradition. Repetition of suggestions is standard and repeated statements are experimentally rated as more true; whether repeating 'deeper' changes responsiveness has not been tested.
 
@@ -10599,7 +10599,7 @@ Epizeuxis is repetition of a single word or short phrase back to back, with no i
 
 **Spot it by:** the same word two to four times consecutively, separated only by commas or ellipses; 'deeper, deeper' / 'down, down' / 'sleep, sleep'; a line made only of one repeated word.
 
-**Not to be confused with:** Deeper and deeper (that repeats depth words across a passage, rather than immediately repeating the same word or phrase); Mantra (a whole line, or a fixed set of two to four, repeated five or more times as a block; epizeuxis is one word or short phrase said back to back inside ordinary prose. A passage takes one of the two); Semantic satiation (semantic satiation repeats a word until its meaning fades; epizeuxis repeats it for emphasis while its meaning remains clear); Anaphora (anaphora repeats an opening across separate clauses).
+**Not to be confused with:** Deeper and deeper (that repeats depth words across a passage, rather than immediately repeating the same word or phrase); Mantra (a whole line, or a fixed set of two to four, repeated five or more times as a block; epizeuxis is one word or short phrase said back to back inside ordinary prose. A passage takes one of the two); Semantic satiation (semantic satiation repeats a word until its meaning fades; epizeuxis repeats it for emphasis while its meaning remains clear); Anaphora (anaphora repeats an opening across separate clauses); Diacope (diacope has a word or a few between the two; epizeuxis has nothing between).
 
 **Evidence:** rhetorical-tradition. Standard in hypnotic patter by convention; no study isolates its effect.
 
@@ -10668,7 +10668,7 @@ Polysyndeton uses a conjunction, usually 'and', before every item or clause inst
 
 **Spot it by:** three or more clauses or items in one sentence each joined by 'and' (or 'or', 'nor') where commas alone would do; a conjunction before every member of a list, including the last two and often the first; a run of consecutive short sentences that each begin with 'And', with nothing else linking them; a long sentence with no full stop whose only joints are 'and'.
 
-**Not to be confused with:** Compound suggestion (compound suggestion uses one 'and' to transfer acceptance from a true statement to a suggestion); Lengthening sentences (lengthening is a trend across the script; polysyndeton is the linking device inside one run).
+**Not to be confused with:** Compound suggestion (compound suggestion uses one 'and' to transfer acceptance from a true statement to a suggestion); Lengthening sentences (lengthening is a trend across the script; polysyndeton is the linking device inside one run); Asyndeton (asyndeton leaves the conjunctions out; polysyndeton puts one before every item).
 
 **Evidence:** rhetorical-tradition. A classical figure and a staple of Ericksonian patter; its effect on trance is asserted, not measured.
 
@@ -10946,7 +10946,7 @@ This is a trend across a passage: full sentences give way to phrases, then to si
 
 **Spot it by:** average sentence length falling across a passage; four or more consecutive lines or sentences of one to three words; verbless lines near the end of a deepener.
 
-**Not to be confused with:** Lengthening sentences (the opposite trend); Epizeuxis (epizeuxis repeats one word back to back; shortening reduces length over a run); Mind-blanking (cognitive quieting suggests thoughts stopping; shortening is the stylistic reduction that can accompany it); Parallelism (parallelism needs full clauses, each with its own verb, in matching order; a run of one- to three-word fragments is shortening and not parallelism); Direct suggestion (a short command is still a direct suggestion; shortening is one span over the whole run, on top of whatever each line says).
+**Not to be confused with:** Lengthening sentences (the opposite trend); Epizeuxis (epizeuxis repeats one word back to back; shortening reduces length over a run); Mind-blanking (cognitive quieting suggests thoughts stopping; shortening is the stylistic reduction that can accompany it); Parallelism (parallelism needs full clauses, each with its own verb, in matching order; a run of one- to three-word fragments is shortening and not parallelism); Direct suggestion (a short command is still a direct suggestion; shortening is one span over the whole run, on top of whatever each line says); Asyndeton (asyndeton is one sentence whose list has no conjunction; shortening is a run of separate short sentences).
 
 **Evidence:** practitioner-lore. A common stylistic choice in recorded scripts; no study of its effect.
 
@@ -11116,6 +11116,48 @@ The writer takes a familiar form and swaps in new content while keeping enough o
 **Intent:** remembering the suggestion, accepting without arguing.
 
 **Why it works:** Priming, Processing fluency.
+
+
+### Asyndeton *(unit)*
+
+Also called: dropped conjunctions, comma list.
+
+Asyndeton lists words, phrases or clauses with commas and no 'and' or 'or', including before the last item. The effect is speed and accumulation: each item arrives without being tied to the one before, and the list sounds as if it could go on. It is the opposite choice to polysyndeton, which puts a conjunction before every item.
+
+**How:** Take a list you would normally close with 'and' and remove it. Keep the items short and of one kind: sensations, states or commands. Three to five items is the usual length. Use it where things should pile up quickly; use polysyndeton where they should flow.
+
+> Warm, heavy, still, quiet.
+
+> Your arms loosen, your shoulders drop, your breathing slows.
+
+> Nothing to do, nothing to think, nowhere to be.
+
+**Spot it by:** three or more items or clauses in one sentence separated by commas, with no conjunction before the last; a list that ends without 'and' or 'or'; a run of short matching clauses joined only by commas.
+
+**Not to be confused with:** Polysyndeton (polysyndeton puts a conjunction before every item; asyndeton has none); Tricolon (a tricolon is defined by having exactly three matching members, linked or not; three unlinked members take both labels); Shortening sentences (shortening is a run of separate sentences of one to three words; asyndeton is one sentence whose list has no conjunction); Parallelism (parallelism is the matching shape of the clauses; asyndeton is the missing link between them).
+
+**Evidence:** rhetorical-tradition. A classical figure. Its effect on a listener in trance is asserted, not measured.
+
+
+### Diacope *(unit)*
+
+Also called: repetition with a break.
+
+Diacope repeats a word or short phrase after a brief interruption: 'deeper, so much deeper'. The gap is one to a few words, often an intensifier or a term of address, and the repeat lands with more weight than the first. It differs from epizeuxis, where nothing comes between, and from a refrain, where a whole line returns after other text.
+
+**How:** Say the key word, add a short intensifier or address ('so much', 'even', 'all the way', 'just'), and say the word again. Keep the gap under about five words or the echo is lost. One or two in a passage is enough.
+
+> Deeper, so much deeper.
+
+> Let go, just let go.
+
+> Down, all the way down.
+
+**Spot it by:** the same word or short phrase twice within one sentence with one to five other words between; an intensifier between the two: 'so much', 'even', 'all the way', 'just'; 'X, [name or pet name], X'.
+
+**Not to be confused with:** Epizeuxis (epizeuxis repeats the word with nothing between; diacope has a word or a few between); Anaphora (anaphora repeats the opening of successive clauses; diacope is one word returning inside a sentence); Suggestion repetition (that is the same idea coming back across lines; one word twice inside a single sentence is diacope and takes this label alone); Deeper and deeper (that is depth words saturating a passage; a single 'deeper, so much deeper' is diacope); Refrain (a refrain is a whole line returning after other text; diacope is a word or phrase returning within the sentence).
+
+**Evidence:** rhetorical-tradition. A classical figure. Its effect on a listener in trance is asserted, not measured.
 
 
 ## Coercive-control patterns
