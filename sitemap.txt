@@ -436,6 +436,8 @@ https://ecstasyengineer.github.io/hypnosis-taxonomy/e/present-tense.html
 https://ecstasyengineer.github.io/hypnosis-taxonomy/e/countdown-structure.html
 https://ecstasyengineer.github.io/hypnosis-taxonomy/e/countdown-finale.html
 https://ecstasyengineer.github.io/hypnosis-taxonomy/e/borrowed-form.html
+https://ecstasyengineer.github.io/hypnosis-taxonomy/e/asyndeton.html
+https://ecstasyengineer.github.io/hypnosis-taxonomy/e/diacope.html
 https://ecstasyengineer.github.io/hypnosis-taxonomy/e/coercive.html
 https://ecstasyengineer.github.io/hypnosis-taxonomy/e/love-bombing.html
 https://ecstasyengineer.github.io/hypnosis-taxonomy/e/gaslighting.html

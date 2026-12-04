@@ -3401,6 +3401,10 @@
    {
     "id": "anaphora",
     "why": "consecutive lines sharing only their opening words; this entry is for a suggestion's content coming back"
+   },
+   {
+    "id": "diacope",
+    "why": "one word or short phrase twice inside a single sentence with a few words between is diacope and takes that label alone"
    }
   ],
   "detectable_from": "passage"
@@ -3437,6 +3441,10 @@
    {
     "id": "repetition-induction",
     "why": "a repeated phrase or loop used to start trance"
+   },
+   {
+    "id": "diacope",
+    "why": "a single 'deeper, so much deeper' is diacope; this entry is depth words saturating a passage"
    }
   ],
   "detectable_from": "passage"
@@ -14597,6 +14605,10 @@
    {
     "id": "anaphora",
     "why": "anaphora repeats an opening across separate clauses"
+   },
+   {
+    "id": "diacope",
+    "why": "diacope has a word or a few between the two; epizeuxis has nothing between"
    }
   ],
   "detectable_from": "wording"
@@ -14696,6 +14708,10 @@
    {
     "id": "sentence-lengthening",
     "why": "lengthening is a trend across the script; polysyndeton is the linking device inside one run"
+   },
+   {
+    "id": "asyndeton",
+    "why": "asyndeton leaves the conjunctions out; polysyndeton puts one before every item"
    }
   ],
   "detectable_from": "wording"
@@ -15102,6 +15118,10 @@
    {
     "id": "direct-suggestion",
     "why": "a short command is still a direct suggestion; shortening is one span over the whole run, on top of whatever each line says"
+   },
+   {
+    "id": "asyndeton",
+    "why": "asyndeton is one sentence whose list has no conjunction; shortening is a run of separate short sentences"
    }
   ],
   "detectable_from": "passage"
@@ -15361,6 +15381,79 @@
    }
   ],
   "detectable_from": "passage"
+ },
+ {
+  "id": "asyndeton",
+  "kind": "unit",
+  "parent": "rhetoric-sound",
+  "name": "Asyndeton",
+  "aliases": [
+   "dropped conjunctions",
+   "comma list"
+  ],
+  "summary": "Leave out the conjunctions between items or clauses, so they land one after another.",
+  "cues": [
+   "three or more items or clauses in one sentence separated by commas, with no conjunction before the last",
+   "a list that ends without 'and' or 'or'",
+   "a run of short matching clauses joined only by commas"
+  ],
+  "not_this": [
+   {
+    "id": "polysyndeton",
+    "why": "polysyndeton puts a conjunction before every item; asyndeton has none"
+   },
+   {
+    "id": "tricolon",
+    "why": "a tricolon is defined by having exactly three matching members, linked or not; three unlinked members take both labels"
+   },
+   {
+    "id": "sentence-shortening",
+    "why": "shortening is a run of separate sentences of one to three words; asyndeton is one sentence whose list has no conjunction"
+   },
+   {
+    "id": "parallelism",
+    "why": "parallelism is the matching shape of the clauses; asyndeton is the missing link between them"
+   }
+  ],
+  "detectable_from": "wording"
+ },
+ {
+  "id": "diacope",
+  "kind": "unit",
+  "parent": "rhetoric-sound",
+  "name": "Diacope",
+  "aliases": [
+   "repetition with a break"
+  ],
+  "summary": "Repeat a word or phrase with one or a few words between.",
+  "cues": [
+   "the same word or short phrase twice within one sentence with one to five other words between",
+   "an intensifier between the two: 'so much', 'even', 'all the way', 'just'",
+   "'X, [name or pet name], X'"
+  ],
+  "not_this": [
+   {
+    "id": "epizeuxis",
+    "why": "epizeuxis repeats the word with nothing between; diacope has a word or a few between"
+   },
+   {
+    "id": "anaphora",
+    "why": "anaphora repeats the opening of successive clauses; diacope is one word returning inside a sentence"
+   },
+   {
+    "id": "repetition-of-suggestion",
+    "why": "that is the same idea coming back across lines; one word twice inside a single sentence is diacope and takes this label alone"
+   },
+   {
+    "id": "deepening-by-repetition",
+    "why": "that is depth words saturating a passage; a single 'deeper, so much deeper' is diacope"
+   },
+   {
+    "id": "refrain",
+    "why": "a refrain is a whole line returning after other text; diacope is a word or phrase returning within the sentence"
+   }
+  ],
+  "detectable_from": "wording"
  },
  {
   "id": "love-bombing",
