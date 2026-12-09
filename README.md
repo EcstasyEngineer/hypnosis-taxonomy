@@ -45,7 +45,7 @@ about the device. It does not promise that a line will work on a given listener.
 
 Every file here is generated from a separate source and overwritten on each release, so changes made directly to this repository do not last. Open an issue instead.
 | `devices.json` | Everything: entries and theory. |
-| `catalog.md`, `catalog.json` | Compact catalog for labeling: id, summary, cues, nearest confusions. |
+| `catalog.md`, `catalog.json` | Compact catalog for labeling: id, summary, cues, and how to tell each device from the ones it is confused with. |
 | `book.md` | The whole reference as one long document. |
 
 ## Labeling a script

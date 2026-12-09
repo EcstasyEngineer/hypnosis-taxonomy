@@ -60,6 +60,7 @@ h2{font:600 13px var(--font);letter-spacing:.08em;text-transform:uppercase;color
 nav.top a.on,.badge.on{background:var(--c);color:var(--bg)}
 a.badge:hover,nav.top a:hover{text-decoration:none;outline:2px solid var(--c);outline-offset:1px}
 .badge.g{text-transform:capitalize}
+.tagbar{display:flex;flex-wrap:wrap;gap:5px 0;margin:.5em 0 1em}.tagbar .badge .aka{margin-right:1px;opacity:.75;text-transform:none}
 dl.tags{display:grid;grid-template-columns:max-content 1fr;gap:5px 12px;margin:.5em 0 1em;align-items:baseline}
 dl.tags dt{font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
 dl.tags dd{margin:0;display:flex;flex-wrap:wrap;gap:5px 0}
@@ -115,7 +116,7 @@ code{background:var(--chip);padding:1px 5px;border-radius:4px;font-size:.9em}
 const $ = (s, r = document) => r.querySelector(s);
 const esc = s => String(s == null ? "" : s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const norm = s => String(s || "").toLowerCase().replace(/[^a-z0-9]+/g, " ").trim();
-const KIND = {family:"Family", unit:"Device", variant:"Variant", recipe:"Recipe", delivery:"Delivery"};
+const KIND = {family:"Family", unit:"Device", variant:"Variant", recipe:"Recipe", delivery:"Delivery"};   // by role: dist/devices.json gives each entry a derived `role`
 let STAGES = [], STAGE_PAGES = [], sby = {};   // filled from the data: stages.json
 const GRADE = {
   "experimental":"Experimental: the effect has controlled studies behind it.",
@@ -127,20 +128,47 @@ const GRADE = {
 const FACETS = [["#/", "Families", "f"], ["#/stages", "Stage", "s"], ["#/intent", "Intent", "i"], ["#/kind", "Kind", "k"], ["#/evidence", "Evidence", "g"], ["#/theory", "Theory", "t"]];
 const KINDS = {family: "A group of devices. Families nest.", unit: "One thing a writer does.", variant: "A named, narrower form of one device.", recipe: "A named, ordered combination of devices.", delivery: "A voice or audio choice: heard, not read."};
 const kindTag = k => `<a class="badge k" href="#/kind/${k}">${KIND[k]}</a>`;
-const stageTag = s => s === "any" ? `<a class="badge s" href="#/stages/throughout">Throughout</a>` : `<a class="badge s" href="#/stages/${s}">${esc((STAGES.find(x => x[0] === s) || [s, s])[1])}</a>`;
+const stageTag = s => `<a class="badge s" href="#/stages/${s}">${esc((STAGES.find(x => x[0] === s) || [s, s])[1])}</a>`;
 const intentTag = r => rby[r] ? `<a class="badge i" href="#/intent/${r}">${esc(rby[r].name)}</a>` : "";
 const gradeTag = g => g ? `<a class="badge g" href="#/evidence/${esc(g)}">${esc(g.replace("-", " "))}</a>` : "";
 // The tag block: every facet an entry is filed under, each a link to everything else filed there.
 const tagBlock = rows => `<dl class="tags">${rows.filter(r => r[1]).map(([k, v]) => `<dt>${k}</dt><dd>${v}</dd>`).join("")}</dl>`;
-// Three stages also have a family of whole methods for doing them.
-const STAGE_FAMILY = {induction: "induction", deepening: "deepening", emergence: "emergence"};
+// A stage shelf is an entry whose id is a session part (induction, deepening, emergence). Its page IS that stage's
+// page, and everything under it has that stage (the build puts it in the effective `stages`).
+const stageShelf = id => !!(sby[id] && by[id]);
+// Booru-style tags. Each is ns:value and links to #/tag/ns:value. Every facet below is the EFFECTIVE value the build
+// computed (inherited down the tree), so a tag on a shelf reaches everything under it; is: includes the subtree.
+const NS = {is: "f", stage: "s", aims: "i", why: "t", evidence: "g", origin: "", detect: ""};
+const ancestorsOf = e => { const out = []; let c = by[e.parent]; while (c) { out.unshift(c.id); c = by[c.parent]; } return out; };
+function tagsOf(e) {
+  const t = ancestorsOf(e).map(a => ["is", a, by[a].name]);
+  for (const x of e.stages || []) if (x !== e.id) t.push(["stage", x, sby[x] ? sby[x].name : x]);   // a stage shelf is that stage's page
+  for (const x of e.aims_at || []) t.push(["aims", x, rby[x] ? rby[x].name : x]);
+  for (const x of e.why || []) t.push(["why", x, tby[x] ? tby[x].name : x]);
+  if (e.kind !== "family") { if ((e.evidence || {}).grade) t.push(["evidence", e.evidence.grade, e.evidence.grade.replace("-", " ")]); t.push(["detect", e.detectable_from, e.detectable_from]); }
+  if ((e.origin || {}).tradition) t.push(["origin", e.origin.tradition, e.origin.tradition]);
+  return t;
+}
+const tagLink = ([ns, v, label]) => `<a class="badge ${NS[ns]}" href="#/tag/${ns}:${encodeURIComponent(v)}"><span class="aka">${ns}:</span>${esc(label)}</a>`;
+const subtree = id => { const out = [by[id]]; for (const c of kids[id] || []) out.push(...subtree(c.id)); return out; };
+// What carries a tag. is: is the subtree; the others read the effective facets.
+const carries = (ns, v) => ns === "is" ? (by[v] ? subtree(v).slice(1) : []) : D.entries.filter(e => {
+  if (ns === "stage") return (e.stages || []).includes(v);
+  if (ns === "aims") return (e.aims_at || []).includes(v);
+  if (ns === "why") return (e.why || []).includes(v);
+  if (ns === "evidence") return e.kind !== "family" && (e.evidence || {}).grade === v;
+  if (ns === "origin") return (e.origin || {}).tradition === v;
+  if (ns === "detect") return e.kind !== "family" && e.detectable_from === v;
+  return false; });
 // Links to the five retired session-part pages lead to their stage.
 const OLD_PART = {"pretalk": "pretalk", "induction-section": "induction", "deepener-section": "deepening", "suggestion-section": "suggestion", "emergence-section": "emergence"};
-// A device tagged for one or two stages belongs to them; one tagged for more, or for any, only passes through.
-const specific = e => !(e.stages || []).includes("any") && (e.stages || []).length <= 2;
+// A device tagged for one or two stages belongs to them; one tagged for more only passes through.
+// An empty stages list means the device has no typical stage: it can be used anywhere.
+const specific = e => (e.stages || []).length >= 1 && (e.stages || []).length <= 2;
+const THROUGHOUT = {id: "throughout", name: "Throughout the session", summary: "Devices with no typical stage: they can be used at any point.", definition: "A device whose stages list is empty is not tied to any one point in a session."};
 const STATUS = {E: "Empirical construct", T: "Theoretical framework", P: "Practitioner vocabulary"};
 const TESTED = {"hypnosis": "Tested in hypnosis research.", "other-setting": "Tested in another setting (persuasion, learning or memory research) and borrowed.", "effect-only": "The effect is established; this way of producing it has not been tested."};
-let D, by = {}, kids = {}, tby = {}, rby = {}, idx = [];
+let D, by = {}, kids = {}, tby = {}, rby = {}, idx = [], confused = {};
 
 // Published, the data sits next to this page. In the working repo it is in ../dist/.
 let BASE = "";
@@ -150,11 +178,13 @@ load("").catch(() => load("../dist/")).then(d => { D = d; init(); }).catch(e => 
 function init() {
   for (const e of D.entries) { by[e.id] = e; (kids[e.parent || ""] = kids[e.parent || ""] || []).push(e); }
   for (const t of D.theory) tby[t.id] = t;
+  for (const b of D.boundaries || []) { (confused[b.a] = confused[b.a] || []).push(b.b); (confused[b.b] = confused[b.b] || []).push(b.a); }
   for (const r of D.responses || []) rby[r.id] = r;
-  for (const st of D.stages || []) sby[st.id === "any" ? "throughout" : st.id] = st;
-  STAGES = (D.stages || []).filter(st => st.id !== "any").map(st => [st.id, st.name]);
-  STAGE_PAGES = STAGES.concat([["throughout", (sby.throughout || {}).name || "Throughout the session"]]);
-  for (const e of D.entries) idx.push({e, name: norm(e.name), id: norm(e.id), aka: (e.aliases || []).map(norm), text: norm(e.summary + " " + (e.cues || []).join(" ")), more: norm([e.definition, e.how_to, e.why, (e.evidence || {}).note, ...(e.not_this || []).map(n => n.why)].filter(Boolean).join(" "))});
+  for (const st of D.stages || []) sby[st.id] = st;
+  sby.throughout = THROUGHOUT;
+  STAGES = (D.stages || []).map(st => [st.id, st.name]);
+  STAGE_PAGES = STAGES.concat([["throughout", THROUGHOUT.name]]);
+  for (const e of D.entries) idx.push({e, name: norm(e.name), id: norm(e.id), aka: (e.aliases || []).map(norm), text: norm(e.summary + " " + (e.cues || []).join(" ")), more: norm([e.definition, e.how_to, e.why, (e.evidence || {}).note].filter(Boolean).join(" "))});
   for (const t of D.theory) idx.push({t, name: norm(t.name), id: norm(t.id), aka: [], text: norm(t.summary), more: norm([t.claim, t.evidence_note, t.writer_takeaway].filter(Boolean).join(" "))});
   $("#topnav").innerHTML = FACETS.map(([h, l, c]) => `<a href="${h}" class="${c}">${l}</a>`).join("");
   buildTree();
@@ -166,7 +196,7 @@ function init() {
 function count(e) { let n = 0; for (const c of kids[e.id] || []) n += (c.kind === "family" ? count(c) : 1 + count(c)); return n; }
 function treeNode(e) {
   if (e.kind === "family") return `<details data-id="${e.id}"><summary><a href="#/e/${e.id}" style="color:inherit">${esc(e.name)}</a><span class="n">${count(e)}</span></summary><div class="kids">${(kids[e.id] || []).map(treeNode).join("")}</div></details>`;
-  return `<a class="item${e.kind === "variant" ? " v" : ""}" data-id="${e.id}" href="#/e/${e.id}">${esc(e.name)}</a>` + (kids[e.id] || []).map(treeNode).join("");
+  return `<a class="item${e.role === "variant" ? " v" : ""}" data-id="${e.id}" href="#/e/${e.id}">${esc(e.name)}</a>` + (kids[e.id] || []).map(treeNode).join("");
 }
 function buildTree() { $("#tree").innerHTML = (kids[""] || []).map(treeNode).join(""); }
 function search() {
@@ -184,7 +214,7 @@ function search() {
   }
   hits.sort((a, b) => b[0] - a[0] || a[1].name.localeCompare(b[1].name));
   $("#tree").innerHTML = `<div class="hits">${hits.slice(0, 60).map(([, r]) => r.e
-    ? `<a href="#/e/${r.e.id}"><b>${esc(r.e.name)}</b> <span class="badge k">${KIND[r.e.kind]}</span><small>${esc(r.e.summary)}</small></a>`
+    ? `<a href="#/e/${r.e.id}"><b>${esc(r.e.name)}</b> <span class="badge k">${KIND[r.e.role]}</span><small>${esc(r.e.summary)}</small></a>`
     : `<a href="#/t/${r.t.id}"><b>${esc(r.t.name)}</b> <span class="badge t">Theory</span><small>${esc(r.t.summary)}</small></a>`).join("") || "<p style='padding:8px;color:var(--muted)'>Nothing found.</p>"}</div>`;
 }
 function mark(id) {
@@ -201,30 +231,30 @@ function crumbs(e) { const out = []; let c = by[e.parent]; while (c) { out.unshi
 
 function entryPage(e) {
   const ch = kids[e.id] || [];
-  const chList = ch.length ? `<ul class="plain">${ch.map(c => `<li><a href="#/e/${c.id}"><b>${esc(c.name)}</b></a> ${kindTag(c.kind)}<small>${esc(c.summary)}</small></li>`).join("")}</ul>` : "";
+  const chList = ch.length ? `<ul class="plain">${ch.map(c => `<li><a href="#/e/${c.id}"><b>${esc(c.name)}</b></a> ${kindTag(c.role)}<small>${esc(c.summary)}</small></li>`).join("")}</ul>` : "";
   const ev = e.evidence || {}, src = (e.origin || {}).source, srcUrl = /^https?:\/\//.test((e.origin || {}).url || "") ? e.origin.url : null;
-  let h = crumbs(e) + `<h1>${esc(e.name)}</h1>` + tagBlock([
-    ["Is a", kindTag(e.kind) + (e.kind !== "family" && by[e.group] ? `<span class="aka" style="margin-right:6px">in</span><a class="badge f" href="#/e/${e.group}">${esc(by[e.group].name)}</a>` : "")],
-    [e.kind === "family" ? "Ways to do" : "A way to do", e.kind === "family" ? (STAGE_FAMILY[e.id] ? stageTag(e.id) : "") : (e.way_to_do || []).map(stageTag).join("")],
-    [specific(e) ? "Used during" : "Can be used during", (e.stages || []).filter(x => !(e.way_to_do || []).includes(x) && !(e.kind === "family" && STAGE_FAMILY[e.id] === x)).map(stageTag).join("")],
-    ["Used to get", (e.aims_at || []).map(intentTag).join("")],
-    ["Evidence", e.kind === "family" ? "" : gradeTag((e.evidence || {}).grade)]]);
+  let h = crumbs(e) + `<h1>${esc(e.name)}</h1>` + `<div class="tagbar">${kindTag(e.role)}${tagsOf(e).map(tagLink).join("")}</div>`;
   if ((e.aliases || []).length) h += `<p class="aka">Also called: ${e.aliases.map(esc).join(", ")}</p>`;
   h += `<p class="lead">${esc(e.summary)}</p><p>${esc(e.definition)}</p>`;
-  const notThis = sec("Not to be confused with", (e.not_this || []).length ? `<ul class="plain">${e.not_this.map(x => `<li>${link(x.id)}<small>${esc(x.why)}</small></li>`).join("")}</ul>` : "");
-  const whyIt = sec("Offered explanations", (e.why || []).length ? `<div class="chips">${e.why.filter(w => tby[w]).map(w => `<a href="#/t/${w}">${esc(tby[w].name)}</a>`).join("")}</div>` : "");
+  // cues and boundary text are for labellers (catalog.md); a reader gets the partners as links only
+  const near = (confused[e.id] || []).filter(i => by[i]).sort((a, b) => by[a].name.localeCompare(by[b].name));
+  const notThis = sec("Easily confused with", near.length ? `<div class="chips">${near.map(i => `<a href="#/e/${i}">${esc(by[i].name)}</a>`).join("")}</div>` : "");
+  // a shelf's own theories are in the tag bar; under it, what explains its devices (derived upward, with counts)
+  const devs = e.kind === "family" ? subtree(e.id).filter(d => d.kind !== "family") : [];
+  const wc = {}; for (const d of devs) for (const w of d.why || []) if (!(e.why || []).includes(w) && tby[w]) wc[w] = (wc[w] || 0) + 1;
+  const whyIt = sec("Theories behind its members", Object.keys(wc).length ? `<div class="chips">${Object.entries(wc).sort((a, b) => b[1] - a[1]).map(([w, n]) => `<a href="#/t/${w}">${esc(tby[w].name)} <span class="aka">${n} of ${devs.length}</span></a>`).join("")}</div>` : "");
+  const atThis = stageShelf(e.id) ? stageLists(e.id) : "";
   const consent = e.consent_note ? sec("Consent", `<div class="note">${esc(e.consent_note)}</div>`) : "";
   const aims = "";
-  if (e.kind === "family") h += sec("Choosing among them", `<p>${esc(e.how_to)}</p>`) + sec("In this family", chList) + notThis + aims + whyIt + consent;
+  if (e.kind === "family") h += sec("Choosing among them", `<p>${esc(e.how_to)}</p>`) + sec(stageShelf(e.id) ? `Ways to do it (${ch.length})` : "In this family", chList) + atThis + notThis + aims + whyIt + consent;
   else {
     h += sec("How to write it", `<p>${esc(e.how_to)}</p>`);
     if ((e.steps || []).length) h += sec("Steps", `<ol class="steps">${e.steps.map(s => `<li>${esc(s.text)}${by[s.device] ? ` <span class="aka">(${link(s.device)})</span>` : ""}</li>`).join("")}</ol>`);
     h += sec("Examples", (e.examples || []).map(x => `<blockquote>${esc(x)}</blockquote>`).join(""));
-    h += sec("Spot it by", (e.cues || []).length ? `<div class="chips">${e.cues.map(c => `<span>${esc(c)}</span>`).join("")}</div>` : "");
     h += notThis;
     h += sec("Named variants", chList);
     h += sec("Often used with", (e.related || []).length ? `<div class="chips">${e.related.map(r => `<a href="#/e/${r}">${esc(by[r] ? by[r].name : r)}</a>`).join("")}</div>` : "");
-    h += sec("Evidence", `<div class="ev">${gradeTag(ev.grade)} ${esc(ev.note || "")}${TESTED[ev.tested_in] ? ` <i>${TESTED[ev.tested_in]}</i>` : ""}${src ? `<br><span class="aka">Source: ${srcUrl ? `<a href="${esc(srcUrl)}" rel="noopener">${esc(src)}</a>` : esc(src)}</span>` : ""}<br><span class="aka">${esc(GRADE[ev.grade] || "")}</span></div>`);
+    h += sec("Evidence", `<div class="ev">${esc(ev.note || "")}${TESTED[ev.tested_in] ? ` <i>${TESTED[ev.tested_in]}</i>` : ""}${src ? `<br><span class="aka">Source: ${srcUrl ? `<a href="${esc(srcUrl)}" rel="noopener">${esc(src)}</a>` : esc(src)}</span>` : ""}<br><span class="aka">${esc(GRADE[ev.grade] || "")}</span></div>`);
     h += aims + whyIt + consent;
   }
   h += `<details class="fold"><summary>Label id</summary><p><code>${esc(e.id)}</code></p></details>`;
@@ -232,53 +262,76 @@ function entryPage(e) {
 }
 function theoryPage(t) {
   const st = STATUS[t.status] || t.status;
-  const used = D.entries.filter(e => (e.why || []).includes(t.id));
+  const used = D.entries.filter(e => e.kind !== "family" && (e.why || []).includes(t.id));   // effective: a theory on a shelf covers its subtree
+  const binds = D.entries.filter(e => e.kind === "family" && (e.why || []).includes(t.id) && !(by[e.parent] && (by[e.parent].why || []).includes(t.id)));
   const stagesFor = (D.stages || []).filter(s => (s.why || []).includes(t.id));
   return `<div class="crumb"><a href="#/theory">Theory</a> / ${esc(t.section)}</div><h1>${esc(t.name)}</h1>${tagBlock([["Is a", `<a class="badge t" href="#/theory">Theory note</a>`], ["Standing", `<a class="badge t" href="#/theory/${t.status}">${st}</a>`], ["Offered for", (t.responses || []).map(intentTag).join("")]])}
     <p class="kindnote">An explanation that has been offered for why some devices work. Not a device, and not something to label.</p>
     <p class="lead">${esc(t.summary)}</p><p>${esc(t.claim)}</p>${sec("How well supported", `<p>${esc(t.evidence_note)}</p>${t.source ? `<p class="aka">Source: ${/^https?:\/\//.test(t.source_url || "") ? `<a href="${esc(t.source_url)}" rel="noopener">${esc(t.source)}</a>` : esc(t.source)}</p>` : ""}`)}
-    ${sec("For writers", `<p>${esc(t.writer_takeaway)}</p>`)}${sec("Stages it bears on", stagesFor.length ? `<div>${stagesFor.map(x => stageTag(x.id)).join("")}</div>` : "")}${sec("Devices it helps explain", used.length ? `<div class="chips">${used.map(e => `<a href="#/e/${e.id}">${esc(e.name)}</a>`).join("")}</div>` : "")}`;
+    ${sec("For writers", `<p>${esc(t.writer_takeaway)}</p>`)}${sec("Stages it bears on", stagesFor.length ? `<div>${stagesFor.map(x => stageTag(x.id)).join("")}</div>` : "")}${sec("Shelves it binds", binds.length ? `<div class="chips">${binds.map(e => `<a href="#/e/${e.id}">${esc(e.name)}</a>`).join("")}</div><p class="aka">Written once on the shelf, it covers everything under it.</p>` : "")}${sec("Devices it helps explain", used.length ? `<div class="chips">${used.map(e => `<a href="#/e/${e.id}">${esc(e.name)}</a>`).join("")}</div>` : "")}`;
 }
 function home() {
-  const k = D.meta.kinds || {};
+  const k = D.meta.roles || {};   // variant and delivery are derived roles; the build counts them
   return `<h1>Hypnotic and rhetorical devices</h1><p class="lead">A reference of things a writer can do in a script: what each device is, how to write it, how to recognize it, and how well supported it is.</p>
-  <p>${(k.unit || 0)} devices and ${(k.variant || 0)} named variants in ${(kids[""] || []).length} families, plus ${(k.recipe || 0)} recipes and ${D.theory.length} theory notes. Every device is one move with a plain name. Compounds, scenes and themes are left out on purpose; see <a href="#/about">About</a>.</p>
+  <p>${(k.unit || 0)} devices and ${(k.variant || 0)} named variants in ${(kids[""] || []).filter(f => f.kind === "family").length} families, plus ${(k.recipe || 0)} recipes and ${D.theory.length} theory notes. Every device is one move with a plain name. Compounds, scenes and themes are left out on purpose; see <a href="#/about">About</a>.</p>
   <div class="cards">${(kids[""] || []).map(f => `<a class="card" href="#/e/${f.id}"><b>${esc(f.name)}</b><small>${esc(f.summary)}</small><span class="n">${count(f)} entries</span></a>`).join("")}</div>`;
 }
 // A device tagged for most stages belongs to none in particular; list it only where it is specific.
-const atStage = (e, s) => e.kind !== "family" && (e.stages || []).includes(s === "throughout" ? "any" : s);
+const atStage = (e, s) => e.kind !== "family" && (s === "throughout" ? !(e.stages || []).length : (e.stages || []).includes(s));
 function stagesPage(s) {
-  if (!s || !sby[s]) return `<h1>By stage</h1><p class="lead">When in a session a device is used. A device is listed under every stage it is tagged for; ones that work at any point are under Throughout.</p><div class="cards">${STAGE_PAGES.map(([id, l]) => `<a class="card" href="#/stages/${id}"><b>${esc(l)}</b><small>${esc(sby[id].summary)}</small><span class="n">${D.entries.filter(e => atStage(e, id)).length} entries</span></a>`).join("")}</div>`;
-  const st = sby[s], fam = by[STAGE_FAMILY[s]];
-  const rows = l => `<ul class="plain">${l.map(e => `<li>${link(e.id)} ${kindTag(e.kind)}<small>${esc(e.summary)}</small></li>`).join("")}</ul>`;
-  const grouped = l => { const g = {}; for (const e of l) (g[e.family] = g[e.family] || []).push(e); return Object.keys(g).map(f => `<h3 style="margin:1.2em 0 .2em"><a href="#/e/${f}" style="color:inherit">${esc(by[f].name)}</a></h3>${rows(g[f])}`).join(""); };
-  const own = D.entries.filter(e => (e.way_to_do || []).includes(s));
-  const rest = D.entries.filter(e => atStage(e, s) && !own.includes(e));
-  const mainly = rest.filter(specific), also = rest.filter(e => !specific(e));
-  const low = esc(st.name.toLowerCase());
+  if (!s || !sby[s]) return `<h1>By stage</h1><p class="lead">When in a session a device is used. A device is listed under every stage it is tagged for; ones that work at any point are under Throughout.</p><div class="cards">${STAGE_PAGES.map(([id, l]) => `<a class="card" href="#/stages/${id}"><b>${esc(l)}</b><small>${esc(sby[id].summary)}</small><span class="n">${D.entries.filter(e => atStage(e, id)).length} entries</span></a>`).join("")}</div>`.replace(/href="#\/stages\/([a-z-]+)"/g, (m, id) => stageShelf(id) ? `href="#/e/${id}"` : m);
+  const st = sby[s];
   return `<div class="crumb"><a href="#/stages">By stage</a></div><h1>${esc(st.name)}</h1>` +
-    tagBlock([["Is a", `<a class="badge s" href="#/stages">Stage</a>`], ["Ways to do it", fam ? `<a class="badge f" href="#/e/${fam.id}">${esc(fam.name)}</a>` : ""]]) +
+    tagBlock([["Is a", `<a class="badge s" href="#/stages">Stage</a>`]]) +
     ((st.aliases || []).length ? `<p class="aka">Also called: ${st.aliases.map(esc).join(", ")}</p>` : "") +
     `<p class="lead">${esc(st.summary)}</p><p>${esc(st.definition)}</p>` +
     sec("How to write it", st.how_to ? `<p>${esc(st.how_to)}</p>` : "") +
     sec("Spot it by", (st.cues || []).length ? `<div class="chips">${st.cues.map(c => `<span>${esc(c)}</span>`).join("")}</div>` : "") +
     (st.consent_note ? sec("Consent", `<div class="note">${esc(st.consent_note)}</div>`) : "") +
     sec("Offered explanations", (st.why || []).filter(w => tby[w]).length ? `<div class="chips">${st.why.filter(w => tby[w]).map(w => `<a href="#/t/${w}">${esc(tby[w].name)}</a>`).join("")}</div>` : "") +
-    (own.length ? `<h2>Ways to do it (${own.length})</h2><p class="aka">Each of these is a whole method for the ${low}.</p>${rows(own)}` : "") +
-    (s === "throughout" ? `<h2>Devices (${rest.length})</h2>${grouped(rest)}` :
-      `<h2>Used during ${low} (${mainly.length})</h2><p class="aka">Devices that belong to this stage, or to this and one other.</p>${grouped(mainly)}` +
-      (also.length ? `<details class="fold"><summary>Can also be used here: ${also.length} devices that work at several stages</summary>${grouped(also)}</details>` : ""));
+    stageLists(s);
+}
+// What may follow a section, the usual first, from stages.json's grammar (the same facts as build.py's stage_next_text).
+function stageNext(s) {
+  const st = sby[s]; if (!st || !(st.next || []).length) return "";
+  let t = st.next.map(n => n === "end" ? `<span class="badge s">End of the file</span>` : stageTag(n)).join("");
+  if (st.repeats) t += `<p class="aka">A session can come back to it later.</p>`;
+  return sec("What usually comes next", `<div>${t}</div>`);
+}
+// The devices used during a stage, beyond the stage shelf's own methods (those are its children).
+function stageLists(s) {
+  const rows = l => `<ul class="plain">${l.map(e => `<li>${link(e.id)} ${kindTag(e.role)}<small>${esc(e.summary)}</small></li>`).join("")}</ul>`;
+  const grouped = l => { const g = {}; for (const e of l) (g[e.family] = g[e.family] || []).push(e); return Object.keys(g).map(f => `<h3 style="margin:1.2em 0 .2em"><a href="#/e/${f}" style="color:inherit">${esc(by[f].name)}</a></h3>${rows(g[f])}`).join(""); };
+  const own = stageShelf(s) ? subtree(s) : [];
+  const rest = D.entries.filter(e => atStage(e, s) && !own.includes(e));
+  const mainly = rest.filter(specific), also = rest.filter(e => !specific(e));
+  const low = esc((sby[s] || {name: s}).name.toLowerCase());
+  return s === "throughout" ? `<h2>Devices (${rest.length})</h2>${grouped(rest)}` : stageNext(s) +
+      `<h2>${own.length ? "Also used" : "Used"} during ${low} (${mainly.length})</h2><p class="aka">Devices that belong to this stage, or to this and one other.</p>${grouped(mainly)}` +
+      (also.length ? `<details class="fold"><summary>Can also be used here: ${also.length} devices that work at several stages</summary>${grouped(also)}</details>` : "");
 }
 // Any tag on a page leads to everything that carries it.
 function listPage(crumb, title, lead, list) {
   const g = {}; for (const e of list) (g[e.family] = g[e.family] || []).push(e);
   return `<div class="crumb">${crumb}</div><h1>${esc(title)}</h1><p class="lead">${esc(lead)}</p><p class="aka">${list.length} entries</p>` +
-    Object.keys(g).map(f => `<h2><a href="#/e/${f}" style="color:inherit">${esc(by[f].name)}</a></h2><ul class="plain">${g[f].map(e => `<li>${link(e.id)} ${kindTag(e.kind)}<small>${esc(e.summary)}</small></li>`).join("")}</ul>`).join("");
+    Object.keys(g).map(f => `<h2><a href="#/e/${f}" style="color:inherit">${esc(by[f].name)}</a></h2><ul class="plain">${g[f].map(e => `<li>${link(e.id)} ${kindTag(e.role)}<small>${esc(e.summary)}</small></li>`).join("")}</ul>`).join("");
+}
+// #/tag/ns:value. A tag that has its own page (a stage, an intent, a theory, a grade) goes there; that page lists
+// everything carrying it. Otherwise: the list, grouped by family.
+function tagPage(spec) {
+  const k = spec.indexOf(":"), ns = spec.slice(0, k), v = spec.slice(k + 1);
+  const own = {stage: "#/stages/", aims: "#/intent/", why: "#/t/", evidence: "#/evidence/"}[ns];
+  if (own) { location.hash = own + v; return null; }
+  if (!(ns in NS)) return `<h1>No such tag</h1><p class="aka">${esc(spec)}</p>`;
+  const title = ns === "is" && by[v] ? by[v].name : v;
+  const lead = ns === "is" ? (by[v] ? `Everything under ${by[v].name}, at any depth. A label on any of these also counts toward the nearest device above it.` : "No such entry.") :
+    ns === "origin" ? "Entries from this tradition." : "What a labeler needs to see these: wording, the surrounding passage, or the audio.";
+  return listPage(`<a href="#/">Devices</a>${ns === "is" && by[v] ? ` / <a href="#/e/${v}">${esc(by[v].name)}</a>` : ""}`, `${ns}:${title}`, lead, carries(ns, v));
 }
 function kindPage(k) {
   const home = `<a href="#/">Devices</a>`;
-  if (!KINDS[k]) return `<div class="crumb">${home}</div><h1>By kind</h1><div class="cards">${Object.keys(KINDS).map(x => `<a class="card" href="#/kind/${x}"><b>${KIND[x]}</b><small>${KINDS[x]}</small><span class="n">${D.entries.filter(e => e.kind === x).length} entries</span></a>`).join("")}</div>`;
-  return listPage(`${home} / <a href="#/kind">By kind</a>`, KIND[k], KINDS[k], D.entries.filter(e => e.kind === k));
+  if (!KINDS[k]) return `<div class="crumb">${home}</div><h1>By kind</h1><div class="cards">${Object.keys(KINDS).map(x => `<a class="card" href="#/kind/${x}"><b>${KIND[x]}</b><small>${KINDS[x]}</small><span class="n">${D.entries.filter(e => e.role === x).length} entries</span></a>`).join("")}</div>`;
+  return listPage(`${home} / <a href="#/kind">By kind</a>`, KIND[k], KINDS[k], D.entries.filter(e => e.role === k));
 }
 function evidencePage(g) {
   const home = `<a href="#/">Devices</a>`;
@@ -292,7 +345,7 @@ function aimsPage(r) {
   const g = {}; for (const e of list) (g[e.family] = g[e.family] || []).push(e);
   const th = D.theory.filter(t => (t.responses || []).includes(r));
   return `<div class="crumb"><a href="#/intent">By intent</a></div><h1>${esc(rby[r].name)}</h1>${tagBlock([["Kind", `<a class="badge i" href="#/intent">Intent</a>`]])}<p class="lead">${esc(rby[r].description)}</p>` +
-    Object.keys(g).map(f => `<h2>${esc(by[f].name)}</h2><ul class="plain">${g[f].map(e => `<li>${link(e.id)} ${kindTag(e.kind)}<small>${esc(e.summary)}</small></li>`).join("")}</ul>`).join("") +
+    Object.keys(g).map(f => `<h2>${esc(by[f].name)}</h2><ul class="plain">${g[f].map(e => `<li>${link(e.id)} ${kindTag(e.role)}<small>${esc(e.summary)}</small></li>`).join("")}</ul>`).join("") +
     sec("Offered explanations", th.length ? `<div class="chips">${th.map(t => `<a href="#/t/${t.id}">${esc(t.name)}</a>`).join("")}</div>` : "");
 }
 function theoryIndex(status) {
@@ -310,7 +363,8 @@ function about() {
   <p>Theory is not a family. A family groups things a writer does; a theory note is a reason someone has given for why they work, so it has its own section and its own colour.</p>
   <h2>Tags</h2><p>Each device has one home, its family. Everything else is a tag, and every tag is a link to everything that carries it. The colours say what kind of tag it is, and the buttons under the search use the same ones: ${FACETS.map(([h, l, c]) => `<a class="badge ${c}" href="${h}">${l}</a>`).join("")}</p>
   <p>Families: where a device lives. Stage: when in a session. Intent: what it is for. Kind: what sort of entry. Evidence: how well supported. Theory: an explanation, not a device.</p>
-  <p>Some words name two things. "Induction" is a stage (when in the session) and a family (whole methods for doing it). A device page says which it means: "a way to do" induction, or "used during" one.</p>
+  <p>"Induction", "deepening" and "emergence" each name a stage and the family of whole methods for doing it. They share one page: the family's members are the ways to do it, and other devices used during that stage are listed under them.</p>
+  <p>Tags are inherited down the tree. A stage, an intent or a theory written on a family applies to everything under it unless a member says otherwise (a theory always adds), and <i>is:</i> a family includes everything under it at any depth.</p>
   <h2>Evidence grades</h2><table>${Object.entries(GRADE).map(([k, v]) => `<tr><td><b>${k.replace("-", " ")}</b></td><td>${esc(v.split(": ")[1])}</td></tr>`).join("")}</table><p class="aka">A grade rates what is known about the device. It is never a promise that a line will work on a given listener.</p>
   <h2>Consent</h2><p>This is a reference for consensual hypnosis and for recognizing influence. Entries that depend on the listener not noticing, that persist after a session, or that come from coercive-control research carry a consent note. Used on someone who has not agreed, those are abuse.</p>
   <h2>Version</h2><p>Catalog ${esc(D.meta.catalog || "")}, build <code>${esc(D.meta.version || "")}</code>. Earlier generations of this reference were organised differently and their ids do not carry over.</p>
@@ -327,6 +381,9 @@ function route() {
   const p = decodeURIComponent(location.hash.replace(/^#\/?/, "")).split("/");
   let h, id = null;
   if (p[0] === "e" && !by[p[1]] && OLD_PART[p[1]]) { location.hash = "#/stages/" + OLD_PART[p[1]]; return; }
+  if (p[0] === "e" && !by[p[1]] && (D.redirects || {})[p[1]]) { location.hash = "#/e/" + D.redirects[p[1]]; return; }   // ids are permanent: a retired id leads to its successor
+  if (p[0] === "stages" && stageShelf(p[1])) { location.hash = "#/e/" + p[1]; return; }   // one page per concept
+  if (p[0] === "tag") { const t = tagPage(p.slice(1).join("/")); if (t === null) return; $("#view").innerHTML = t; document.title = p.slice(1).join("/") + " - Hypnotic Devices"; $("#side").classList.remove("open"); scrollTo(0, 0); return; }
   if (p[0] === "e" && by[p[1]]) { h = entryPage(by[p[1]]); id = p[1]; document.title = by[p[1]].name + " - Hypnotic Devices"; }
   else if (p[0] === "t" && tby[p[1]]) { h = theoryPage(tby[p[1]]); document.title = tby[p[1]].name + " - Hypnotic Devices"; }
   else {
