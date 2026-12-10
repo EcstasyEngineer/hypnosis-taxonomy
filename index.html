@@ -27,67 +27,89 @@ aside{border-right:1px solid var(--line);background:var(--panel);position:sticky
 .brand{padding:16px 16px 8px;font:600 19px var(--serif)}
 .brand a{color:var(--ink)}
 .brand small{display:block;font:400 12.5px var(--font);color:var(--muted);margin-top:2px}
+.brand .links{display:block;margin-top:6px;font:400 12.5px var(--font)}.brand .links a{color:var(--muted);margin-right:12px}
 .search{padding:6px 16px 10px}
 .search input{width:100%;padding:9px 11px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink);font:inherit}
 .search input:focus{outline:2px solid var(--accent);outline-offset:1px}
+/* One colour per way of browsing. A left button, the pills of its values, its strip and its highlighted row all read
+   the same one (--c). The colours themselves are in devices.json (meta.dimensions: `color` names the property,
+   `swatch` holds its light and dark value); init() writes them into the page. */
+/* Coloured pill: a link to a page of that colour's dimension. Filled: the page you are on. */
+.pill,nav.top a{display:inline-block;border-radius:999px;color:var(--c);background:color-mix(in srgb,var(--c) 13%,transparent);white-space:nowrap}
+.pill{font-size:12.5px;padding:2px 10px}
+.pill.on,nav.top a.on{background:var(--c);color:var(--bg)}
+.pill:hover,nav.top a:hover{text-decoration:none;outline:2px solid var(--c);outline-offset:1px}
 nav.top{display:flex;flex-wrap:wrap;gap:6px;padding:0 16px 10px;border-bottom:1px solid var(--line)}
-nav.top a{font-size:13px;padding:3px 9px;border-radius:999px}
-.tree{overflow:auto;padding:8px 8px 24px;flex:1}
+nav.top a{font-size:13px;font-weight:600;padding:3px 10px}
+/* The list under the buttons: the lit button's own pages. */
+.tree{overflow:auto;padding:4px 8px 24px;flex:1}
+.ltitle{display:flex;justify-content:space-between;gap:8px;padding:8px 8px 4px;font:600 11.5px var(--font);letter-spacing:.09em;text-transform:uppercase;color:var(--c,var(--muted))}
+.ltitle .n,.lhead .n{font-weight:400;letter-spacing:0;color:var(--muted);text-transform:none}
+.lhead{padding:10px 8px 2px;font-size:12.5px;color:var(--muted);font-weight:600}
 .tree details{margin:0}
 .tree summary{cursor:pointer;padding:5px 8px;border-radius:6px;font-weight:600;font-size:14.5px;list-style:none;display:flex;justify-content:space-between;gap:8px}
 .tree summary::-webkit-details-marker{display:none}
+.tree summary>:first-child{display:flex}
+.tree summary>:first-child::before{content:"\25B8";flex:none;width:1em;color:var(--muted);font-weight:400}
+.tree details[open]>summary>:first-child::before{content:"\25BE"}
+.tree summary a{color:inherit}
 .tree summary:hover,.tree a.item:hover{background:var(--chip);text-decoration:none}
-.tree summary .n{color:var(--muted);font-weight:400;font-size:12.5px}
+.tree summary .n,.tree a.item .n{color:var(--muted);font-weight:400;font-size:12.5px}
 .tree .kids{margin-left:10px;border-left:1px solid var(--line);padding-left:4px}
-.tree a.item{display:block;padding:3px 8px;border-radius:6px;color:var(--ink);font-size:14px}
-.tree a.item.v{padding-left:20px;color:var(--muted)}
-.tree a.item.on{background:var(--accent);color:var(--accent-ink)}
+.tree a.item{display:flex;justify-content:space-between;gap:8px;padding:3px 8px;border-radius:6px;color:var(--ink);font-size:14px}
+.tree a.item.v{padding-left:22px;color:var(--muted)}
+.tree a.item .num{display:inline-block;width:1.5em;color:var(--muted)}
+.tree .on,.tree .on:hover,.tree a.item.on{background:var(--c,var(--accent));color:var(--bg)}
+.tree a.item.on .n,.tree a.item.on .num,.tree summary.on .n,.tree summary.on>:first-child::before{color:inherit}
 .hits a{display:block;padding:7px 8px;border-radius:6px;color:var(--ink)}
 .hits a:hover{background:var(--chip);text-decoration:none}
 .hits small{display:block;color:var(--muted);font-size:12.5px;line-height:1.35}
+.hits .word{font-size:12px;color:var(--c)}
 main{padding:28px clamp(16px,4vw,56px) 80px;max-width:900px;min-width:0}
 h1{font:600 clamp(26px,4vw,36px)/1.15 var(--serif);margin:.1em 0 .25em}
 h2{font:600 13px var(--font);letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin:1.9em 0 .5em}
+h2 a,h3 a{color:inherit}
+h3{margin:1.2em 0 .2em;font-size:16px}
 .crumb{font-size:13.5px;color:var(--muted)}
+.share{float:right;margin:0 0 8px 12px;font-size:13px;padding:3px 10px;border:1px solid var(--line);border-radius:999px}
 .lead{font:400 19px/1.5 var(--serif);margin:.3em 0 .8em}
-.badge{display:inline-block;font-size:12px;padding:2px 9px;border-radius:999px;background:var(--chip);margin-right:6px;vertical-align:middle}
-/* Facets. Each has one colour, set here and nowhere else; tags and the browse buttons both read it. */
-:root{--family:#4a443c;--kind:#7a3b6b;--stage:#2d5c8f;--intent:#2f6b4f;--grade:#8a4b12;--theory:#2c6e73}
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--family:#d8d0c4;--kind:#d49ac6;--stage:#93bdea;--intent:#8fd0ae;--grade:#f0c079;--theory:#86cdd2}}
-:root[data-theme="dark"]{--family:#d8d0c4;--kind:#d49ac6;--stage:#93bdea;--intent:#8fd0ae;--grade:#f0c079;--theory:#86cdd2}
-.f{--c:var(--family)}.k{--c:var(--kind)}.s{--c:var(--stage)}.i{--c:var(--intent)}.g{--c:var(--grade)}.t{--c:var(--theory)}
-.badge.f,.badge.k,.badge.s,.badge.i,.badge.g,.badge.t,nav.top a{color:var(--c);background:color-mix(in srgb,var(--c) 13%,transparent)}
-nav.top a.on,.badge.on{background:var(--c);color:var(--bg)}
-a.badge:hover,nav.top a:hover{text-decoration:none;outline:2px solid var(--c);outline-offset:1px}
-.badge.g{text-transform:capitalize}
-.tagbar{display:flex;flex-wrap:wrap;gap:5px 0;margin:.5em 0 1em}.tagbar .badge .aka{margin-right:1px;opacity:.75;text-transform:none}
-dl.tags{display:grid;grid-template-columns:max-content 1fr;gap:5px 12px;margin:.5em 0 1em;align-items:baseline}
-dl.tags dt{font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
-dl.tags dd{margin:0;display:flex;flex-wrap:wrap;gap:5px 0}
-.brand .links{display:block;margin-top:6px;font:400 12.5px var(--font)}.brand .links a{color:var(--muted);margin-right:12px}
-a.badge:hover{text-decoration:none;outline:2px solid var(--accent);outline-offset:1px}
+/* The strip on a value's page: every value of its dimension, the current one filled. */
+.strip{display:flex;flex-wrap:wrap;gap:6px;align-items:baseline;margin:.6em 0 1em}
+.lab,dl.facts dt{font-size:11.5px;letter-spacing:.07em;text-transform:uppercase;color:var(--muted)}
+/* An entry's header: one row per dimension, the label outside the pills. */
+dl.facts{display:grid;grid-template-columns:max-content 1fr;gap:6px 14px;margin:.7em 0 1em;align-items:baseline}
+dl.facts dd,.pills{margin:0;display:flex;flex-wrap:wrap;gap:6px;align-items:baseline}
+.is{color:var(--muted);font-size:14.5px;margin:.1em 0 .4em}
 .kindnote{font-size:13.5px;color:var(--muted);border-left:3px solid var(--accent);padding:2px 0 2px 10px;margin:.2em 0 1em}
 body[data-mode="theory"]{--accent:var(--theory);--quote:#e6efee}
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]) body[data-mode="theory"]{--quote:#1d2a2b}}
 :root[data-theme="dark"] body[data-mode="theory"]{--quote:#1d2a2b}
 .aka{color:var(--muted);font-size:14.5px}
 blockquote{margin:.5em 0;padding:10px 14px;background:var(--quote);border-left:3px solid var(--accent);border-radius:0 8px 8px 0;font:italic 16.5px/1.5 var(--serif)}
-.chips{display:flex;flex-wrap:wrap;gap:6px}
-.chips span,.chips a{background:var(--chip);border-radius:8px;padding:4px 10px;font-size:14px;color:var(--ink)}
+/* Grey chip: a link to another entry. */
+.chips{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.chips a{background:var(--chip);border-radius:8px;padding:4px 10px;font-size:14px;color:var(--ink)}
+.chips a:hover{text-decoration:none;outline:2px solid var(--muted);outline-offset:1px}
+.chips .arrow{color:var(--muted);font-size:13px}
+.chips .rest{display:contents}.chips .rest[hidden]{display:none}
+button.more{border:0;background:none;padding:4px 2px;color:var(--accent);font-size:14px;cursor:pointer;text-decoration:underline}
 ul.plain{list-style:none;padding:0;margin:0}
 ul.plain li{padding:7px 0;border-bottom:1px solid var(--line)}
 ul.plain li small{color:var(--muted);display:block}
+ul.plain li .chips{margin-top:6px}
+ul.cues{margin:.2em 0;padding-left:1.2em;color:var(--muted);font-size:14.5px}
 .note{background:var(--warn-bg);color:var(--warn);padding:10px 14px;border-radius:8px;font-size:15px}
 .ev{border:1px solid var(--line);border-radius:10px;padding:12px 14px;background:var(--panel)}
-.ev b{text-transform:capitalize}
+/* Tiles. Every index page uses them. A tile can take a picture later: set --img on .card[data-id="…"]. */
 .cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:12px}
-.card{display:block;border:1px solid var(--line);border-radius:12px;padding:14px;background:var(--panel);color:var(--ink)}
-.card:hover{border-color:var(--accent);text-decoration:none}
+.card{display:block;border:1px solid var(--line);border-radius:12px;padding:14px;background:var(--panel) var(--img,none) center/cover;color:var(--ink)}
+.card:hover{border-color:var(--c,var(--accent));text-decoration:none}
 .card b{font:600 17px var(--serif);display:block}
 .card small{color:var(--muted);display:block;margin-top:4px;line-height:1.4}
-.card .n{font-size:12.5px;color:var(--accent);margin-top:8px;display:block}
+.card .n{font-size:12.5px;color:var(--c,var(--accent));margin-top:8px;display:block}
 ol.steps li{margin:.4em 0}
 details.fold{margin-top:1.5em;color:var(--muted);font-size:14px}
+details.fold summary{cursor:pointer}
 .menu{display:none}
 table{border-collapse:collapse;width:100%;font-size:14.5px}
 td,th{text-align:left;padding:6px 8px;border-bottom:1px solid var(--line);vertical-align:top}
@@ -98,110 +120,169 @@ code{background:var(--chip);padding:1px 5px;border-radius:4px;font-size:.9em}
   aside.open{transform:none}
   .menu{display:inline-block;margin-bottom:12px;padding:7px 12px;border:1px solid var(--line);border-radius:8px;background:var(--panel);cursor:pointer}
   main{padding:16px 16px 60px}
+  .strip{flex-wrap:nowrap;overflow-x:auto;margin-right:-16px;padding:3px 16px 8px 3px;scrollbar-width:thin}
+  .strip>*{flex:none}
+  dl.facts{grid-template-columns:1fr;gap:2px}dl.facts dd{margin-bottom:8px}
 }
 </style>
+<link rel="canonical" href="https://ecstasyengineer.github.io/hypnosis-taxonomy/">
+<meta name="theme-color" content="#7a3b6b"><meta property="og:site_name" content="Hypnotic Devices"><meta property="og:title" content="Hypnotic Devices"><meta property="og:description" content="An encyclopedia of hypnotic and rhetorical devices: what each one is, how to write it, how to spot it."><meta property="og:type" content="website"><meta property="og:url" content="https://ecstasyengineer.github.io/hypnosis-taxonomy/">
 </head>
 <body>
 <div class="app">
   <aside id="side">
-    <div class="brand"><a href="#/">Hypnotic Devices</a><small>What a writer can do, and how to spot it</small><span class="links"><a href="#/about">About</a><a href="#/label">Label a script</a></span></div>
+    <div class="brand"><a href="#/">Hypnotic Devices</a><small>What a writer can do, and how to spot it</small><span class="links"><a href="#/about">About</a><a href="#/label">Label a script</a><a id="treelink" href="tree.html">Tree view</a></span></div>
     <div class="search"><input id="q" type="search" placeholder="Search: yes set, double bind, anaphora" autocomplete="off" aria-label="Search devices"></div>
-    <nav class="top" id="topnav"></nav>
+    <nav class="top" id="topnav" aria-label="Ways to browse"></nav>
     <div class="tree" id="tree"></div>
   </aside>
-  <main><button class="menu" id="menu">Browse</button><div id="view">Loading.</div></main>
+  <main><button class="menu" id="menu">Browse</button><div id="view"><h1>Hypnotic and rhetorical devices</h1><p>An encyclopedia of hypnotic and rhetorical devices: what each one is, how to write it, how to spot it.</p><details><summary>Plain index of every page</summary><h2>Devices</h2><ul><li><a href="e/induction.html">Induction</a><ul><li><a href="e/eye-fixation.html">Eye fixation</a><ul><li><a href="e/pendulum-fixation.html">Pendulum fixation</a></li><li><a href="e/spiral-fixation.html">Spiral fixation</a></li><li><a href="e/candle-fixation.html">Candle fixation</a></li></ul></li><li><a href="e/eye-roll-induction.html">Eye roll</a></li><li><a href="e/peripheral-vision-induction.html">Peripheral vision</a></li><li><a href="e/eye-closure.html">Eye-closure suggestion</a></li><li><a href="e/progressive-relaxation.html">Progressive relaxation</a><ul><li><a href="e/tension-release.html">Tense-and-release</a></li></ul></li><li><a href="e/autogenic-phrases.html">Autogenic phrases</a></li><li><a href="e/body-scan.html">Body scan</a></li><li><a href="e/breath-induction.html">Breath-focus induction</a></li><li><a href="e/counting-induction.html">Counting induction</a></li><li><a href="e/visualization-induction.html">Visualization induction</a></li><li><a href="e/confusion-induction.html">Confusion induction</a></li><li><a href="e/overload-induction.html">Overload induction</a></li><li><a href="e/rapid-induction.html">Rapid induction</a><ul><li><a href="e/handshake-induction.html">Handshake induction</a></li><li><a href="e/hand-drop-induction.html">Hand drop</a></li><li><a href="e/arm-pull-induction.html">Arm pull</a></li></ul></li><li><a href="e/conversational-induction.html">Conversational induction</a></li><li><a href="e/revivification-induction.html">Revivification induction</a></li><li><a href="e/pretend-induction.html">Pretend induction</a></li><li><a href="e/repetition-induction.html">Repetition induction</a></li><li><a href="e/ideomotor-induction.html">Ideomotor induction</a><ul><li><a href="e/arm-levitation.html">Arm levitation</a></li><li><a href="e/magnetic-hands.html">Magnetic hands</a></li></ul></li><li><a href="e/elman-induction.html">Elman induction</a></li><li><a href="e/betty-erickson-induction.html">Betty Erickson 5-4-3-2-1</a></li><li><a href="e/double-induction.html">Double induction</a></li><li><a href="e/kinesthetic-induction.html">Sensation-focus induction</a><ul><li><a href="e/arousal-induction.html">Arousal-focus induction</a></li></ul></li><li><a href="e/reinduction-trigger.html">Re-induction trigger</a></li><li><a href="e/induction-by-reading.html">Text induction</a></li><li><a href="e/waking-hypnosis.html">Waking hypnosis</a></li><li><a href="e/gateway-induction.html">Gateway induction</a></li></ul></li><li><a href="e/deepening.html">Deepening</a><ul><li><a href="e/countdown-deepener.html">Countdown deepener</a></li><li><a href="e/staircase-deepener.html">Descent imagery</a></li><li><a href="e/false-bottom.html">False bottom</a></li><li><a href="e/fractionation.html">Fractionation</a></li><li><a href="e/breath-deepener.html">Breath-linked deepening</a></li><li><a href="e/deepening-by-linkage.html">Everything deepens</a></li><li><a href="e/silence-deepener.html">Silence deepener</a></li><li><a href="e/losing-numbers.html">Losing the numbers</a></li><li><a href="e/depth-scale.html">Depth scale</a></li><li><a href="e/cognitive-quieting.html">Mind-blanking</a></li><li><a href="e/heaviness-lightness.html">Heaviness and floating</a></li><li><a href="e/physical-deepener.html">Physical drop deepener</a></li><li><a href="e/pleasure-deepener.html">Pleasure as deepener</a></li><li><a href="e/vicarious-deepening.html">Vicarious deepening</a></li><li><a href="e/nested-trance.html">Trance within trance</a></li><li><a href="e/approach-deepener.html">Approach deepener</a></li><li><a href="e/deepening-by-repetition.html">Deeper and deeper</a></li></ul></li><li><a href="e/emergence.html">Emergence</a><ul><li><a href="e/count-up-emergence.html">Counted wake</a></li><li><a href="e/partial-emergence.html">Partial wake</a></li><li><a href="e/sleep-ending.html">Drift into sleep</a></li><li><a href="e/loop-ending.html">Loop back</a></li><li><a href="e/self-paced-emergence.html">Self-paced wake</a></li><li><a href="e/gentle-reorientation.html">Reorientation check</a></li></ul></li><li><a href="e/suggestion-form.html">Suggestion forms</a><ul><li><a href="e/direct-suggestion.html">Direct suggestion</a></li><li><a href="e/indirect-suggestion.html">Indirect suggestion</a></li><li><a href="e/permissive-suggestion.html">Permissive suggestion</a></li><li><a href="e/contingent-suggestion.html">Contingent suggestion</a><ul><li><a href="e/stepwise-doubling.html">Stepwise doubling</a></li></ul></li><li><a href="e/compound-suggestion.html">Compound suggestion</a></li><li><a href="e/truism.html">Truism</a></li><li><a href="e/embedded-command.html">Embedded command</a></li><li><a href="e/interspersal.html">Interspersal</a></li><li><a href="e/embedded-question.html">Embedded question</a></li><li><a href="e/conversational-postulate.html">Conversational postulate</a></li><li><a href="e/tag-question.html">Tag question</a></li><li><a href="e/negative-suggestion.html">Negative suggestion</a></li><li><a href="e/not-doing-not-knowing.html">Not knowing, not doing</a></li><li><a href="e/open-ended-suggestion.html">Open-ended suggestion</a></li><li><a href="e/covering-all-possibilities.html">Covering all possibilities</a></li><li><a href="e/implied-directive.html">Implied directive</a></li><li><a href="e/posthypnotic-suggestion.html">Posthypnotic suggestion</a></li><li><a href="e/quoted-suggestion.html">Extended quotes</a></li><li><a href="e/my-friend-john.html">My friend John</a></li><li><a href="e/challenge-suggestion.html">Challenge suggestion</a></li><li><a href="e/the-more-the-more.html">The more... the more</a><ul><li><a href="e/compounding-loop.html">Self-reinforcing loop</a></li><li><a href="e/resistance-deepens.html">The harder you resist</a></li></ul></li><li><a href="e/ratification.html">Ratification</a></li><li><a href="e/ratifying-trance-signs.html">Pacing trance signs</a></li><li><a href="e/apposition-of-opposites.html">Apposition of opposites</a></li><li><a href="e/suggestion-by-question.html">Question as suggestion</a></li><li><a href="e/repetition-of-suggestion.html">Suggestion repetition</a></li><li><a href="e/suggestion-compounding.html">Compounding</a></li><li><a href="e/reason-giving.html">Giving a reason</a></li><li><a href="e/sensory-specific-language.html">Sensory language</a></li><li><a href="e/first-person-scripting.html">First-person suggestion</a><ul><li><a href="e/affirmation.html">Affirmations</a></li></ul></li><li><a href="e/breathe-in-breathe-out.html">Breathe in, breathe out</a></li><li><a href="e/suggestion-sealing.html">Suggestion sealing</a></li><li><a href="e/positive-closing-suggestions.html">Ego strengthening</a></li><li><a href="e/reinduction-seed.html">Next-time-deeper suggestion</a></li><li><a href="e/conditional-wake.html">Conditional wake</a></li><li><a href="e/presupposition.html">Presupposition and implication</a><ul><li><a href="e/presupposition-unit.html">Presupposition</a><ul><li><a href="e/temporal-presupposition.html">Time-clause presupposition</a></li><li><a href="e/ordinal-presupposition.html">Ordinal presupposition</a></li><li><a href="e/awareness-presupposition.html">Awareness predicate</a></li><li><a href="e/adverb-presupposition.html">Adverb presupposition</a></li><li><a href="e/change-of-state-presupposition.html">Change-of-state verb</a></li></ul></li><li><a href="e/presupposed-completion.html">Already-happened framing</a></li><li><a href="e/loaded-question.html">Loaded question</a></li><li><a href="e/implication.html">Implication</a></li><li><a href="e/if-then-implication.html">If-then implication</a></li><li><a href="e/enthymeme.html">Unstated premise</a></li><li><a href="e/assumed-common-ground.html">Assumed common ground</a></li></ul></li><li><a href="e/vague-language.html">Artful vagueness</a><ul><li><a href="e/nominalization.html">Nominalization</a></li><li><a href="e/unspecified-verb.html">Unspecified verb</a></li><li><a href="e/unspecified-referent.html">Unspecified referent</a></li><li><a href="e/comparative-deletion.html">Comparative deletion</a></li><li><a href="e/lost-performative.html">Lost performative</a></li><li><a href="e/mind-reading.html">Mind reading</a></li><li><a href="e/cause-effect-claim.html">Cause-effect link</a></li><li><a href="e/complex-equivalence.html">Complex equivalence</a></li><li><a href="e/universal-quantifier.html">Universal quantifier</a></li><li><a href="e/modal-operator.html">Modal operator</a></li><li><a href="e/simple-deletion.html">Deletion</a></li><li><a href="e/phonological-ambiguity.html">Phonological ambiguity</a></li><li><a href="e/syntactic-ambiguity.html">Syntactic ambiguity</a></li><li><a href="e/scope-ambiguity.html">Scope ambiguity</a></li><li><a href="e/punctuation-ambiguity.html">Punctuation ambiguity</a></li><li><a href="e/selectional-restriction-violation.html">Selectional restriction violation</a></li><li><a href="e/double-meaning.html">Double meaning</a></li></ul></li></ul></li><li><a href="e/pacing-utilization.html">Pacing and utilization</a><ul><li><a href="e/pacing.html">Pacing</a></li><li><a href="e/pacing-and-leading.html">Pacing and leading</a></li><li><a href="e/utilization.html">Utilization</a><ul><li><a href="e/incorporation.html">Incorporation of distractions</a></li><li><a href="e/symptom-utilization.html">Using the listener&#x27;s own material</a></li><li><a href="e/resistance-utilization.html">Using resistance</a></li></ul></li><li><a href="e/normalizing.html">Normalizing</a><ul><li><a href="e/trance-as-everyday.html">Everyday trance</a></li></ul></li><li><a href="e/permission-giving.html">Permission</a></li></ul></li><li><a href="e/binds.html">Binds and choices</a><ul><li><a href="e/double-bind.html">Double bind</a><ul><li><a href="e/illusion-of-choice.html">Illusion of choice</a></li><li><a href="e/conscious-unconscious-bind.html">Conscious-unconscious double bind</a></li><li><a href="e/time-bind.html">Time bind</a></li><li><a href="e/non-sequitur-bind.html">Non-sequitur double bind</a></li><li><a href="e/reverse-set-bind.html">Reverse-set double bind</a></li></ul></li><li><a href="e/false-dilemma.html">False dilemma</a></li><li><a href="e/forced-choice.html">Forced choice</a></li></ul></li><li><a href="e/confusion-overload.html">Confusion and overload</a><ul><li><a href="e/confusion-technique.html">Confusion technique</a><ul><li><a href="e/time-confusion.html">Time confusion</a></li><li><a href="e/spatial-confusion.html">Left-right confusion</a></li><li><a href="e/double-negative-confusion.html">Stacked negation</a></li><li><a href="e/non-sequitur.html">Non sequitur</a></li><li><a href="e/wordplay-confusion.html">Circular wordplay</a></li></ul></li><li><a href="e/pattern-interrupt.html">Pattern interrupt</a></li><li><a href="e/cognitive-overload.html">Cognitive overload</a></li><li><a href="e/shock-surprise.html">Surprise</a></li><li><a href="e/paradox.html">Paradox</a></li><li><a href="e/incomplete-sentence.html">Unfinished sentence</a></li><li><a href="e/boredom-monotony.html">Monotony</a></li><li><a href="e/distraction-of-conscious-mind.html">Occupying the conscious mind</a></li><li><a href="e/dual-task.html">Concurrent task</a></li><li><a href="e/semantic-satiation.html">Semantic satiation</a></li></ul></li><li><a href="e/attention-absorption.html">Attention and absorption</a><ul><li><a href="e/voice-focus.html">Voice focus</a></li><li><a href="e/narrowing-attention.html">Narrowing attention</a></li><li><a href="e/inward-focus.html">Turning attention inward</a></li><li><a href="e/sensory-detail-immersion.html">Multi-sensory description</a></li><li><a href="e/curiosity-hook.html">Curiosity hook</a></li><li><a href="e/direct-address.html">Direct address</a><ul><li><a href="e/name-use.html">Term of address</a></li></ul></li><li><a href="e/time-distortion.html">Time distortion</a><ul><li><a href="e/time-in-trance.html">Trance time expansion</a></li></ul></li><li><a href="e/eye-contact-imagery.html">Hypnotic gaze</a></li><li><a href="e/novelty-orienting.html">Novelty orienting</a></li></ul></li><li><a href="e/imagery-story.html">Imagery, metaphor and story</a><ul><li><a href="e/guided-imagery.html">Guided imagery</a><ul><li><a href="e/safe-place.html">Safe place</a></li></ul></li><li><a href="e/metaphor.html">Metaphor</a><ul><li><a href="e/extended-metaphor.html">Extended metaphor</a></li></ul></li><li><a href="e/embodied-metaphor.html">State-as-substance</a></li><li><a href="e/container-imagery.html">Container imagery</a></li><li><a href="e/control-device-imagery.html">Dial imagery</a></li><li><a href="e/nested-loops.html">Nested loops</a></li><li><a href="e/narrative-transportation.html">Immersive story</a></li><li><a href="e/character-identification.html">Character identification</a></li><li><a href="e/second-person-narrative.html">Second-person narration</a></li><li><a href="e/symbolic-ritual.html">Imagined ritual</a></li><li><a href="e/rehearsal-imagery.html">Mental rehearsal</a></li><li><a href="e/future-pacing.html">Future pacing</a></li><li><a href="e/analogy.html">Analogy</a></li><li><a href="e/personification.html">Personification</a></li><li><a href="e/imagined-substance.html">Imagined substance</a></li><li><a href="e/sensory-overlap.html">Sensory overlap</a></li><li><a href="e/imagining-to-doing.html">From imagining to doing</a></li><li><a href="e/externalize-and-release.html">Externalize and release</a></li><li><a href="e/guide-in-character.html">Guide in character</a></li></ul></li><li><a href="e/dissociation.html">Dissociation and parts</a><ul><li><a href="e/watching-from-outside.html">Watching from outside</a></li><li><a href="e/observer-self.html">Observer self</a></li><li><a href="e/automaticity-framing.html">It happens by itself</a></li><li><a href="e/conscious-unconscious-split.html">Conscious-unconscious split</a></li><li><a href="e/parts-work.html">Parts work</a><ul><li><a href="e/positive-intention.html">Positive intention</a></li></ul></li><li><a href="e/body-dissociation.html">Body detachment</a></li><li><a href="e/alter-persona.html">Persona</a></li><li><a href="e/externalization.html">Externalization</a></li><li><a href="e/six-step-reframing.html">Six-step reframing</a></li><li><a href="e/pronoun-shift.html">Pronoun shift</a></li><li><a href="e/third-person-self-reference.html">Third-person self-reference</a></li></ul></li><li><a href="e/conditioning.html">Conditioning</a><ul><li><a href="e/practice-schedule.html">Repeat listening</a></li><li><a href="e/habit-cue.html">Implementation intention</a></li><li><a href="e/overlearning.html">Drill</a></li><li><a href="e/mantra.html">Mantra</a></li><li><a href="e/repeat-after-me.html">Repeat after me</a></li><li><a href="e/classical-conditioning.html">Classical conditioning</a><ul><li><a href="e/stimulus-pairing.html">Pairing</a><ul><li><a href="e/pleasure-pairing.html">Pleasure pairing</a></li></ul></li><li><a href="e/evaluative-conditioning.html">Evaluative conditioning</a></li><li><a href="e/higher-order-conditioning.html">Second-order conditioning</a></li><li><a href="e/counterconditioning.html">Counterconditioning</a></li><li><a href="e/stimulus-generalization.html">Generalization</a></li><li><a href="e/stimulus-discrimination.html">Discrimination</a></li><li><a href="e/extinction.html">Extinction</a></li><li><a href="e/absence-ache.html">Absence ache</a></li><li><a href="e/two-sided-anchor.html">Two-sided anchor</a></li><li><a href="e/pleasant-blankness.html">Pleasant blankness</a></li></ul></li><li><a href="e/operant-conditioning.html">Operant conditioning</a><ul><li><a href="e/positive-reinforcement.html">Positive reinforcement</a><ul><li><a href="e/praise.html">Praise</a></li><li><a href="e/pleasure-reward.html">Pleasure as reward</a></li><li><a href="e/clicker-training.html">Marker signal</a></li></ul></li><li><a href="e/negative-reinforcement.html">Negative reinforcement</a></li><li><a href="e/punishment.html">Punishment</a><ul><li><a href="e/response-cost.html">Response cost</a></li><li><a href="e/time-out.html">Time-out</a></li></ul></li><li><a href="e/shaping.html">Shaping</a></li><li><a href="e/intermittent-reinforcement.html">Intermittent reinforcement</a></li><li><a href="e/differential-reinforcement.html">Differential reinforcement</a></li><li><a href="e/chaining.html">Behavior chaining</a></li><li><a href="e/premack-principle.html">Premack principle</a></li><li><a href="e/token-economy.html">Token economy</a></li><li><a href="e/deprivation.html">Deprivation</a></li><li><a href="e/satiation.html">Satiation</a></li><li><a href="e/self-reinforcement.html">Self-administered reinforcement</a></li><li><a href="e/group-contingency.html">Group contingency</a></li></ul></li><li><a href="e/triggers-anchors.html">Triggers and anchors</a><ul><li><a href="e/anchoring.html">Anchoring</a></li><li><a href="e/trigger-installation.html">Trigger installation</a><ul><li><a href="e/trigger-word.html">Trigger word</a></li><li><a href="e/sound-trigger.html">Sound trigger</a></li><li><a href="e/physical-trigger.html">Physical trigger</a></li><li><a href="e/visual-trigger.html">Visual trigger</a></li><li><a href="e/environmental-trigger.html">Everyday-cue trigger</a></li><li><a href="e/internal-trigger.html">Internal-event trigger</a></li><li><a href="e/thought-replacement.html">Thought replacement</a></li></ul></li><li><a href="e/trigger-test.html">Trigger test</a></li><li><a href="e/trigger-stacking.html">Stacking anchors</a></li><li><a href="e/trigger-chaining.html">Chaining anchors</a></li><li><a href="e/collapsing-anchors.html">Collapsing anchors</a></li><li><a href="e/trigger-reinforcement.html">Trigger strengthening</a></li><li><a href="e/trigger-scope.html">Trigger conditions</a><ul><li><a href="e/shared-trigger.html">Shareable trigger</a></li></ul></li><li><a href="e/trigger-removal.html">Trigger removal</a></li><li><a href="e/trigger-expiry.html">Expiry clause</a></li></ul></li></ul></li><li><a href="e/compliance.html">Compliance and commitment</a><ul><li><a href="e/compliance-ladder.html">Compliance ladder</a><ul><li><a href="e/yes-set.html">Yes set</a></li><li><a href="e/foot-in-the-door.html">Foot in the door</a></li><li><a href="e/micro-compliance.html">Small physical tasks</a></li><li><a href="e/escalation.html">Graded escalation</a></li></ul></li><li><a href="e/door-in-the-face.html">Door in the face</a></li><li><a href="e/low-ball.html">Low-ball</a></li><li><a href="e/thats-not-all.html">That&#x27;s not all</a></li><li><a href="e/commitment-consistency.html">Commitment and consistency</a></li><li><a href="e/public-commitment.html">Stated commitment</a></li><li><a href="e/labeling.html">Labeling</a></li><li><a href="e/self-perception-proof.html">Your actions prove it</a><ul><li><a href="e/choice-as-ownership.html">You chose this</a></li><li><a href="e/trait-generalization.html">From act to trait</a></li></ul></li><li><a href="e/obedience-task.html">Task assignment</a><ul><li><a href="e/financial-ask.html">Money ask</a></li><li><a href="e/recruitment-ask.html">Recruiting others</a></li></ul></li><li><a href="e/permission-seeking.html">Asking permission</a></li><li><a href="e/but-you-are-free.html">But you are free</a></li><li><a href="e/disrupt-then-reframe.html">Disrupt then reframe</a></li><li><a href="e/sunk-cost.html">Sunk-cost appeal</a></li><li><a href="e/agreement-harvest.html">Asking for a yes</a></li><li><a href="e/self-persuasion.html">Self-persuasion</a></li><li><a href="e/trial-period.html">Trial period</a></li></ul></li><li><a href="e/social-influence.html">Social influence</a><ul><li><a href="e/social-proof.html">Social proof</a><ul><li><a href="e/testimonial.html">Testimonial</a></li><li><a href="e/manufactured-consensus.html">Manufactured consensus</a></li></ul></li><li><a href="e/authority.html">Authority</a></li><li><a href="e/borrowed-authority.html">Borrowed authority</a></li><li><a href="e/liking.html">Liking</a><ul><li><a href="e/parasocial-intimacy.html">Parasocial intimacy</a></li><li><a href="e/self-disclosure.html">Self-disclosure</a></li></ul></li><li><a href="e/reciprocity.html">Reciprocity</a></li><li><a href="e/scarcity.html">Scarcity</a><ul><li><a href="e/exclusivity.html">Exclusivity</a></li></ul></li><li><a href="e/unity.html">Unity</a><ul><li><a href="e/in-group-language.html">In-group language</a></li></ul></li><li><a href="e/modeling.html">Modeling</a><ul><li><a href="e/vicarious-punishment.html">Vicarious punishment</a></li></ul></li></ul></li><li><a href="e/framing.html">Expectation and framing</a><ul><li><a href="e/contrast-principle.html">Contrast</a></li><li><a href="e/expectation-setting.html">Expectation setting</a><ul><li><a href="e/prestige-framing.html">Potency claim</a></li></ul></li><li><a href="e/warning-as-lure.html">Warning as lure</a></li><li><a href="e/seeding.html">Seeding</a></li><li><a href="e/reframing.html">Reframing</a><ul><li><a href="e/sensation-relabeling.html">Relabeling sensation</a></li><li><a href="e/failure-reframing.html">Failure reframing</a></li><li><a href="e/surrender-as-freedom.html">Surrender as freedom</a></li><li><a href="e/resistance-reframing.html">Resistance as participation</a></li><li><a href="e/doubt-reframing.html">Doubt as a sign</a></li></ul></li><li><a href="e/fiction-frame.html">Fiction frame</a></li><li><a href="e/meta-commentary.html">Naming the technique</a></li><li><a href="e/myth-correction.html">Myth correction</a></li><li><a href="e/objection-preemption.html">Preempting objections</a></li><li><a href="e/state-labeling.html">Naming the state</a></li><li><a href="e/loss-gain-framing.html">Gain-loss framing</a></li><li><a href="e/anchoring-number.html">Numeric anchoring</a></li><li><a href="e/redefinition.html">Persuasive definition</a></li><li><a href="e/inevitability-framing.html">Inevitability</a></li><li><a href="e/as-if-frame.html">As-if frame</a></li><li><a href="e/title-and-description-priming.html">Title and description priming</a></li><li><a href="e/fiction-into-life.html">Fiction into life</a></li><li><a href="e/hidden-change-claim.html">No one will notice</a></li><li><a href="e/credit-the-listener.html">Credit the listener</a></li><li><a href="e/covert-induction.html">Covert induction</a></li></ul></li><li><a href="e/convincer.html">Convincer</a><ul><li><a href="e/eye-catalepsy.html">Eyelid lock</a></li><li><a href="e/arm-catalepsy.html">Rigid arm</a></li><li><a href="e/stuck-convincer.html">Stuck</a></li><li><a href="e/name-amnesia.html">Name amnesia</a></li><li><a href="e/speech-inhibition.html">Speech lock</a></li><li><a href="e/freeze.html">Freeze</a></li><li><a href="e/suggestibility-test.html">Suggestibility test</a><ul><li><a href="e/heavy-light-arms.html">Book and balloon</a></li></ul></li><li><a href="e/post-session-proof.html">After-the-fact proof</a></li><li><a href="e/resistance-as-proof.html">Resistance as proof</a></li></ul></li><li><a href="e/suggested-phenomena.html">Suggested phenomena</a><ul><li><a href="e/ideomotor-signal.html">Ideomotor signal</a></li><li><a href="e/suggested-sensation.html">Suggested sensation</a><ul><li><a href="e/suggested-anesthesia.html">Numbness</a></li><li><a href="e/sensation-transfer.html">Sensation transfer</a></li><li><a href="e/travelling-sensation.html">Travelling sensation</a></li></ul></li><li><a href="e/positive-hallucination.html">Positive hallucination</a></li><li><a href="e/negative-hallucination.html">Negative hallucination</a></li><li><a href="e/body-control.html">Puppeteering</a></li><li><a href="e/hands-free-response.html">Hands-free orgasm</a></li></ul></li><li><a href="e/memory-time.html">Memory and time</a><ul><li><a href="e/amnesia-suggestion.html">Amnesia suggestion</a><ul><li><a href="e/amnesia-on-waking.html">Amnesia on waking</a></li></ul></li><li><a href="e/structured-amnesia.html">Structured amnesia</a></li><li><a href="e/source-amnesia.html">Source amnesia</a></li><li><a href="e/amnesia-by-distraction.html">Distraction amnesia</a></li><li><a href="e/age-regression.html">Age regression</a></li><li><a href="e/revivification.html">Revivification</a></li><li><a href="e/time-progression.html">Future progression</a></li><li><a href="e/retroactive-framing.html">It was always so</a></li><li><a href="e/suggested-memory.html">Suggested memory</a></li><li><a href="e/dream-suggestion.html">Dream suggestion</a></li><li><a href="e/hypermnesia.html">Memory enhancement</a></li><li><a href="e/forget-all-but-one.html">Forget all but one</a></li><li><a href="e/forgotten-command.html">Forgotten command</a></li><li><a href="e/screen-memory.html">Screen memory</a></li></ul></li><li><a href="e/identity-belief.html">Identity and belief</a><ul><li><a href="e/identity-statement.html">Identity statement</a></li><li><a href="e/renaming.html">Renaming</a></li><li><a href="e/role-assignment.html">Role assignment</a></li><li><a href="e/old-self-new-self.html">Old self and new self</a></li><li><a href="e/inner-voice.html">Inner-voice suggestion</a></li><li><a href="e/values-linking.html">Linking to values</a></li><li><a href="e/desire-attribution.html">It&#x27;s what you want</a></li><li><a href="e/ownership-language.html">Ownership language</a></li><li><a href="e/depersonalization-language.html">Object language</a></li><li><a href="e/belief-installation.html">Belief statement</a><ul><li><a href="e/numbered-rules.html">Numbered rules</a></li></ul></li><li><a href="e/permanence-claim.html">Permanence claim</a></li><li><a href="e/progressive-transformation.html">Piece-by-piece transformation</a></li><li><a href="e/skill-capacity-suggestion.html">Capacity suggestion</a></li><li><a href="e/category-drift.html">Category drift</a></li><li><a href="e/empty-then-fill.html">Empty, then fill</a></li></ul></li><li><a href="e/resistance.html">Resistance handling</a><ul><li><a href="e/reverse-psychology.html">Reverse psychology</a></li><li><a href="e/permission-to-resist.html">Permission to resist</a></li><li><a href="e/resistance-container.html">Setting doubt aside</a></li><li><a href="e/critical-faculty-bypass.html">Critical faculty bypass</a></li><li><a href="e/exhausting-resistance.html">Wearing down</a></li><li><a href="e/pre-agreement.html">Advance agreement</a></li><li><a href="e/protected-core.html">Protected core</a></li></ul></li><li><a href="e/motivation-emotion.html">Motivation and emotion</a><ul><li><a href="e/tease-and-denial.html">Tease and denial</a></li><li><a href="e/gated-pleasure.html">Pleasure gated on compliance</a></li><li><a href="e/fear-then-relief.html">Fear then relief</a></li><li><a href="e/craving-framing.html">Craving frame</a></li><li><a href="e/comfort-safety.html">Safety and comfort</a></li><li><a href="e/emotional-peak-timing.html">Timing to the peak</a></li><li><a href="e/humiliation.html">Humiliation</a></li><li><a href="e/gratitude-induction.html">Thanking</a></li><li><a href="e/anticipation-building.html">Anticipation</a></li></ul></li><li><a href="e/rhetoric-sound.html">Rhetoric, rhythm and sound</a><ul><li><a href="e/anaphora.html">Anaphora</a></li><li><a href="e/epistrophe.html">Epistrophe</a></li><li><a href="e/epizeuxis.html">Epizeuxis</a></li><li><a href="e/parallelism.html">Parallelism</a></li><li><a href="e/tricolon.html">Tricolon</a></li><li><a href="e/polysyndeton.html">Polysyndeton</a></li><li><a href="e/gradatio.html">Anadiplosis</a></li><li><a href="e/antithesis.html">Antithesis</a></li><li><a href="e/chiasmus.html">Chiasmus</a></li><li><a href="e/rhyme.html">Rhyme</a></li><li><a href="e/meter.html">Rhythm and meter</a></li><li><a href="e/alliteration.html">Alliteration</a></li><li><a href="e/rhetorical-question.html">Rhetorical question</a></li><li><a href="e/hypophora.html">Hypophora</a></li><li><a href="e/refrain.html">Refrain</a></li><li><a href="e/ellipsis-pause.html">Written pause</a></li><li><a href="e/sentence-lengthening.html">Lengthening sentences</a></li><li><a href="e/sentence-shortening.html">Shortening sentences</a></li><li><a href="e/euphemism.html">Euphemism</a></li><li><a href="e/hyperbole.html">Hyperbole</a></li><li><a href="e/synesthesia.html">Sense crossing</a></li><li><a href="e/present-tense.html">Present tense and progressive</a></li><li><a href="e/countdown-structure.html">Counted passage</a><ul><li><a href="e/countdown-finale.html">Countdown finale</a></li></ul></li><li><a href="e/borrowed-form.html">Borrowed form</a></li><li><a href="e/asyndeton.html">Asyndeton</a></li><li><a href="e/diacope.html">Diacope</a></li></ul></li><li><a href="e/coercive.html">Coercive-control patterns</a><ul><li><a href="e/love-bombing.html">Love bombing</a></li><li><a href="e/gaslighting.html">Gaslighting</a></li><li><a href="e/isolation.html">Isolation</a></li><li><a href="e/loaded-language.html">Loaded language</a></li><li><a href="e/thought-terminating-cliche.html">Thought-terminating cliche</a></li><li><a href="e/confession.html">Confession</a></li><li><a href="e/dependency-building.html">Sole-source claim</a></li><li><a href="e/manufactured-problem.html">Create the need, sell the cure</a></li><li><a href="e/phobia-of-leaving.html">Fear of leaving</a></li><li><a href="e/blame-reversal.html">Blame reversal</a></li><li><a href="e/hot-and-cold.html">Hot and cold</a></li><li><a href="e/milieu-control.html">Milieu control</a></li><li><a href="e/purity-demand.html">Demand for purity</a></li><li><a href="e/self-surveillance.html">Self-policing</a></li></ul></li><li><a href="e/safety-consent.html">Safety and consent</a><ul><li><a href="e/scope-limits.html">Scope limits</a></li><li><a href="e/safety-override.html">Emergency wake</a></li><li><a href="e/consent-check.html">Consent check</a></li><li><a href="e/content-warning.html">Content note</a></li><li><a href="e/aftercare.html">Aftercare</a></li><li><a href="e/safeword.html">Safeword</a></li><li><a href="e/fantasy-reality-boundary.html">Fantasy boundary</a></li><li><a href="e/listening-safety.html">Listening conditions</a></li></ul></li><li><a href="e/structure.html">Session structure</a><ul><li><a href="e/loop-structure.html">Loop</a></li><li><a href="e/series-structure.html">Series</a></li><li><a href="e/story-frame-structure.html">Story frame</a></li><li><a href="e/call-and-response-structure.html">Call and response</a></li><li><a href="e/fractionated-structure.html">Multi-drop session</a></li><li><a href="e/instructional-structure.html">Practice session</a></li><li><a href="e/recap-structure.html">Recap</a></li><li><a href="e/choose-your-own-structure.html">Branching</a></li></ul></li><li><a href="e/delivery.html">Delivery and production</a><ul><li><a href="e/analog-marking.html">Analog marking</a></li><li><a href="e/matching.html">Matching</a></li><li><a href="e/fast-speech.html">Rapid delivery</a></li><li><a href="e/slow-pacing.html">Slowing pace</a></li><li><a href="e/tone-shift.html">Tone shift</a></li><li><a href="e/whisper.html">Whisper</a></li><li><a href="e/layered-voices.html">Layered voices</a></li><li><a href="e/subliminal-track.html">Subliminal track</a></li><li><a href="e/binaural-beats.html">Binaural beats</a></li><li><a href="e/stereo-panning.html">Panning</a></li><li><a href="e/metronome.html">Metronome</a></li><li><a href="e/background-music.html">Music bed</a></li><li><a href="e/sound-effects.html">Sound effects</a></li><li><a href="e/echo-reverb.html">Echo</a></li><li><a href="e/breath-synced-delivery.html">Breath-synced pacing</a></li><li><a href="e/visual-accompaniment.html">Visuals</a></li><li><a href="e/silence.html">Silence</a></li></ul></li></ul><h2>Stage</h2><ul><li><a href="stages/pretalk.html">Pre-talk</a></li><li><a href="e/induction.html">Induction</a></li><li><a href="e/deepening.html">Deepening</a></li><li><a href="stages/suggestion.html">Suggestion</a></li><li><a href="e/emergence.html">Emergence</a></li><li><a href="stages/throughout.html">Any point</a></li></ul><h2>Intent</h2><ul><li><a href="intent/relaxation.html">Relaxation</a></li><li><a href="intent/absorption.html">Absorbed attention</a></li><li><a href="intent/sense-of-depth.html">Feeling deeper</a></li><li><a href="intent/quiet-mind.html">Quiet mind</a></li><li><a href="intent/confusion.html">Confusion</a></li><li><a href="intent/felt-involuntariness.html">Feeling it happen by itself</a></li><li><a href="intent/motor-response.html">Automatic movement or stuck muscles</a></li><li><a href="intent/altered-sensation.html">Changed body sensation</a></li><li><a href="intent/altered-perception.html">Changed perception</a></li><li><a href="intent/vivid-imagery.html">Vivid imagery</a></li><li><a href="intent/dissociation.html">Dissociation</a></li><li><a href="intent/recall-failure.html">Forgetting</a></li><li><a href="intent/retention.html">Remembering the suggestion</a></li><li><a href="intent/uncritical-acceptance.html">Accepting without arguing</a></li><li><a href="intent/expectation.html">Expecting it to work</a></li><li><a href="intent/immediate-compliance.html">Doing what is asked now</a></li><li><a href="intent/continued-compliance.html">Going along further</a></li><li><a href="intent/cued-response.html">A cue firing</a></li><li><a href="intent/later-behavior.html">Acting on it later</a></li><li><a href="intent/belief-change.html">Changed belief</a></li><li><a href="intent/self-image-change.html">Changed self-image</a></li><li><a href="intent/emotion.html">A feeling</a></li><li><a href="intent/arousal-pleasure.html">Arousal or pleasure</a></li><li><a href="intent/attachment-to-speaker.html">Attachment to the speaker</a></li><li><a href="intent/alertness.html">Waking alert</a></li></ul><h2>Theory</h2><ul><li><a href="t/t-presupposition.html">Presupposition</a></li><li><a href="t/t-presuppositional-framing.html">Presuppositional framing</a></li><li><a href="t/t-presupposition-accommodation.html">Presupposition accommodation</a></li><li><a href="t/t-common-ground.html">Common ground</a></li><li><a href="t/t-common-ground-manipulation.html">Common-ground manipulation</a></li><li><a href="t/t-pragmatic-enrichment.html">Pragmatic enrichment</a></li><li><a href="t/t-conversational-implicature.html">Conversational implicature</a></li><li><a href="t/t-conventional-implicature.html">Conventional implicature</a></li><li><a href="t/t-factive-presupposition.html">Factive presupposition</a></li><li><a href="t/t-projective-content.html">Projective content</a></li><li><a href="t/t-loaded-question.html">Loaded question</a></li><li><a href="t/t-conversational-framing.html">Conversational framing</a></li><li><a href="t/t-metalinguistic-negotiation.html">Metalinguistic negotiation</a></li><li><a href="t/t-illocutionary-force.html">Illocutionary force</a></li><li><a href="t/t-speech-act-theory.html">Speech-act theory</a></li><li><a href="t/t-begging-the-question.html">Begging the question</a></li><li><a href="t/t-enthymeme.html">Enthymeme</a></li><li><a href="t/t-enthymematic-persuasion.html">Enthymematic persuasion</a></li><li><a href="t/t-argument-from-consensus.html">Argument from consensus</a></li><li><a href="t/t-false-dilemma.html">False dilemma</a></li><li><a href="t/t-motte-and-bailey.html">Motte-and-bailey</a></li><li><a href="t/t-equivocation.html">Equivocation</a></li><li><a href="t/t-moral-reframing.html">Moral reframing</a></li><li><a href="t/t-moralization.html">Moralization</a></li><li><a href="t/t-scope-neglect.html">Scope neglect</a></li><li><a href="t/t-framing-effect.html">Framing effect</a></li><li><a href="t/t-agenda-setting.html">Agenda-setting</a></li><li><a href="t/t-attribute-salience.html">Attribute salience</a></li><li><a href="t/t-false-balance.html">False balance</a></li><li><a href="t/t-manufactured-consensus.html">Manufactured consensus</a></li><li><a href="t/t-narrative-transportation.html">Narrative transportation</a></li><li><a href="t/t-narrative-persuasion.html">Narrative persuasion</a></li><li><a href="t/t-extended-elaboration-likelihood-model.html">Extended Elaboration Likelihood Model</a></li><li><a href="t/t-entertainment-overcoming-resistance-model.html">Entertainment Overcoming Resistance Model</a></li><li><a href="t/t-character-identification.html">Character identification</a></li><li><a href="t/t-parasocial-interaction.html">Parasocial interaction</a></li><li><a href="t/t-suspension-of-disbelief.html">Suspension of disbelief</a></li><li><a href="t/t-narrative-coherence.html">Narrative coherence</a></li><li><a href="t/t-narrative-closure.html">Narrative closure</a></li><li><a href="t/t-zeigarnik-effect.html">Zeigarnik effect</a></li><li><a href="t/t-expectation-violation.html">Expectation violation</a></li><li><a href="t/t-event-segmentation-theory.html">Event segmentation theory</a></li><li><a href="t/t-situation-model-updating.html">Situation-model updating</a></li><li><a href="t/t-moral-exemplification.html">Moral exemplification</a></li><li><a href="t/t-cognitive-load.html">Cognitive load</a></li><li><a href="t/t-working-memory-interference.html">Working-memory interference</a></li><li><a href="t/t-attentional-capture.html">Attentional capture</a></li><li><a href="t/t-attentional-blink.html">Attentional blink</a></li><li><a href="t/t-orienting-response.html">Orienting response</a></li><li><a href="t/t-prediction-error.html">Prediction error</a></li><li><a href="t/t-predictive-processing.html">Predictive processing</a></li><li><a href="t/t-processing-fluency.html">Processing fluency</a></li><li><a href="t/t-dual-process-theory.html">Dual-process theory</a></li><li><a href="t/t-cognitive-dissonance.html">Cognitive dissonance</a></li><li><a href="t/t-distraction-induced-persuasion.html">Distraction-induced persuasion</a></li><li><a href="t/t-attentional-tunneling.html">Attentional tunneling</a></li><li><a href="t/t-task-set-inertia.html">Task-set inertia</a></li><li><a href="t/t-pattern-interruption.html">Pattern interruption</a></li><li><a href="t/t-hypnotic-induction.html">Hypnotic induction</a></li><li><a href="t/t-hypnotizability.html">Hypnotizability</a></li><li><a href="t/t-hypnotic-suggestibility.html">Hypnotic suggestibility</a></li><li><a href="t/t-nonhypnotic-suggestibility.html">Nonhypnotic suggestibility</a></li><li><a href="t/t-direct-verbal-suggestion.html">Direct verbal suggestion</a></li><li><a href="t/t-indirect-suggestion.html">Indirect suggestion</a></li><li><a href="t/t-response-expectancy-theory.html">Response expectancy theory</a></li><li><a href="t/t-cold-control-theory.html">Cold control theory</a></li><li><a href="t/t-dissociated-control-theory.html">Dissociated control theory</a></li><li><a href="t/t-sociocognitive-theory-of-hypnosis.html">Sociocognitive theory of hypnosis</a></li><li><a href="t/t-trance-logic.html">Trance logic</a></li><li><a href="t/t-posthypnotic-suggestion.html">Posthypnotic suggestion</a></li><li><a href="t/t-abreaction.html">Abreaction</a></li><li><a href="t/t-hypnotic-amnesia.html">Hypnotic amnesia</a></li><li><a href="t/t-ericksonian-confusion-technique.html">Ericksonian confusion technique</a></li><li><a href="t/t-confusion-restructuring.html">Confusion-restructuring</a></li><li><a href="t/t-milton-model.html">Milton Model</a></li><li><a href="t/t-meta-model.html">Meta Model</a></li><li><a href="t/t-pacing-and-leading.html">Pacing and leading</a></li><li><a href="t/t-embedded-commands.html">Embedded commands</a></li><li><a href="t/t-conversational-hypnosis.html">Conversational hypnosis</a></li><li><a href="t/t-utilization.html">Utilization</a></li><li><a href="t/t-therapeutic-double-bind.html">Therapeutic double bind</a></li><li><a href="t/t-interspersal-technique.html">Interspersal technique</a></li><li><a href="t/t-metaphorical-suggestion.html">Metaphorical suggestion</a></li><li><a href="t/t-analog-marking.html">Analog marking</a></li><li><a href="t/t-anchoring-nlp.html">Anchoring (NLP)</a></li><li><a href="t/t-reframing.html">Reframing</a></li><li><a href="t/t-rapport-matching.html">Rapport matching</a></li><li><a href="t/t-social-proof.html">Social proof</a></li><li><a href="t/t-informational-social-influence.html">Informational social influence</a></li><li><a href="t/t-normative-social-influence.html">Normative social influence</a></li><li><a href="t/t-descriptive-norms.html">Descriptive norms</a></li><li><a href="t/t-injunctive-norms.html">Injunctive norms</a></li><li><a href="t/t-reciprocity-principle.html">Reciprocity principle</a></li><li><a href="t/t-commitment-and-consistency.html">Commitment and consistency</a></li><li><a href="t/t-authority-principle.html">Authority principle</a></li><li><a href="t/t-liking-principle.html">Liking principle</a></li><li><a href="t/t-scarcity-principle.html">Scarcity principle</a></li><li><a href="t/t-unity-principle.html">Unity principle</a></li><li><a href="t/t-foot-in-the-door.html">Foot-in-the-door</a></li><li><a href="t/t-door-in-the-face.html">Door-in-the-face</a></li><li><a href="t/t-low-ball.html">Low-ball</a></li><li><a href="t/t-pre-suasion.html">Pre-suasion</a></li><li><a href="t/t-illusory-truth-effect.html">Illusory truth effect</a></li><li><a href="t/t-mere-exposure-effect.html">Mere-exposure effect</a></li><li><a href="t/t-availability-heuristic.html">Availability heuristic</a></li><li><a href="t/t-priming.html">Priming</a></li><li><a href="t/t-affective-priming.html">Affective priming</a></li><li><a href="t/t-evaluative-conditioning.html">Evaluative conditioning</a></li><li><a href="t/t-spreading-activation.html">Spreading activation</a></li><li><a href="t/t-source-monitoring-error.html">Source-monitoring error</a></li><li><a href="t/t-misinformation-effect.html">Misinformation effect</a></li><li><a href="t/t-continued-influence-effect.html">Continued influence effect</a></li><li><a href="t/t-sleeper-effect.html">Sleeper effect</a></li><li><a href="t/t-social-learning-theory.html">Social learning theory</a></li><li><a href="t/t-algorithmic-amplification.html">Algorithmic amplification</a></li><li><a href="t/t-engagement-based-selection-bias.html">Engagement-based selection bias</a></li><li><a href="t/t-psychological-reactance.html">Psychological reactance</a></li><li><a href="t/t-counterarguing.html">Counterarguing</a></li><li><a href="t/t-epistemic-vigilance.html">Epistemic vigilance</a></li><li><a href="t/t-persuasion-knowledge-model.html">Persuasion Knowledge Model</a></li><li><a href="t/t-persuasion-resistance.html">Persuasion resistance</a></li><li><a href="t/t-inoculation-theory.html">Inoculation theory</a></li><li><a href="t/t-forewarning-effect.html">Forewarning effect</a></li><li><a href="t/t-counter-attitudinal-processing.html">Counter-attitudinal processing</a></li><li><a href="t/t-motivated-reasoning.html">Motivated reasoning</a></li><li><a href="t/t-confirmation-bias.html">Confirmation bias</a></li><li><a href="t/t-belief-perseverance.html">Belief perseverance</a></li><li><a href="t/t-attitude-bolstering.html">Attitude bolstering</a></li><li><a href="t/t-source-derogation.html">Source derogation</a></li><li><a href="t/t-metacognitive-monitoring.html">Metacognitive monitoring</a></li><li><a href="t/t-cognitive-decoupling.html">Cognitive decoupling</a></li><li><a href="t/t-conditional-regard.html">Conditional regard</a></li><li><a href="t/t-attachment-theory.html">Attachment theory</a></li><li><a href="t/t-rejection-sensitivity.html">Rejection sensitivity</a></li><li><a href="t/t-intermittent-reinforcement.html">Intermittent reinforcement</a></li><li><a href="t/t-investment-model-of-commitment.html">Investment model of commitment</a></li><li><a href="t/t-equity-theory.html">Equity theory</a></li><li><a href="t/t-self-determination-theory.html">Self-determination theory</a></li><li><a href="t/t-epistemic-trust.html">Epistemic trust</a></li><li><a href="t/t-trust-calibration.html">Trust calibration</a></li><li><a href="t/t-diagnosticity.html">Diagnosticity</a></li><li><a href="t/t-confounding-variable.html">Confounding variable</a></li><li><a href="t/t-demand-characteristics.html">Demand characteristics</a></li><li><a href="t/t-observer-effect.html">Observer effect</a></li><li><a href="t/t-ecological-validity.html">Ecological validity</a></li><li><a href="t/t-construct-validity.html">Construct validity</a></li><li><a href="t/t-classical-conditioning.html">Classical conditioning</a></li><li><a href="t/t-operant-conditioning.html">Operant conditioning</a></li><li><a href="t/t-ideomotor-effect.html">Ideomotor effect</a></li><li><a href="t/t-self-perception-theory.html">Self-perception theory</a></li><li><a href="t/t-misattribution-of-arousal.html">Misattribution of arousal</a></li><li><a href="t/t-state-dependent-memory.html">State-dependent memory</a></li><li><a href="t/t-elaboration-likelihood-model.html">Elaboration likelihood model</a></li><li><a href="t/t-neodissociation-theory.html">Neodissociation theory</a></li><li><a href="t/t-absorption-trait.html">Absorption (trait)</a></li><li><a href="t/t-placebo-effect.html">Placebo effect</a></li><li><a href="t/t-ironic-process-theory.html">Ironic process theory</a></li><li><a href="t/t-effort-justification.html">Effort justification</a></li><li><a href="t/t-labeling-effect.html">Labeling effect</a></li><li><a href="t/t-imagination-inflation.html">Imagination inflation</a></li><li><a href="t/t-automaticity.html">Automaticity</a></li><li><a href="t/t-habituation.html">Habituation</a></li><li><a href="t/t-mere-agreement-effect-acquiescence.html">Mere-agreement effect / acquiescence</a></li><li><a href="t/t-critical-faculty-elman.html">Critical faculty (Elman)</a></li><li><a href="t/t-implementation-intentions.html">Implementation intentions</a></li><li><a href="t/t-motivating-operations.html">Motivating operations</a></li><li><a href="t/t-variable-ratio-schedules.html">Variable-ratio schedules</a></li><li><a href="t/t-sunk-cost-effect.html">Sunk-cost effect</a></li><li><a href="t/t-contrast-effect.html">Contrast effect</a></li><li><a href="t/t-anchoring-effect-judgment.html">Anchoring effect (judgment)</a></li><li><a href="t/t-cognitive-fluency-of-rhyme-rhyme-as-reason.html">Cognitive fluency of rhyme (rhyme-as-reason)</a></li><li><a href="t/t-self-reference-effect.html">Self-reference effect</a></li><li><a href="t/t-generation-effect.html">Generation effect</a></li><li><a href="t/t-spacing-effect.html">Spacing effect</a></li></ul><h2>Evidence</h2><ul><li><a href="evidence/experimental.html">Experimental</a></li><li><a href="evidence/clinical-tradition.html">Clinical tradition</a></li><li><a href="evidence/practitioner-lore.html">Practitioner lore</a></li><li><a href="evidence/rhetorical-tradition.html">Rhetorical tradition</a></li><li><a href="evidence/contested.html">Contested</a></li></ul><h2>Origin</h2><ul><li><a href="origin/hypnosis.html">Hypnosis</a></li><li><a href="origin/ericksonian.html">Ericksonian</a></li><li><a href="origin/nlp.html">NLP</a></li><li><a href="origin/erotic-hypnosis-community.html">Erotic hypnosis community</a></li><li><a href="origin/social-psychology.html">Social psychology</a></li><li><a href="origin/behavior-analysis.html">Behavior analysis</a></li><li><a href="origin/coercive-control-research.html">Coercive control research</a></li><li><a href="origin/rhetoric.html">Rhetoric</a></li><li><a href="origin/pragmatics.html">Pragmatics</a></li><li><a href="origin/sales-copywriting.html">Sales copywriting</a></li><li><a href="origin/audio-production.html">Audio production</a></li></ul><h2>Examples</h2><ul><li><a href="e/conversational-induction.html">Conversational induction</a></li><li><a href="e/elman-induction.html">Elman induction</a></li><li><a href="e/betty-erickson-induction.html">Betty Erickson 5-4-3-2-1</a></li><li><a href="e/double-induction.html">Double induction</a></li><li><a href="e/gateway-induction.html">Gateway induction</a></li><li><a href="e/implied-directive.html">Implied directive</a></li><li><a href="e/pacing-and-leading.html">Pacing and leading</a></li><li><a href="e/nested-loops.html">Nested loops</a></li><li><a href="e/externalize-and-release.html">Externalize and release</a></li><li><a href="e/six-step-reframing.html">Six-step reframing</a></li><li><a href="e/two-sided-anchor.html">Two-sided anchor</a></li><li><a href="e/pleasant-blankness.html">Pleasant blankness</a></li><li><a href="e/resistance-as-proof.html">Resistance as proof</a></li><li><a href="e/forget-all-but-one.html">Forget all but one</a></li><li><a href="e/forgotten-command.html">Forgotten command</a></li><li><a href="e/screen-memory.html">Screen memory</a></li><li><a href="e/empty-then-fill.html">Empty, then fill</a></li><li><a href="e/manufactured-problem.html">Create the need, sell the cure</a></li></ul></details></div></main>
 </div>
 <script>
 "use strict";
 const $ = (s, r = document) => r.querySelector(s);
 const esc = s => String(s == null ? "" : s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const norm = s => String(s || "").toLowerCase().replace(/[^a-z0-9]+/g, " ").trim();
-const KIND = {family:"Family", unit:"Device", variant:"Variant", recipe:"Recipe", delivery:"Delivery"};   // by role: dist/devices.json gives each entry a derived `role`
-let STAGES = [], STAGE_PAGES = [], sby = {};   // filled from the data: stages.json
-const GRADE = {
-  "experimental":"Experimental: the effect has controlled studies behind it.",
-  "clinical-tradition":"Clinical tradition: standard in clinical hypnosis texts; not necessarily tested in isolation.",
-  "practitioner-lore":"Practitioner lore: taught in NLP, stage or community practice without independent validation.",
-  "rhetorical-tradition":"Rhetorical tradition: a classical figure of style.",
-  "contested":"Contested: studied, with mixed or failed replication."};
-// Every way of slicing the entries: where it lives, what it is called, and its colour class (see the CSS).
-const FACETS = [["#/", "Families", "f"], ["#/stages", "Stage", "s"], ["#/intent", "Intent", "i"], ["#/kind", "Kind", "k"], ["#/evidence", "Evidence", "g"], ["#/theory", "Theory", "t"]];
-const KINDS = {family: "A group of devices. Families nest.", unit: "One thing a writer does.", variant: "A named, narrower form of one device.", recipe: "A named, ordered combination of devices.", delivery: "A voice or audio choice: heard, not read."};
-const kindTag = k => `<a class="badge k" href="#/kind/${k}">${KIND[k]}</a>`;
-const stageTag = s => `<a class="badge s" href="#/stages/${s}">${esc((STAGES.find(x => x[0] === s) || [s, s])[1])}</a>`;
-const intentTag = r => rby[r] ? `<a class="badge i" href="#/intent/${r}">${esc(rby[r].name)}</a>` : "";
-const gradeTag = g => g ? `<a class="badge g" href="#/evidence/${esc(g)}">${esc(g.replace("-", " "))}</a>` : "";
-// The tag block: every facet an entry is filed under, each a link to everything else filed there.
-const tagBlock = rows => `<dl class="tags">${rows.filter(r => r[1]).map(([k, v]) => `<dt>${k}</dt><dd>${v}</dd>`).join("")}</dl>`;
-// A stage shelf is an entry whose id is a session part (induction, deepening, emergence). Its page IS that stage's
-// page, and everything under it has that stage (the build puts it in the effective `stages`).
-const stageShelf = id => !!(sby[id] && by[id]);
-// Booru-style tags. Each is ns:value and links to #/tag/ns:value. Every facet below is the EFFECTIVE value the build
-// computed (inherited down the tree), so a tag on a shelf reaches everything under it; is: includes the subtree.
-const NS = {is: "f", stage: "s", aims: "i", why: "t", evidence: "g", origin: "", detect: ""};
-const ancestorsOf = e => { const out = []; let c = by[e.parent]; while (c) { out.unshift(c.id); c = by[c.parent]; } return out; };
-function tagsOf(e) {
-  const t = ancestorsOf(e).map(a => ["is", a, by[a].name]);
-  for (const x of e.stages || []) if (x !== e.id) t.push(["stage", x, sby[x] ? sby[x].name : x]);   // a stage shelf is that stage's page
-  for (const x of e.aims_at || []) t.push(["aims", x, rby[x] ? rby[x].name : x]);
-  for (const x of e.why || []) t.push(["why", x, tby[x] ? tby[x].name : x]);
-  if (e.kind !== "family") { if ((e.evidence || {}).grade) t.push(["evidence", e.evidence.grade, e.evidence.grade.replace("-", " ")]); t.push(["detect", e.detectable_from, e.detectable_from]); }
-  if ((e.origin || {}).tradition) t.push(["origin", e.origin.tradition, e.origin.tradition]);
-  return t;
-}
-const tagLink = ([ns, v, label]) => `<a class="badge ${NS[ns]}" href="#/tag/${ns}:${encodeURIComponent(v)}"><span class="aka">${ns}:</span>${esc(label)}</a>`;
-const subtree = id => { const out = [by[id]]; for (const c of kids[id] || []) out.push(...subtree(c.id)); return out; };
-// What carries a tag. is: is the subtree; the others read the effective facets.
-const carries = (ns, v) => ns === "is" ? (by[v] ? subtree(v).slice(1) : []) : D.entries.filter(e => {
-  if (ns === "stage") return (e.stages || []).includes(v);
-  if (ns === "aims") return (e.aims_at || []).includes(v);
-  if (ns === "why") return (e.why || []).includes(v);
-  if (ns === "evidence") return e.kind !== "family" && (e.evidence || {}).grade === v;
-  if (ns === "origin") return (e.origin || {}).tradition === v;
-  if (ns === "detect") return e.kind !== "family" && e.detectable_from === v;
-  return false; });
-// Links to the five retired session-part pages lead to their stage.
-const OLD_PART = {"pretalk": "pretalk", "induction-section": "induction", "deepener-section": "deepening", "suggestion-section": "suggestion", "emergence-section": "emergence"};
-// A device tagged for one or two stages belongs to them; one tagged for more only passes through.
-// An empty stages list means the device has no typical stage: it can be used anywhere.
-const specific = e => (e.stages || []).length >= 1 && (e.stages || []).length <= 2;
-const THROUGHOUT = {id: "throughout", name: "Throughout the session", summary: "Devices with no typical stage: they can be used at any point.", definition: "A device whose stages list is empty is not tied to any one point in a session."};
-const STATUS = {E: "Empirical construct", T: "Theoretical framework", P: "Practitioner vocabulary"};
+// Lookup tables have no prototype, so an address like #/e/constructor finds nothing instead of Object's own keys.
+const table = o => Object.assign(Object.create(null), o || {});
+const STATUS = table({E: "Empirical construct", T: "Theoretical framework", P: "Practitioner vocabulary"});
 const TESTED = {"hypnosis": "Tested in hypnosis research.", "other-setting": "Tested in another setting (persuasion, learning or memory research) and borrowed.", "effect-only": "The effect is established; this way of producing it has not been tested."};
-let D, by = {}, kids = {}, tby = {}, rby = {}, idx = [], confused = {};
+// What a labeller must have in front of them to mark a device (detectable_from). Labeller material: it is shown on
+// the Label page and in an entry's bottom fold, never as a pill and never in a header.
+const DETECT = {wording: ["Wording", "One line shows it.", "the wording of a single line"], passage: ["Passage", "It takes the surrounding lines to see it.", "the surrounding passage"], audio: ["Audio", "Only the recording shows it. A transcript does not.", "the audio"]};
+// Links to the five retired session-part pages lead to their stage.
+const OLD_PART = table({"pretalk": "pretalk", "induction-section": "induction", "deepener-section": "deepening", "suggestion-section": "suggestion", "emergence-section": "emergence"});
+let D, by = table(), kids = table(), tby = table(), rby = table(), sby = table(), idx = [], confused = table(), usedIn = table(), STATIC = new Set();
+// The ways to browse, from devices.json (meta.dimensions; build.py writes it from dimensions.json). One row each:
+// its `name` is the left button, the breadcrumb root, the index heading and the row label on an entry's page.
+let DIMS = [], dim = table(), STAGE_IDS = [];
+const ANY = "throughout";   // the stage page for devices with no stage; the Stage row calls it by its `none` name
 
 // Published, the data sits next to this page. In the working repo it is in ../dist/.
 let BASE = "";
 const load = base => fetch(base + "devices.json").then(r => { if (!r.ok) throw new Error(r.status); return r.json(); }).then(d => { BASE = base; return d; });
 load("").catch(() => load("../dist/")).then(d => { D = d; init(); }).catch(e => { $("#view").textContent = "Could not load devices.json (" + e.message + "). Reload the page to try again."; });
 
+const isFam = e => e.kind === "family";
+const isEx = e => (e.steps || []).length > 0;   // an Example: an entry with steps (the tools call it a recipe)
+const val = (d, id) => ((dim[d] || {}).values || []).find(x => x.id === id);
+// A stage shelf is an entry whose id is a stage (induction, deepening, emergence). Its page IS that stage's page,
+// and everything under it has that stage (the build puts it in the effective `stages`).
+const stageShelf = id => !!(sby[id] && by[id]);
+const col = d => `style="--c:var(--${dim[d].color})"`;
+const ix = d => dim[d].index;
+const vname = (d, id) => (d === "stage" ? sby[id] : d === "intent" ? rby[id] : d === "theory" ? tby[id] : val(d, id) || {}).name || (val(d, id) || {}).name || id;
+const vhref = (d, id) => "#/" + ((val(d, id) || {}).route || dim[d].route + "/" + id);   // a value's own page; a stage family's is its entry page
+// A coloured pill is one value of a dimension. It shows the value's name only; the colour says which dimension, and
+// it is the colour of that dimension's left button. Clicking it opens the value's page. Filled means "this page".
+const pill = (d, id, on) => `<a class="pill${on ? " on" : ""}" ${col(d)} href="${vhref(d, id)}"${on ? ' aria-current="page"' : ""}>${esc(vname(d, id))}</a>`;
+const pills = (d, ids) => `<div class="pills">${ids.map(i => pill(d, i)).join("")}</div>`;
+// The strip on a value's page: all the values of its dimension, this one filled.
+const strip = (d, ids, cur, label) => `<nav class="strip" aria-label="${esc(dim[d].name)}">${label ? `<span class="lab">${esc(dim[d].name)}</span>` : ""}${ids.map(i => pill(d, i, i === cur)).join("")}</nav>`;
+const crumb = (d, ...more) => `<div class="crumb">${[`<a href="${ix(d)}">${esc(dim[d].name)}</a>`].concat(more).join(" / ")}</div>`;
+// What carries a value. Every facet is the EFFECTIVE one the build computed (inherited down the tree).
+const CARRY = {
+  stage: (e, v) => !isFam(e) && (v === ANY ? !(e.stages || []).length : (e.stages || []).includes(v)),
+  intent: (e, v) => !isFam(e) && (e.aims_at || []).includes(v),
+  theory: (e, v) => !isFam(e) && (e.why || []).includes(v),
+  evidence: (e, v) => !isFam(e) && (e.evidence || {}).grade === v,
+  origin: (e, v) => !isFam(e) && (e.origin || {}).tradition === v};
+const carriers = (d, v) => D.entries.filter(e => CARRY[d](e, v));
+const ancestorsOf = e => { const out = []; let c = by[e.parent]; while (c) { out.unshift(c.id); c = by[c.parent]; } return out; };
+const subtree = id => { const out = [by[id]]; for (const c of kids[id] || []) out.push(...subtree(c.id)); return out; };
+// A device tagged for one or two stages belongs to them; one tagged for more only passes through.
+const specific = e => (e.stages || []).length >= 1 && (e.stages || []).length <= 2;
+
 function init() {
   for (const e of D.entries) { by[e.id] = e; (kids[e.parent || ""] = kids[e.parent || ""] || []).push(e); }
+  for (const e of D.entries) for (const s of e.steps || []) if (s.device && !(usedIn[s.device] = usedIn[s.device] || []).includes(e.id)) usedIn[s.device].push(e.id);
   for (const t of D.theory) tby[t.id] = t;
   for (const b of D.boundaries || []) { (confused[b.a] = confused[b.a] || []).push(b.b); (confused[b.b] = confused[b.b] || []).push(b.a); }
   for (const r of D.responses || []) rby[r.id] = r;
+  STATIC = new Set(D.meta.static || []);
   for (const st of D.stages || []) sby[st.id] = st;
-  sby.throughout = THROUGHOUT;
-  STAGES = (D.stages || []).map(st => [st.id, st.name]);
-  STAGE_PAGES = STAGES.concat([["throughout", THROUGHOUT.name]]);
+  DIMS = D.meta.dimensions;
+  for (const d of DIMS) dim[d.id] = d;
+  const sw = k => DIMS.map(d => `--${d.color}:${d.swatch[k]}`).join(";");
+  document.head.appendChild(document.createElement("style")).textContent = `:root{${sw("light")}}@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){${sw("dark")}}}:root[data-theme="dark"]{${sw("dark")}}`;
+  sby[ANY] = {id: ANY, name: dim.stage.none, summary: (val("stage", ANY) || {}).summary || "Devices with no typical stage: they can be used at any point in a session.", definition: "A device whose stages list is empty is not tied to any one point in a session."};
+  STAGE_IDS = (D.stages || []).map(st => st.id).concat([ANY]);
   for (const e of D.entries) idx.push({e, name: norm(e.name), id: norm(e.id), aka: (e.aliases || []).map(norm), text: norm(e.summary + " " + (e.cues || []).join(" ")), more: norm([e.definition, e.how_to, e.why, (e.evidence || {}).note].filter(Boolean).join(" "))});
   for (const t of D.theory) idx.push({t, name: norm(t.name), id: norm(t.id), aka: [], text: norm(t.summary), more: norm([t.claim, t.evidence_note, t.writer_takeaway].filter(Boolean).join(" "))});
-  $("#topnav").innerHTML = FACETS.map(([h, l, c]) => `<a href="${h}" class="${c}">${l}</a>`).join("");
-  buildTree();
+  // one button per dimension that has its own (origin sits under Evidence's)
+  $("#topnav").innerHTML = DIMS.filter(d => (d.button || d.id) === d.id).map(d => `<a href="${ix(d.id)}" data-dim="${d.id}" ${col(d.id)}>${esc(d.name)}</a>`).join("");
   $("#q").addEventListener("input", search);
   $("#menu").addEventListener("click", () => $("#side").classList.toggle("open"));
+  // "Show all": the rest of a long chip list
+  $("#view").addEventListener("click", ev => {
+    const b = ev.target.closest("button.more"); if (!b) return;
+    const rest = b.previousElementSibling, open = rest.hidden;
+    rest.hidden = !open; b.setAttribute("aria-expanded", open); b.textContent = open ? "Show fewer" : b.dataset.all;
+  });
   addEventListener("hashchange", route);
   route();
 }
-function count(e) { let n = 0; for (const c of kids[e.id] || []) n += (c.kind === "family" ? count(c) : 1 + count(c)); return n; }
-function treeNode(e) {
-  if (e.kind === "family") return `<details data-id="${e.id}"><summary><a href="#/e/${e.id}" style="color:inherit">${esc(e.name)}</a><span class="n">${count(e)}</span></summary><div class="kids">${(kids[e.id] || []).map(treeNode).join("")}</div></details>`;
-  return `<a class="item${e.role === "variant" ? " v" : ""}" data-id="${e.id}" href="#/e/${e.id}">${esc(e.name)}</a>` + (kids[e.id] || []).map(treeNode).join("");
+// The address to share. A #/ address previews as the home page wherever it is pasted (a preview never sees what
+// follows the #), so a page with a static twin (build.py: meta.static) offers that page's own address instead.
+function shareLink() {
+  const r = here().join("/");
+  if (!STATIC.has(r)) return;
+  const url = new URL(r + ".html", location.href.split("#")[0]).href;
+  const a = document.createElement("a");
+  a.className = "share"; a.href = url; a.textContent = "Copy link";
+  a.title = "This page's own address: it previews with this page's title and description";
+  a.addEventListener("click", ev => {
+    if (!navigator.clipboard) return;   // no clipboard: the link itself opens the page to copy from
+    ev.preventDefault();
+    navigator.clipboard.writeText(url).then(() => { a.textContent = "Link copied"; }, () => prompt("Copy this link", url));
+  });
+  $("#view").prepend(a);
 }
-function buildTree() { $("#tree").innerHTML = (kids[""] || []).map(treeNode).join(""); }
+
+// ---- The left panel. Which button is lit, which list is shown and which row is highlighted are worked out from
+// ---- the address on every route, and from nothing else: Back and Forward restore the panel exactly.
+function count(e) { let n = 0; for (const c of kids[e.id] || []) n += (isFam(c) ? count(c) : 1 + count(c)); return n; }
+const item = (row, href, html, cls) => `<a class="item${cls || ""}" data-row="${esc(row)}" href="${href}">${html}</a>`;
+const ltitle = (d, n) => `<div class="ltitle"><span>${esc(dim[d].name)}</span><span class="n">${n}</span></div>`;
+function treeNode(e) {
+  if (isFam(e)) return `<details><summary data-row="e/${e.id}"><a href="#/e/${e.id}">${esc(e.name)}</a><span class="n">${count(e)}</span></summary><div class="kids">${(kids[e.id] || []).map(treeNode).join("")}</div></details>`;
+  return item("e/" + e.id, "#/e/" + e.id, esc(e.name), e.role === "variant" ? " v" : "") + (kids[e.id] || []).map(treeNode).join("");
+}
+const LISTS = {
+  devices: () => ltitle("devices", D.entries.length) + (kids[""] || []).map(treeNode).join(""),
+  stage: () => ltitle("stage", "in session order") + STAGE_IDS.map((s, i) => item("stages/" + s, vhref("stage", s), `<span><span class="num">${s === ANY ? "·" : i + 1}</span>${esc(sby[s].name)}</span>`)).join(""),
+  intent: () => ltitle("intent", (D.responses || []).length) + (D.responses || []).map(r => item("intent/" + r.id, vhref("intent", r.id), esc(r.name))).join(""),
+  theory: () => { const g = {}; for (const t of D.theory) (g[t.section] = g[t.section] || []).push(t);
+    return ltitle("theory", D.theory.length) + Object.keys(g).map(s => `<details><summary><span>${esc(s)}</span><span class="n">${g[s].length}</span></summary><div class="kids">${g[s].map(t => item("t/" + t.id, "#/t/" + t.id, esc(t.name))).join("")}</div></details>`).join(""); },
+  evidence: () => ltitle("evidence", "") + ["evidence", "origin"].filter(d => dim[d]).map(d => `<div class="lhead">${esc(dim[d].one)}</div>` +
+    dim[d].values.map(x => item(dim[d].route + "/" + x.id, vhref(d, x.id), `<span>${esc(x.name)}</span><span class="n">${carriers(d, x.id).length}</span>`)).join("")).join(""),
+  examples: () => { const l = D.entries.filter(isEx), g = {}; for (const e of l) (g[e.family] = g[e.family] || []).push(e);
+    return ltitle("examples", l.length) + Object.keys(g).map(f => `<div class="lhead">${esc((by[f] || {name: f}).name)}</div>` + g[f].map(e => item("e/" + e.id, "#/e/" + e.id, esc(e.name))).join("")).join(""); }};
+// address -> the dimension whose button is lit (null: none)
+function litFor(p) {
+  if (p[0] === "" || (p[0] === "e" && by[p[1]])) return "devices";
+  if (p[0] === "t" && tby[p[1]]) return "theory";
+  const d = DIMS.find(d => ix(d.id) === "#/" + p[0] || (d.route === p[0] && p[0] !== "e" && p[0] !== "t"));
+  return d ? d.button || d.id : null;
+}
+function drawPanel(p) {
+  const lit = litFor(p), t = $("#tree");
+  document.querySelectorAll("#topnav a").forEach(a => { const on = a.dataset.dim === lit; a.classList.toggle("on", on); on ? a.setAttribute("aria-current", "true") : a.removeAttribute("aria-current"); });
+  if ($("#q").value) return;   // search hits are showing; clearing the box draws the list for the address
+  const list = lit || "devices";
+  if (t.dataset.list !== list) t.scrollTop = 0;
+  t.dataset.list = list; t.setAttribute("style", col(list).slice(7, -1));
+  t.innerHTML = LISTS[list]();
+  const el = lit && p[1] ? $(`[data-row="${CSS.escape(p[0] + "/" + p[1])}"]`, t) : null;
+  if (!el) return;
+  el.classList.add("on"); el.setAttribute("aria-current", "page");
+  for (let x = el.parentElement; x && x !== t; x = x.parentElement) if (x.tagName === "DETAILS") x.open = true;
+  const r = el.getBoundingClientRect(), tr = t.getBoundingClientRect();
+  if (r.top < tr.top || r.bottom > tr.bottom) t.scrollTop += r.top - tr.top - t.clientHeight / 2;
+}
 function search() {
   const q = norm($("#q").value);
-  if (!q) { buildTree(); mark(); return; }
+  if (!q) { drawPanel(here()); return; }
   const words = q.split(" ");
   const hits = [];
   for (const r of idx) {
@@ -213,187 +294,249 @@ function search() {
     if (s) hits.push([s, r]);
   }
   hits.sort((a, b) => b[0] - a[0] || a[1].name.localeCompare(b[1].name));
+  $("#tree").dataset.list = "hits";
   $("#tree").innerHTML = `<div class="hits">${hits.slice(0, 60).map(([, r]) => r.e
-    ? `<a href="#/e/${r.e.id}"><b>${esc(r.e.name)}</b> <span class="badge k">${KIND[r.e.role]}</span><small>${esc(r.e.summary)}</small></a>`
-    : `<a href="#/t/${r.t.id}"><b>${esc(r.t.name)}</b> <span class="badge t">Theory</span><small>${esc(r.t.summary)}</small></a>`).join("") || "<p style='padding:8px;color:var(--muted)'>Nothing found.</p>"}</div>`;
+    ? `<a href="#/e/${r.e.id}"><b>${esc(r.e.name)}</b><small>${esc(r.e.summary)}</small></a>`
+    : `<a href="#/t/${r.t.id}"><b>${esc(r.t.name)}</b> <span class="word" ${col("theory")}>${esc(dim.theory.name)}</span><small>${esc(r.t.summary)}</small></a>`).join("") || "<p style='padding:8px;color:var(--muted)'>Nothing found.</p>"}</div>`;
 }
-function mark(id) {
-  document.querySelectorAll(".tree .on").forEach(x => x.classList.remove("on"));
-  if (!id) return;
-  const el = $(`.tree a.item[data-id="${CSS.escape(id)}"]`);
-  let cur = by[id];
-  while (cur) { const d = $(`.tree details[data-id="${CSS.escape(cur.id)}"]`); if (d) d.open = true; cur = by[cur.parent]; }
-  if (el) { el.classList.add("on"); el.scrollIntoView({block: "center"}); }
-}
+
+// ---- Pages
 const link = id => by[id] ? `<a href="#/e/${id}">${esc(by[id].name)}</a>` : esc(id);
 const sec = (title, body) => body ? `<h2>${title}</h2>${body}` : "";
-function crumbs(e) { const out = []; let c = by[e.parent]; while (c) { out.unshift(link(c.id)); c = by[c.parent]; } out.unshift(`<a href="#/">Devices</a>`); return `<div class="crumb">${out.join(" / ")}</div>`; }
+const rows = l => `<ul class="plain">${l.map(e => `<li><a href="#/e/${e.id}"><b>${esc(e.name)}</b></a><small>${esc(e.summary)}</small></li>`).join("")}</ul>`;
+// Entries grouped under the family each lives in.
+function members(l) {
+  const g = {}; for (const e of l) (g[e.family] = g[e.family] || []).push(e);
+  return Object.keys(g).map(f => `<h3>${link(f)}</h3>${rows(g[f])}`).join("");
+}
+// Grey chips are links to entries. A long list shows the first few and a "Show all" control.
+const chip = id => `<a href="#/e/${id}">${esc(by[id].name)}</a>`;
+function chips(ids, cap = 12) {
+  const l = ids.filter(i => by[i]).map(chip);
+  if (!l.length) return "";
+  if (l.length <= cap + 3) return `<div class="chips">${l.join("")}</div>`;
+  return `<div class="chips">${l.slice(0, cap).join("")}<span class="rest" hidden>${l.slice(cap).join("")}</span><button class="more" type="button" aria-expanded="false" data-all="Show all ${l.length}">Show all ${l.length}</button></div>`;
+}
+// An Example's steps as a chain of the devices it puts together.
+function chain(e) {
+  const st = (e.steps || []).filter(s => by[s.device]);
+  return st.length ? `<div class="chips">${st.map(s => chip(s.device)).join(`<span class="arrow" aria-hidden="true">${e.ordered === false ? "+" : "→"}</span>`)}</div>` : "";
+}
+const exRows = l => `<ul class="plain">${l.map(e => `<li><a href="#/e/${e.id}"><b>${esc(e.name)}</b></a><small>${esc(e.summary)}</small>${chain(e)}</li>`).join("")}</ul>`;
 
+// An entry's header: one row per button, labelled with the button's word (build.py draws the same rows on the static page). Ancestry is the breadcrumb only, so
+// the Stage row leaves out a stage that is the entry or one of its ancestors.
+function facts(e) {
+  const up = new Set(ancestorsOf(e).concat([e.id]));
+  const st = (e.stages || []).filter(s => sby[s] && !up.has(s));
+  const row = {
+    stage: st.length ? st.map(s => pill("stage", s)) : !isFam(e) && !(e.stages || []).length ? [pill("stage", ANY)] : [],
+    intent: (e.aims_at || []).filter(r => rby[r]).map(r => pill("intent", r)),
+    theory: (e.why || []).filter(w => tby[w]).map(w => pill("theory", w)),
+    // origin has no button of its own: it sits in the Evidence row, after the grade
+    evidence: (!isFam(e) && val("evidence", (e.evidence || {}).grade) ? [pill("evidence", e.evidence.grade)] : []).concat(val("origin", (e.origin || {}).tradition) ? [`<span class="lab">from</span>`, pill("origin", e.origin.tradition)] : [])};
+  const h = DIMS.filter(d => (row[d.id] || []).length).map(d => `<dt>${esc(d.name)}</dt><dd>${row[d.id].join("")}</dd>`).join("");
+  return h ? `<dl class="facts">${h}</dl>` : "";
+}
+// Family, device, variant and example are places in the Devices tree, not values. A page that is not a plain
+// device says which in one plain sentence.
+function isLine(e) {
+  if (isFam(e)) return `A family of ${count(e)} devices.${stageShelf(e.id) ? " It is also a stage of the session." : ""}`;
+  if (isEx(e)) return `<a href="${ix("examples")}">An example</a> of devices put together: ${e.steps.length} steps${e.ordered === false ? ", in any order" : " in order"}.`;
+  const up = by[e.label_parent] || by[e.parent];
+  return e.role === "variant" && up ? `A narrower form of ${link(up.id)}.` : "";
+}
 function entryPage(e) {
-  const ch = kids[e.id] || [];
-  const chList = ch.length ? `<ul class="plain">${ch.map(c => `<li><a href="#/e/${c.id}"><b>${esc(c.name)}</b></a> ${kindTag(c.role)}<small>${esc(c.summary)}</small></li>`).join("")}</ul>` : "";
+  const ch = kids[e.id] || [], plain = ch.filter(c => !isEx(c)), exs = ch.filter(isEx), shelf = stageShelf(e.id);
   const ev = e.evidence || {}, src = (e.origin || {}).source, srcUrl = /^https?:\/\//.test((e.origin || {}).url || "") ? e.origin.url : null;
-  let h = crumbs(e) + `<h1>${esc(e.name)}</h1>` + `<div class="tagbar">${kindTag(e.role)}${tagsOf(e).map(tagLink).join("")}</div>`;
+  const is = isLine(e);
+  let h = `<div class="crumb">${[`<a href="${ix("devices")}">${esc(dim.devices.name)}</a>`].concat(ancestorsOf(e).map(link)).join(" / ")}</div>` +
+    (shelf ? strip("stage", STAGE_IDS, e.id, true) : "") + `<h1>${esc(e.name)}</h1>` + (is ? `<p class="is">${is}</p>` : "");
   if ((e.aliases || []).length) h += `<p class="aka">Also called: ${e.aliases.map(esc).join(", ")}</p>`;
-  h += `<p class="lead">${esc(e.summary)}</p><p>${esc(e.definition)}</p>`;
+  h += facts(e) + `<p class="lead">${esc(e.summary)}</p><p>${esc(e.definition)}</p>`;
   // cues and boundary text are for labellers (catalog.md); a reader gets the partners as links only
   const near = (confused[e.id] || []).filter(i => by[i]).sort((a, b) => by[a].name.localeCompare(by[b].name));
-  const notThis = sec("Easily confused with", near.length ? `<div class="chips">${near.map(i => `<a href="#/e/${i}">${esc(by[i].name)}</a>`).join("")}</div>` : "");
-  // a shelf's own theories are in the tag bar; under it, what explains its devices (derived upward, with counts)
-  const devs = e.kind === "family" ? subtree(e.id).filter(d => d.kind !== "family") : [];
+  const notThis = sec("Easily confused with", chips(near));
+  // a family's own theories are in its header; under it, what explains its devices (derived upward, with counts)
+  const devs = isFam(e) ? subtree(e.id).filter(d => !isFam(d)) : [];
   const wc = {}; for (const d of devs) for (const w of d.why || []) if (!(e.why || []).includes(w) && tby[w]) wc[w] = (wc[w] || 0) + 1;
-  const whyIt = sec("Theories behind its members", Object.keys(wc).length ? `<div class="chips">${Object.entries(wc).sort((a, b) => b[1] - a[1]).map(([w, n]) => `<a href="#/t/${w}">${esc(tby[w].name)} <span class="aka">${n} of ${devs.length}</span></a>`).join("")}</div>` : "");
-  const atThis = stageShelf(e.id) ? stageLists(e.id) : "";
+  const whyIt = sec("Theories behind its members", Object.keys(wc).length ? `<div class="pills">${Object.entries(wc).sort((a, b) => b[1] - a[1]).map(([w, n]) => `<span>${pill("theory", w)} <span class="aka">${n} of ${devs.length}</span></span>`).join("")}</div>` : "");
   const consent = e.consent_note ? sec("Consent", `<div class="note">${esc(e.consent_note)}</div>`) : "";
-  const aims = "";
-  if (e.kind === "family") h += sec("Choosing among them", `<p>${esc(e.how_to)}</p>`) + sec(stageShelf(e.id) ? `Ways to do it (${ch.length})` : "In this family", chList) + atThis + notThis + aims + whyIt + consent;
+  const examples = sec(`${esc(dim.examples.name)} (${exs.length})`, exs.length ? exRows(exs) : "");
+  const used = sec("Used in", chips(usedIn[e.id] || []));
+  if (isFam(e)) h += sec("Choosing among them", `<p>${esc(e.how_to)}</p>`) + sec(shelf ? `Ways to do it (${plain.length})` : "In this family", plain.length ? rows(plain) : "") + examples + (shelf ? stageLists(e.id) : "") + used + notThis + whyIt + consent;
   else {
     h += sec("How to write it", `<p>${esc(e.how_to)}</p>`);
-    if ((e.steps || []).length) h += sec("Steps", `<ol class="steps">${e.steps.map(s => `<li>${esc(s.text)}${by[s.device] ? ` <span class="aka">(${link(s.device)})</span>` : ""}</li>`).join("")}</ol>`);
-    h += sec("Examples", (e.examples || []).map(x => `<blockquote>${esc(x)}</blockquote>`).join(""));
+    if (isEx(e)) h += sec("Steps", `<ol class="steps">${e.steps.map(s => `<li>${esc(s.text)}${by[s.device] ? ` <span class="aka">(${link(s.device)})</span>` : ""}</li>`).join("")}</ol>`);
+    h += sec("Sample lines", (e.examples || []).map(x => `<blockquote>${esc(x)}</blockquote>`).join(""));
     h += notThis;
-    h += sec("Named variants", chList);
-    h += sec("Often used with", (e.related || []).length ? `<div class="chips">${e.related.map(r => `<a href="#/e/${r}">${esc(by[r] ? by[r].name : r)}</a>`).join("")}</div>` : "");
-    h += sec("Evidence", `<div class="ev">${esc(ev.note || "")}${TESTED[ev.tested_in] ? ` <i>${TESTED[ev.tested_in]}</i>` : ""}${src ? `<br><span class="aka">Source: ${srcUrl ? `<a href="${esc(srcUrl)}" rel="noopener">${esc(src)}</a>` : esc(src)}</span>` : ""}<br><span class="aka">${esc(GRADE[ev.grade] || "")}</span></div>`);
-    h += aims + whyIt + consent;
+    h += sec("Named variants", plain.length ? rows(plain) : "") + examples + used;
+    h += sec("Often used with", chips(e.related || []));
+    h += sec("Evidence notes", `<div class="ev">${esc(ev.note || "")}${TESTED[ev.tested_in] ? ` <i>${TESTED[ev.tested_in]}</i>` : ""}${src ? `<br><span class="aka">Source: ${srcUrl ? `<a href="${esc(srcUrl)}" rel="noopener">${esc(src)}</a>` : esc(src)}</span>` : ""}${val("evidence", ev.grade) ? `<br><span class="aka">${esc(val("evidence", ev.grade).name)}: ${esc(val("evidence", ev.grade).summary)}</span>` : ""}</div>`);
+    h += whyIt + consent;
   }
-  h += `<details class="fold"><summary>Label id</summary><p><code>${esc(e.id)}</code></p></details>`;
+  // detection is labeller material: here and on the Label page, nowhere else
+  const d = DETECT[e.detectable_from];
+  h += `<details class="fold"><summary>For labellers</summary><p>Label id <code>${esc(e.id)}</code>. ${isFam(e) ? "A family is not a label; label its devices." : isEx(e) ? "An example is not labelled as a whole; label its steps." : d ? `Marking it needs ${d[2]}.` : ""} <a href="#/label">How labelling works</a></p></details>`;
   return h;
 }
 function theoryPage(t) {
-  const st = STATUS[t.status] || t.status;
-  const used = D.entries.filter(e => e.kind !== "family" && (e.why || []).includes(t.id));   // effective: a theory on a shelf covers its subtree
-  const binds = D.entries.filter(e => e.kind === "family" && (e.why || []).includes(t.id) && !(by[e.parent] && (by[e.parent].why || []).includes(t.id)));
+  const used = carriers("theory", t.id);   // effective: a theory on a family covers its subtree
+  const binds = D.entries.filter(e => isFam(e) && (e.why || []).includes(t.id) && !(by[e.parent] && (by[e.parent].why || []).includes(t.id)));
   const stagesFor = (D.stages || []).filter(s => (s.why || []).includes(t.id));
-  return `<div class="crumb"><a href="#/theory">Theory</a> / ${esc(t.section)}</div><h1>${esc(t.name)}</h1>${tagBlock([["Is a", `<a class="badge t" href="#/theory">Theory note</a>`], ["Standing", `<a class="badge t" href="#/theory/${t.status}">${st}</a>`], ["Offered for", (t.responses || []).map(intentTag).join("")]])}
-    <p class="kindnote">An explanation that has been offered for why some devices work. Not a device, and not something to label.</p>
+  const sibs = D.theory.filter(x => x.section === t.section).map(x => x.id), aims = (t.responses || []).filter(r => rby[r]);
+  return crumb("theory", esc(t.section)) + strip("theory", sibs, t.id) + `<h1>${esc(t.name)}</h1>
+    <p class="kindnote">${STATUS[t.status] ? `<a href="#/theory/${t.status}">${STATUS[t.status]}</a>. ` : ""}An explanation that has been offered for why some devices work. Not a device, and not something to label.</p>
+    ${aims.length ? `<dl class="facts"><dt>${esc(dim.intent.name)}</dt><dd>${aims.map(r => pill("intent", r)).join("")}</dd></dl>` : ""}
     <p class="lead">${esc(t.summary)}</p><p>${esc(t.claim)}</p>${sec("How well supported", `<p>${esc(t.evidence_note)}</p>${t.source ? `<p class="aka">Source: ${/^https?:\/\//.test(t.source_url || "") ? `<a href="${esc(t.source_url)}" rel="noopener">${esc(t.source)}</a>` : esc(t.source)}</p>` : ""}`)}
-    ${sec("For writers", `<p>${esc(t.writer_takeaway)}</p>`)}${sec("Stages it bears on", stagesFor.length ? `<div>${stagesFor.map(x => stageTag(x.id)).join("")}</div>` : "")}${sec("Shelves it binds", binds.length ? `<div class="chips">${binds.map(e => `<a href="#/e/${e.id}">${esc(e.name)}</a>`).join("")}</div><p class="aka">Written once on the shelf, it covers everything under it.</p>` : "")}${sec("Devices it helps explain", used.length ? `<div class="chips">${used.map(e => `<a href="#/e/${e.id}">${esc(e.name)}</a>`).join("")}</div>` : "")}`;
+    ${sec("For writers", `<p>${esc(t.writer_takeaway)}</p>`)}${sec(esc(dim.stage.name), stagesFor.length ? pills("stage", stagesFor.map(x => x.id)) : "")}${sec("Families it covers", binds.length ? chips(binds.map(e => e.id)) + `<p class="aka">Written once on the family, it covers everything under it.</p>` : "")}${sec(`Devices it helps explain (${used.length})`, chips(used.map(e => e.id), 24))}`;
 }
 function home() {
-  const k = D.meta.roles || {};   // variant and delivery are derived roles; the build counts them
+  const dv = D.entries.filter(e => !isFam(e) && !isEx(e)), nv = dv.filter(e => e.role === "variant").length;
   return `<h1>Hypnotic and rhetorical devices</h1><p class="lead">A reference of things a writer can do in a script: what each device is, how to write it, how to recognize it, and how well supported it is.</p>
-  <p>${(k.unit || 0)} devices and ${(k.variant || 0)} named variants in ${(kids[""] || []).filter(f => f.kind === "family").length} families, plus ${(k.recipe || 0)} recipes and ${D.theory.length} theory notes. Every device is one move with a plain name. Compounds, scenes and themes are left out on purpose; see <a href="#/about">About</a>.</p>
-  <div class="cards">${(kids[""] || []).map(f => `<a class="card" href="#/e/${f.id}"><b>${esc(f.name)}</b><small>${esc(f.summary)}</small><span class="n">${count(f)} entries</span></a>`).join("")}</div>`;
+  <p>${dv.length - nv} devices and ${nv} named variants in ${(kids[""] || []).filter(isFam).length} families, plus ${D.entries.filter(isEx).length} <a href="${ix("examples")}">examples</a> of devices put together and ${D.theory.length} <a href="${ix("theory")}">theory</a> notes. Every device is one move with a plain name. Scenes and themes are left out on purpose; see <a href="#/about">About</a>.</p>
+  <div class="cards">${(kids[""] || []).map(f => `<a class="card" data-id="${f.id}" href="#/e/${f.id}"><b>${esc(f.name)}</b><small>${esc(f.summary)}</small><span class="n">${count(f)} entries</span></a>`).join("")}</div>`;
 }
-// A device tagged for most stages belongs to none in particular; list it only where it is specific.
-const atStage = (e, s) => e.kind !== "family" && (s === "throughout" ? !(e.stages || []).length : (e.stages || []).includes(s));
+// An index page: the dimension's name, and a tile per value.
+const tiles = (d, ids) => `<div class="cards" ${col(d)}>${ids.map(id => { const x = d === "stage" ? sby[id] : val(d, id) || {}; return `<a class="card" data-id="${esc(id)}" href="${vhref(d, id)}"><b>${esc(vname(d, id))}</b><small>${esc(x.summary || "")}</small><span class="n">${carriers(d, id).length} devices</span></a>`; }).join("")}</div>`;
 function stagesPage(s) {
-  if (!s || !sby[s]) return `<h1>By stage</h1><p class="lead">When in a session a device is used. A device is listed under every stage it is tagged for; ones that work at any point are under Throughout.</p><div class="cards">${STAGE_PAGES.map(([id, l]) => `<a class="card" href="#/stages/${id}"><b>${esc(l)}</b><small>${esc(sby[id].summary)}</small><span class="n">${D.entries.filter(e => atStage(e, id)).length} entries</span></a>`).join("")}</div>`.replace(/href="#\/stages\/([a-z-]+)"/g, (m, id) => stageShelf(id) ? `href="#/e/${id}"` : m);
+  if (!s) return `<h1>${esc(dim.stage.name)}</h1><p class="lead">When in a session a device is used. A device is listed under every stage it is used in; ones that work at any point are under ${esc(sby[ANY].name)}.</p>${tiles("stage", STAGE_IDS)}`;
   const st = sby[s];
-  return `<div class="crumb"><a href="#/stages">By stage</a></div><h1>${esc(st.name)}</h1>` +
-    tagBlock([["Is a", `<a class="badge s" href="#/stages">Stage</a>`]]) +
+  return crumb("stage") + strip("stage", STAGE_IDS, s) + `<h1>${esc(st.name)}</h1>` +
     ((st.aliases || []).length ? `<p class="aka">Also called: ${st.aliases.map(esc).join(", ")}</p>` : "") +
     `<p class="lead">${esc(st.summary)}</p><p>${esc(st.definition)}</p>` +
     sec("How to write it", st.how_to ? `<p>${esc(st.how_to)}</p>` : "") +
-    sec("Spot it by", (st.cues || []).length ? `<div class="chips">${st.cues.map(c => `<span>${esc(c)}</span>`).join("")}</div>` : "") +
+    sec("Spot it by", (st.cues || []).length ? `<ul class="cues">${st.cues.map(c => `<li>${esc(c)}</li>`).join("")}</ul>` : "") +
     (st.consent_note ? sec("Consent", `<div class="note">${esc(st.consent_note)}</div>`) : "") +
-    sec("Offered explanations", (st.why || []).filter(w => tby[w]).length ? `<div class="chips">${st.why.filter(w => tby[w]).map(w => `<a href="#/t/${w}">${esc(tby[w].name)}</a>`).join("")}</div>` : "") +
+    sec(esc(dim.theory.name), (st.why || []).filter(w => tby[w]).length ? pills("theory", st.why.filter(w => tby[w])) : "") +
     stageLists(s);
 }
 // What may follow a section, the usual first, from stages.json's grammar (the same facts as build.py's stage_next_text).
 function stageNext(s) {
   const st = sby[s]; if (!st || !(st.next || []).length) return "";
-  let t = st.next.map(n => n === "end" ? `<span class="badge s">End of the file</span>` : stageTag(n)).join("");
-  if (st.repeats) t += `<p class="aka">A session can come back to it later.</p>`;
-  return sec("What usually comes next", `<div>${t}</div>`);
+  const t = st.next.map(n => n === "end" ? `<span class="aka">the session ends</span>` : pill("stage", n)).join(`<span class="aka">or</span>`);
+  return sec("What usually comes next", `<div class="pills">${t}</div>` + (st.repeats ? `<p class="aka">A session can come back to it later.</p>` : ""));
 }
-// The devices used during a stage, beyond the stage shelf's own methods (those are its children).
+// The devices used during a stage, beyond the stage family's own methods (those are its children).
 function stageLists(s) {
-  const rows = l => `<ul class="plain">${l.map(e => `<li>${link(e.id)} ${kindTag(e.role)}<small>${esc(e.summary)}</small></li>`).join("")}</ul>`;
-  const grouped = l => { const g = {}; for (const e of l) (g[e.family] = g[e.family] || []).push(e); return Object.keys(g).map(f => `<h3 style="margin:1.2em 0 .2em"><a href="#/e/${f}" style="color:inherit">${esc(by[f].name)}</a></h3>${rows(g[f])}`).join(""); };
   const own = stageShelf(s) ? subtree(s) : [];
-  const rest = D.entries.filter(e => atStage(e, s) && !own.includes(e));
+  const rest = carriers("stage", s).filter(e => !own.includes(e));
   const mainly = rest.filter(specific), also = rest.filter(e => !specific(e));
   const low = esc((sby[s] || {name: s}).name.toLowerCase());
-  return s === "throughout" ? `<h2>Devices (${rest.length})</h2>${grouped(rest)}` : stageNext(s) +
-      `<h2>${own.length ? "Also used" : "Used"} during ${low} (${mainly.length})</h2><p class="aka">Devices that belong to this stage, or to this and one other.</p>${grouped(mainly)}` +
-      (also.length ? `<details class="fold"><summary>Can also be used here: ${also.length} devices that work at several stages</summary>${grouped(also)}</details>` : "");
+  return s === ANY ? `<h2>Devices (${rest.length})</h2>${members(rest)}` : stageNext(s) +
+      `<h2>${own.length ? "Also used" : "Used"} during ${low} (${mainly.length})</h2><p class="aka">Devices that belong to this stage, or to this and one other.</p>${members(mainly)}` +
+      (also.length ? `<details class="fold"><summary>Can also be used here: ${also.length} devices that work at several stages</summary>${members(also)}</details>` : "");
 }
-// Any tag on a page leads to everything that carries it.
-function listPage(crumb, title, lead, list) {
-  const g = {}; for (const e of list) (g[e.family] = g[e.family] || []).push(e);
-  return `<div class="crumb">${crumb}</div><h1>${esc(title)}</h1><p class="lead">${esc(lead)}</p><p class="aka">${list.length} entries</p>` +
-    Object.keys(g).map(f => `<h2><a href="#/e/${f}" style="color:inherit">${esc(by[f].name)}</a></h2><ul class="plain">${g[f].map(e => `<li>${link(e.id)} ${kindTag(e.role)}<small>${esc(e.summary)}</small></li>`).join("")}</ul>`).join("");
+// A value's page: the dimension's name as the breadcrumb, all its values in a strip, the value's name as the
+// heading, then everything that carries it.
+function valuePage(d, id, extra, after) {
+  const x = d === "intent" ? {name: rby[id].name, summary: rby[id].description, aliases: rby[id].aliases} : val(d, id), l = carriers(d, id);
+  return crumb(dim[d].button && dim[d].button !== d ? dim[d].button : d, ...(dim[d].button && dim[d].button !== d ? [esc(dim[d].name)] : [])) +
+    strip(d, dim[d].values.map(v => v.id), id) + `<h1>${esc(x.name)}</h1>` +
+    ((x.aliases || []).length ? `<p class="aka">Also called: ${x.aliases.map(esc).join(", ")}</p>` : "") +
+    `<p class="lead">${esc(x.summary || extra || "")}</p><h2>${esc(dim.devices.name)} (${l.length})</h2>${members(l)}` + (after || "");
 }
-// #/tag/ns:value. A tag that has its own page (a stage, an intent, a theory, a grade) goes there; that page lists
-// everything carrying it. Otherwise: the list, grouped by family.
-function tagPage(spec) {
-  const k = spec.indexOf(":"), ns = spec.slice(0, k), v = spec.slice(k + 1);
-  const own = {stage: "#/stages/", aims: "#/intent/", why: "#/t/", evidence: "#/evidence/"}[ns];
-  if (own) { location.hash = own + v; return null; }
-  if (!(ns in NS)) return `<h1>No such tag</h1><p class="aka">${esc(spec)}</p>`;
-  const title = ns === "is" && by[v] ? by[v].name : v;
-  const lead = ns === "is" ? (by[v] ? `Everything under ${by[v].name}, at any depth. A label on any of these also counts toward the nearest device above it.` : "No such entry.") :
-    ns === "origin" ? "Entries from this tradition." : "What a labeler needs to see these: wording, the surrounding passage, or the audio.";
-  return listPage(`<a href="#/">Devices</a>${ns === "is" && by[v] ? ` / <a href="#/e/${v}">${esc(by[v].name)}</a>` : ""}`, `${ns}:${title}`, lead, carries(ns, v));
+function intentIndex() {
+  return `<h1>${esc(dim.intent.name)}</h1><p class="lead">What a writer is trying to get from the listener. Each device is listed under the one to three responses it is mainly used for.</p><p class="aka">These are intents, not results. Whether a listener responds is a separate question; see each device's evidence note.</p>${tiles("intent", (D.responses || []).map(r => r.id))}`;
 }
-function kindPage(k) {
-  const home = `<a href="#/">Devices</a>`;
-  if (!KINDS[k]) return `<div class="crumb">${home}</div><h1>By kind</h1><div class="cards">${Object.keys(KINDS).map(x => `<a class="card" href="#/kind/${x}"><b>${KIND[x]}</b><small>${KINDS[x]}</small><span class="n">${D.entries.filter(e => e.role === x).length} entries</span></a>`).join("")}</div>`;
-  return listPage(`${home} / <a href="#/kind">By kind</a>`, KIND[k], KINDS[k], D.entries.filter(e => e.role === k));
-}
-function evidencePage(g) {
-  const home = `<a href="#/">Devices</a>`;
-  if (!GRADE[g]) return `<div class="crumb">${home}</div><h1>By evidence</h1><p class="aka">A grade rates what is known about the device. It is never a promise that a line will work on a given listener.</p><div class="cards">${Object.keys(GRADE).map(x => `<a class="card" href="#/evidence/${x}"><b style="text-transform:capitalize">${x.replace("-", " ")}</b><small>${esc(GRADE[x].split(": ")[1])}</small><span class="n">${D.entries.filter(e => e.kind !== "family" && (e.evidence || {}).grade === x).length} entries</span></a>`).join("")}</div>`;
-  return listPage(`${home} / <a href="#/evidence">By evidence</a>`, GRADE[g].split(": ")[0], GRADE[g].split(": ")[1], D.entries.filter(e => e.kind !== "family" && (e.evidence || {}).grade === g));
-}
-function aimsPage(r) {
-  const R = D.responses || [];
-  if (!r || !rby[r]) return `<h1>By intent</h1><p class="lead">What a writer is trying to get from the listener. Each device is listed under the one to three responses it is mainly used for.</p><p class="aka">These are intents, not results. Whether a listener responds is a separate question; see each device's evidence note.</p><div class="cards">${R.map(x => `<a class="card" href="#/intent/${x.id}"><b>${esc(x.name)}</b><small>${esc(x.description)}</small><span class="n">${D.entries.filter(e => e.kind !== "family" && (e.aims_at || []).includes(x.id)).length} entries</span></a>`).join("")}</div>`;
-  const list = D.entries.filter(e => e.kind !== "family" && (e.aims_at || []).includes(r));
-  const g = {}; for (const e of list) (g[e.family] = g[e.family] || []).push(e);
+function intentPage(r) {
   const th = D.theory.filter(t => (t.responses || []).includes(r));
-  return `<div class="crumb"><a href="#/intent">By intent</a></div><h1>${esc(rby[r].name)}</h1>${tagBlock([["Kind", `<a class="badge i" href="#/intent">Intent</a>`]])}<p class="lead">${esc(rby[r].description)}</p>` +
-    Object.keys(g).map(f => `<h2>${esc(by[f].name)}</h2><ul class="plain">${g[f].map(e => `<li>${link(e.id)} ${kindTag(e.role)}<small>${esc(e.summary)}</small></li>`).join("")}</ul>`).join("") +
-    sec("Offered explanations", th.length ? `<div class="chips">${th.map(t => `<a href="#/t/${t.id}">${esc(t.name)}</a>`).join("")}</div>` : "");
+  return valuePage("intent", r, "", sec(`${esc(dim.theory.name)} offered for it`, th.length ? pills("theory", th.map(t => t.id)) : ""));
 }
+function evidenceIndex() {
+  return `<h1>${esc(dim.evidence.name)}</h1><p class="lead">How well supported a device is, and where it comes from.</p><p class="aka">A grade rates what is known about the device. It is never a promise that a line will work on a given listener.</p>${tiles("evidence", dim.evidence.values.map(v => v.id))}` +
+    (dim.origin ? `<h2>${esc(dim.origin.name)}</h2><p class="aka">The tradition a device was taken from.</p>${tiles("origin", dim.origin.values.map(v => v.id))}` : "");
+}
+function examplesPage() {
+  const l = D.entries.filter(isEx), g = {}; for (const e of l) (g[e.family] = g[e.family] || []).push(e);
+  return `<h1>${esc(dim.examples.name)}</h1><p class="lead">Named ways of putting devices together, step by step. Each is shown with the devices it uses, and sits in the family it belongs to.</p>` +
+    Object.keys(g).map(f => `<h2>${link(f)}</h2>${exRows(g[f])}`).join("");
+}
+// The theory index is tiles, grouped by section, like the family tiles on the home page.
 function theoryIndex(status) {
   const on = STATUS[status] ? status : null;
   const g = {}; for (const t of D.theory) if (!on || t.status === on) (g[t.section] = g[t.section] || []).push(t);
-  return (on ? `<div class="crumb"><a href="#/theory">Theory</a></div><h1>${STATUS[on]}</h1>` : `<h1>Theory</h1>`) +
+  const filt = Object.keys(STATUS).map(k => `<a class="pill${k === on ? " on" : ""}" ${col("theory")} href="#/theory/${k}">${STATUS[k]}</a>`).join("") + (on ? `<a class="pill" ${col("theory")} href="#/theory">All</a>` : "");
+  return (on ? crumb("theory") + `<h1>${STATUS[on]}</h1>` : `<h1>${esc(dim.theory.name)}</h1>`) +
     `<p class="lead">Explanations that have been offered for why devices work. Background for writers; not devices, and not something to label in a script.</p>
-    <div>${Object.keys(STATUS).map(k => `<a class="badge t${k === on ? " on" : ""}" href="#/theory/${k}">${STATUS[k]}</a>`).join("")}${on ? `<a class="badge t" href="#/theory">All</a>` : ""}</div>` +
-    Object.keys(g).map(s => `<h2>${esc(s)}</h2><ul class="plain">${g[s].map(t => `<li><a href="#/t/${t.id}"><b>${esc(t.name)}</b></a> <a class="badge t" href="#/theory/${t.status}">${STATUS[t.status] || t.status}</a><small>${esc(t.summary)}</small></li>`).join("")}</ul>`).join("");
+    <nav class="strip" aria-label="Standing"><span class="lab">Standing</span>${filt}</nav>` +
+    Object.keys(g).map(s => `<h2>${esc(s)}</h2><div class="cards" ${col("theory")}>${g[s].map(t => `<a class="card" data-id="${t.id}" href="#/t/${t.id}"><b>${esc(t.name)}</b><small>${esc(t.summary)}</small><span class="n">${STATUS[t.status] || esc(t.status)}</span></a>`).join("")}</div>`).join("");
 }
 function about() {
+  const b = d => `<a class="pill" ${col(d)} href="${ix(d)}">${esc(dim[d].name)}</a>`;
   return `<h1>About this reference</h1><p class="lead">A device is listed here only if it is one move, has a plain name, works whatever the theme, and can be pointed at in the text.</p>
-  <h2>Kinds of entry</h2><table><tr><td><b>Device</b></td><td>One thing a writer does.</td></tr><tr><td><b>Variant</b></td><td>A named, narrower form of one device. A yes set is a variant of the compliance ladder.</td></tr><tr><td><b>Recipe</b></td><td>A named, ordered combination of devices.</td></tr><tr><td><b>Delivery</b></td><td>A voice or audio choice: heard, not read.</td></tr><tr><td><b>Theory</b></td><td>Why devices work. Not labelable.</td></tr></table>
-  <h2>Technique, explanation, response</h2><p>Three different things are kept apart. A <b>device</b> is what the writer does. A <b>theory note</b> is an explanation someone has offered for why it works. A <b>response</b> is what the listener may then show. Each device page says which responses it is <a href="#/intent">intended</a> to get and which explanations have been offered. Neither is a claim that the response will happen.</p>
-  <p>Theory is not a family. A family groups things a writer does; a theory note is a reason someone has given for why they work, so it has its own section and its own colour.</p>
-  <h2>Tags</h2><p>Each device has one home, its family. Everything else is a tag, and every tag is a link to everything that carries it. The colours say what kind of tag it is, and the buttons under the search use the same ones: ${FACETS.map(([h, l, c]) => `<a class="badge ${c}" href="${h}">${l}</a>`).join("")}</p>
-  <p>Families: where a device lives. Stage: when in a session. Intent: what it is for. Kind: what sort of entry. Evidence: how well supported. Theory: an explanation, not a device.</p>
+  <h2>What is in it</h2><table><tr><td><b>Family</b></td><td>A group of devices. Families nest.</td></tr><tr><td><b>Device</b></td><td>One thing a writer does.</td></tr><tr><td><b>Variant</b></td><td>A named, narrower form of one device. A yes set is a variant of the compliance ladder.</td></tr><tr><td><b>Example</b></td><td>A named way of putting several devices together, step by step.</td></tr><tr><td><b>Theory note</b></td><td>Why devices work. Background, and never a label.</td></tr></table>
+  <p>Families, devices, variants and examples are all places in one tree, under ${b("devices")}. Where a page sits is the grey line above its title.</p>
+  <h2>Ways to browse</h2><p>Each device has one home, its family. The buttons under the search are the other ways in, and each has one colour. A pill of that colour on any page is one value of it, and opens the page that lists everything carrying it.</p>
+  <table><tr><td>${b("devices")}</td><td>Where a device lives: the tree of families.</td></tr><tr><td>${b("stage")}</td><td>When in a session it is used.</td></tr><tr><td>${b("intent")}</td><td>What the writer is trying to get from the listener.</td></tr><tr><td>${b("theory")}</td><td>An explanation offered for why it works. Not a device.</td></tr><tr><td>${b("evidence")}</td><td>How well supported it is, and the tradition it comes from.</td></tr><tr><td>${b("examples")}</td><td>Devices put together, step by step.</td></tr></table>
+  <p>A grey chip is always another entry.</p>
   <p>"Induction", "deepening" and "emergence" each name a stage and the family of whole methods for doing it. They share one page: the family's members are the ways to do it, and other devices used during that stage are listed under them.</p>
-  <p>Tags are inherited down the tree. A stage, an intent or a theory written on a family applies to everything under it unless a member says otherwise (a theory always adds), and <i>is:</i> a family includes everything under it at any depth.</p>
-  <h2>Evidence grades</h2><table>${Object.entries(GRADE).map(([k, v]) => `<tr><td><b>${k.replace("-", " ")}</b></td><td>${esc(v.split(": ")[1])}</td></tr>`).join("")}</table><p class="aka">A grade rates what is known about the device. It is never a promise that a line will work on a given listener.</p>
+  <p>A stage, an intent or a theory written on a family applies to everything under it unless a member says otherwise (a theory always adds).</p>
+  <h2>Technique, explanation, response</h2><p>Three different things are kept apart. A <b>device</b> is what the writer does. A <b>theory note</b> is an explanation someone has offered for why it works. A <b>response</b> is what the listener may then show. Each device page says which responses it is <a href="#/intent">intended</a> to get and which explanations have been offered. Neither is a claim that the response will happen.</p>
+  <p>Theory is not a family. A family groups things a writer does; a theory note is a reason someone has given for why they work, so it has its own button and its own colour.</p>
+  <h2>Evidence grades</h2><table>${dim.evidence.values.map(v => `<tr><td><b>${esc(v.name)}</b></td><td>${esc(v.summary)}</td></tr>`).join("")}</table><p class="aka">A grade rates what is known about the device. It is never a promise that a line will work on a given listener.</p>
   <h2>Consent</h2><p>This is a reference for consensual hypnosis and for recognizing influence. Entries that depend on the listener not noticing, that persist after a session, or that come from coercive-control research carry a consent note. Used on someone who has not agreed, those are abuse.</p>
   <h2>Version</h2><p>Catalog ${esc(D.meta.catalog || "")}, build <code>${esc(D.meta.version || "")}</code>. Earlier generations of this reference were organised differently and their ids do not carry over.</p>
   <h2>Licence</h2><p>Content: CC BY-SA 4.0.</p>`;
 }
 function labelPage() {
+  const n = k => D.entries.filter(e => !isFam(e) && e.detectable_from === k).length;
   return `<h1>Label a script</h1><p class="lead">The catalog is built so an agent or a person can mark up a script device by device.</p>
   <p>Give a labeling agent <a href="${BASE}catalog.md">catalog.md</a> (or <a href="${BASE}catalog.json">catalog.json</a>) and the script. For each span it should return the line range, the exact quote, the device id, a confidence, and one sentence saying which cue it matched. A variant label also counts as its parent. Spans may overlap: a single line can be a presupposition inside a yes set.</p>
   <h2>Rules that keep labels honest</h2><ul><li>Label only what is in the wording. Themes and plot are not devices.</li><li>Use the most specific id that fits; fall back to the parent when unsure.</li><li>Quote exactly, so a checker can find the span.</li><li>If nothing fits, say so. Do not stretch a device to cover a line.</li></ul>
-  <p>A worked example on an invented script: <a href="${BASE}example_script.txt">example_script.txt</a> and its labels, <a href="${BASE}example_script.labels.json">example_script.labels.json</a>.</p>
-  <p>Files: <a href="${BASE}catalog.md">catalog.md</a>, <a href="${BASE}catalog.json">catalog.json</a>, <a href="${BASE}devices.json">devices.json</a> (everything), <a href="${BASE}book.md">book.md</a> (long form).</p>`;
+  <h2>What it takes to see a device</h2><p>Every device records the least a labeller must have in front of them to mark it. There are three levels. This matters only for labelling, so device pages keep it in their "For labellers" fold.</p>
+  <table>${Object.keys(DETECT).map(k => `<tr><td><b>${DETECT[k][0]}</b></td><td>${DETECT[k][1]}</td><td>${n(k)} devices</td></tr>`).join("")}</table>
+  <p class="aka">The audio devices are the family ${link("delivery")}: voice and production choices that are heard, not read.</p>
+  <h2>Files</h2><p>A labelled script to copy from, on an invented script: <a href="${BASE}example_script.txt">example_script.txt</a> and its labels, <a href="${BASE}example_script.labels.json">example_script.labels.json</a>.</p>
+  <p><a href="${BASE}catalog.md">catalog.md</a>, <a href="${BASE}catalog.json">catalog.json</a>, <a href="${BASE}devices.json">devices.json</a> (everything), <a href="${BASE}book.md">book.md</a> (long form).</p>`;
 }
-function route() {
-  const p = decodeURIComponent(location.hash.replace(/^#\/?/, "")).split("/");
-  let h, id = null;
-  if (p[0] === "e" && !by[p[1]] && OLD_PART[p[1]]) { location.hash = "#/stages/" + OLD_PART[p[1]]; return; }
-  if (p[0] === "e" && !by[p[1]] && (D.redirects || {})[p[1]]) { location.hash = "#/e/" + D.redirects[p[1]]; return; }   // ids are permanent: a retired id leads to its successor
-  if (p[0] === "stages" && stageShelf(p[1])) { location.hash = "#/e/" + p[1]; return; }   // one page per concept
-  if (p[0] === "tag") { const t = tagPage(p.slice(1).join("/")); if (t === null) return; $("#view").innerHTML = t; document.title = p.slice(1).join("/") + " - Hypnotic Devices"; $("#side").classList.remove("open"); scrollTo(0, 0); return; }
-  if (p[0] === "e" && by[p[1]]) { h = entryPage(by[p[1]]); id = p[1]; document.title = by[p[1]].name + " - Hypnotic Devices"; }
-  else if (p[0] === "t" && tby[p[1]]) { h = theoryPage(tby[p[1]]); document.title = tby[p[1]].name + " - Hypnotic Devices"; }
-  else {
-    h = p[0] === "theory" ? theoryIndex(p[1]) : p[0] === "kind" ? kindPage(p[1]) : p[0] === "evidence" ? evidencePage(p[1]) : p[0] === "aims" || p[0] === "intent" ? aimsPage(p[1]) : p[0] === "stages" ? stagesPage(p[1]) : p[0] === "about" ? about() : p[0] === "label" ? labelPage() : home();
-    document.title = ({theory: "Theory - ", aims: "By intent - ", intent: "By intent - ", kind: "By kind - ", evidence: "By evidence - ", stages: "By stage - ", about: "About - ", label: "Label a script - "}[p[0]] || "") + "Hypnotic Devices";
+
+// ---- Routing
+const here = () => { let r = location.hash.replace(/^#\/?/, ""); try { r = decodeURIComponent(r); } catch (e) {} return r.split("/"); };
+// An address that only leads to another one replaces itself in history, so Back goes to the page before it.
+function forward(h) { history.replaceState(null, "", h); route(); }
+// Old addresses. Each is forwarded once to the page that now holds the same thing.
+function forwardFor(p) {
+  if (p[0] === "e" && !by[p[1]] && OLD_PART[p[1]]) return "#/stages/" + OLD_PART[p[1]];
+  if (p[0] === "e" && !by[p[1]] && table(D.redirects)[p[1]]) return "#/e/" + D.redirects[p[1]];   // ids are permanent: a retired id leads to its successor
+  if (p[0] === "stages" && stageShelf(p[1])) return "#/e/" + p[1];   // one page per concept
+  if (p[0] === "tag") {   // the retired verb:value addresses
+    const spec = p.slice(1).join("/"), k = spec.indexOf(":"), v = spec.slice(k + 1);
+    const to = {is: "#/e/", stage: "#/stages/", aims: "#/intent/", why: "#/t/", evidence: "#/evidence/", origin: "#/origin/"}[spec.slice(0, k)];
+    return spec.slice(0, k) === "detect" ? "#/label" : to ? to + v : null;
   }
+  if (p[0] === "kind") return p[1] === "recipe" ? "#/examples" : p[1] === "delivery" && by.delivery ? "#/e/delivery" : "#/";
+  if (p[0] === "worked-examples") return "#/examples";
+  if (p[0] === "aims") return "#/intent" + (p[1] ? "/" + p[1] : "");
+  if (p[0] === "origin" && !p[1]) return "#/evidence";
+  return null;
+}
+const notFound = () => `<h1>No such page</h1><p class="lead">Nothing in the reference has this address.</p><p>Try the search, or <a href="#/">start from the families</a>.</p>`;
+function route() {
+  const p = here(), to = forwardFor(p);
+  if (to) { forward(to); return; }
+  const a = p.length > 2 ? null : p[0], b = p[1];   // extra segments match nothing: No such page
+  let h = null, title = "";
+  if (a === "") h = home();
+  else if (a === "e" && by[b]) { h = entryPage(by[b]); title = by[b].name; }
+  else if (a === "t" && tby[b]) { h = theoryPage(tby[b]); title = tby[b].name; }
+  else if (a === "theory" && (!b || STATUS[b])) { h = theoryIndex(b); title = b ? STATUS[b] : dim.theory.name; }
+  else if (a === "stages" && (!b || sby[b])) { h = stagesPage(b); title = b ? sby[b].name : dim.stage.name; }
+  else if (a === "intent" && (!b || rby[b])) { h = b ? intentPage(b) : intentIndex(); title = b ? rby[b].name : dim.intent.name; }
+  else if (a === "evidence" && (!b || val("evidence", b))) { h = b ? valuePage("evidence", b) : evidenceIndex(); title = b ? val("evidence", b).name : dim.evidence.name; }
+  else if (a === "origin" && dim.origin && val("origin", b)) { h = valuePage("origin", b, "Devices taken from this tradition."); title = val("origin", b).name; }
+  else if (a === "examples" && !b) { h = examplesPage(); title = dim.examples.name; }
+  else if (a === "about" && !b) { h = about(); title = "About"; }
+  else if (a === "label" && !b) { h = labelPage(); title = "Label a script"; }
+  if (h === null) { h = notFound(); title = "No such page"; p[0] = "?"; }
+  document.title = (title ? title + " - " : "") + "Hypnotic Devices";
   $("#view").innerHTML = h;
-  document.body.dataset.mode = p[0] === "t" || p[0] === "theory" ? "theory" : "";
-  document.querySelectorAll("#topnav a").forEach(a => a.classList.toggle("on", a.getAttribute("href") === "#/" + (p[0] === "t" ? "theory" : p[0] === "aims" ? "intent" : ["theory", "stages", "intent", "kind", "evidence"].includes(p[0]) ? p[0] : ["about", "label"].includes(p[0]) ? "-" : "")));
-  if (!$("#q").value) mark(id);
+  shareLink();
+  document.body.dataset.mode = a === "t" || a === "theory" ? "theory" : "";
+  drawPanel(p);
+  $("#treelink").href = "tree.html" + location.hash;   // the same address in the tree view
+  const s = $("#view .strip"), on = s && $(".on", s);   // on a phone the strip scrolls sideways: bring this value into it
+  if (on) s.scrollLeft += on.getBoundingClientRect().left - s.getBoundingClientRect().left - 40;
   $("#side").classList.remove("open");
   scrollTo(0, 0);
 }

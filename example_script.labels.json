@@ -34,10 +34,10 @@
   {
    "line_start": 2,
    "line_end": 2,
-   "quote": "You are sitting, you can hear my voice, and you can begin to relax.",
-   "device": "pacing-and-leading",
+   "quote": "and you can begin to relax.",
+   "device": "direct-suggestion",
    "confidence": "high",
-   "cue": "two verifiable statements, then a suggested one in the same tone"
+   "cue": "a suggestion led into by the verifiable statements before it"
   },
   {
    "line_start": 2,

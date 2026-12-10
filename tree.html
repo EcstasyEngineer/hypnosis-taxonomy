@@ -1,0 +1,829 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Device tree - Hypnotic Devices</title>
+<meta name="description" content="Every hypnotic and rhetorical device in the reference drawn as one tree: families, devices and variants, with the theories and neighbours each one connects to.">
+<style>
+/* Colour tokens are the list page's (index.html), copied exactly. Change them there first, then here. */
+:root{
+  --bg:#f7f5f0;--panel:#fffdf8;--ink:#1d1b18;--muted:#6a645b;--line:#e2ddd2;--accent:#7a3b6b;--accent-ink:#fff;
+  --chip:#efeae0;--quote:#f1ecdf;--warn:#8a4b12;--warn-bg:#fbf0dc;--good:#2f6b4f;
+  --font:ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;--serif:Georgia,"Iowan Old Style","Times New Roman",serif;
+  --family:#4a443c;--kind:#7a3b6b;--stage:#2d5c8f;--intent:#2f6b4f;--grade:#8a4b12;--theory:#2c6e73;
+  --glow:#fffdf8;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#17151a;--panel:#1f1c23;--ink:#ece7ee;--muted:#a59daa;--line:#34303a;--accent:#d49ac6;--accent-ink:#1b141a;
+  --chip:#2a2630;--quote:#25212b;--warn:#f0c079;--warn-bg:#33291a;--good:#8fd0ae;
+  --family:#d8d0c4;--kind:#d49ac6;--stage:#93bdea;--intent:#8fd0ae;--grade:#f0c079;--theory:#86cdd2;--glow:#221e27;}}
+:root[data-theme="dark"]{
+  --bg:#17151a;--panel:#1f1c23;--ink:#ece7ee;--muted:#a59daa;--line:#34303a;--accent:#d49ac6;--accent-ink:#1b141a;
+  --chip:#2a2630;--quote:#25212b;--warn:#f0c079;--warn-bg:#33291a;--good:#8fd0ae;
+  --family:#d8d0c4;--kind:#d49ac6;--stage:#93bdea;--intent:#8fd0ae;--grade:#f0c079;--theory:#86cdd2;--glow:#221e27;}
+*{box-sizing:border-box}
+html,body{margin:0;height:100%;overflow:hidden}
+body{background:var(--bg);color:var(--ink);font:15px/1.5 var(--font);display:flex;flex-direction:column}
+a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline}
+button,input{font:inherit;color:inherit}
+
+/* Top bar */
+.bar{display:flex;align-items:center;gap:8px 14px;padding:9px 16px;background:var(--panel);border-bottom:1px solid var(--line);flex-wrap:wrap;z-index:4}
+.brand{font:600 19px var(--serif);color:var(--ink);white-space:nowrap}
+.seg{display:inline-flex;border:1px solid var(--line);border-radius:999px;overflow:hidden;font-size:13px}
+.seg a,.seg span{padding:3px 12px;color:var(--muted)}
+.seg a:hover{background:var(--chip);text-decoration:none;color:var(--ink)}
+.seg .on{background:var(--ink);color:var(--bg)}
+.f{--c:var(--family)}.s{--c:var(--stage)}.g{--c:var(--grade)}.t{--c:var(--theory)}
+nav.top{display:flex;gap:6px;align-items:center}
+nav.top small{color:var(--muted);font-size:12.5px;margin-right:2px}
+nav.top a{font-size:13px;padding:3px 10px;border-radius:999px;color:var(--c);background:color-mix(in srgb,var(--c) 13%,transparent);white-space:nowrap}
+nav.top a.on{background:var(--c);color:var(--bg)}
+nav.top a:hover{text-decoration:none;outline:2px solid var(--c);outline-offset:1px}
+.search{position:relative;margin-left:auto;flex:0 1 300px;min-width:150px}
+.search input{width:100%;padding:6px 11px;border:1px solid var(--line);border-radius:8px;background:var(--bg)}
+.search input:focus{outline:2px solid var(--accent);outline-offset:1px}
+.hits{position:absolute;top:calc(100% + 6px);right:0;width:min(380px,92vw);background:var(--panel);border:1px solid var(--line);border-radius:10px;box-shadow:0 12px 40px rgba(0,0,0,.18);padding:4px;display:none;max-height:60vh;overflow:auto;z-index:9}
+.hits.open{display:block}
+.hits a{display:block;padding:6px 9px;border-radius:7px;color:var(--ink)}
+.hits a.cur,.hits a:hover{background:var(--chip);text-decoration:none}
+.hits small{display:block;color:var(--muted);font-size:12.5px;line-height:1.35;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.hits i{font-style:normal;color:var(--theory);font-size:12px;margin-left:6px}
+
+/* Work area: the pane on the left, the tree on the right */
+.work{flex:1;display:flex;min-height:0;position:relative}
+.pane{width:0;flex:none;overflow:hidden;background:var(--panel);border-right:1px solid var(--line);display:flex;flex-direction:column;transition:width .32s cubic-bezier(.2,.8,.2,1)}
+.pane.open{width:min(470px,44vw)}
+.pane .ph{display:flex;align-items:center;gap:10px;padding:8px 10px 8px 16px;border-bottom:1px solid var(--line);font-size:13px;min-width:280px}
+.pane .ph b{flex:1;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font:600 15px var(--serif)}
+.pane .ph a{white-space:nowrap}
+.pane .x{border:0;background:none;cursor:pointer;width:30px;height:30px;border-radius:8px;font-size:20px;line-height:1;color:var(--muted)}
+.pane .x:hover{background:var(--chip);color:var(--ink)}
+.pane iframe{flex:1;border:0;width:100%;min-width:280px;background:var(--bg)}
+.stage{flex:1;position:relative;min-width:0;overflow:hidden;
+  background:radial-gradient(ellipse at 50% 46%,var(--glow) 0%,var(--bg) 62%)}
+canvas{position:absolute;inset:0;width:100%;height:100%;display:block;touch-action:none;cursor:grab;outline:none}
+canvas.drag{cursor:grabbing}canvas.hit{cursor:pointer}
+
+/* Overlays on the tree */
+.card{position:absolute;background:color-mix(in srgb,var(--panel) 92%,transparent);border:1px solid var(--line);border-radius:12px;backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
+#about{top:14px;left:14px;width:min(330px,calc(100% - 28px));padding:12px 14px 12px}
+#about h1{font:600 21px/1.2 var(--serif);margin:0 26px 4px 0}
+#about p{margin:.35em 0;font-size:13.5px;line-height:1.45}
+#about .n{color:var(--muted);font-size:12.5px}
+#about .tog{position:absolute;top:8px;right:8px;border:0;background:none;cursor:pointer;color:var(--muted);border-radius:6px;width:26px;height:26px;font-size:15px}
+#about .tog:hover{background:var(--chip);color:var(--ink)}
+#about .tog::before{content:"\00d7"}#about.shut .tog::before{content:"?"}
+#about.shut{width:auto;padding:6px 36px 6px 12px}
+#about.shut p{display:none}#about.shut h1{font-size:15px;margin:0}
+#legend{left:14px;bottom:14px;padding:9px 12px;font-size:12.5px;max-width:calc(100% - 80px)}
+#legend summary{display:none;cursor:pointer;color:var(--muted)}
+#legend .row{display:flex;flex-wrap:wrap;gap:3px 12px;align-items:center}
+#legend .row + .row{margin-top:6px;padding-top:6px;border-top:1px solid var(--line)}
+#legend .k{display:inline-flex;align-items:center;gap:5px;color:var(--muted);white-space:nowrap}
+#legend label{display:inline-flex;align-items:center;gap:6px;cursor:pointer;white-space:nowrap;padding:1px 0}
+#legend input{accent-color:var(--accent);margin:0}
+#legend svg{flex:none}
+#legend .off{opacity:.45}
+#zoom{right:14px;bottom:14px;display:flex;flex-direction:column;overflow:hidden}
+#zoom button{border:0;background:none;width:34px;height:32px;cursor:pointer;font-size:17px;color:var(--muted)}
+#zoom button:hover{background:var(--chip);color:var(--ink)}
+#zoom button + button{border-top:1px solid var(--line)}
+#tip{position:absolute;pointer-events:none;max-width:300px;padding:9px 12px;font-size:13px;line-height:1.4;opacity:0;transform:translateY(4px);transition:opacity .12s,transform .12s;box-shadow:0 10px 30px rgba(0,0,0,.16);z-index:3}
+#tip.on{opacity:1;transform:none}
+#tip .c{color:var(--muted);font-size:12px}
+#tip b{display:block;font:600 16px/1.25 var(--serif)}
+#tip p{margin:.3em 0 0}
+#tip .links{margin-top:.45em;color:var(--muted);font-size:12px;display:flex;flex-wrap:wrap;gap:2px 10px}
+#tip .links span::before{content:"";display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--c);margin-right:5px}
+#msg{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;color:var(--muted)}
+
+body.embed .bar,body.embed #about,body.embed .pane{display:none}
+
+/* The learning path: the session's stages in order, each opening onto a few devices to start with */
+.a{--c:var(--accent)}
+.stage.path canvas,.stage.path #about,.stage.path #legend,.stage.path #zoom,.stage.path #tip{display:none}
+#path{display:none;position:absolute;inset:0;overflow:auto;padding:26px clamp(14px,4vw,44px) 70px;scroll-behavior:smooth}
+.stage.path #path{display:block}
+#path .in{max-width:940px;margin:0 auto}
+#path h1{font:600 clamp(25px,3.4vw,33px)/1.15 var(--serif);margin:0 0 .25em}
+#path .lead{font:400 17.5px/1.5 var(--serif);margin:0 0 1.3em;max-width:620px}
+#path h3{font:600 12.5px var(--font);letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin:1.7em 0 .6em}
+#path .hint{color:var(--muted);font-size:13.5px;margin:-.3em 0 .7em}
+.spine{display:flex;align-items:flex-start;margin:0 0 20px}
+.spine a{flex:1 1 0;min-width:0;position:relative;display:flex;flex-direction:column;align-items:center;gap:6px;padding:4px 2px;color:var(--ink);font-size:14px;text-align:center;line-height:1.2}
+.spine a:hover{text-decoration:none}
+.spine a + a::before{content:"";position:absolute;top:27px;right:calc(50% + 27px);width:calc(100% - 54px);height:2px;background:var(--line)}
+.spine a + a::after{content:"";position:absolute;top:23px;right:calc(50% + 27px);border:5px solid transparent;border-left:7px solid var(--line);border-right:0}
+.spine a.any::before{background:none;border-top:2px dotted var(--line);height:0}.spine a.any::after{display:none}
+.spine .num{--p:0;width:46px;height:46px;border-radius:50%;display:grid;place-items:center;font:600 17px var(--serif);color:var(--stage);
+  background:radial-gradient(closest-side,var(--panel) 84%,transparent 86%),conic-gradient(var(--stage) calc(var(--p)*1%),var(--line) 0);transition:transform .18s,box-shadow .18s}
+.spine a:hover .num{transform:scale(1.07)}
+.spine a.done .num{background:var(--stage);color:var(--bg)}
+.spine a.on .num{box-shadow:0 0 0 3px var(--bg),0 0 0 5px var(--stage)}
+.spine a.on b{color:var(--stage)}
+.spine b{font-weight:600}
+.spine small{font-size:11.5px;color:var(--muted);min-height:1.2em}
+.spine a.next .num{animation:beckon 1.8s ease-in-out infinite}
+.spine a.next small{color:var(--stage);font-weight:600}
+@keyframes beckon{0%,100%{box-shadow:0 0 0 0 color-mix(in srgb,var(--stage) 45%,transparent)}60%{box-shadow:0 0 0 9px transparent}}
+.begin{border:1px dashed var(--line);border-radius:14px;padding:22px;text-align:center;color:var(--muted)}
+.btn{display:inline-block;background:var(--stage);color:var(--bg);padding:9px 18px;border-radius:999px;font-weight:600;font-size:15px}
+.btn:hover{text-decoration:none;filter:brightness(1.1)}
+.btn.quiet{background:none;color:var(--stage);box-shadow:inset 0 0 0 1.5px var(--stage)}
+.stop{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:20px clamp(16px,3vw,26px) 22px}
+.stop .step{font-size:12.5px;color:var(--stage);font-weight:600;letter-spacing:.04em}
+.stop h2{font:600 26px/1.15 var(--serif);margin:.05em 0 .3em}
+.stop .sum{font:400 16.5px/1.5 var(--serif);margin:0 0 .5em;max-width:680px}
+.stop .flow{color:var(--muted);font-size:14px;margin:0}.stop .flow a{color:var(--stage)}
+.starters{display:grid;grid-template-columns:repeat(auto-fill,minmax(196px,1fr));gap:12px}
+.dcard{position:relative;display:flex;flex-direction:column;gap:5px;border:1px solid var(--line);border-top:3px solid var(--fc);border-radius:12px;padding:12px 13px 11px;background:var(--bg);color:var(--ink);transition:transform .15s,box-shadow .15s,border-color .15s}
+.dcard:hover{text-decoration:none;transform:translateY(-2px);box-shadow:0 8px 22px rgba(0,0,0,.1)}
+.dcard b{font:600 16.5px/1.25 var(--serif)}
+.dcard small{color:var(--muted);font-size:13px;line-height:1.4;flex:1}
+.dcard .meta{display:flex;flex-wrap:wrap;gap:4px 10px;align-items:center;font-size:12px;color:var(--muted);margin-top:3px}
+.dcard .dot,.leaf .dot{width:8px;height:8px;border-radius:50%;background:var(--fc);display:inline-block;flex:none}
+.dcard .gr{color:var(--grade)}
+.dcard.seen b{padding-right:18px}
+.dcard.seen{background:color-mix(in srgb,var(--fc) 7%,var(--bg))}
+.dcard.seen::after,.leaf.seen::after{content:"\2713";color:var(--good);font-weight:700}
+.dcard.seen::after{position:absolute;top:8px;right:11px}
+.dcard.on,.leaf.on{outline:2px solid var(--ink);outline-offset:1px}
+.dcard.first{box-shadow:0 0 0 2px var(--stage)}
+.dcard .tag{position:absolute;top:-11px;left:11px;background:var(--stage);color:var(--bg);font-size:11px;font-weight:600;padding:1px 8px;border-radius:999px}
+.branches{border-left:2px solid var(--line);margin-left:7px}
+.branch{position:relative;display:grid;grid-template-columns:minmax(120px,190px) 1fr;gap:4px 12px;align-items:start;padding:5px 0 5px 20px}
+.branch::before{content:"";position:absolute;left:0;top:17px;width:14px;height:2px;background:var(--fc)}
+.branch .fam{font:600 14.5px/1.3 var(--serif);color:var(--ink);padding-top:3px}
+.leaves{display:flex;flex-wrap:wrap;gap:6px}
+.leaf{display:inline-flex;align-items:center;gap:6px;background:var(--chip);border-radius:999px;padding:3px 11px;font-size:13.5px;color:var(--ink)}
+.leaf:hover{text-decoration:none;background:color-mix(in srgb,var(--fc) 22%,var(--chip))}
+.leaf.ex .dot{border-radius:0;transform:rotate(45deg) scale(.85)}
+.more{border:1px dashed var(--line);background:none;border-radius:999px;padding:2px 11px;font-size:13px;color:var(--muted);cursor:pointer}
+.more:hover{color:var(--ink);border-color:var(--muted)}
+.nextrow{display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center;margin-top:26px;padding-top:18px;border-top:1px solid var(--line);font-size:14px}
+.fresh{animation:rise .45s cubic-bezier(.2,.8,.2,1) both}
+.fresh .dcard,.fresh .branch{animation:rise .5s cubic-bezier(.2,.8,.2,1) both;animation-delay:calc(var(--i,0)*70ms + 120ms)}
+@keyframes rise{from{opacity:0;transform:translateY(10px)}}
+@media (prefers-reduced-motion:reduce){.fresh,.fresh .dcard,.fresh .branch,.spine a.next .num{animation:none}#path{scroll-behavior:auto}}
+
+@media (max-width:760px){
+  .bar{padding:8px 12px;gap:8px 10px}
+  .brand{font-size:17px}
+  .search{flex:1 1 120px;min-width:0}
+  nav.top{order:5;width:100%;overflow-x:auto;scrollbar-width:none}
+  .work{flex-direction:column-reverse}
+  .pane{width:auto !important;height:0;border-right:0;border-top:1px solid var(--line);transition:height .32s cubic-bezier(.2,.8,.2,1);box-shadow:0 -10px 30px rgba(0,0,0,.14)}
+  .pane.open{height:56%}
+  #about{top:8px;left:8px}
+  #legend{left:8px;bottom:8px;font-size:12px;padding:7px 9px}
+  #legend summary{display:block}#legend details[open] summary{margin-bottom:5px}
+  #legend .row{flex-direction:column;align-items:flex-start}
+  #zoom{right:8px;bottom:8px}
+  .spine a{font-size:10.5px;letter-spacing:-.01em}.spine b{font-weight:500}.spine .num{width:38px;height:38px;font-size:15px}
+  .spine a + a::before{top:23px;right:calc(50% + 22px);width:calc(100% - 44px)}.spine a + a::after{top:19px;right:calc(50% + 22px)}
+  .branch{grid-template-columns:1fr}.stop h2{font-size:23px}
+}
+@media (prefers-reduced-motion:reduce){.pane,#tip{transition:none}}
+</style>
+</head>
+<body>
+<header class="bar">
+  <a class="brand" id="brand" href="index.html#/">Hypnotic Devices</a>
+  <nav class="seg" aria-label="View"><a id="toList" href="index.html#/">List</a><span class="on" aria-current="page">Tree</span></nav>
+  <nav class="top" id="views" aria-label="Which tree"></nav>
+  <div class="search"><input id="q" type="search" placeholder="Find a device or theory" autocomplete="off" aria-label="Find a device or theory in the tree"><div class="hits" id="hits"></div></div>
+</header>
+<div class="work">
+  <section class="pane" id="pane" aria-label="Entry">
+    <div class="ph"><b id="paneTitle"></b><a id="paneOpen" href="index.html#/">Open in list</a><button class="x" id="paneClose" aria-label="Close the entry">&times;</button></div>
+    <iframe id="frame" title="Entry page"></iframe>
+  </section>
+  <div class="stage" id="stage">
+    <canvas id="cv" tabindex="0" aria-label="The device tree. Use the search box, or the list view, to reach every entry by keyboard."></canvas>
+    <div class="card" id="about"></div>
+    <div class="card" id="legend"></div>
+    <div class="card" id="zoom"><button id="zin" aria-label="Zoom in">+</button><button id="zout" aria-label="Zoom out">&minus;</button><button id="zfit" aria-label="Show the whole tree" title="Show the whole tree">&#9675;</button></div>
+    <div class="card" id="tip"></div>
+    <div id="path"></div>
+    <div id="msg">Loading.</div>
+  </div>
+</div>
+<script>
+"use strict";
+/* The device tree. One canvas, no libraries, nothing but devices.json (the same file the list page loads).
+   Every node is an entry or a theory note from that file; every line is a link stored in it:
+     tree lines        parent (or, in the other trees, stage / evidence grade / theory section)
+     teal curves       why: device -> theory, then theory -> the other devices it explains (the two-hop view)
+     dashed curves     boundaries: "Easily confused with"
+     plum curves       related: "Often used with" (drawn both ways round)
+   Routes are the list page's own (#/e/<id>, #/t/<id>, ...), so tree.html#/e/praise and index.html#/e/praise are the
+   same place seen two ways. The pane is the list page itself, in a frame. */
+const $ = (s, r = document) => r.querySelector(s);
+const esc = s => String(s == null ? "" : s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const norm = s => String(s || "").toLowerCase().replace(/[^a-z0-9]+/g, " ").trim();
+const TAU = Math.PI * 2, clamp = (v, a, b) => v < a ? a : v > b ? b : v;
+const ease = t => t < .5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2;
+const smooth = (a, b, v) => { const t = clamp((v - a) / (b - a), 0, 1); return t * t * (3 - 2 * t); };
+const LIST = "index.html";                                   // the list page, next to this one
+const EMBED = new URLSearchParams(location.search).has("embed");   // tree only, no chrome; a click sends the parent page to the entry
+const CALM = matchMedia("(prefers-reduced-motion:reduce)").matches;
+
+// Words the list page owns. If it renames a facet or a kind of entry, change the word here and nowhere else.
+const WORDS = {devices: "Devices", stage: "Stage", evidence: "Evidence", theory: "Theory",
+  family: "Family", unit: "Device", variant: "Variant", recipe: "Example", recipes: "Examples", path: "Start here"};     // readers see a recipe as an Example
+const STATUS = {E: "Empirical construct", T: "Theoretical framework", P: "Practitioner vocabulary"};
+const GRADES = [["experimental", "Experimental"], ["clinical-tradition", "Clinical tradition"], ["rhetorical-tradition", "Rhetorical tradition"], ["practitioner-lore", "Practitioner lore"], ["contested", "Contested"]];
+const VIEWS = {
+  path: {word: WORDS.path, cls: "a", root: "", title: "Learn it in order"},
+  devices: {word: WORDS.devices, cls: "f", root: "Devices", title: "The device tree",
+    text: n => `Every device in the reference, drawn as one tree. The centre is the whole catalogue, the main branches are the ${n.fams} families, devices grow from their family, and named variants from their device.`,
+    more: "The teal ring is theory: explanations offered for why devices work. Point at anything to see what it connects to. Click it to read it."},
+  stage: {word: WORDS.stage, cls: "s", root: "Session", title: "Devices by stage",
+    text: () => "The same devices, regrouped by when in a session they are used, then by family. A device tagged for two stages sits under the earlier one; point at it and a blue line runs to the other.",
+    more: "Devices tagged for three or more stages, and devices with no typical stage, have their own branches."},
+  evidence: {word: WORDS.evidence, cls: "g", root: "Evidence", title: "Devices by evidence",
+    text: () => "The same devices, regrouped by how well supported they are, then by family. A grade rates what is known about the device. It is never a promise that a line will work on a given listener.",
+    more: ""},
+  theory: {word: WORDS.theory, cls: "t", root: "Theory", title: "The theory tree",
+    text: n => `The ${n.theory} theory notes, grouped by subject and marked by standing. Theory is not a device and is never a label; it is the reasons people have offered for why devices work.`,
+    more: "The outer ring is every device, in family order. Point at a theory to see the devices it helps explain."}};
+
+let D, by = {}, kids = {}, tby = {}, conf = {}, rel = {}, used = {}, roots = [], sorder = {};
+const N = [], nk = {};                       // every node that can be drawn, and by key
+let view = null, links = [], oldLinks = [], extent = 1500, ringR = 0, beltR = 0, layoutR = [];
+let atFit = true, anim = null, H = null, dim = 0, hover = null, selected = null, ping = 0;
+const show = {why: true, hop2: true, conf: true, rel: true};
+const T = {k: .3, x: 0, y: 0}, Tt = {k: .3, x: 0, y: 0};
+let W = 0, Hh = 0, dpr = 1, fitK = .3, raf = 0, C = {}, FAM = [], fontUI = "sans-serif", fontSerif = "serif";
+const cv = $("#cv"), ctx = cv.getContext("2d"), stage = $("#stage"), tip = $("#tip");
+
+const load = base => fetch(base + "devices.json").then(r => { if (!r.ok) throw new Error(r.status); return r.json(); });
+load("").catch(() => load("../dist/")).then(d => { D = d; init(); }).catch(e => { $("#msg").textContent = "Could not load devices.json (" + e.message + "). Reload the page to try again."; });
+
+/* ---------- data ---------- */
+const push = (m, k, v) => { (m[k] = m[k] || []).includes(v) || m[k].push(v); };
+// What a node is comes from the derived `role`, never from the stored `kind`; a recipe is also anything with steps.
+const isFam = e => (e.role || e.kind) === "family", isRecipe = e => e.role === "recipe" || (!isFam(e) && (e.steps || []).length > 0);
+const rootOf = e => { while (e.parent && by[e.parent]) e = by[e.parent]; return e; };
+function mk(key, o) { const n = Object.assign({key, cur: {a: -Math.PI / 2, r: 0, al: 0}, from: {a: -Math.PI / 2, r: 0, al: 0}, to: null, x: 0, y: 0, parentV: null, kidsV: [], depth: 0, lab: "none", delay: 0, tw: 0}, o); N.push(n); nk[key] = n; return n; }
+const group = (key, o) => nk[key] || mk(key, Object.assign({type: "group", rad: 6}, o));
+
+function init() {
+  for (const e of D.entries) { by[e.id] = e; (kids[e.parent || ""] = kids[e.parent || ""] || []).push(e); }
+  for (const t of D.theory) tby[t.id] = t;
+  for (const b of D.boundaries || []) if (by[b.a] && by[b.b]) { push(conf, b.a, b.b); push(conf, b.b, b.a); }
+  for (const e of D.entries) for (const r of e.related || []) if (by[r] && r !== e.id) { push(rel, e.id, r); push(rel, r, e.id); }
+  for (const e of D.entries) for (const w of e.why || []) if (tby[w]) push(used, w, e.id);
+  (D.stages || []).forEach((s, i) => sorder[s.id] = i);
+  roots = kids[""] || [];
+  mk("root", {type: "root", name: "", rad: 13});
+  roots.forEach((r, i) => r._fam = i);
+  for (const e of D.entries) {
+    const top = !e.parent, fam = isFam(e);
+    mk("e:" + e.id, {type: "entry", id: e.id, name: e.name, fam: rootOf(e)._fam, role: isRecipe(e) ? "recipe" : fam ? "family" : e.role === "variant" ? "variant" : "unit", route: "e/" + e.id,
+      rad: top ? 10 : fam ? 6.5 : e.role === "variant" ? 3.1 : 4.2});
+  }
+  for (const t of D.theory) mk("t:" + t.id, {type: "theory", id: t.id, name: t.name, status: t.status, route: "t/" + t.id, rad: 3.6});
+  dimensions(); plan(); theme(); resize();
+  if (EMBED) document.body.classList.add("embed");
+  $("#views").innerHTML = "<small>View</small>" + Object.keys(VIEWS).map(v => `<a href="#/" data-v="${v}" class="${VIEWS[v].cls}">${VIEWS[v].word}</a>`).join("");
+  $("#views").addEventListener("click", ev => { const a = ev.target.closest("a[data-v]"); if (!a) return; ev.preventDefault(); const c = parseHash(); location.hash = makeHash(c.path, a.dataset.v, a.dataset.v === "path" ? c.at : null); });
+  $("#msg").remove();
+  wire();
+  addEventListener("hashchange", () => route(false));
+  route(false, true);
+}
+
+/* ---------- layout: a radial tree. Every node below a main branch gets its own angular slot (a parent sits in the
+   middle of its children), so a label running outward from any node has a clear corridor. ---------- */
+function layout(spec, minR2) {
+  let s = 0; const GAP = 2, placed = [];
+  const place = (sp, depth, parent) => {
+    sp.n.depth = depth; sp.n.parentV = parent; sp.n.kidsV = sp.ch.map(c => c.n); placed.push(sp);
+    if (depth === 0) { for (const c of sp.ch) { place(c, 1, sp.n); s += GAP; } return; }
+    if (depth === 1) { const s0 = s; if (!sp.ch.length) { sp.slot = s++; } else { for (const c of sp.ch) place(c, 2, sp.n); sp.slot = (s0 + s - 1) / 2; } return; }
+    const half = Math.ceil(sp.ch.length / 2);
+    for (let i = 0; i < half; i++) place(sp.ch[i], depth + 1, sp.n);
+    sp.slot = s++;
+    for (let i = half; i < sp.ch.length; i++) place(sp.ch[i], depth + 1, sp.n);
+  };
+  place(spec, 0, null);
+  const r2 = Math.max(minR2, s * 13.6 / TAU), R = [0, r2 * .235, r2, r2 + 150, r2 + 290, r2 + 420];
+  for (const sp of placed) {
+    const d = sp.n.depth;
+    sp.n.to = {a: d ? -Math.PI / 2 + (sp.slot + .5) / s * TAU : -Math.PI / 2, r: R[d], al: 1};
+    sp.n.lab = d === 0 ? "root" : d === 1 ? "branch" : "radial";
+  }
+  return R;
+}
+function ringOf(keys, r, gapEvery) {     // a plain ring of nodes; gapEvery(i) says where a group starts
+  let s = 0; const slot = [];
+  keys.forEach((k, i) => { if (gapEvery(i)) s += 2; slot.push(s++); });
+  keys.forEach((k, i) => { const n = nk[k]; n.to = {a: -Math.PI / 2 + (slot[i] + 1) / (s + 2) * TAU, r, al: 1}; n.parentV = null; n.kidsV = []; n.depth = 9; n.lab = "quiet"; });
+}
+const theoryOrder = () => { const sec = [...new Set(D.theory.map(t => t.section))]; return D.theory.slice().sort((a, b) => sec.indexOf(a.section) - sec.indexOf(b.section) || "ETP".indexOf(a.status) - "ETP".indexOf(b.status)); };
+const entrySpec = e => ({n: nk["e:" + e.id], ch: (kids[e.id] || []).map(entrySpec)});
+let deviceAngles = null, famSpan = {};
+function angles() { deviceAngles = {}; famSpan = {}; for (const e of D.entries) { const a = nk["e:" + e.id].to.a; deviceAngles[e.id] = a; if (!isFam(e)) { const f = rootOf(e).id, s = famSpan[f] || (famSpan[f] = [a, a]); s[0] = Math.min(s[0], a); s[1] = Math.max(s[1], a); } } }
+
+let radialUp = false;
+function setView(v, first) {
+  stage.classList.toggle("path", v === "path");
+  document.querySelectorAll("#views a").forEach(a => a.classList.toggle("on", a.dataset.v === v));
+  if (v === "path") { view = v; hover = null; H = null; dim = 0; return; }
+  first = !radialUp; radialUp = true; resize();
+  for (const n of N) { n.from = {a: n.cur.a, r: n.cur.r, al: n.cur.al}; n.to = null; n.parentV = null; n.kidsV = []; n.lab = "none"; }
+  const root = nk.root; root.name = VIEWS[v].root; root.col = v === "devices" ? "ink" : VIEWS[v].cls === "s" ? "stage" : VIEWS[v].cls === "g" ? "grade" : "theory";
+  const th = theoryOrder(), devs = D.entries.filter(e => !isFam(e));
+  const belt = R => { beltR = R[2] * .84; ringOf(th.map(t => "t:" + t.id), beltR, i => !i || th[i].section !== th[i - 1].section); };
+  ringR = 0;
+  if (v === "devices") {
+    layoutR = layout({n: root, ch: roots.map(entrySpec)}, 1000); belt(layoutR);
+    angles();
+  } else if (v === "stage" || v === "evidence") {
+    const col = v === "stage" ? "stage" : "grade";
+    const groups = v === "stage"
+      ? (D.stages || []).map(s => [s.id, s.name, "stages/" + s.id]).concat([["several", "Several stages", null], ["throughout", ANY === "Throughout" ? "Throughout the session" : ANY, "stages/throughout"]])
+      : GRADES.map(([g, l]) => [g, l, "evidence/" + g]);
+    const home = e => { if (v === "evidence") return (e.evidence || {}).grade; const st = (e.stages || []).slice().sort((a, b) => sorder[a] - sorder[b]); return !st.length ? "throughout" : st.length > 2 ? "several" : st[0]; };
+    const spec = {n: root, ch: groups.map(([id, name, rt]) => {
+      const mine = devs.filter(e => home(e) === id), g = group(`g:${v}:${id}`, {name, col, route: rt, rad: 10, count: mine.length});
+      return {n: g, ch: roots.filter(f => mine.some(e => rootOf(e) === f)).map(f => {
+        const m = mine.filter(e => rootOf(e) === f);
+        return {n: group(`g:${v}:${id}:${f.id}`, {name: f.name, fam: f._fam, route: "e/" + f.id, rad: 5.5, count: m.length, sub: true}), ch: m.map(e => ({n: nk["e:" + e.id], ch: []}))};
+      })};
+    }).filter(sp => sp.ch.length)};
+    layoutR = layout(spec, 1000); layoutR[2] = layoutR[1] + (layoutR[3] - layoutR[1]) * .52;
+    for (const sp of spec.ch) for (const f of sp.ch) { f.n.to.r = layoutR[2]; }
+    belt([0, 0, layoutR[3]]);
+  } else {
+    const sec = [...new Set(th.map(t => t.section))];
+    layoutR = layout({n: root, ch: sec.map(s => ({n: group("g:sec:" + s, {name: s, col: "theory", route: "theory", rad: 9, count: th.filter(t => t.section === s).length}), ch: th.filter(t => t.section === s).map(t => ({n: nk["t:" + t.id], ch: []}))}))}, 760);
+    if (!deviceAngles) { const keep = N.map(n => [n, n.to, n.parentV, n.kidsV, n.depth, n.lab]); layout({n: mk("tmp", {type: "group"}), ch: roots.map(entrySpec)}, 1000); angles(); for (const [n, to, p, k, d, l] of keep) { n.to = to; n.parentV = p; n.kidsV = k; n.depth = d; n.lab = l; } N.splice(N.indexOf(nk.tmp), 1); delete nk.tmp; }
+    layoutR[1] = layoutR[2] * .2; for (const g of root.kidsV) g.to.r = layoutR[1];
+    ringR = layoutR[2] + 330; beltR = 0;
+    for (const e of devs) { const n = nk["e:" + e.id]; n.to = {a: deviceAngles[e.id], r: ringR, al: 1}; n.lab = "quiet"; n.depth = 9; }
+  }
+  for (const n of N) if (!n.to) n.to = {a: n.cur.a, r: n.cur.al > .01 ? n.cur.r : 0, al: 0};
+  for (const n of N) if (n.from.al < .01 && n.to.al) { n.from.a = n.to.a; n.from.r = first ? 0 : n.to.r * .82; }     // new arrivals grow outward along their own spoke
+  oldLinks = links; links = [];
+  for (const n of N) if (n.to.al && n.parentV) links.push({c: n, p: n.parentV, deep: n.parentV.depth >= 2});
+  let far = 0; for (const n of N) if (n.to.al) far = Math.max(far, n.to.r);
+  extent = far + (v === "theory" ? 70 : 46);
+  const turn = a => ((a + Math.PI / 2) % TAU + TAU) % TAU / TAU;
+  for (const n of N) n.delay = first ? turn(n.to.a) * 520 + Math.min(n.depth, 4) * 150 : (n.to.al && !n.from.al ? 260 : 0) + Math.min(n.depth, 4) * 40;
+  anim = {t0: performance.now(), dur: CALM ? 1 : first ? 1100 : 900, first};
+  view = v; hover = null; refocus();
+  chrome(); fit(first);
+}
+
+/* ---------- what a node connects to ---------- */
+function connect(key) {
+  const n = nk[key]; if (!n || !n.to || !n.to.al) return null;
+  const lv = new Map([[key, 1]]), ln = new Set(), curves = [];
+  for (let c = n; c.parentV; c = c.parentV) { ln.add(c.key); if (!lv.has(c.parentV.key)) lv.set(c.parentV.key, 3); }
+  const down = m => { for (const c of m.kidsV) { ln.add(c.key); if (!lv.has(c.key)) lv.set(c.key, 3); down(c); } }; down(n);
+  const add = (a, b, type, l) => { const B = nk[b]; if (!B || !B.to.al || a === b) return; curves.push({a: nk[a], b: B, type}); if (!lv.has(b) || lv.get(b) > l) lv.set(b, l); };
+  if (n.type === "entry") {
+    const e = by[n.id];
+    if (show.why) for (const w of e.why || []) if (tby[w]) {
+      add(key, "t:" + w, "why", 2);
+      if (show.hop2 && !isFam(e)) for (const x of used[w] || []) if (x !== e.id && !isFam(by[x])) add("t:" + w, "e:" + x, "why2", 4);
+    }
+    if (show.rel) for (const x of rel[e.id] || []) add(key, "e:" + x, "rel", 2);
+    if (show.conf) for (const x of conf[e.id] || []) add(key, "e:" + x, "conf", 2);
+    if (view === "stage") for (const s of e.stages || []) if (n.parentV && n.parentV.parentV && n.parentV.parentV.key !== "g:stage:" + s) add(key, "g:stage:" + s, "stage", 2);
+  } else if (n.type === "theory" && show.why) for (const x of used[n.id] || []) if (!isFam(by[x])) add(key, "e:" + x, "why", 2);
+  return {key, lv, ln, curves, t0: performance.now()};
+}
+function refocus() { const k = hover || selected; if (k && H && H.key === k) return; H = k ? connect(k) : H; if (!k && H) H.gone = true; else if (H) H.gone = false; kick(); }
+
+/* ---------- drawing ---------- */
+function theme() {
+  const el = document.documentElement, night = el.dataset.theme === "dark" || (el.dataset.theme !== "light" && matchMedia("(prefers-color-scheme:dark)").matches);
+  for (const [token, sw] of SWATCH) { const c = sw[night ? "dark" : "light"]; if (typeof c === "string" && /^#[0-9a-f]{3,8}$/i.test(c)) el.style.setProperty("--" + token, c); }
+  const cs = getComputedStyle(el), v = k => cs.getPropertyValue("--" + k).trim();
+  for (const k of ["bg", "panel", "ink", "muted", "line", "accent", "warn", "stage", "grade", "theory", "intent", "family"]) C[k] = v(k);
+  fontUI = v("font"); fontSerif = v("serif");
+  const dark = parseInt(C.bg.slice(1, 3), 16) < 128, ok = window.CSS && CSS.supports && CSS.supports("color", "oklch(0.5 0.1 100)");
+  FAM = Array.from({length: Math.max(1, roots.length)}, (_, i) => { const h = (28 + i * 360 / Math.max(1, roots.length)) % 360; return ok ? `oklch(${dark ? .78 : .53} ${dark ? .105 : .12} ${h.toFixed(1)})` : `hsl(${h.toFixed(0)} ${dark ? 45 : 42}% ${dark ? 70 : 42}%)`; });
+  C.dark = dark;
+}
+const colour = n => n.fam != null ? FAM[n.fam] : C[n.col] || (n.type === "theory" ? C.theory : C.ink);
+function resize() {
+  const w = stage.clientWidth, h = stage.clientHeight; if (!w || !h) return;
+  dpr = Math.min(window.devicePixelRatio || 1, 2);
+  if (W) { T.x += (w - W) / 2; Tt.x += (w - W) / 2; T.y += (h - Hh) / 2; Tt.y += (h - Hh) / 2; }
+  W = w; Hh = h; cv.width = Math.round(w * dpr); cv.height = Math.round(h * dpr);
+  aboutState(); if (atFit) fit(); else { fitSize(); kick(); }
+}
+const PAD = () => W < 700 ? [44, 52] : [14, 84];     // room the cards take at the top and the bottom
+function fitSize() { const [t, b] = PAD(); fitK = Math.max(.02, Math.min(W - 16, Hh - t - b) / (2 * extent)); return [W / 2, t + (Hh - t - b) / 2]; }
+function fit(now) { const [x, y] = fitSize(); Tt.k = fitK; Tt.x = x; Tt.y = y; atFit = true; if (now) Object.assign(T, Tt); kick(); }
+function kick() { if (!raf) raf = requestAnimationFrame(draw); }
+const pol = (a, r) => [Math.cos(a) * r, Math.sin(a) * r];
+function linkPath(l) {
+  const c = l.c, p = l.p, rm = p.cur.r + (c.cur.r - p.cur.r) * .56;
+  ctx.moveTo(p.x, p.y);
+  if (p.cur.r < 1) { ctx.lineTo(c.x, c.y); return; }
+  if (l.deep) { const [qx, qy] = pol(c.cur.a, p.cur.r + (c.cur.r - p.cur.r) * .12); ctx.quadraticCurveTo(qx, qy, c.x, c.y); return; }
+  const [x1, y1] = pol(p.cur.a, rm), [x2, y2] = pol(c.cur.a, rm);
+  ctx.bezierCurveTo(x1, y1, x2, y2, c.x, c.y);
+}
+function curvePath(a, b, grow) {     // a chord bowed toward the centre, drawn from a as far as `grow`
+  const mx = (a.x + b.x) / 2, my = (a.y + b.y) / 2;
+  let d = Math.abs(a.cur.a - b.cur.a) % TAU; if (d > Math.PI) d = TAU - d;
+  const pull = Math.abs(a.cur.r - b.cur.r) > 60 ? .86 - .5 * d / Math.PI : .8 - .68 * d / Math.PI, cx = mx * pull, cy = my * pull;
+  ctx.moveTo(a.x, a.y);
+  if (grow >= 1) { ctx.quadraticCurveTo(cx, cy, b.x, b.y); return; }
+  for (let i = 1; i <= 14; i++) { const t = grow * i / 14, u = 1 - t; ctx.lineTo(u * u * a.x + 2 * u * t * cx + t * t * b.x, u * u * a.y + 2 * u * t * cy + t * t * b.y); }
+}
+function arcText(text, r, a, px, col, alpha) {     // text along a circle, centred on angle a, always the right way up
+  ctx.font = `600 ${px}px ${fontUI}`; const under = Math.sin(a) > 0, sp = px * .14;
+  let w = 0; const ws = []; for (const ch of text) { const m = ctx.measureText(ch).width + sp; ws.push(m); w += m; }
+  let ang = a + (under ? 1 : -1) * w / r / 2; ctx.fillStyle = col; ctx.globalAlpha = alpha; ctx.textAlign = "center"; ctx.textBaseline = "middle";
+  [...text].forEach((ch, i) => { const half = ws[i] / r / 2; ang += under ? -half : half; ctx.save(); ctx.translate(Math.cos(ang) * r, Math.sin(ang) * r); ctx.rotate(ang + (under ? -Math.PI / 2 : Math.PI / 2)); ctx.fillText(ch, 0, 0); ctx.restore(); ang += under ? -half : half; });
+}
+function radial(n, px, weight, col, alpha, halo, text) {
+  text = text || n.name;
+  const a = n.cur.a, flip = Math.cos(a) < 0, off = n.rs / T.k + (n.lab === "branch" ? 9 / T.k : 5);
+  ctx.save(); ctx.translate(n.x, n.y); ctx.rotate(flip ? a + Math.PI : a);
+  ctx.font = `${weight} ${px}px ${n.lab === "branch" ? fontSerif : fontUI}`; ctx.textAlign = flip ? "right" : "left"; ctx.textBaseline = "middle"; ctx.globalAlpha = alpha;
+  if (halo) { ctx.lineWidth = px * .32; ctx.lineJoin = "round"; ctx.strokeStyle = C.bg; ctx.strokeText(text, flip ? -off : off, 0); }
+  ctx.fillStyle = col; ctx.fillText(text, flip ? -off : off, 0); ctx.restore();
+}
+function draw(now) {
+  raf = 0; let busy = false;
+  if (view === "path" || !radialUp) return;
+  if (anim) {
+    let live = false;
+    for (const n of N) {
+      const t = clamp((now - anim.t0 - n.delay) / anim.dur, 0, 1), e = ease(t); if (t < 1) live = true;
+      let da = (n.to.a - n.from.a) % TAU; if (da > Math.PI) da -= TAU; if (da < -Math.PI) da += TAU;
+      n.cur.a = n.from.a + da * e; n.cur.r = n.from.r + (n.to.r - n.from.r) * e; n.cur.al = n.from.al + (n.to.al - n.from.al) * e;
+    }
+    anim.mix = clamp((now - anim.t0) / (anim.dur + 300), 0, 1);
+    if (!live && anim.mix >= 1) { anim = null; oldLinks = []; } else busy = true;
+  }
+  for (const k of ["k", "x", "y"]) { const d = Tt[k] - T[k]; if (Math.abs(d) > (k === "k" ? 1e-4 : .3)) { T[k] += d * (CALM ? 1 : .2); busy = true; } else T[k] = Tt[k]; }
+  const want = H && !H.gone ? 1 : 0;
+  if (dim !== want) { dim += (want - dim) * (CALM ? 1 : .18); if (Math.abs(want - dim) < .01) { dim = want; if (!want) H = null; } busy = true; }
+  const grow = H ? clamp((now - H.t0) / (CALM ? 1 : 420), 0, 1) : 1; if (grow < 1) busy = true;
+  const pingT = ping ? (now - ping) / 1500 : 1; if (pingT < 1) busy = true; else ping = 0;
+
+  const k = T.k, lw = (.75 + .55 * Math.min(k, 1.6)) / k, fade = 1 - dim * (hover ? .82 : .7);
+  ctx.setTransform(dpr, 0, 0, dpr, 0, 0); ctx.clearRect(0, 0, W, Hh);
+  ctx.setTransform(dpr * k, 0, 0, dpr * k, dpr * T.x, dpr * T.y);
+  for (const n of N) { n.x = Math.cos(n.cur.a) * n.cur.r; n.y = Math.sin(n.cur.a) * n.cur.r; n.rs = Math.max(n.rad * k, n.type === "root" ? 5 : n.depth === 1 ? 3.6 : n.sub ? 2.4 : 1.55); }
+  const x0 = -T.x / k, y0 = -T.y / k, x1 = (W - T.x) / k, y1 = (Hh - T.y) / k, seen = (n, m) => n.x > x0 - m && n.x < x1 + m && n.y > y0 - m && n.y < y1 + m;
+  const mix = anim ? anim.mix : 1, inA = anim && !anim.first ? smooth(.45, 1, mix) : anim ? ease(Math.min(1, mix * 1.4)) : 1;
+
+  // guide rings
+  ctx.lineWidth = 1 / k; ctx.strokeStyle = C.line; ctx.globalAlpha = .75 * inA;
+  for (const r of view === "theory" || view === "devices" ? [layoutR[2]] : [layoutR[2], layoutR[3]]) { ctx.beginPath(); ctx.arc(0, 0, r, 0, TAU); ctx.stroke(); }
+  if (beltR || ringR) { ctx.strokeStyle = beltR ? C.theory : C.muted; ctx.globalAlpha = .22 * inA * fade; ctx.setLineDash([2 / k, 7 / k]); ctx.beginPath(); ctx.arc(0, 0, beltR || ringR, 0, TAU); ctx.stroke(); ctx.setLineDash([]); }
+
+  // tree lines, one stroke per colour
+  const strokeSet = (set, alpha, hi) => {
+    const groups = new Map();
+    for (const l of set) { if (hi !== undefined && (H && H.ln.has(l.c.key)) !== hi) continue; const col = colour(l.c); (groups.get(col) || groups.set(col, []).get(col)).push(l); }
+    for (const [col, list] of groups) { ctx.strokeStyle = col; ctx.globalAlpha = alpha; ctx.beginPath(); for (const l of list) linkPath(l); ctx.stroke(); }
+  };
+  ctx.lineWidth = lw; ctx.lineCap = "round";
+  if (anim && !anim.first && oldLinks.length && mix < .3) strokeSet(oldLinks, .34 * (1 - smooth(0, .3, mix)));
+  if (dim > .01 && H) { strokeSet(links, .34 * inA * fade, false); ctx.lineWidth = lw * 1.7; strokeSet(links, (.34 + .5 * dim) * inA, true); }
+  else strokeSet(links, .34 * inA);
+
+  // connection curves
+  if (H && dim > .01) {
+    const pass = (type, col, alpha, width, dash) => {
+      const list = H.curves.filter(c => c.type === type); if (!list.length) return;
+      ctx.strokeStyle = col; ctx.globalAlpha = alpha * dim; ctx.lineWidth = width / k; ctx.setLineDash(dash ? [5 / k, 4 / k] : []);
+      ctx.beginPath(); for (const c of list) curvePath(c.a, c.b, type === "why2" ? clamp(grow * 2 - 1, 0, 1) : clamp(grow * 2, 0, 1)); ctx.stroke(); ctx.setLineDash([]);
+    };
+    const many = H.curves.length;
+    pass("why2", C.theory, many > 260 ? .1 : many > 120 ? .15 : .22, .8);
+    pass("stage", C.stage, .8, 1.5);
+    pass("rel", C.accent, .8, 1.5);
+    pass("conf", C.warn, .9, 1.5, true);
+    pass("why", C.theory, .9, n1(H) === "theory" ? 1.1 : 1.8);
+  }
+
+  // nodes
+  const labA = smooth(.56, .8, k);
+  for (const n of N) {
+    if (n.cur.al < .01 || !seen(n, 30)) continue;
+    const l = H ? H.lv.get(n.key) : 0, col = colour(n), r = n.rs / k;
+    let al = n.cur.al * (l ? 1 : fade);
+    if (n.type === "theory" && n.lab === "quiet") al *= l ? 1 : .62;
+    ctx.globalAlpha = al; ctx.fillStyle = col; ctx.strokeStyle = col; ctx.lineWidth = Math.max(1 / k, r * .42);
+    ctx.beginPath();
+    if (n.role === "recipe") { const q = r * 1.25; ctx.moveTo(n.x, n.y - q); ctx.lineTo(n.x + q, n.y); ctx.lineTo(n.x, n.y + q); ctx.lineTo(n.x - q, n.y); ctx.closePath(); ctx.fill(); }
+    else if (n.role === "variant" || (n.type === "theory" && n.status !== "E") || n.sub) {
+      ctx.arc(n.x, n.y, r * .82, 0, TAU); ctx.fillStyle = C.bg; ctx.fill(); if (n.status === "P") ctx.setLineDash([r * .7, r * .7]); ctx.stroke(); ctx.setLineDash([]); }
+    else { ctx.arc(n.x, n.y, r, 0, TAU); ctx.fill(); if (n.depth <= 1) { ctx.lineWidth = 2.2 / k; ctx.strokeStyle = C.bg; ctx.stroke(); } }
+    if (l === 1 || l === 2) { ctx.globalAlpha = dim * (l === 1 ? .95 : .7); ctx.lineWidth = 1.6 / k; ctx.strokeStyle = l === 1 ? C.ink : col; ctx.beginPath(); ctx.arc(n.x, n.y, r + 3.2 / k, 0, TAU); ctx.stroke(); }
+  }
+  const sel = selected && nk[selected];
+  if (sel && sel.cur.al > .5) {
+    ctx.strokeStyle = C.ink; ctx.lineWidth = 2 / k; ctx.globalAlpha = .9; ctx.beginPath(); ctx.arc(sel.x, sel.y, sel.rs / k + 4.5 / k, 0, TAU); ctx.stroke();
+    if (pingT < 1) for (const o of [0, .33]) { const t = (pingT * 1.6 - o) % 1; if (pingT * 1.6 - o < 0 || pingT * 1.6 - o > 2) continue; ctx.globalAlpha = (1 - t) * .5; ctx.beginPath(); ctx.arc(sel.x, sel.y, sel.rs / k + (6 + t * 34) / k, 0, TAU); ctx.stroke(); }
+  }
+
+  // labels
+  const pending = [];
+  for (const n of N) {
+    if (n.cur.al < .05 || n.lab === "none") continue;
+    const l = H ? H.lv.get(n.key) : 0, on = l === 1 || l === 2, a = n.cur.al * (l ? 1 : fade);
+    if (n.lab === "root") {     // the hub: a disc that fills the first tier, so the main branches start at its rim
+      const hr = hubR() * ease(clamp(n.cur.al, 0, 1)), sub = hubNote(), big = Math.min(hr * .3, 26 / k), small = Math.min(hr * .135, 13 / k);
+      ctx.globalAlpha = n.cur.al; ctx.fillStyle = C.panel; ctx.beginPath(); ctx.arc(0, 0, hr, 0, TAU); ctx.fill(); ctx.strokeStyle = colour(n); ctx.lineWidth = 1.5 / k; ctx.stroke();
+      ctx.textAlign = "center"; ctx.textBaseline = "middle"; ctx.fillStyle = colour(n); ctx.font = `600 ${big}px ${fontSerif}`; const two = small * k > 7.5; ctx.fillText(n.name, 0, two ? -small * .7 : 0);
+      if (two) { ctx.fillStyle = C.muted; ctx.font = `400 ${small}px ${fontUI}`; ctx.fillText(sub, 0, big * .62); }
+      continue; }
+    if (n.lab === "branch") {     // a main branch's name runs out along its trunk; cut it if it would reach the next ring
+      if (!seen(n, 900)) continue;
+      const px = clamp(34 * k, 11, 17) / k, room = Math.floor(((layoutR[2] - n.cur.r) * .94 - 26 / k) / (px * .5));
+      if (room < 5 && n.name.length > room) continue;
+      radial(n, px, 600, C.ink, a, true, n.name.length > room ? n.name.slice(0, Math.max(3, room - 1)).trimEnd() + "\u2026" : n.name); continue; }
+    if (n.lab === "quiet") { if (on) pending.push(n); else if (n.type === "theory" && k > 1.25 && seen(n, 300)) { const s = smooth(1.25, 1.6, k); ctx.save(); const b = n.cur.a, flip = Math.cos(b) < 0; ctx.translate(n.x, n.y); ctx.rotate(flip ? b : b + Math.PI); ctx.font = `400 9.5px ${fontUI}`; ctx.textAlign = flip ? "right" : "left"; ctx.textBaseline = "middle"; ctx.globalAlpha = a * s * .8; ctx.fillStyle = C.theory; ctx.fillText(n.name, flip ? -8 : 8, 0); ctx.restore(); } continue; }
+    if (labA < .6 && on) pending.push(n);
+    if (labA < .02 || !seen(n, 260)) continue;
+    const big = n.sub || n.role === "family";
+    radial(n, 12.5, on || big ? 600 : 400, on || l === 1 ? C.ink : n.role === "variant" && !on ? C.muted : C.ink, a * labA * (n.role === "variant" && !on ? .95 : 1), on);
+  }
+  // family names along the rim, for when the centre is off screen
+  const rim = view === "theory" ? 1 : view === "devices" ? labA : 0;
+  if (rim > .05 && !anim) for (const f of roots) {
+    const sp = famSpan[f.id]; if (!sp || sp[1] === sp[0]) continue;
+    const r = view === "theory" ? ringR + 30 : layoutR[2] - 30, mid = (sp[0] + sp[1]) / 2, span = (sp[1] - sp[0]) * r, big = view === "theory" ? 24 : 15;
+    const px = clamp(span / (f.name.length * .7), 8, Math.max(big, 12.5 / k)); if (px * k < 8.6 || px * f.name.length * .66 > span + 16) continue;
+    const x = Math.cos(mid) * r, y = Math.sin(mid) * r; if (x < x0 - 400 || x > x1 + 400 || y < y0 - 400 || y > y1 + 400) continue;
+    arcText(f.name.toUpperCase(), r, mid, Math.min(px, Math.max(big, 11 / k)), FAM[f._fam], rim * .9 * (H && dim > .5 && !H.lv.has("e:" + f.id) && view !== "theory" ? fade : 1));
+  }
+  // names of the focused node and what it touches, level with the screen, when the tree's own labels are too small
+  ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+  if (pending.length && dim > .05) {
+    pending.sort((p, q) => H.lv.get(p.key) - H.lv.get(q.key) || (p.type === "theory" ? -1 : 1) - (q.type === "theory" ? -1 : 1));
+    const boxes = []; ctx.font = `500 12px ${fontUI}`; ctx.textBaseline = "middle";
+    for (const n of pending.slice(0, 90)) {
+      const sx = n.x * k + T.x, sy = n.y * k + T.y, self = H.lv.get(n.key) === 1; if (sx < -20 || sx > W + 20 || sy < -20 || sy > Hh + 20) continue;
+      if (self) ctx.font = `600 13px ${fontUI}`;
+      const w = ctx.measureText(n.name).width + 12, right = Math.cos(n.cur.a) >= 0 !== (n.type === "theory" && n.lab === "quiet" && view !== "theory"), bx = right ? sx + n.rs + 6 : sx - n.rs - 6 - w, byy = sy + Math.sin(n.cur.a) * 7 - 9;
+      const hit = boxes.some(b => bx < b[0] + b[2] + 2 && bx + w + 2 > b[0] && byy < b[1] + 19 && byy + 19 > b[1]);
+      if (!hit || self) {
+        boxes.push([bx, byy, w]); ctx.globalAlpha = dim * .94; ctx.fillStyle = C.panel; ctx.strokeStyle = self ? C.ink : colour(n); ctx.lineWidth = 1;
+        ctx.beginPath(); if (ctx.roundRect) ctx.roundRect(bx, byy, w, 18, 6); else ctx.rect(bx, byy, w, 18); ctx.fill(); ctx.globalAlpha = dim * (self ? .9 : .55); ctx.stroke();
+        ctx.globalAlpha = dim; ctx.fillStyle = C.ink; ctx.textAlign = "left"; ctx.fillText(n.name, bx + 6, byy + 9.5);
+      }
+      if (self) ctx.font = `500 12px ${fontUI}`;
+    }
+  }
+  ctx.globalAlpha = 1;
+  if (busy) kick();
+}
+const n1 = h => (nk[h.key] || {}).type;
+const hubR = () => Math.max(20, layoutR[1] - 15);
+const hubNote = () => view === "theory" ? D.theory.length + " notes" : D.entries.filter(e => !isFam(e)).length + " devices";
+
+/* ---------- pointer: pan, zoom, hover, click ---------- */
+function pick(sx, sy) {
+  const k = T.k, wx = (sx - T.x) / k, wy = (sy - T.y) / k; let best = null, bd = 1e9;
+  for (const n of N) {
+    if (!n.to || !n.to.al || n.cur.al < .4 || n.type === "root") continue;
+    const dx = (n.x - wx) * k, dy = (n.y - wy) * k, d = dx * dx + dy * dy, reach = Math.max(n.rs + 4, 7);
+    if (d < reach * reach && d < bd) { bd = d; best = n; }
+  }
+  if (best) return best;
+  const labA = smooth(.56, .8, k);
+  for (const n of N) {     // the names are targets too
+    if (!n.to || !n.to.al || n.cur.al < .4) continue;
+    const br = n.lab === "branch"; if (!(br || (n.lab === "radial" && labA > .5))) continue;
+    const px = br ? clamp(34 * k, 11, 17) / k : 12.5, dx = wx - n.x, dy = wy - n.y, ca = Math.cos(n.cur.a), sa = Math.sin(n.cur.a), u = dx * ca + dy * sa, v = -dx * sa + dy * ca;
+    if (u > 0 && Math.abs(v) < px * .62 && u < n.rs / k + 8 + n.name.length * px * .56) return n;
+  }
+  return null;
+}
+function tipFor(n, sx, sy) {
+  if (!n) { tip.classList.remove("on"); return; }
+  let h = "";
+  if (n.type === "entry") {
+    const e = by[n.id], cr = []; for (let c = by[e.parent]; c; c = by[c.parent]) cr.unshift(c.name);
+    const w = (e.why || []).filter(x => tby[x]).length, c = (conf[e.id] || []).length, r = (rel[e.id] || []).length;
+    h = `<div class="c">${esc(cr.join(" / ") || WORDS[isFam(e) ? "family" : "unit"])}</div><b>${esc(e.name)}</b><p>${esc(e.summary)}</p><div class="links">${w ? `<span style="--c:var(--theory)">${w} ${w > 1 ? "theories" : "theory"}</span>` : ""}${c ? `<span style="--c:var(--warn)">${c} easily confused</span>` : ""}${r ? `<span style="--c:var(--accent)">${r} often used with</span>` : ""}</div>`;
+  } else if (n.type === "theory") {
+    const t = tby[n.id], u = (used[t.id] || []).filter(x => !isFam(by[x])).length;
+    h = `<div class="c">${WORDS.theory} / ${esc(t.section)}</div><b>${esc(t.name)}</b><p>${esc(t.summary)}</p><div class="links"><span style="--c:var(--theory)">${esc(STATUS[t.status] || "")}</span>${u ? `<span style="--c:var(--theory)">helps explain ${u} devices</span>` : ""}</div>`;
+  } else h = `<div class="c">${esc(n.parentV && n.parentV.type === "group" ? n.parentV.name : VIEWS[view].root)}</div><b>${esc(n.name)}</b><p class="c">${n.count} ${n.key.startsWith("g:sec") ? "theory notes" : "devices"}</p>`;
+  tip.innerHTML = h; tip.classList.add("on");
+  const tw = tip.offsetWidth, thh = tip.offsetHeight;
+  tip.style.left = clamp(sx + 16 + tw > W ? sx - tw - 14 : sx + 16, 6, Math.max(6, W - tw - 6)) + "px";
+  tip.style.top = clamp(sy + 18 + thh > Hh ? sy - thh - 12 : sy + 18, 6, Math.max(6, Hh - thh - 6)) + "px";
+}
+function zoomAt(sx, sy, f) { const k = clamp(Tt.k * f, fitK * .55, 5), g = k / Tt.k; Tt.x = sx - (sx - Tt.x) * g; Tt.y = sy - (sy - Tt.y) * g; Tt.k = k; atFit = false; kick(); }
+function wire() {
+  const pts = new Map(); let moved = 0, down = null, pinch = 0;
+  const at = ev => { const b = cv.getBoundingClientRect(); return [ev.clientX - b.left, ev.clientY - b.top]; };
+  cv.addEventListener("wheel", ev => { ev.preventDefault(); const [x, y] = at(ev); zoomAt(x, y, Math.exp(-ev.deltaY * (ev.ctrlKey ? .01 : ev.deltaMode ? .05 : .0016))); }, {passive: false});
+  cv.addEventListener("pointerdown", ev => { cv.setPointerCapture(ev.pointerId); pts.set(ev.pointerId, at(ev)); moved = 0; down = at(ev); pinch = 0; $("#hits").classList.remove("open"); });
+  cv.addEventListener("pointermove", ev => {
+    const p = at(ev), was = pts.get(ev.pointerId);
+    if (!was) { if (ev.pointerType === "mouse") { const n = pick(p[0], p[1]), key = n ? n.key : null; cv.classList.toggle("hit", !!n); if (key !== hover) { hover = key; refocus(); } tipFor(n, p[0], p[1]); } return; }
+    pts.set(ev.pointerId, p);
+    if (pts.size === 1) { const dx = p[0] - was[0], dy = p[1] - was[1]; moved += Math.abs(dx) + Math.abs(dy); if (moved > 5) { cv.classList.add("drag"); tipFor(null); atFit = false; T.x = Tt.x += dx; T.y = Tt.y += dy; kick(); } }
+    else if (pts.size === 2) { const [a, b] = [...pts.values()], d = Math.hypot(a[0] - b[0], a[1] - b[1]); if (pinch) zoomAt((a[0] + b[0]) / 2, (a[1] + b[1]) / 2, d / pinch); pinch = d; moved = 99; Object.assign(T, Tt); }
+  });
+  const up = ev => {
+    if (!pts.has(ev.pointerId)) return; pts.delete(ev.pointerId); cv.classList.remove("drag"); pinch = 0;
+    if (moved <= 5 && down && ev.type === "pointerup") { const n = pick(down[0], down[1]); if (n) open(n); else if (Math.hypot(down[0] - T.x, down[1] - T.y) < hubR() * T.k) fit(); else if (ev.pointerType !== "mouse" && hover) { hover = null; refocus(); } }
+  };
+  cv.addEventListener("pointerup", up); cv.addEventListener("pointercancel", up);
+  cv.addEventListener("pointerleave", () => { if (hover) { hover = null; refocus(); } tipFor(null); cv.classList.remove("hit"); });
+  cv.addEventListener("dblclick", ev => { const [x, y] = at(ev); if (!pick(x, y)) zoomAt(x, y, 1.8); });
+  $("#zin").onclick = () => zoomAt(W / 2, Hh / 2, 1.5); $("#zout").onclick = () => zoomAt(W / 2, Hh / 2, 1 / 1.5); $("#zfit").onclick = () => fit();
+  new ResizeObserver(resize).observe(stage);
+  matchMedia("(prefers-color-scheme:dark)").addEventListener("change", () => { theme(); kick(); if (view === "path") renderPath(parseHash().at); });
+  addEventListener("keydown", ev => {
+    if (ev.target.tagName === "INPUT") return;
+    if (ev.key === "/") { ev.preventDefault(); $("#q").focus(); } else if (ev.key === "Escape") go("", view);
+    else if (ev.key === "+" || ev.key === "=") zoomAt(W / 2, Hh / 2, 1.4); else if (ev.key === "-") zoomAt(W / 2, Hh / 2, 1 / 1.4); else if (ev.key === "0") fit();
+    else if (ev.key.startsWith("Arrow")) { const s = 80; Tt.x += ev.key === "ArrowLeft" ? s : ev.key === "ArrowRight" ? -s : 0; Tt.y += ev.key === "ArrowUp" ? s : ev.key === "ArrowDown" ? -s : 0; kick(); }
+  });
+  $("#paneClose").onclick = () => go("", view);
+  $("#legend").addEventListener("change", ev => { const k = ev.target.dataset.k; if (!k) return; show[k] = ev.target.checked; if (k === "why") chrome(); H = null; const f = hover || selected; if (f) { H = connect(f); if (H) H.t0 = 0; } kick(); });
+  $("#about").addEventListener("click", ev => { if (!ev.target.closest(".tog")) return; const shut = !$("#about").classList.contains("shut"); try { localStorage.setItem("tree-about", shut ? "shut" : "open"); } catch (e) {} $("#about").classList.toggle("shut", shut); });
+  // search
+  const q = $("#q"), hits = $("#hits"); let cur = 0, found = [];
+  const idx = D.entries.map(e => ({key: "e:" + e.id, name: norm(e.name), aka: (e.aliases || []).map(norm), text: norm(e.summary), o: e})).concat(D.theory.map(t => ({key: "t:" + t.id, name: norm(t.name), aka: [], text: norm(t.summary), o: t, th: 1})));
+  const paint = () => { hits.innerHTML = found.map((r, i) => `<a href="#/${nk[r.key].route}" data-i="${i}" class="${i === cur ? "cur" : ""}"><b>${esc(r.o.name)}</b>${r.th ? `<i>${WORDS.theory}</i>` : ""}<small>${esc(r.o.summary)}</small></a>`).join("") || `<small style="display:block;padding:8px;color:var(--muted)">Nothing found.</small>`; hits.classList.toggle("open", !!q.value.trim()); };
+  q.addEventListener("input", () => {
+    const s = norm(q.value), words = s.split(" "), out = [];
+    if (s) for (const r of idx) { const sc = r.name === s ? 100 : r.aka.includes(s) ? 90 : r.name.startsWith(s) ? 80 : r.name.includes(s) ? 70 : r.aka.some(a => a.includes(s)) ? 60 : words.every(w => (r.name + " " + r.aka.join(" ") + " " + r.text).includes(w)) ? 20 : 0; if (sc) out.push([sc, r]); }
+    out.sort((a, b) => b[0] - a[0] || a[1].name.localeCompare(b[1].name)); found = out.slice(0, 9).map(x => x[1]); cur = 0; paint();
+  });
+  const choose = r => { hits.classList.remove("open"); q.value = ""; q.blur(); let v = view; if (v !== "path" && !nk[r.key].to.al) v = r.th ? "theory" : "devices"; go(nk[r.key].route, v, true); };
+  q.addEventListener("keydown", ev => { if (ev.key === "ArrowDown" || ev.key === "ArrowUp") { ev.preventDefault(); cur = clamp(cur + (ev.key === "ArrowDown" ? 1 : -1), 0, found.length - 1); paint(); } else if (ev.key === "Enter" && found[cur]) choose(found[cur]); else if (ev.key === "Escape") { hits.classList.remove("open"); q.blur(); } });
+  hits.addEventListener("click", ev => { const a = ev.target.closest("a[data-i]"); if (a) { ev.preventDefault(); choose(found[+a.dataset.i]); } });
+  q.addEventListener("blur", () => setTimeout(() => hits.classList.remove("open"), 180));
+  // the pane's own page: hide the list page's sidebar, and follow the links a reader clicks inside it
+  $("#frame").addEventListener("load", () => { try {
+    const fd = $("#frame").contentDocument, st = fd.createElement("style");
+    st.textContent = "aside,.menu{display:none!important}.app{display:block!important}main{padding:18px 20px 70px!important;max-width:none!important}";
+    fd.head.appendChild(st); frameUp = true; $("#frame").contentWindow.addEventListener("hashchange", () => setTimeout(fromFrame, 0)); setTimeout(fromFrame, 0);
+  } catch (e) {} });
+}
+
+/* ---------- the learning path ----------
+   Which devices come first is decided from the public data only, by one rule (see plan). Nothing here is fitted,
+   counted from scripts, or remembered from them. */
+// Button words and colours come from devices.json's own table of dimensions when the build provides one.
+// Rows are {id, name, one, color, swatch: {light, dark}, none?, ...}: `name` is the word on the button, `color` the name of
+// the CSS token, `swatch` its two values. Until the build provides the table, WORDS and this page's own tokens stand.
+const SWATCH = [];
+let ANY = "Throughout";     // the name for "no typical stage"
+function dimensions() {
+  const dims = (D.meta || {}).dimensions; if (!Array.isArray(dims)) return;
+  const get = id => dims.find(d => d && d.id === id);
+  for (const d of dims) if (d && typeof d.color === "string" && /^[a-z-]+$/.test(d.color) && d.swatch && typeof d.swatch === "object") SWATCH.push([d.color, d.swatch]);
+  for (const k of ["devices", "stage", "evidence", "theory"]) { const d = get(k); if (d && typeof d.name === "string" && d.name) WORDS[k] = VIEWS[k].word = d.name; }
+  const st = get("stage"); if (st && typeof st.none === "string" && st.none) ANY = st.none;
+  const ex = get("examples"); if (ex) { if (typeof ex.one === "string" && ex.one) WORDS.recipe = ex.one; if (typeof ex.name === "string" && ex.name) WORDS.recipes = ex.name; }
+}
+const GRADE_PTS = {"experimental": 3, "clinical-tradition": 2, "rhetorical-tradition": 1, "practitioner-lore": 0, "contested": -1};
+const P = {spine: [], starters: {}, branches: {}, examples: {}, shown: {}};
+let seen = new Set(), lastAt;
+try { seen = new Set(JSON.parse(localStorage.getItem("tree-seen") || "[]")); } catch (e) {}
+function learn(id) { if (seen.has(id)) return; seen.add(id); try { localStorage.setItem("tree-seen", JSON.stringify([...seen])); } catch (e) {} }
+function plan() {
+  // 1. The order of the stops is the session grammar in stages.json: begin at the first stage a file may start with, then keep taking the usual next.
+  const sby = {}, S = D.stages || []; for (const s of S) sby[s.id] = s;
+  for (let s = S.find(x => x.start) || S[0], used = new Set(); s && !used.has(s.id); s = sby[(s.next || []).find(n => sby[n] && !used.has(n))]) { used.add(s.id); P.spine.push(s); }
+  P.spine.push({id: "throughout", name: ANY, any: true, summary: "Devices with no typical stage: they can be used at any point.", next: []});
+  // 2. Starters. A plain device (not a family, a variant or an example) scores, at each stage it is tagged for:
+  //      2 for each example that uses it as a step (at most 6), 4 if it is one of that stage's own methods (a child of the
+  //      induction, deepening or emergence shelf), its evidence grade (experimental 3 ... contested -1), and 2 if this is its
+  //      only stage or 1 if it has two. It is a starter once, at the stage where it scores highest; on a tie, the stage more of its family is tagged for. Each stage shows its top four.
+  //      The coercive-control family is never a starter.
+  const uses = {}; for (const e of D.entries) for (const st of e.steps || []) if (by[st.device]) uses[st.device] = (uses[st.device] || 0) + 1;
+  const fits = (e, id) => id === "throughout" ? !(e.stages || []).length : (e.stages || []).includes(id);
+  const score = (e, id) => { const n = (e.stages || []).length; return 2 * Math.min(uses[e.id] || 0, 3) + (rootOf(e).id === id ? 4 : 0) + (GRADE_PTS[(e.evidence || {}).grade] || 0) + (n === 1 ? 2 : n === 2 ? 1 : 0); };
+  const best = {}, home = {};     // home[family][stage]: how many of the family's entries are tagged for the stage; it settles ties
+  for (const e of D.entries) if (!isFam(e)) for (const x of e.stages || []) { const f = rootOf(e).id; (home[f] = home[f] || {})[x] = (home[f][x] || 0) + 1; }
+  for (const e of D.entries) { if (isFam(e) || isRecipe(e) || e.role === "variant" || rootOf(e).id === "coercive") continue; const hm = home[rootOf(e).id] || {};
+    for (const s of P.spine) if (fits(e, s.id)) { const sc = score(e, s.id) + (hm[s.id] || 0) / 1000; if (!best[e.id] || sc > best[e.id][1]) best[e.id] = [s.id, sc]; } }
+  for (const s of P.spine) {
+    const id = s.id, rank = (a, b) => score(b, id) - score(a, id);
+    const st = P.starters[id] = D.entries.filter(e => best[e.id] && best[e.id][0] === id).sort(rank).slice(0, 4);
+    // 3. Branches: everything else that belongs to the stage (tagged for it and at most one other), by family, the stage's own family first, then the larger ones.
+    const rest = D.entries.filter(e => !isFam(e) && !isRecipe(e) && fits(e, id) && (e.stages || []).length <= 2 && !st.includes(e)).sort(rank);
+    P.branches[id] = roots.map(f => ({f, list: rest.filter(e => rootOf(e) === f)})).filter(b => b.list.length).sort((a, b) => (b.f.id === id) - (a.f.id === id) || b.list.length - a.list.length);
+    P.examples[id] = D.entries.filter(e => isRecipe(e) && fits(e, id) && ((e.stages || []).length <= 2 || rootOf(e).id === id));
+    P.shown[id] = {fams: 3, per: {}};
+  }
+}
+function renderPath(at) {
+  const box = $("#path"); if (!P.spine.some(s => s.id === at)) at = null;
+  const fresh = at !== lastAt, top = fresh ? 0 : box.scrollTop; lastAt = at;
+  const link = (path, a) => makeHash(path, "path", a === undefined ? at : a), stops = P.spine.filter(s => !s.any);
+  const prog = s => { const st = P.starters[s.id]; return st.length ? st.filter(e => seen.has(e.id)).length / st.length : 0; };
+  const due = P.spine.find(s => prog(s) < 1), sel = selected && selected.slice(2);
+  const fc = e => `--fc:${FAM[rootOf(e)._fam]}`;
+  let h = `<div class="in"><h1>Learn it in order</h1><p class="lead">A session has ${stops.length} parts. Open one to see what a writer does there, a few devices at a time. Prefer the whole picture? <a href="${makeHash("", "devices")}">See every device as one tree</a>.</p>
+    <nav class="spine s" aria-label="The parts of a session, in order">${P.spine.map((s, i) => { const p = prog(s); return `<a href="${link("", s.id)}" class="${s.id === at ? "on " : ""}${p >= 1 ? "done " : ""}${!at && s === due ? "next " : ""}${s.any ? "any" : ""}" ${s.id === at ? 'aria-current="step"' : ""}><span class="num" style="--p:${Math.round(p * 100)}">${p >= 1 ? "&#10003;" : s.any ? "+" : i + 1}</span><b>${esc(s.name)}</b><small>${!at && s === due ? (seen.size ? "Next" : "Start here") : ""}</small></a>`; }).join("")}</nav>`;
+  const s = P.spine.find(x => x.id === at);
+  if (!s) h += `<div class="begin"><p>${seen.size ? "Pick up where you left off." : "Begin at the beginning."}</p><a class="btn" href="${link("", (due || P.spine[0]).id)}">${seen.size ? "Continue with" : "Begin with"} ${esc((due || P.spine[0]).name)} &rarr;</a></div>`;
+  else {
+    const i = P.spine.indexOf(s), nx = (s.next || []).filter(n => n === "end" || P.spine.some(x => x.id === n)), nm = n => `<a href="${link("", n)}">${esc(P.spine.find(x => x.id === n).name)}</a>`;
+    const others = nx.slice(1).filter(n => n !== "end").map(nm), orList = others.length > 1 ? others.slice(0, -1).join(", ") + " or " + others[others.length - 1] : others.join("");
+    const flow = s.any ? "" : !nx.length ? "" : nx[0] === "end" ? `A session usually ends here.${orList ? ` It can also go back to ${orList}.` : ""}` : `Usually followed by ${nm(nx[0])}.${orList ? ` It can also lead to ${orList}${nx.includes("end") ? ", or end the session" : ""}.` : nx.includes("end") ? " It can also end the session." : ""}`;
+    const st = P.starters[s.id], firstNew = st.find(e => !seen.has(e.id)), sh = P.shown[s.id], br = P.branches[s.id], ex = P.examples[s.id];
+    const card = (e, j) => `<a class="dcard${seen.has(e.id) ? " seen" : ""}${e === firstNew ? " first" : ""}${e.id === sel ? " on" : ""}" style="${fc(e)};--i:${j}" href="${link("e/" + e.id)}">${e === firstNew ? `<span class="tag">${st.some(x => seen.has(x.id)) ? "Next" : "Start here"}</span>` : ""}<b>${esc(e.name)}</b><small>${esc(e.summary)}</small><span class="meta"><span><i class="dot"></i> ${esc(rootOf(e).name)}</span>${(e.evidence || {}).grade ? `<span class="gr">${esc((GRADES.find(g => g[0] === e.evidence.grade) || [0, e.evidence.grade])[1])}</span>` : ""}</span></a>`;
+    const leaf = (e, cls) => `<a class="leaf ${cls || ""}${seen.has(e.id) ? " seen" : ""}${e.id === sel ? " on" : ""}" style="${fc(e)}" href="${link("e/" + e.id)}"><i class="dot"></i>${esc(e.name)}</a>`;
+    h += `<section class="stop s${fresh ? " fresh" : ""}"><div class="step">${s.any ? "No fixed place" : `Part ${i + 1} of ${stops.length}`}</div><h2>${esc(s.name === "Throughout" ? "Throughout the session" : s.name)}</h2><p class="sum">${esc(s.summary)}</p><p class="flow">${flow}</p>
+      <h3>Start with these</h3><div class="starters">${st.map(card).join("")}</div>`;
+    if (br.length) h += `<h3>Then branch out</h3><p class="hint">More that belongs here, by family. Take them in any order.</p><div class="branches">${br.slice(0, sh.fams).map((b, j) => { const n = sh.per[b.f.id] || 3; return `<div class="branch" style="--fc:${FAM[b.f._fam]};--i:${j + st.length}"><a class="fam" href="${link("e/" + b.f.id)}">${esc(b.f.name)}</a><div class="leaves">${b.list.slice(0, n).map(e => leaf(e)).join("")}${b.list.length > n ? `<button class="more" data-fam="${b.f.id}">+${b.list.length - n} more</button>` : ""}</div></div>`; }).join("")}</div>${br.length > sh.fams ? `<p style="margin:.7em 0 0 27px"><button class="more" data-fams="1">Show ${Math.min(4, br.length - sh.fams)} more ${br.length - sh.fams === 1 ? "family" : "families"}</button></p>` : ""}`;
+    if (ex.length) h += `<h3>${esc(WORDS.recipes)}</h3><p class="hint">Whole routines that put several devices together, step by step.</p><div class="leaves">${ex.map(e => leaf(e, "ex")).join("")}</div>`;
+    const nextStop = P.spine[i + 1], shelf = !s.any;
+    h += `<div class="nextrow">${nextStop ? `<a class="btn${prog(s) >= 1 || !st.length ? "" : " quiet"}" href="${link("", nextStop.id)}">Next: ${esc(nextStop.name)} &rarr;</a>` : `<a class="btn" href="${makeHash("", "devices")}">See every device as one tree &rarr;</a>`}${shelf ? `<a href="${link("stages/" + s.id)}">Read the full page on ${esc(s.name.toLowerCase())}</a>` : ""}<a href="${makeHash("", "stage")}">See the stages as a tree</a></div></section>`;
+  }
+  box.innerHTML = h + "</div>"; box.scrollTop = top;
+}
+$("#path").addEventListener("click", ev => {
+  const a = ev.target.closest("a[href^='#/e/'],a[href^='#/stages/']");
+  if (a && EMBED) { ev.preventDefault(); const r = a.getAttribute("href").slice(2).split("?")[0]; try { if (parent !== window) { parent.location.hash = "#/" + r; return; } } catch (e) {} location.href = LIST + "#/" + r; return; }
+  const b = ev.target.closest("button.more"); if (!b) return; const at = parseHash().at, sh = P.shown[at]; if (!sh) return;
+  if (b.dataset.fams) sh.fams += 4; else sh.per[b.dataset.fam] = (sh.per[b.dataset.fam] || 3) + 6;
+  renderPath(at);
+});
+
+/* ---------- routes, the pane, the words around the tree ---------- */
+let frameUp = false, flyNext = false;
+function aboutState() { let pref = ""; try { pref = localStorage.getItem("tree-about") || ""; } catch (e) {} $("#about").classList.toggle("shut", pref === "shut" || $("#pane").classList.contains("open") || (pref !== "open" && W < 700)); }
+// With nothing said, an empty address opens the learning path and an entry's address opens it in the full tree.
+const usual = path => path ? "devices" : "path";
+function parseHash() {
+  let h = location.hash.replace(/^#\/?/, ""), v = null, at = null; const q = h.indexOf("?");
+  if (q >= 0) { const m = /(?:^|&)by=([a-z]+)/.exec(h.slice(q + 1)), a = /(?:^|&)at=([a-z-]+)/.exec(h.slice(q + 1)); if (m && VIEWS[m[1]]) v = m[1]; if (a) at = a[1]; h = h.slice(0, q); }
+  h = h.replace(/\/+$/, ""); if (!v) v = at ? "path" : usual(h);
+  return {path: h, by: v, at: v === "path" ? at : null};
+}
+const makeHash = (path, v, at) => { const q = []; if (v !== usual(path) && !(v === "path" && at)) q.push("by=" + v); if (v === "path" && at) q.push("at=" + at); return "#/" + path + (q.length ? "?" + q.join("&") : ""); };
+const here = () => view === "path" ? parseHash().at : null;
+function go(path, v, fly) { flyNext = !!fly; const h = makeHash(path, v, v === "path" ? here() : null); if (location.hash === h || (!location.hash && h === "#/")) route(false); else location.hash = h; }
+function open(n) {
+  tipFor(null);
+  if (n.route == null) { hover = n.key; refocus(); return; }
+  if (EMBED && n.route != null) { try { if (parent !== window) { parent.location.hash = "#/" + n.route; return; } } catch (e) {} location.href = LIST + "#/" + n.route; return; }
+  go(n.route, view);
+}
+function keyOf(path) { const p = decodeURIComponent(path).split("/"); if (p[0] === "e") { const id = by[p[1]] ? p[1] : (D.redirects || {})[p[1]]; return id ? "e:" + id : null; } if (p[0] === "t" && tby[p[1]]) return "t:" + p[1]; return null; }
+function fromFrame() {
+  let h; try { h = $("#frame").contentWindow.location.hash.replace(/^#\/?/, "").replace(/\/+$/, ""); } catch (e) { return; }
+  const c = parseHash(); if (!h || h === c.path || !$("#pane").classList.contains("open")) return;
+  if (/^(tag|kind)\//.test(h) && keyOf(c.path)) return;     // a list of entries, not a node: the tree keeps its selection
+  history.replaceState(null, "", makeHash(h, c.by, c.at)); flyNext = true; route(true);
+}
+function route(fromPane, first) {
+  const {path, by: v, at} = parseHash();
+  if (v !== view) setView(v, first);
+  const key = keyOf(path), was = selected; selected = key;
+  if (v === "path") { if (key && key[0] === "e") learn(key.slice(2)); renderPath(at); }
+  if (key !== was) { ping = key ? performance.now() : 0; refocus(); if (!key && !hover && H) H.gone = true; }
+  const n = key && nk[key];
+  if (n && n.to && n.to.al && view !== "path" && (flyNext || first)) {     // bring a node chosen from the search box, a link or the pane into view
+    const x = Math.cos(n.to.a) * n.to.r, y = Math.sin(n.to.a) * n.to.r, sx = x * Tt.k + Tt.x, sy = y * Tt.k + Tt.y;
+    if (sx < 60 || sx > W - 60 || sy < 60 || sy > Hh - 100) { atFit = false; Tt.x = W / 2 - x * Tt.k; Tt.y = Hh / 2 - y * Tt.k; }
+  }
+  flyNext = false;
+  const pane = $("#pane"), openIt = !!path && !EMBED;
+  pane.classList.toggle("open", openIt); aboutState();
+  $("#toList").href = $("#brand").href = LIST + "#/" + path;
+  if (openIt) {
+    $("#paneTitle").textContent = n ? n.name : "";
+    $("#paneOpen").href = LIST + "#/" + path;
+    const f = $("#frame"), url = LIST + "#/" + path;
+    if (!fromPane) { if (!frameUp) { if (f.getAttribute("src") !== url) f.src = url; } else { let cur = ""; try { cur = f.contentWindow.location.hash.replace(/^#\/?/, "").replace(/\/+$/, ""); } catch (e) {} if (cur !== path) f.contentWindow.location.replace(url); } }
+  }
+  document.title = (n ? n.name + " - " : "") + VIEWS[view].title + " - Hypnotic Devices";
+  kick();
+}
+function chrome() {
+  if (view === "path") return;
+  const V = VIEWS[view], counts = {fams: roots.filter(isFam).length, theory: D.theory.length};
+  const devs = D.entries.filter(e => !isFam(e)).length;
+  $("#about").innerHTML = `<h1>${V.title}</h1><p>${V.text(counts)}</p>${V.more ? `<p>${V.more}</p>` : ""}<p class="n">${devs} devices, ${D.theory.length} theory notes. Scroll or pinch to zoom, drag to move. Prefer a list? <a href="${LIST}#/">Open the list view</a>.</p><button class="tog" aria-label="Show or hide this description" title="What is this?"></button>`;
+  aboutState();
+  const dot = (kind, c) => `<svg width="12" height="12" viewBox="0 0 12 12">${kind === "d" ? `<path d="M6 1 11 6 6 11 1 6Z" fill="${c}"/>` : kind === "o" ? `<circle cx="6" cy="6" r="3.6" fill="none" stroke="${c}" stroke-width="1.8"/>` : kind === "p" ? `<circle cx="6" cy="6" r="3.6" fill="none" stroke="${c}" stroke-width="1.8" stroke-dasharray="2 2"/>` : `<circle cx="6" cy="6" r="${kind === "F" ? 5.5 : 4}" fill="${c}"/>`}</svg>`;
+  const line = (c, dash) => `<svg width="22" height="8"><path d="M1 6 Q11 -2 21 6" fill="none" stroke="${c}" stroke-width="1.8" ${dash ? 'stroke-dasharray="4 3"' : ""}/></svg>`;
+  const tg = (k, c, label, dash, cls) => `<label class="${cls || ""}"><input type="checkbox" data-k="${k}" ${show[k] ? "checked" : ""}>${line(c, dash)}${label}</label>`;
+  const nodes = view === "theory"
+    ? `<span class="k">${dot("f", "var(--theory)")}${STATUS.E}</span><span class="k">${dot("o", "var(--theory)")}${STATUS.T}</span><span class="k">${dot("p", "var(--theory)")}${STATUS.P}</span>`
+    : `<span class="k">${dot("F", "var(--muted)")}${view === "devices" ? WORDS.family : VIEWS[view].word}</span><span class="k">${dot("f", "var(--muted)")}${WORDS.unit}</span><span class="k">${dot("o", "var(--muted)")}${WORDS.variant}</span><span class="k">${dot("d", "var(--muted)")}${WORDS.recipe}</span><span class="k">${dot("f", "var(--theory)")}${WORDS.theory}</span>`;
+  const was = $("#legend details");
+  $("#legend").innerHTML = `<details ${(was ? was.open : W >= 700) ? "open" : ""}><summary>Key</summary><div class="row nodes">${nodes}<span class="k">Colour is the family</span></div><div class="row">${tg("why", "var(--theory)", "Why it works")}${tg("hop2", "color-mix(in srgb,var(--theory) 45%,transparent)", "what else that explains", false, show.why ? "" : "off")}${tg("conf", "var(--warn)", "Easily confused with", true)}${tg("rel", "var(--accent)", "Often used with")}</div></details>`;
+}
+</script>
+</body>
+</html>

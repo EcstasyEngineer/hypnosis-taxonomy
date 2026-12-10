@@ -19,15 +19,24 @@ hypnosis, behavior analysis, persuasion research or rhetoric, where there is one
 whatever the theme, and can be pointed at in the wording. Combinations of devices, scenes,
 storylines and themes are deliberately left out.
 
-| kind | meaning |
+| word | meaning |
 |---|---|
-| Family | An umbrella such as Conditioning or Presupposition. Families nest. |
+| Family | A group of devices, such as Conditioning or Presupposition. Families nest. |
 | Device | One thing a writer does. |
 | Variant | A named, narrower form of one device. A yes set is a variant of the compliance ladder. |
-| Recipe | A named, ordered combination of devices, such as the Elman induction. |
-| Structure | A session-scale part or shape: pre-talk, loop, series. |
-| Delivery | A voice or audio choice. Heard, not read. |
-| Theory | Why devices work. Background, not something to label. |
+| Example | A named way of putting several devices together, step by step, such as the Elman induction. |
+| Theory note | Why devices work. Background, not something to label. |
+
+Families, devices, variants and examples are places in one tree. Session structure and delivery are families in it.
+
+## Ways to browse
+
+The site has six buttons, and each is one way into the same entries: **Devices** (the tree of families),
+**Stage** (when in a session), **Intent** (what the writer wants from the listener), **Theory** (explanations
+offered for why devices work), **Evidence** (how well supported a device is, and the tradition it comes from) and
+**Examples** (devices put together). Each has one colour. A pill of that colour on a page is one value of it and
+opens the page listing everything that carries it. The list under the buttons, the lit button and the highlighted
+row always follow the address, so Back and Forward restore them.
 
 ## Evidence grades
 
@@ -42,11 +51,12 @@ about the device. It does not promise that a line will work on a given listener.
 | file | what it is |
 |---|---|
 | `index.html` | The site. No build step, no CDN. |
-
-Every file here is generated from a separate source and overwritten on each release, so changes made directly to this repository do not last. Open an issue instead.
-| `devices.json` | Everything: entries and theory. |
+| `devices.json` | Everything the site draws: entries, theory, intents, stages, which entries are easily confused, and the ways to browse with their words and colours. |
+| `e/`, `t/`, `intent/`, `evidence/`, `origin/`, `stages/` | One plain page per entry, theory note, intent, evidence grade, origin and stage. Its address is the one to share: it previews with that page's own title and description. |
 | `catalog.md`, `catalog.json` | Compact catalog for labeling: id, summary, cues, and how to tell each device from the ones it is confused with. |
 | `book.md` | The whole reference as one long document. |
+
+Every file here is generated from a separate source and overwritten on each release, so changes made directly to this repository do not last. Open an issue instead.
 
 ## Labeling a script
 
