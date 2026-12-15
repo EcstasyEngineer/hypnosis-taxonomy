@@ -2431,73 +2431,6 @@ Devices that set, before and during the session, what the listener expects and h
   - Both when: see `my-friend-john` (written there)
   - Used with: `pre-agreement`, `consent-check`, `content-warning`, `conversational-induction`, `fiction-frame`, `narrative-transportation`, `my-friend-john`, `nested-trance`
 
-## Convincer (`convincer`)
-
-- `convincer` (unit) [needs: the surrounding passage] **Convincer** - Suggest an effect, have the listener check it, and treat the result as proof of trance or of the speaker's influence.
-  - Cues: 'try to ...' after a run of suggestions about the same body part; 'and you can't', 'it won't', 'the harder you try the more'; 'stop trying', 'let it go now', 'back to normal' right after the test; 'that's how you know', 'proof', 'see how deep you are'
-  - Both when: see `deepening` (written there)
-  - Both when: see `ratifying-trance-signs` (written there)
-  - Both when: see `trigger-test` (written there)
-  - Tell apart: see `ratification` (written there)
-  - Used with: `challenge-suggestion`, `complex-equivalence`, `suggestion-compounding`, `deepening-by-linkage`, `trait-generalization`, `ideomotor-induction`, `automaticity-framing`, `ratifying-trance-signs`, `ratification`, `sensation-relabeling`, `suggested-phenomena`, `the-more-the-more`, `trigger-test`, `waking-hypnosis`
-- `eye-catalepsy` (variant, variant of `convincer`) **Eyelid lock** - Suggest the eyelids are so relaxed or stuck that they will not open, then invite the listener to try.
-  - Cues: 'eyelids', 'eyes' with 'glued', 'stuck', 'sealed', 'locked', 'won't open'; 'relax them so much they won't work'; 'test them', 'try to open them' after eye-closure suggestions; 'stop testing', 'stop trying' immediately after
-  - Both when: see `pretend-induction` (written there)
-  - Tell apart: see `conditional-wake` (written there)
-  - Tell apart: see `eye-closure` (written there)
-  - Tell apart: see `eye-roll-induction` (written there)
-  - Used with: `challenge-suggestion`, `eye-closure`, `pretend-induction`, `ratification`, `arm-catalepsy`, `stuck-convincer`
-- `arm-catalepsy` (variant, variant of `convincer`) **Rigid arm** - Suggest an outstretched arm becomes rigid like a bar and will not bend, then invite the listener to try bending it.
-  - Cues: 'arm' with 'stiff', 'rigid', 'steel', 'bar', 'board', 'locked'; 'stretch your arm out', 'make a fist' before the lock; 'try to bend it'; 'let it go loose', 'soft again' afterward
-  - Tell apart: see `arm-levitation` (written there)
-  - Tell apart (`freeze`): rigid arm locks one outstretched arm and tests bending it; freeze locks the whole body ('like a statue', 'every muscle') and tests any movement.
-  - Tell apart: see `physical-deepener` (written there)
-  - Tell apart (`stuck-convincer`): arm catalepsy locks the arm's own joint ('stiff', 'rigid', 'try to bend it'); a stuck convincer fixes a body part to a surface or to another body part ('stuck to', 'glued', 'try to lift it', 'try to pull them apart').
-  - Used with: `challenge-suggestion`, `eye-catalepsy`, `freeze`, `handshake-induction`, `ratification`
-- `stuck-convincer` (variant, variant of `convincer`) **Stuck** - Suggest a hand, foot or the body is stuck to a surface and cannot be lifted, then invite a try.
-  - Cues: 'stuck to', 'glued to', 'stuck fast', 'magnet'; 'hands locked together', 'fingers interlocked and stuck'; 'try to lift', 'try to pull apart', 'try to stand'; 'the glue dissolves', 'unstuck', 'free again'
-  - Both when (`suggestibility-test`): before the induction, framed as an imagination game, a hand or the fingers are suggested stuck together or to a surface and the listener is asked to try to pull them apart; only stuck convincer when the stuck body part and try-it come after trance has begun; only suggestibility test when the pre-induction exercise is not a sticking (lemon, sway, magnet fingers drawing together, pendulum).
-  - Tell apart: see `arm-catalepsy` (written there)
-  - Tell apart: see `magnetic-hands` (written there)
-  - Used with: `challenge-suggestion`, `eye-catalepsy`, `freeze`, `magnetic-hands`, `physical-trigger`, `ratification`
-- `name-amnesia` (variant, variant of `convincer`) **Name amnesia** - Suggest that one familiar item, such as a number or the listener's name, is gone, then ask them to count or say it to find it missing.
-  - Cues: 'forget the number', 'the number ... is gone'; 'you can't remember your name', 'your name slips away'; 'count your fingers', 'tell me your name' right after; 'it comes back now', 'remember it again'
-  - Tell apart: see `losing-numbers` (written there)
-  - Tell apart (`speech-inhibition`): name amnesia says one item (a number, the listener's name) is gone from memory, then has them count or recall to find it missing; speech lock says they cannot speak, or can say only one word, while what they want to say stays known ('try to say your name').
-  - Used with: `amnesia-suggestion`, `challenge-suggestion`, `losing-numbers`, `memory-time`, `ratification`
-- `speech-inhibition` (variant, variant of `convincer`) **Speech lock** - Suggest the listener cannot speak, or can say only one fixed word or phrase, then invite them to try.
-  - Cues: 'can't speak', 'can't say', 'no words come out'; 'the only word you can say is'; 'voice is resting', 'throat is quiet', 'mouth won't open'; 'your voice comes back'
-  - Tell apart (`freeze`): freeze locks the whole body ('every muscle', 'like a statue') and tests a movement; speech lock targets only the voice ('no words come out', 'the only word you can say is') and tests speaking.
-  - Tell apart: see `name-amnesia` (written there)
-  - Tell apart (`skill-capacity-suggestion`): speech inhibition says the listener cannot speak or can say only one word, and invites them to try now ('try to say your name... no words come out'); skill-capacity suggestion changes an ability as a lasting condition with a duration marker ('from now on, thinking gets harder', 'your focus sharpens each day') and no immediate try.
-  - Used with: `challenge-suggestion`, `ratification`, `safeword`
-- `freeze` (variant, variant of `convincer`) **Freeze** - Suggest the whole body is locked in place and cannot move until released, then invite a try.
-  - Cues: 'can't move', 'frozen', 'statue', 'paralysed', 'locked in place'; 'whole body', 'every muscle' with an inability; 'try to move' after a body-wide stillness suggestion; 'free to move again', 'stretch' as a release
-  - Tell apart: see `arm-catalepsy` (written there)
-  - Tell apart: see `heaviness-lightness` (written there)
-  - Tell apart: see `speech-inhibition` (written there)
-  - Used with: `body-dissociation`, `body-control`, `arm-catalepsy`, `safeword`, `stuck-convincer`, `trigger-installation`
-- `suggestibility-test` (variant, variant of `convincer`) [needs: the surrounding passage] **Suggestibility test** - Before the induction, run a short imagination exercise that produces a small automatic response the listener can notice.
-  - Cues: 'imagine a lemon', 'bite into it'; 'fingers' with 'magnets', 'pulling together'; 'sway', 'falling backward', 'pendulum'; 'this is just a test of imagination', 'before we begin'
-  - Both when: see `magnetic-hands` (written there)
-  - Both when: see `stuck-convincer` (written there)
-  - Both when: see `waking-hypnosis` (written there)
-  - Tell apart: see `expectation-setting` (written there)
-  - Tell apart: see `ideomotor-induction` (written there)
-  - Tell apart: see `pendulum-fixation` (written there)
-  - Used with: `expectation-setting`, `ideomotor-signal`, `magnetic-hands`, `ratification`, `waking-hypnosis`
-- `heavy-light-arms` (variant, variant of `suggestibility-test`) **Book and balloon** - Have both arms out, suggest one carries a heavy weight and the other is lifted by a balloon, then let the listener open their eyes to see the gap.
-  - Cues: 'one arm' / 'the other arm' with 'heavy' and 'light' in alternation; 'book', 'bucket', 'dictionary', 'weight' paired with 'balloon', 'helium'; 'open your eyes and look at your hands'; 'notice the distance between them'
-  - Both when: see `arm-levitation` (written there)
-  - Tell apart: see `heaviness-lightness` (written there)
-  - Used with: `apposition-of-opposites`, `guided-imagery`, `spatial-confusion`, `ratification`
-- `post-session-proof` (variant, variant of `convincer`) [needs: the surrounding passage] **After-the-fact proof** - After waking, point the listener to evidence that something happened: more time gone than it felt like, a lingering heaviness, parts they cannot recall.
-  - Cues: 'check the time', 'look at the clock'; 'longer than it felt', 'where did the time go'; 'still a little heavy', 'lingering' after the count-up; 'try to remember' after waking
-  - Both when (`amnesia-on-waking`): forgetting is suggested at the wake and, once the listener is awake, the script points to the gaps as evidence ('try to remember ...', 'where did the time go?'); only amnesia on waking when forgetting is suggested and nothing is checked after waking; only post-session proof when the after-wake check is the clock, a lingering heaviness or another sign, with no forgetting suggested.
-  - Tell apart: see `self-perception-proof` (written there)
-  - Tell apart: see `time-distortion` (written there)
-  - Used with: `presupposed-completion`, `amnesia-on-waking`, `count-up-emergence`, `emergence`, `ratification`, `time-distortion`, `time-in-trance`
-
 ## Suggested phenomena (`suggested-phenomena`)
 
 Experiences a script suggests the listener will have without making them happen: a sensation, a perception, a movement, a built response.
@@ -2568,6 +2501,70 @@ Experiences a script suggests the listener will have without making them happen:
   - Both when: see `suggested-sensation` (written there)
   - Both when (`tease-and-denial`): an arousal build is taken to the edge and stopped ('not yet', 'hold it there') one or more times before a final word releases it; only hands-free orgasm when the build runs straight to its release cue with no stops; only tease and denial when the build is stopped and restarted without any release, or the wanted thing is not a hands-free peak.
   - Used with: `countdown-finale`, `countdown-structure`, `suggested-sensation`, `tease-and-denial`, `the-more-the-more`, `trigger-word`
+- `convincer` (unit) [needs: the surrounding passage] **Convincer** - Suggest an effect, have the listener check it, and treat the result as proof of trance or of the speaker's influence.
+  - Cues: 'try to ...' after a run of suggestions about the same body part; 'and you can't', 'it won't', 'the harder you try the more'; 'stop trying', 'let it go now', 'back to normal' right after the test; 'that's how you know', 'proof', 'see how deep you are'
+  - Both when: see `deepening` (written there)
+  - Both when: see `ratifying-trance-signs` (written there)
+  - Both when: see `trigger-test` (written there)
+  - Tell apart: see `ratification` (written there)
+  - Used with: `challenge-suggestion`, `complex-equivalence`, `suggestion-compounding`, `deepening-by-linkage`, `trait-generalization`, `ideomotor-induction`, `automaticity-framing`, `ratifying-trance-signs`, `ratification`, `sensation-relabeling`, `the-more-the-more`, `trigger-test`, `waking-hypnosis`
+- `eye-catalepsy` (variant, variant of `convincer`) **Eyelid lock** - Suggest the eyelids are so relaxed or stuck that they will not open, then invite the listener to try.
+  - Cues: 'eyelids', 'eyes' with 'glued', 'stuck', 'sealed', 'locked', 'won't open'; 'relax them so much they won't work'; 'test them', 'try to open them' after eye-closure suggestions; 'stop testing', 'stop trying' immediately after
+  - Both when: see `pretend-induction` (written there)
+  - Tell apart: see `conditional-wake` (written there)
+  - Tell apart: see `eye-closure` (written there)
+  - Tell apart: see `eye-roll-induction` (written there)
+  - Used with: `challenge-suggestion`, `eye-closure`, `pretend-induction`, `ratification`, `arm-catalepsy`, `stuck-convincer`
+- `arm-catalepsy` (variant, variant of `convincer`) **Rigid arm** - Suggest an outstretched arm becomes rigid like a bar and will not bend, then invite the listener to try bending it.
+  - Cues: 'arm' with 'stiff', 'rigid', 'steel', 'bar', 'board', 'locked'; 'stretch your arm out', 'make a fist' before the lock; 'try to bend it'; 'let it go loose', 'soft again' afterward
+  - Tell apart: see `arm-levitation` (written there)
+  - Tell apart (`freeze`): rigid arm locks one outstretched arm and tests bending it; freeze locks the whole body ('like a statue', 'every muscle') and tests any movement.
+  - Tell apart: see `physical-deepener` (written there)
+  - Tell apart (`stuck-convincer`): arm catalepsy locks the arm's own joint ('stiff', 'rigid', 'try to bend it'); a stuck convincer fixes a body part to a surface or to another body part ('stuck to', 'glued', 'try to lift it', 'try to pull them apart').
+  - Used with: `challenge-suggestion`, `eye-catalepsy`, `freeze`, `handshake-induction`, `ratification`
+- `stuck-convincer` (variant, variant of `convincer`) **Stuck** - Suggest a hand, foot or the body is stuck to a surface and cannot be lifted, then invite a try.
+  - Cues: 'stuck to', 'glued to', 'stuck fast', 'magnet'; 'hands locked together', 'fingers interlocked and stuck'; 'try to lift', 'try to pull apart', 'try to stand'; 'the glue dissolves', 'unstuck', 'free again'
+  - Both when (`suggestibility-test`): before the induction, framed as an imagination game, a hand or the fingers are suggested stuck together or to a surface and the listener is asked to try to pull them apart; only stuck convincer when the stuck body part and try-it come after trance has begun; only suggestibility test when the pre-induction exercise is not a sticking (lemon, sway, magnet fingers drawing together, pendulum).
+  - Tell apart: see `arm-catalepsy` (written there)
+  - Tell apart: see `magnetic-hands` (written there)
+  - Used with: `challenge-suggestion`, `eye-catalepsy`, `freeze`, `magnetic-hands`, `physical-trigger`, `ratification`
+- `name-amnesia` (variant, variant of `convincer`) **Name amnesia** - Suggest that one familiar item, such as a number or the listener's name, is gone, then ask them to count or say it to find it missing.
+  - Cues: 'forget the number', 'the number ... is gone'; 'you can't remember your name', 'your name slips away'; 'count your fingers', 'tell me your name' right after; 'it comes back now', 'remember it again'
+  - Tell apart: see `losing-numbers` (written there)
+  - Tell apart (`speech-inhibition`): name amnesia says one item (a number, the listener's name) is gone from memory, then has them count or recall to find it missing; speech lock says they cannot speak, or can say only one word, while what they want to say stays known ('try to say your name').
+  - Used with: `amnesia-suggestion`, `challenge-suggestion`, `losing-numbers`, `memory-time`, `ratification`
+- `speech-inhibition` (variant, variant of `convincer`) **Speech lock** - Suggest the listener cannot speak, or can say only one fixed word or phrase, then invite them to try.
+  - Cues: 'can't speak', 'can't say', 'no words come out'; 'the only word you can say is'; 'voice is resting', 'throat is quiet', 'mouth won't open'; 'your voice comes back'
+  - Tell apart (`freeze`): freeze locks the whole body ('every muscle', 'like a statue') and tests a movement; speech lock targets only the voice ('no words come out', 'the only word you can say is') and tests speaking.
+  - Tell apart: see `name-amnesia` (written there)
+  - Tell apart (`skill-capacity-suggestion`): speech inhibition says the listener cannot speak or can say only one word, and invites them to try now ('try to say your name... no words come out'); skill-capacity suggestion changes an ability as a lasting condition with a duration marker ('from now on, thinking gets harder', 'your focus sharpens each day') and no immediate try.
+  - Used with: `challenge-suggestion`, `ratification`, `safeword`
+- `freeze` (variant, variant of `convincer`) **Freeze** - Suggest the whole body is locked in place and cannot move until released, then invite a try.
+  - Cues: 'can't move', 'frozen', 'statue', 'paralysed', 'locked in place'; 'whole body', 'every muscle' with an inability; 'try to move' after a body-wide stillness suggestion; 'free to move again', 'stretch' as a release
+  - Tell apart: see `arm-catalepsy` (written there)
+  - Tell apart: see `heaviness-lightness` (written there)
+  - Tell apart: see `speech-inhibition` (written there)
+  - Used with: `body-dissociation`, `body-control`, `arm-catalepsy`, `safeword`, `stuck-convincer`, `trigger-installation`
+- `suggestibility-test` (variant, variant of `convincer`) [needs: the surrounding passage] **Suggestibility test** - Before the induction, run a short imagination exercise that produces a small automatic response the listener can notice.
+  - Cues: 'imagine a lemon', 'bite into it'; 'fingers' with 'magnets', 'pulling together'; 'sway', 'falling backward', 'pendulum'; 'this is just a test of imagination', 'before we begin'
+  - Both when: see `magnetic-hands` (written there)
+  - Both when: see `stuck-convincer` (written there)
+  - Both when: see `waking-hypnosis` (written there)
+  - Tell apart: see `expectation-setting` (written there)
+  - Tell apart: see `ideomotor-induction` (written there)
+  - Tell apart: see `pendulum-fixation` (written there)
+  - Used with: `expectation-setting`, `ideomotor-signal`, `magnetic-hands`, `ratification`, `waking-hypnosis`
+- `heavy-light-arms` (variant, variant of `suggestibility-test`) **Book and balloon** - Have both arms out, suggest one carries a heavy weight and the other is lifted by a balloon, then let the listener open their eyes to see the gap.
+  - Cues: 'one arm' / 'the other arm' with 'heavy' and 'light' in alternation; 'book', 'bucket', 'dictionary', 'weight' paired with 'balloon', 'helium'; 'open your eyes and look at your hands'; 'notice the distance between them'
+  - Both when: see `arm-levitation` (written there)
+  - Tell apart: see `heaviness-lightness` (written there)
+  - Used with: `apposition-of-opposites`, `guided-imagery`, `spatial-confusion`, `ratification`
+- `post-session-proof` (variant, variant of `convincer`) [needs: the surrounding passage] **After-the-fact proof** - After waking, point the listener to evidence that something happened: more time gone than it felt like, a lingering heaviness, parts they cannot recall.
+  - Cues: 'check the time', 'look at the clock'; 'longer than it felt', 'where did the time go'; 'still a little heavy', 'lingering' after the count-up; 'try to remember' after waking
+  - Both when (`amnesia-on-waking`): forgetting is suggested at the wake and, once the listener is awake, the script points to the gaps as evidence ('try to remember ...', 'where did the time go?'); only amnesia on waking when forgetting is suggested and nothing is checked after waking; only post-session proof when the after-wake check is the clock, a lingering heaviness or another sign, with no forgetting suggested.
+  - Tell apart: see `self-perception-proof` (written there)
+  - Tell apart: see `time-distortion` (written there)
+  - Used with: `presupposed-completion`, `amnesia-on-waking`, `count-up-emergence`, `emergence`, `ratification`, `time-distortion`, `time-in-trance`
 
 ## Memory and time (`memory-time`)
 

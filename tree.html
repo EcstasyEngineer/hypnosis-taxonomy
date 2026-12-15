@@ -234,7 +234,8 @@ const CALM = matchMedia("(prefers-reduced-motion:reduce)").matches;
 const WORDS = {devices: "Devices", stage: "Stage", evidence: "Evidence", theory: "Theory",
   family: "Family", unit: "Device", variant: "Variant", recipe: "Example", recipes: "Examples", path: "Start here"};     // readers see a recipe as an Example
 const STATUS = {E: "Empirical construct", T: "Theoretical framework", P: "Practitioner vocabulary"};
-const GRADES = [["experimental", "Experimental"], ["clinical-tradition", "Clinical tradition"], ["rhetorical-tradition", "Rhetorical tradition"], ["practitioner-lore", "Practitioner lore"], ["contested", "Contested"]];
+// The evidence grades, best first (dimensions.json, the evidence row); init() replaces the names with devices.json's.
+let GRADES = [["replicated", "Replicated"], ["adjacent", "Adjacent research"], ["untested", "Plausible, untested"], ["lore", "Practitioner lore"], ["contradicted", "Contradicted"], ["unknown", "Unknown"]];
 const VIEWS = {
   path: {word: WORDS.path, cls: "a", root: "", title: "Learn it in order"},
   devices: {word: WORDS.devices, cls: "f", root: "Devices", title: "The device tree",
@@ -586,7 +587,7 @@ function draw(now) {
 }
 const n1 = h => (nk[h.key] || {}).type;
 const hubR = () => Math.max(20, layoutR[1] - 15);
-const hubNote = () => view === "theory" ? D.theory.length + " notes" : D.entries.filter(e => !isFam(e)).length + " devices";
+const hubNote = () => view === "theory" ? D.theory.length + " notes" : D.entries.filter(e => e.labelable).length + " devices";   // meta.counts.labelable
 
 /* ---------- pointer: pan, zoom, hover, click ---------- */
 function pick(sx, sy) {
@@ -689,9 +690,10 @@ function dimensions() {
   for (const d of dims) if (d && typeof d.color === "string" && /^[a-z-]+$/.test(d.color) && d.swatch && typeof d.swatch === "object") SWATCH.push([d.color, d.swatch]);
   for (const k of ["devices", "stage", "evidence", "theory"]) { const d = get(k); if (d && typeof d.name === "string" && d.name) WORDS[k] = VIEWS[k].word = d.name; }
   const st = get("stage"); if (st && typeof st.none === "string" && st.none) ANY = st.none;
+  const ev = get("evidence"); if (ev && Array.isArray(ev.values)) GRADES = ev.values.filter(v => v && typeof v.id === "string").map(v => [v.id, String(v.name || v.id)]);
   const ex = get("examples"); if (ex) { if (typeof ex.one === "string" && ex.one) WORDS.recipe = ex.one; if (typeof ex.name === "string" && ex.name) WORDS.recipes = ex.name; }
 }
-const GRADE_PTS = {"experimental": 3, "clinical-tradition": 2, "rhetorical-tradition": 1, "practitioner-lore": 0, "contested": -1};
+const GRADE_PTS = {"replicated": 3, "adjacent": 2, "untested": 1, "lore": 0, "unknown": 0, "contradicted": -1};
 const P = {spine: [], starters: {}, branches: {}, examples: {}, shown: {}};
 let seen = new Set(), lastAt;
 try { seen = new Set(JSON.parse(localStorage.getItem("tree-seen") || "[]")); } catch (e) {}
@@ -703,7 +705,7 @@ function plan() {
   P.spine.push({id: "throughout", name: ANY, any: true, summary: "Devices with no typical stage: they can be used at any point.", next: []});
   // 2. Starters. A plain device (not a family, a variant or an example) scores, at each stage it is tagged for:
   //      2 for each example that uses it as a step (at most 6), 4 if it is one of that stage's own methods (a child of the
-  //      induction, deepening or emergence shelf), its evidence grade (experimental 3 ... contested -1), and 2 if this is its
+  //      induction, deepening or emergence shelf), its evidence grade (replicated 3 ... contradicted -1), and 2 if this is its
   //      only stage or 1 if it has two. It is a starter once, at the stage where it scores highest; on a tie, the stage more of its family is tagged for. Each stage shows its top four.
   //      The coercive-control family is never a starter.
   const uses = {}; for (const e of D.entries) for (const st of e.steps || []) if (by[st.device]) uses[st.device] = (uses[st.device] || 0) + 1;
@@ -812,7 +814,7 @@ function route(fromPane, first) {
 function chrome() {
   if (view === "path") return;
   const V = VIEWS[view], counts = {fams: roots.filter(isFam).length, theory: D.theory.length};
-  const devs = D.entries.filter(e => !isFam(e)).length;
+  const devs = D.entries.filter(e => e.labelable).length;   // meta.counts.labelable: devices and variants, not examples
   $("#about").innerHTML = `<h1>${V.title}</h1><p>${V.text(counts)}</p>${V.more ? `<p>${V.more}</p>` : ""}<p class="n">${devs} devices, ${D.theory.length} theory notes. Scroll or pinch to zoom, drag to move. Prefer a list? <a href="${LIST}#/">Open the list view</a>.</p><button class="tog" aria-label="Show or hide this description" title="What is this?"></button>`;
   aboutState();
   const dot = (kind, c) => `<svg width="12" height="12" viewBox="0 0 12 12">${kind === "d" ? `<path d="M6 1 11 6 6 11 1 6Z" fill="${c}"/>` : kind === "o" ? `<circle cx="6" cy="6" r="3.6" fill="none" stroke="${c}" stroke-width="1.8"/>` : kind === "p" ? `<circle cx="6" cy="6" r="3.6" fill="none" stroke="${c}" stroke-width="1.8" stroke-dasharray="2 2"/>` : `<circle cx="6" cy="6" r="${kind === "F" ? 5.5 : 4}" fill="${c}"/>`}</svg>`;
@@ -822,7 +824,7 @@ function chrome() {
     ? `<span class="k">${dot("f", "var(--theory)")}${STATUS.E}</span><span class="k">${dot("o", "var(--theory)")}${STATUS.T}</span><span class="k">${dot("p", "var(--theory)")}${STATUS.P}</span>`
     : `<span class="k">${dot("F", "var(--muted)")}${view === "devices" ? WORDS.family : VIEWS[view].word}</span><span class="k">${dot("f", "var(--muted)")}${WORDS.unit}</span><span class="k">${dot("o", "var(--muted)")}${WORDS.variant}</span><span class="k">${dot("d", "var(--muted)")}${WORDS.recipe}</span><span class="k">${dot("f", "var(--theory)")}${WORDS.theory}</span>`;
   const was = $("#legend details");
-  $("#legend").innerHTML = `<details ${(was ? was.open : W >= 700) ? "open" : ""}><summary>Key</summary><div class="row nodes">${nodes}<span class="k">Colour is the family</span></div><div class="row">${tg("why", "var(--theory)", "Why it works")}${tg("hop2", "color-mix(in srgb,var(--theory) 45%,transparent)", "what else that explains", false, show.why ? "" : "off")}${tg("conf", "var(--warn)", "Easily confused with", true)}${tg("rel", "var(--accent)", "Often used with")}</div></details>`;
+  $("#legend").innerHTML = `<details ${(was ? was.open : W >= 700) ? "open" : ""}><summary>Key</summary><div class="row nodes">${nodes}<span class="k">Colour is the family</span></div><div class="row">${tg("why", "var(--theory)", "Explanation offered")}${tg("hop2", "color-mix(in srgb,var(--theory) 45%,transparent)", "what else that explains", false, show.why ? "" : "off")}${tg("conf", "var(--warn)", "Easily confused with", true)}${tg("rel", "var(--accent)", "Often used with")}</div></details>`;
 }
 </script>
 </body>

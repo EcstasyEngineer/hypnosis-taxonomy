@@ -3,10 +3,10 @@
 [Browse the reference](https://ecstasyengineer.github.io/hypnosis-taxonomy/)
 
 An encyclopedia of hypnotic and rhetorical devices: the things a writer can do in a script.
-Each entry says what the device is, how to write it, how to recognize it in a text, what
+Each entry says what the device is, how to write it, how to recognize it in a script, what
 it is most often confused with, and how well supported it is.
 
-It is built for three readers:
+It is built for three readers, and every device page in the app has three reading levels (plain, practitioner, research):
 
 - **Script writers** who want to know what their options are at each point in a session.
 - **Hypnosis practitioners** who want plain names and honest evidence notes.
@@ -16,7 +16,8 @@ It is built for three readers:
 
 A device is listed only if it is one move, has a plain name (the one already used in
 hypnosis, behavior analysis, persuasion research or rhetoric, where there is one), works
-whatever the theme, and can be pointed at in the wording. Combinations of devices, scenes,
+whatever the theme, and can be pointed at in the script: in its wording, or, for the delivery family
+(voice and production), in the recording, which a transcript shows only as a stage direction. Combinations of devices, scenes,
 storylines and themes are deliberately left out.
 
 | word | meaning |
@@ -40,11 +41,22 @@ row always follow the address, so Back and Forward restore them.
 
 ## Evidence grades
 
-`experimental` (the effect has controlled studies), `clinical-tradition` (standard in
-clinical hypnosis texts), `practitioner-lore` (taught in NLP, stage or community practice
-without independent validation), `rhetorical-tradition` (a classical figure of style),
-`contested` (studied, with mixed or failed replication). A grade describes what is known
-about the device. It does not promise that a line will work on a given listener.
+Each device has one grade for one question: does this device produce the response it aims at? From best supported:
+`replicated` (independent controlled studies show the device's own effect), `adjacent` (studies show a closely related
+effect; the device is an extrapolation), `untested` (plausible but untested: the phenomenon it relies on is established),
+`lore` (practitioner claim only), `contradicted` (controlled tests failed). `unknown` is outside the order. The rule
+for each is on the About page. Two other questions are kept apart from the grade: whether a phenomenon exists (on its
+theory note) and whether it is why a given device works (`why_evidence` in `devices.json`). Origin is provenance only.
+Every grade was reviewed by hand against looked-up sources: `evidence.sources` (the ones shown), `evidence.tests` (every
+controlled test of the claim found, with its group and result) and `evidence.searched` (the searches run). Every
+device-to-theory link has a record; one with no mechanism study takes its grade from a fixed rule (About page). A grade describes what is known about the device. It does
+not promise that a line will work on a given listener.
+
+## Counts
+
+`devices.json` `meta.counts` names every population the site counts: `labelable` (devices and variants, what a label
+may name), `devices`, `variants`, `examples`, `families` and `entries` (every node in the tree). Each entry carries
+`labelable` (true or false); examples are found from their steps and never labelled.
 
 ## Files
 
