@@ -35,9 +35,9 @@
    "line_start": 2,
    "line_end": 2,
    "quote": "and you can begin to relax.",
-   "device": "direct-suggestion",
+   "device": "compound-suggestion",
    "confidence": "high",
-   "cue": "a suggestion led into by the verifiable statements before it"
+   "cue": "'and' joins a suggestion to statements the listener can check"
   },
   {
    "line_start": 2,
