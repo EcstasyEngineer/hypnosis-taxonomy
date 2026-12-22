@@ -4,7 +4,7 @@ const Search = (() => {
   const norm = s => String(s || "").toLowerCase().replace(/['’]/g, "").replace(/[^a-z0-9]+/g, " ").trim();
   const stem = w => w.length < 4 ? w : w.replace(/(sses|shes|ches)$/, m => m.slice(0, -2)).replace(/(..)ies$/, "$1y").replace(/([^siu])s$/, "$1");
   const toks = s => norm(s).split(" ").filter(Boolean).map(stem);
-  const STOP = new Set("a an and the of to in on for is are am was be do does did how what why when which who can could would should will if i im ive you me us them someone my your with make want listener something it its that this there have has had get got mean actually even just really u ur we our their they please also any very somebody being".split(" ").map(stem));
+  const STOP = new Set("a an and the of to in on for is are am was be do does did how what why when which who can could would should will if i im ive you me us them someone my your with make want listener something it its that this there have has had get got mean actually even just really u ur we our their they please also any very somebody being she he her him his".split(" ").map(stem));
   const pad = s => " " + toks(s).join(" ") + " ";
   const joined = s => norm(s).replace(/ /g, "");   // "safe word" and "safeword" are one thing
   const rec = (href, dim, o, aka, text, more) => {   // everything a query is held against, prepared once
@@ -20,9 +20,11 @@ const Search = (() => {
   };
   function rank(idx, raw, sure = true) {   // sure: the whole index is here, so a word nobody uses may be called a slip
     const all = toks(raw), whole = joined(raw), typed = norm(raw); if (!all.length) return [];
+    const two = typed.match(/^(?:.* )?differences? between (?:an? |the )?(.+) and (?:an? |the )?(.+)$|^(.+) (?:vs|versus) (.+)$/), side = two && !idx.some(r => r.plain.includes(typed)) ? two.slice(1).filter(Boolean).map(s => rank(idx, s, sure).slice(0, 30)) : [];
+    if (side.length && side.every(l => l.length)) return Object.assign(side[0].flatMap((h, i) => [h, side[1][i]]).filter((h, i, l) => h && l.findIndex(o => o && o[1] === h[1]) === i), {guess: "", partial: false});   // a comparison: the pages of each side, in turn
     const open = !/\s$/.test(raw), q = all.join(" "), ws = all.filter(w => !STOP.has(w)), words = ws.length ? ws : all;
     // "What does X mean?" and "Does X work?" should find X before a longer question that happens to mention it.
-    const last = words[words.length - 1], phrase = " " + words.join(" ") + " ", topic = phrase.replace(/ (work|real) $/, " ");
+    const last = words[words.length - 1], phrase = " " + words.join(" ") + " ", topic = phrase.replace(/ (keep )?(work|working|real) $/, " "), ing = words.length === 1 && last.length === 3 && new RegExp(` ${last}${last.slice(-1)}?(ed|ing) `);
     const has = (hay, w) => hay.includes(" " + w + (open && w === last && w.length > 1 ? "" : " "));   // the word being typed matches as a prefix
     const tier = r => {
       const every = hay => words.every(w => has(hay, w)), an = r.names;
@@ -33,6 +35,7 @@ const Search = (() => {
       if (r.name.startsWith(" " + q + (open ? "" : " "))) return 80;
       if (r.name.includes(" " + q + " ")) return 70;
       if (r.name === phrase) return 65;
+      if (ing && ing.test(an)) return 61;   // three letters start many words: "beg" is begging before it is "beginning"
       if (every(r.name)) return 60;
       if (r.aka.includes(phrase)) return 55;
       if (topic !== phrase && topic !== " " && (r.name.includes(topic) || r.aka.includes(topic))) return 52;

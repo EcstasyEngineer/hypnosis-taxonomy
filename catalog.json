@@ -1291,6 +1291,43 @@
   "detectable_from": "passage"
  },
  {
+  "id": "covert-induction",
+  "kind": "unit",
+  "role": "unit",
+  "labelable": true,
+  "parent": "induction",
+  "label_parent": null,
+  "name": "Covert induction",
+  "aliases": [
+   "disguised induction",
+   "stealth induction",
+   "unannounced induction"
+  ],
+  "summary": "Present the agreed induction as another activity, such as a bedtime story or a sound check.",
+  "cues": [
+   "[both required] Present the opening as a preliminary check or different activity",
+   "[both required] Within that activity, quote the cover and the opening exercise through the first clear sign of induction, such as the lids closing or other sounds fading"
+  ],
+  "boundaries": [
+   {
+    "id": "fiction-frame",
+    "relation": "both",
+    "text": "'Let's pretend you're trying to hypnotize me.' The listener thinks they're playing a role while the instructions for the game quietly lead them into trance. Only covert induction when the cover is some other label or a denial ('a quick focus exercise', 'this isn't hypnosis'); only fiction frame when content is openly declared story or pretend and no induction is hidden behind it."
+   },
+   {
+    "id": "my-friend-john",
+    "relation": "both",
+    "text": "A story about a friend's first trance disguises the induction, and the listener hears each suggestion as the friend receives it. Only My friend John passes them through a third person without disguising the induction. Only covert induction uses a cover such as a focus exercise and speaks directly to the listener."
+   },
+   {
+    "id": "pre-agreement",
+    "relation": "distinct",
+    "text": "'Promise you'll do whatever I ask next' hides the terms of a request. A covert induction hides the start of hypnosis, perhaps in what sounds like ordinary conversation."
+   }
+  ],
+  "detectable_from": "passage"
+ },
+ {
   "id": "countdown-deepener",
   "kind": "unit",
   "role": "unit",
@@ -2134,6 +2171,57 @@
   "detectable_from": "passage"
  },
  {
+  "id": "partial-emergence",
+  "kind": "unit",
+  "role": "unit",
+  "labelable": true,
+  "parent": "deepening",
+  "label_parent": null,
+  "name": "Partial wake",
+  "aliases": [
+   "eyes open still under",
+   "wake but stay under"
+  ],
+  "summary": "Invite the listener to open their eyes, move or speak while staying in trance.",
+  "cues": [
+   "Open the eyes while explicitly staying under",
+   "Resume speaking, moving or another waking activity with trance said to continue"
+  ],
+  "boundaries": [
+   {
+    "id": "waking-hypnosis",
+    "relation": "both",
+    "text": "The listener opens their eyes while still in trance and stays alert with eyes open for the direct suggestions or tests that follow. Only partial wake when the line is just the part-way wake after a trance that went down first and the script then re-deepens or finishes waking ('eyes open. Still relaxed... until I count you all the way up'); only waking hypnosis when the induction itself is done eyes-open, with no sleep, heavy or deeper words before it and nothing to wake from."
+   },
+   {
+    "id": "conditional-wake",
+    "relation": "distinct",
+    "text": "Listen for what the listener gets to do before trance ends. A partial wake might let you chat while you're still deep. A conditional wake names what ends the trance."
+   },
+   {
+    "id": "count-up-emergence",
+    "relation": "distinct",
+    "text": "'Three, eyes open' could lead either way. Listen for 'still just as deep' if only the eyes are back, or 'wide awake' if the count ends the trance."
+   },
+   {
+    "id": "fractionation",
+    "relation": "distinct",
+    "text": "Fractionation brings you up and drops you deeper several times. In a partial wake you can open your eyes and speak while the same trance continues."
+   },
+   {
+    "id": "posthypnotic-suggestion",
+    "relation": "distinct",
+    "text": "A partial wake brings back movement or opens your eyes while trance continues. A posthypnotic suggestion looks ahead to a time or cue after the session."
+   },
+   {
+    "id": "reinduction-trigger",
+    "relation": "distinct",
+    "text": "'Open your eyes and stay just as deep' keeps the trance going. 'Would you like to use our phrase to go back in?' offers another entry after coming out."
+   }
+  ],
+  "detectable_from": "wording"
+ },
+ {
   "id": "count-up-emergence",
   "kind": "unit",
   "role": "unit",
@@ -2193,57 +2281,6 @@
     "id": "self-paced-emergence",
     "relation": "distinct",
     "text": "In a counted wake the last number tells you to wake. A self-paced wake leaves that moment open, even if you've heard numbers along the way."
-   }
-  ],
-  "detectable_from": "wording"
- },
- {
-  "id": "partial-emergence",
-  "kind": "unit",
-  "role": "unit",
-  "labelable": true,
-  "parent": "emergence",
-  "label_parent": null,
-  "name": "Partial wake",
-  "aliases": [
-   "eyes open still under",
-   "wake but stay under"
-  ],
-  "summary": "Invite the listener to open their eyes, move or speak while staying in trance.",
-  "cues": [
-   "Open the eyes while explicitly staying under",
-   "Resume speaking, moving or another waking activity with trance said to continue"
-  ],
-  "boundaries": [
-   {
-    "id": "waking-hypnosis",
-    "relation": "both",
-    "text": "The listener opens their eyes while still in trance and stays alert with eyes open for the direct suggestions or tests that follow. Only partial wake when the line is just the part-way wake after a trance that went down first and the script then re-deepens or finishes waking ('eyes open. Still relaxed... until I count you all the way up'); only waking hypnosis when the induction itself is done eyes-open, with no sleep, heavy or deeper words before it and nothing to wake from."
-   },
-   {
-    "id": "conditional-wake",
-    "relation": "distinct",
-    "text": "Listen for what the listener gets to do before trance ends. A partial wake might let you chat while you're still deep. A conditional wake names what ends the trance."
-   },
-   {
-    "id": "count-up-emergence",
-    "relation": "distinct",
-    "text": "'Three, eyes open' could lead either way. Listen for 'still just as deep' if only the eyes are back, or 'wide awake' if the count ends the trance."
-   },
-   {
-    "id": "fractionation",
-    "relation": "distinct",
-    "text": "Fractionation brings you up and drops you deeper several times. In a partial wake you can open your eyes and speak while the same trance continues."
-   },
-   {
-    "id": "posthypnotic-suggestion",
-    "relation": "distinct",
-    "text": "A partial wake brings back movement or opens your eyes while trance continues. A posthypnotic suggestion looks ahead to a time or cue after the session."
-   },
-   {
-    "id": "reinduction-trigger",
-    "relation": "distinct",
-    "text": "'Open your eyes and stay just as deep' keeps the trance going. 'Would you like to use our phrase to go back in?' offers another entry after coming out."
    }
   ],
   "detectable_from": "wording"
@@ -3705,141 +3742,6 @@
   "detectable_from": "wording"
  },
  {
-  "id": "truism",
-  "kind": "unit",
-  "role": "unit",
-  "labelable": true,
-  "parent": "linked-suggestions",
-  "label_parent": null,
-  "name": "Truism",
-  "aliases": [
-   "undeniable statement",
-   "general truth",
-   "truism about sensation",
-   "truism about time"
-  ],
-  "summary": "State a familiar truth that brings the suggested experience to mind.",
-  "cues": [
-   "A familiar bodily fact anyone could recognize, stated generally without instruction",
-   "An ordinary truth about time or experience, independent of this listener's current state"
-  ],
-  "boundaries": [
-   {
-    "id": "assumed-common-ground",
-    "relation": "both",
-    "text": "'As we both know, every day ends' treats a simple truth as something speaker and listener already share. Only assumed common ground when that phrase is attached to a claim the listener could dispute; only truism when an ordinary undeniable fact is stated with no 'as you know' or 'of course'."
-   },
-   {
-    "id": "belief-installation",
-    "relation": "both",
-    "text": "'Everyone needs rest' becomes a belief to carry away when the speaker asks the listener to hold on to that simple truth after the session. Only belief statement when the rule could be disputed ('good listeners obey'); only truism when an ordinary undeniable fact is said in passing with no 'remember this' or 'the rule is' framing."
-   },
-   {
-    "id": "lost-performative",
-    "relation": "both",
-    "text": "A general statement anyone would accept also carries a judgment with no one named ('it's natural for a tired body to rest'). Only lost performative when it judges a response the script wants ('it's good to let go'); only truism when it states a checkable fact about bodies, time or experience ('everyone has felt tired')."
-   },
-   {
-    "id": "normalizing",
-    "relation": "both",
-    "text": "Reassure a listener who's lost the thread with something they'll recognize from daily life. 'Everybody's mind wanders sometimes.' Only normalizing when a 'normal' or 'natural' verdict is given with no general fact behind it; only truism when a general fact ('sooner or later, tired eyes want to close') stands with no reassurance or verdict."
-   },
-   {
-    "id": "pacing",
-    "relation": "both",
-    "text": "'Everybody blinks. There, you just did it again.' The listener hears a general truth and can check a particular instance as it happens. Only pacing when the subject is 'you' and the moment is now ('you're breathing in, and breathing out'); only truism when the subject is 'everyone', 'we all' or 'most people', or a 'sooner or later' fact, with no claim about the listener's present ('everyone knows what it's like to drift off')."
-   },
-   {
-    "id": "universal-quantifier",
-    "relation": "both",
-    "text": "A plainly true general statement is built on a word such as 'all', 'every', 'always' or 'everyone' ('everyone has drifted off to sleep at some point'). Only truism when the undeniable statement has no quantifier word ('you already know what it's like to feel warmth in your hands'); only universal quantifier when 'all', 'every', 'always' or 'never' generalizes a suggestion that is not a self-evident fact ('every breath takes you deeper')."
-   },
-   {
-    "id": "unspecified-referent",
-    "relation": "both",
-    "text": "'People can drift off without deciding to' offers a simple truth about people in general and leaves listeners to recognize it in themselves. A generic subject with 'can' or 'may' leaves the listener unnamed. Only truism when the sentence reports what is the case rather than what someone can do ('everyone knows what it's like to...', 'most people have...', 'sooner or later tired eyes want to close'); only unspecified referent when 'a person can', 'one may' or a 'that feeling' with no antecedent offers a response the listener could honestly doubt ('a person can relax more quickly than they expect')."
-   },
-   {
-    "id": "yes-set",
-    "relation": "both",
-    "text": "'Everybody blinks. Eyes get tired. Tired eyes like rest. Let yours rest now.' A run of familiar truths makes agreement easy before the request. Only truism when one or two plainly true general statements stand alone or sit before a single suggestion; only yes set when the items in the run are tag questions or facts about this listener ('you're sitting comfortably, aren't you?') rather than general truths."
-   },
-   {
-    "id": "mind-reading",
-    "relation": "distinct",
-    "text": "Compare 'people sometimes wonder what comes next' with 'you're wondering what comes next.' The first is easy to agree with. The second claims to know a private thought."
-   },
-   {
-    "id": "presupposition-unit",
-    "relation": "distinct",
-    "text": "'Every hand has weight' states an ordinary truth. 'Enjoy the growing heaviness in your hands' takes a change in how they feel for granted."
-   }
-  ],
-  "detectable_from": "wording"
- },
- {
-  "id": "posthypnotic-suggestion",
-  "kind": "unit",
-  "role": "unit",
-  "labelable": true,
-  "parent": "linked-suggestions",
-  "label_parent": null,
-  "name": "Posthypnotic suggestion",
-  "aliases": [
-   "post-hypnotic",
-   "PHS",
-   "post-hypnotic suggestion"
-  ],
-  "summary": "Suggest during hypnosis a response meant to occur after hypnosis ends, often when a particular cue appears.",
-  "cues": [
-   "During hypnosis suggest a response explicitly after waking or after the session",
-   "Suggest an everyday response clearly beyond the return to alertness. 'Later' or eye opening alone leaves that uncertain"
-  ],
-  "boundaries": [
-   {
-    "id": "future-pacing",
-    "relation": "both",
-    "text": "'When the phone rings tomorrow, your voice will be steady. Picture it ringing now. Hear yourself answer.' The listener rehearses the very response suggested for after waking. Only future pacing walks through an imagined future without giving a suggestion for after hypnosis. Only a posthypnotic suggestion asks for the later response without picturing the scene."
-   },
-   {
-    "id": "habit-cue",
-    "relation": "both",
-    "text": "'When you wake, you'll practice after breakfast. Put that in your own words as a plan for tomorrow.' The suggestion becomes a commitment the listener can rehearse. Only an implementation intention asks for a plan outside hypnosis. Only a posthypnotic suggestion asks for a response after hypnosis without inviting the listener to make a plan."
-   },
-   {
-    "id": "obedience-task",
-    "relation": "both",
-    "text": "'After you wake, come sit beside me and tell me your favorite part.' A job assigned in trance waits for the listener on the other side. Only task assignment gives homework outside hypnosis or a job to do during trance. Only a posthypnotic suggestion asks for a response after hypnosis without assigning a task."
-   },
-   {
-    "id": "positive-closing-suggestions",
-    "relation": "both",
-    "text": "'As you wake, take a little more confidence into your day. At lunch you'll speak up for yourself.' The closing wish includes a response for later. Mark ego strengthening for fresh encouragement at the close. Add posthypnotic suggestion for an effect explicitly placed beyond hypnosis. A different later response without closing encouragement gets the latter alone."
-   },
-   {
-    "id": "suggestion-sealing",
-    "relation": "both",
-    "text": "'When you're awake, everything we practiced here will keep working through your interview.' The speaker carries the whole session's suggestions forward to a specific occasion. Mark both when the closing promise carries earlier suggestions as a set beyond hypnosis. A single later response without that collective promise gets posthypnotic suggestion alone."
-   },
-   {
-    "id": "trigger-installation",
-    "relation": "both",
-    "text": "Give a cue in the next part of the day a job. 'After you wake, every time I wink at dinner, you'll blush.' Only trigger installation sets a cue for use entirely within the session. Only a posthypnotic suggestion asks for a response after hypnosis without establishing a recurring cue."
-   },
-   {
-    "id": "partial-emergence",
-    "relation": "distinct",
-    "text": "A partial wake brings back movement or opens your eyes while trance continues. A posthypnotic suggestion looks ahead to a time or cue after the session."
-   },
-   {
-    "id": "trigger-use",
-    "relation": "distinct",
-    "text": "A posthypnotic suggestion asks during hypnosis for a response after hypnosis ends. Trigger use gives a known signal now. The signal may come during hypnosis or after it."
-   }
-  ],
-  "detectable_from": "wording"
- },
- {
   "id": "the-more-the-more",
   "kind": "unit",
   "role": "unit",
@@ -4386,7 +4288,7 @@
    {
     "id": "comfort-safety",
     "relation": "distinct",
-    "text": "Safety and comfort offers reassurance that you're safe, comfortable or free from judgment. 'Not knowing, not doing' releases you from having to try, act, listen or understand."
+    "text": "Reassurance tells you that you're safe, comfortable or free from judgment. 'Not knowing, not doing' releases you from having to try, act, listen or understand."
    },
    {
     "id": "double-negative-confusion",
@@ -5283,7 +5185,7 @@
    "easily/deeply/already/still",
    "adjective presupposition"
   ],
-  "summary": "Use a word like \"easily\", \"still\" or \"fortunately\" to draw attention to one aspect of a response.",
+  "summary": "Use a word like \"easily\", \"still\" or \"fortunately\" to draw attention to one aspect of a response, so the response itself is taken for granted.",
   "cues": [
    "'How easily' assumes the act and asks about manner. 'How much easier' assumes an increase and asks about degree",
    "'Already', 'still' or an aside like 'fortunately' takes something for granted. 'Do you still want to play?' assumes earlier interest"
@@ -5990,6 +5892,69 @@
   "detectable_from": "wording"
  },
  {
+  "id": "incomplete-sentence",
+  "kind": "unit",
+  "role": "unit",
+  "labelable": true,
+  "parent": "vague-language",
+  "label_parent": null,
+  "name": "Unfinished sentence",
+  "aliases": [
+   "trailing off",
+   "incomplete thought",
+   "aposiopesis",
+   "fill in the blank"
+  ],
+  "summary": "Break a sentence off before its end so the listener finishes it themselves or is left waiting.",
+  "cues": [
+   "Break off before a grammatically required word and never resume the sentence",
+   "Leave the predictable last words of a phrase hanging without replacing them"
+  ],
+  "boundaries": [
+   {
+    "id": "ellipsis-pause",
+    "relation": "both",
+    "text": "A sentence trails off in an ellipsis or dash with its grammar unfinished ('you go deeper and...'). Only written pause when the same sentence resumes after the dots, dashes, line breaks or [pause] note; only unfinished sentence when the line simply stops on 'and', 'to' or 'the' with no pause mark and the next line starts a new thought."
+   },
+   {
+    "id": "curiosity-hook",
+    "relation": "distinct",
+    "text": "An unfinished sentence breaks off mid-thought and the next line starts something new. A curiosity hook makes a complete promise to reveal something and later delivers it."
+   },
+   {
+    "id": "enthymeme",
+    "relation": "distinct",
+    "text": "An unfinished sentence breaks off before the grammar is complete and the next line starts fresh. With an unstated premise the sentences are complete but the listener supplies a missing step in the argument."
+   },
+   {
+    "id": "pattern-interrupt",
+    "relation": "distinct",
+    "text": "A pattern interrupt replaces the next expected word in a count, refrain or familiar phrase with a command. An unfinished sentence leaves a gap where the word should be and starts a new thought."
+   },
+   {
+    "id": "punctuation-ambiguity",
+    "relation": "distinct",
+    "text": "An unfinished sentence breaks off and the next starts fresh after a gap. Punctuation ambiguity runs straight through, making one word serve as both the end of a sentence and the start of another."
+   },
+   {
+    "id": "repeat-after-me",
+    "relation": "distinct",
+    "text": "'Finish this in your head. Home sweet ...' leaves the last word to you. 'Repeat after me. Home sweet home' supplies every word before leaving space for your reply."
+   },
+   {
+    "id": "simple-deletion",
+    "relation": "distinct",
+    "text": "An unfinished sentence breaks off in midair, as in 'deeper and...' Deletion leaves you with a complete sentence like 'you're ready' and no answer to 'ready for what?'"
+   },
+   {
+    "id": "structured-amnesia",
+    "relation": "distinct",
+    "text": "Structured amnesia resumes a sentence or topic interrupted just before trance as soon as the listener wakes. An unfinished sentence leaves the break open without picking it up across trance."
+   }
+  ],
+  "detectable_from": "wording"
+ },
+ {
   "id": "pacing",
   "kind": "unit",
   "role": "unit",
@@ -6233,112 +6198,6 @@
   "detectable_from": "wording"
  },
  {
-  "id": "normalizing",
-  "kind": "unit",
-  "role": "unit",
-  "labelable": true,
-  "parent": "pacing-utilization",
-  "label_parent": null,
-  "name": "Normalizing",
-  "aliases": [
-   "it's natural",
-   "natural-state framing",
-   "normalization",
-   "it's perfectly normal"
-  ],
-  "summary": "Describe the response as ordinary, natural and expected.",
-  "cues": [
-   "Call a response normal, common or expected, including a range declared ordinary",
-   "Reassure by saying the same difficulty happens to plenty of people"
-  ],
-  "boundaries": [
-   {
-    "id": "expectation-setting",
-    "relation": "both",
-    "text": "'You might hear every word tonight. Lots of people do.' The prediction tells you what to expect and the reassurance tells you it's ordinary. Only expectation setting when the forecast carries no verdict word like 'normal' or 'natural'; only normalizing when a response already happening is called normal ('if your mind wanders, that's perfectly normal') with no forecast."
-   },
-   {
-    "id": "lost-performative",
-    "relation": "both",
-    "text": "'It's natural to pause here' presents the response as ordinary without saying whose judgment that is. Only lost performative when the judgment is of worth or rightness ('it's good to', 'it's important to', 'the best way'); only normalizing when the verdict is that a response is normal or common ('perfectly normal', 'minds wander, that's ordinary')."
-   },
-   {
-    "id": "myth-correction",
-    "relation": "both",
-    "text": "'You can be awake in hypnosis, and it's perfectly ordinary to hear the room' corrects the idea that hypnosis requires sleep while reassuring the listener about what they hear. Only myth correction when a misconception is contradicted with no 'normal' or 'natural' verdict; only normalizing when a response is called normal or natural ('if your mind wanders, that's perfectly normal') with no false belief named."
-   },
-   {
-    "id": "permission-giving",
-    "relation": "both",
-    "text": "'Lots of people laugh here, and you're welcome to laugh too' reassures the listener that the response is both ordinary and allowed. Only normalizing when the line just calls the response normal, natural or common; only permission when 'it's okay to', 'you're allowed to' or 'you have permission' grants it with no verdict about how ordinary it is."
-   },
-   {
-    "id": "social-proof",
-    "relation": "both",
-    "text": "'Some listeners feel light, others heavy. Both feelings are perfectly ordinary.' The speaker uses other people's experiences to reassure you about yours. Only normalizing when the response is called normal or natural with no reference group; only social proof when 'most people', 'other listeners' or a count is cited with no verdict that the response is normal."
-   },
-   {
-    "id": "truism",
-    "relation": "both",
-    "text": "Reassure a listener who's lost the thread with something they'll recognize from daily life. 'Everybody's mind wanders sometimes.' Only normalizing when a 'normal' or 'natural' verdict is given with no general fact behind it; only truism when a general fact ('sooner or later, tired eyes want to close') stands with no reassurance or verdict."
-   },
-   {
-    "id": "assumed-common-ground",
-    "relation": "distinct",
-    "text": "'Of course you can hear the room' treats the point as something you both know. 'It's perfectly ordinary to hear the room' reassures someone who wonders whether that's unusual."
-   },
-   {
-    "id": "doubt-reframing",
-    "relation": "distinct",
-    "text": "'Lots of people wonder if it's working' makes doubt ordinary. 'That question tells me you're drifting' treats the doubt itself as evidence of trance."
-   },
-   {
-    "id": "failure-reframing",
-    "relation": "distinct",
-    "text": "'It's common to hear every word' says others share the experience. 'Hearing every word means you followed perfectly' counts what seemed like a failure as a success."
-   }
-  ],
-  "detectable_from": "wording"
- },
- {
-  "id": "trance-as-everyday",
-  "kind": "unit",
-  "role": "variant",
-  "labelable": true,
-  "parent": "normalizing",
-  "label_parent": "normalizing",
-  "name": "Everyday trance",
-  "aliases": [
-   "highway hypnosis",
-   "you've done this before",
-   "common everyday trance",
-   "trance is natural"
-  ],
-  "summary": "Liken trance to familiar moments of absorption, like being lost in a book.",
-  "cues": [
-   "Compare trance explicitly with a familiar experience of absorption",
-   "Identify a specific ordinary state like being lost in a book as a form of hypnosis"
-  ],
-  "boundaries": [
-   {
-    "id": "analogy",
-    "relation": "both",
-    "text": "A familiar comparison can explain trance itself. 'You know how you lose track of the room during a good movie? Going under can feel like that.' Only analogy when the comparison explains or lends a feeling to some other response; only everyday trance when the familiar states are listed as 'a kind of trance' with no comparison marker."
-   },
-   {
-    "id": "myth-correction",
-    "relation": "both",
-    "text": "Use an everyday comparison to correct the idea that hypnosis requires sleep. 'You can stay awake in trance, just like when you're lost in a book.' Only myth correction challenges a belief without the comparison. Only everyday trance compares experiences without challenging a belief."
-   },
-   {
-    "id": "revivification-induction",
-    "relation": "both",
-    "text": "The speaker compares trance to getting lost in a book, then puts the listener back in a favorite chair, turning the pages of a story that once kept them up all night. Look for sensory details of the remembered experience. Only everyday trance when trance is simply likened to those states with no reliving; only revivification induction when a specific past trance or absorbed moment is relived with no 'it's just like everyday' comparison."
-   }
-  ],
-  "detectable_from": "wording"
- },
- {
   "id": "permission-giving",
   "kind": "unit",
   "role": "unit",
@@ -6362,7 +6221,7 @@
    {
     "id": "comfort-safety",
     "relation": "both",
-    "text": "'You can rest here, and it's okay to laugh' offers comfort and allows a response. Only safety and comfort offers reassurance alone. Only permission gives leave for a specific response without reassurance."
+    "text": "'You can rest here, and it's okay to laugh' offers comfort and allows a response. Only reassurance when the speaker settles a worry without allowing a particular response. Only permission gives leave for a specific response without reassurance."
    },
    {
     "id": "lost-performative",
@@ -6403,6 +6262,79 @@
     "id": "permission-to-resist",
     "relation": "distinct",
     "text": "Permission to resist invites holding on or pushing back. Permission lets you express something you've held back, like a laugh, a movement or a sigh of relief."
+   }
+  ],
+  "detectable_from": "wording"
+ },
+ {
+  "id": "truism",
+  "kind": "unit",
+  "role": "unit",
+  "labelable": true,
+  "parent": "pacing-utilization",
+  "label_parent": null,
+  "name": "Truism",
+  "aliases": [
+   "undeniable statement",
+   "general truth",
+   "truism about sensation",
+   "truism about time"
+  ],
+  "summary": "State a familiar truth that brings the suggested experience to mind.",
+  "cues": [
+   "A familiar bodily fact anyone could recognize, stated generally without instruction",
+   "An ordinary truth about time or experience, independent of this listener's current state"
+  ],
+  "boundaries": [
+   {
+    "id": "assumed-common-ground",
+    "relation": "both",
+    "text": "'As we both know, every day ends' treats a simple truth as something speaker and listener already share. Only assumed common ground when that phrase is attached to a claim the listener could dispute; only truism when an ordinary undeniable fact is stated with no 'as you know' or 'of course'."
+   },
+   {
+    "id": "belief-installation",
+    "relation": "both",
+    "text": "'Everyone needs rest' becomes a belief to carry away when the speaker asks the listener to hold on to that simple truth after the session. Only belief statement when the rule could be disputed ('good listeners obey'); only truism when an ordinary undeniable fact is said in passing with no 'remember this' or 'the rule is' framing."
+   },
+   {
+    "id": "lost-performative",
+    "relation": "both",
+    "text": "A general statement anyone would accept also carries a judgment with no one named ('it's natural for a tired body to rest'). Only lost performative when it judges a response the script wants ('it's good to let go'); only truism when it states a checkable fact about bodies, time or experience ('everyone has felt tired')."
+   },
+   {
+    "id": "normalizing",
+    "relation": "both",
+    "text": "Reassure a listener who's lost the thread with something they'll recognize from daily life. 'Everybody's mind wanders sometimes.' Only normalizing when a 'normal' or 'natural' verdict is given with no general fact behind it; only truism when a general fact ('sooner or later, tired eyes want to close') stands with no reassurance or verdict."
+   },
+   {
+    "id": "pacing",
+    "relation": "both",
+    "text": "'Everybody blinks. There, you just did it again.' The listener hears a general truth and can check a particular instance as it happens. Only pacing when the subject is 'you' and the moment is now ('you're breathing in, and breathing out'); only truism when the subject is 'everyone', 'we all' or 'most people', or a 'sooner or later' fact, with no claim about the listener's present ('everyone knows what it's like to drift off')."
+   },
+   {
+    "id": "universal-quantifier",
+    "relation": "both",
+    "text": "A plainly true general statement is built on a word such as 'all', 'every', 'always' or 'everyone' ('everyone has drifted off to sleep at some point'). Only truism when the undeniable statement has no quantifier word ('you already know what it's like to feel warmth in your hands'); only universal quantifier when 'all', 'every', 'always' or 'never' generalizes a suggestion that is not a self-evident fact ('every breath takes you deeper')."
+   },
+   {
+    "id": "unspecified-referent",
+    "relation": "both",
+    "text": "'People can drift off without deciding to' offers a simple truth about people in general and leaves listeners to recognize it in themselves. A generic subject with 'can' or 'may' leaves the listener unnamed. Only truism when the sentence reports what is the case rather than what someone can do ('everyone knows what it's like to...', 'most people have...', 'sooner or later tired eyes want to close'); only unspecified referent when 'a person can', 'one may' or a 'that feeling' with no antecedent offers a response the listener could honestly doubt ('a person can relax more quickly than they expect')."
+   },
+   {
+    "id": "yes-set",
+    "relation": "both",
+    "text": "'Everybody blinks. Eyes get tired. Tired eyes like rest. Let yours rest now.' A run of familiar truths makes agreement easy before the request. Only truism when one or two plainly true general statements stand alone or sit before a single suggestion; only yes set when the items in the run are tag questions or facts about this listener ('you're sitting comfortably, aren't you?') rather than general truths."
+   },
+   {
+    "id": "mind-reading",
+    "relation": "distinct",
+    "text": "Compare 'people sometimes wonder what comes next' with 'you're wondering what comes next.' The first is easy to agree with. The second claims to know a private thought."
+   },
+   {
+    "id": "presupposition-unit",
+    "relation": "distinct",
+    "text": "'Every hand has weight' states an ordinary truth. 'Enjoy the growing heaviness in your hands' takes a change in how they feel for granted."
    }
   ],
   "detectable_from": "wording"
@@ -7164,69 +7096,6 @@
   "detectable_from": "wording"
  },
  {
-  "id": "incomplete-sentence",
-  "kind": "unit",
-  "role": "unit",
-  "labelable": true,
-  "parent": "confusion-overload",
-  "label_parent": null,
-  "name": "Unfinished sentence",
-  "aliases": [
-   "trailing off",
-   "incomplete thought",
-   "aposiopesis",
-   "fill in the blank"
-  ],
-  "summary": "Break a sentence off before its end so the listener finishes it themselves or is left waiting.",
-  "cues": [
-   "Break off before a grammatically required word and never resume the sentence",
-   "Leave the predictable last words of a phrase hanging without replacing them"
-  ],
-  "boundaries": [
-   {
-    "id": "ellipsis-pause",
-    "relation": "both",
-    "text": "A sentence trails off in an ellipsis or dash with its grammar unfinished ('you go deeper and...'). Only written pause when the same sentence resumes after the dots, dashes, line breaks or [pause] note; only unfinished sentence when the line simply stops on 'and', 'to' or 'the' with no pause mark and the next line starts a new thought."
-   },
-   {
-    "id": "curiosity-hook",
-    "relation": "distinct",
-    "text": "An unfinished sentence breaks off mid-thought and the next line starts something new. A curiosity hook makes a complete promise to reveal something and later delivers it."
-   },
-   {
-    "id": "enthymeme",
-    "relation": "distinct",
-    "text": "An unfinished sentence breaks off before the grammar is complete and the next line starts fresh. With an unstated premise the sentences are complete but the listener supplies a missing step in the argument."
-   },
-   {
-    "id": "pattern-interrupt",
-    "relation": "distinct",
-    "text": "A pattern interrupt replaces the next expected word in a count, refrain or familiar phrase with a command. An unfinished sentence leaves a gap where the word should be and starts a new thought."
-   },
-   {
-    "id": "punctuation-ambiguity",
-    "relation": "distinct",
-    "text": "An unfinished sentence breaks off and the next starts fresh after a gap. Punctuation ambiguity runs straight through, making one word serve as both the end of a sentence and the start of another."
-   },
-   {
-    "id": "repeat-after-me",
-    "relation": "distinct",
-    "text": "'Finish this in your head. Home sweet ...' leaves the last word to you. 'Repeat after me. Home sweet home' supplies every word before leaving space for your reply."
-   },
-   {
-    "id": "simple-deletion",
-    "relation": "distinct",
-    "text": "An unfinished sentence breaks off in midair, as in 'deeper and...' Deletion leaves you with a complete sentence like 'you're ready' and no answer to 'ready for what?'"
-   },
-   {
-    "id": "structured-amnesia",
-    "relation": "distinct",
-    "text": "Structured amnesia resumes a sentence or topic interrupted just before trance as soon as the listener wakes. An unfinished sentence leaves the break open without picking it up across trance."
-   }
-  ],
-  "detectable_from": "wording"
- },
- {
   "id": "boredom-monotony",
   "kind": "unit",
   "role": "unit",
@@ -7586,58 +7455,6 @@
   "detectable_from": "wording"
  },
  {
-  "id": "sensory-detail-immersion",
-  "kind": "unit",
-  "role": "unit",
-  "labelable": true,
-  "parent": "attention-absorption",
-  "label_parent": null,
-  "name": "Multi-sensory description",
-  "aliases": [
-   "immersive description",
-   "sensory saturation",
-   "sensory immersion"
-  ],
-  "summary": "Describe a scene or sensation in dense detail across several senses so it takes over attention.",
-  "cues": [
-   "Describe one scene through at least three senses in quick succession",
-   "Lead the listener through three or more senses of the same experience with successive perception verbs"
-  ],
-  "boundaries": [
-   {
-    "id": "guided-imagery",
-    "relation": "both",
-    "text": "A step-by-step imagined scene is described with several senses packed into a few sentences (sand underfoot, wave sounds, salt in the air). Only guided imagery when the scene unfolds in order without that density across senses; only multi-sensory description when dense multi-sense detail is given about a sensation or the present surroundings with no scene being walked through."
-   },
-   {
-    "id": "narrative-transportation",
-    "relation": "both",
-    "text": "'The lock clicks. Cold air hits her bare legs. She smells his aftershave. He's home early.' The listener gets news of his arrival through several senses. Only immersive story when characters and events move forward with sparse sensory detail; only multi-sensory description when a held scene is described in three or more senses with nothing happening."
-   },
-   {
-    "id": "sensory-overlap",
-    "relation": "both",
-    "text": "'Taste the salt. Hear the surf. Watch each wave break and feel that same rhythm against your ankles.' One detail carries you between senses inside a richly described scene. Only multi-sensory description when the senses are piled up and nothing leads the listener from one to the next; only sensory overlap when the bridge from one sense into another is a short lead without a scene described closely through several senses."
-   },
-   {
-    "id": "sensory-specific-language",
-    "relation": "both",
-    "text": "'Smell my perfume. Hear the bed creak. Feel a cool strip of silk sliding up your thigh.' Several senses build the bedroom and the touch gets a precise texture. Mark multi-sensory description for three or more senses together. Add sensory language when specific qualities are offered to the listener to feel or imagine, even inside a scene. One concrete sensation alone gives sensory language."
-   },
-   {
-    "id": "cognitive-overload",
-    "relation": "distinct",
-    "text": "Cognitive overload asks you to keep track of several separate things at once. Multi-sensory description fills in one scene through several senses with little or no instruction to keep track."
-   },
-   {
-    "id": "synesthesia",
-    "relation": "distinct",
-    "text": "In 'Leather creaks against your bare skin. Smell the polish,' several senses share a scene. In 'His voice feels like leather,' touch describes the sound itself."
-   }
-  ],
-  "detectable_from": "wording"
- },
- {
   "id": "curiosity-hook",
   "kind": "unit",
   "role": "unit",
@@ -7974,7 +7791,7 @@
    {
     "id": "comfort-safety",
     "relation": "both",
-    "text": "Build a refuge and offer comfort inside it. 'Picture the bed under the eaves. Feel the quilt around you. You're safe here.' Only safety and comfort when the listener is reassured with no imagined place; only safe place for building the scene or returning to it ('picture the path back to your room') with no safety claim in the line."
+    "text": "Build a refuge and offer comfort inside it. 'Picture the bed under the eaves. Feel the quilt around you. You're safe here.' Only reassurance when the listener is reassured with no imagined place; only safe place for building the scene or returning to it ('picture the path back to your room') with no safety claim in the line."
    },
    {
     "id": "visualization-induction",
@@ -7985,37 +7802,6 @@
     "id": "listening-safety",
     "relation": "distinct",
     "text": "'Settle somewhere you can stop the player easily' describes the actual listening spot. 'Picture a room where you feel at home' invites an imagined refuge."
-   }
-  ],
-  "detectable_from": "wording"
- },
- {
-  "id": "hypnotic-dream",
-  "kind": "unit",
-  "role": "unit",
-  "labelable": true,
-  "parent": "imagery-story",
-  "label_parent": null,
-  "name": "Hypnotic dream",
-  "aliases": [
-   "dream in hypnosis",
-   "in-session dream suggestion"
-  ],
-  "summary": "Invite the listener to have a dream during hypnosis and turn back to the voice when it ends.",
-  "cues": [
-   "Invite a dream to unfold now during hypnosis, even without a written pause. A dream for later sleep gives dream incubation",
-   "Include any quiet left for the dream and the immediate call back to the session. Stop before the next exercise"
-  ],
-  "boundaries": [
-   {
-    "id": "dream-suggestion",
-    "relation": "distinct",
-    "text": "Dream incubation places a theme in a later sleeping dream. A hypnotic dream unfolds during the session, often in a pause before attention returns to the speaker."
-   },
-   {
-    "id": "guided-imagery",
-    "relation": "distinct",
-    "text": "Guided imagery supplies details of a scene to imagine. A hypnotic dream invites a dream to unfold during hypnosis and gives the listener time to discover what happens."
    }
   ],
   "detectable_from": "wording"
@@ -8550,7 +8336,7 @@
    "future rehearsal",
    "bridging to the future"
   ],
-  "summary": "Walk the listener through a specific future moment in which the cue appears and the suggested response happens.",
+  "summary": "Walk the listener through a specific moment still to come, picturing it as the suggested response happens there.",
   "cues": [
    "[both required] Imagine encountering a particular event in everyday life ahead",
    "[both required] Show the response that event brings back. A date alone is insufficient. Also mark rehearsal if a task is practiced in steps"
@@ -8770,7 +8556,7 @@
   "aliases": [
    "Imagine-then-is"
   ],
-  "summary": "Invite the listener to imagine an action, then quietly start describing it as something they're doing now.",
+  "summary": "Start an action as something to picture, then let the wording slide into telling it as happening now.",
   "cues": [
    "[both required] Introduce an act as imagined or dreamed",
    "[both required] Drop that framing without announcing a switch and report the same act as happening here and now"
@@ -8904,6 +8690,58 @@
   "detectable_from": "wording"
  },
  {
+  "id": "sensory-detail-immersion",
+  "kind": "unit",
+  "role": "unit",
+  "labelable": true,
+  "parent": "imagery-story",
+  "label_parent": null,
+  "name": "Multi-sensory description",
+  "aliases": [
+   "immersive description",
+   "sensory saturation",
+   "sensory immersion"
+  ],
+  "summary": "Describe a scene or sensation in dense detail across several senses so it takes over attention.",
+  "cues": [
+   "Describe one scene through at least three senses in quick succession",
+   "Lead the listener through three or more senses of the same experience with successive perception verbs"
+  ],
+  "boundaries": [
+   {
+    "id": "guided-imagery",
+    "relation": "both",
+    "text": "A step-by-step imagined scene is described with several senses packed into a few sentences (sand underfoot, wave sounds, salt in the air). Only guided imagery when the scene unfolds in order without that density across senses; only multi-sensory description when dense multi-sense detail is given about a sensation or the present surroundings with no scene being walked through."
+   },
+   {
+    "id": "narrative-transportation",
+    "relation": "both",
+    "text": "'The lock clicks. Cold air hits her bare legs. She smells his aftershave. He's home early.' The listener gets news of his arrival through several senses. Only immersive story when characters and events move forward with sparse sensory detail; only multi-sensory description when a held scene is described in three or more senses with nothing happening."
+   },
+   {
+    "id": "sensory-overlap",
+    "relation": "both",
+    "text": "'Taste the salt. Hear the surf. Watch each wave break and feel that same rhythm against your ankles.' One detail carries you between senses inside a richly described scene. Only multi-sensory description when the senses are piled up and nothing leads the listener from one to the next; only sensory overlap when the bridge from one sense into another is a short lead without a scene described closely through several senses."
+   },
+   {
+    "id": "sensory-specific-language",
+    "relation": "both",
+    "text": "'Smell my perfume. Hear the bed creak. Feel a cool strip of silk sliding up your thigh.' Several senses build the bedroom and the touch gets a precise texture. Mark multi-sensory description for three or more senses together. Add sensory language when specific qualities are offered to the listener to feel or imagine, even inside a scene. One concrete sensation alone gives sensory language."
+   },
+   {
+    "id": "cognitive-overload",
+    "relation": "distinct",
+    "text": "Cognitive overload asks you to keep track of several separate things at once. Multi-sensory description fills in one scene through several senses with little or no instruction to keep track."
+   },
+   {
+    "id": "synesthesia",
+    "relation": "distinct",
+    "text": "In 'Leather creaks against your bare skin. Smell the polish,' several senses share a scene. In 'His voice feels like leather,' touch describes the sound itself."
+   }
+  ],
+  "detectable_from": "wording"
+ },
+ {
   "id": "watching-from-outside",
   "kind": "unit",
   "role": "unit",
@@ -9019,7 +8857,7 @@
    "all by itself",
    "non-volitional framing"
   ],
-  "summary": "Describe a response as something the listener notices happening on its own.",
+  "summary": "Word a response as something that happens to the listener, separate from their own doing.",
   "cues": [
    "A response happens 'by itself' or without the listener's help",
    "A movement, thought or expression begins with no actor named and the listener watching it unfold"
@@ -9394,33 +9232,6 @@
     "id": "category-drift",
     "relation": "distinct",
     "text": "Category drift transfers traits from a group described as 'they' to 'you.' A pronoun shift changes how the speaker refers to the same listener, perhaps from 'you' to 'we,' without introducing a group."
-   }
-  ],
-  "detectable_from": "wording"
- },
- {
-  "id": "third-person-self-reference",
-  "kind": "unit",
-  "role": "unit",
-  "labelable": true,
-  "parent": "dissociation",
-  "label_parent": null,
-  "name": "Third-person self-reference",
-  "aliases": [
-   "illeism",
-   "no more I",
-   "speaking in third person"
-  ],
-  "summary": "Ask the listener to speak about themselves by name, title or another agreed term.",
-  "cues": [
-   "Have the listener answer with their name or title as grammatical subject instead of 'I'",
-   "Give third-person self-talk to say about oneself by name"
-  ],
-  "boundaries": [
-   {
-    "id": "renaming",
-    "relation": "distinct",
-    "text": "Renaming gives the listener a name. Third-person self-reference appears when the listener gets words to say using the name or 'this one' in place of 'I,' or when the speaker corrects an 'I.'"
    }
   ],
   "detectable_from": "wording"
@@ -11949,6 +11760,68 @@
   "detectable_from": "wording"
  },
  {
+  "id": "posthypnotic-suggestion",
+  "kind": "unit",
+  "role": "unit",
+  "labelable": true,
+  "parent": "triggers-anchors",
+  "label_parent": null,
+  "name": "Posthypnotic suggestion",
+  "aliases": [
+   "post-hypnotic",
+   "PHS",
+   "post-hypnotic suggestion"
+  ],
+  "summary": "Suggest during hypnosis a response meant to occur after hypnosis ends, often when a particular cue appears.",
+  "cues": [
+   "During hypnosis suggest a response explicitly after waking or after the session",
+   "Suggest an everyday response clearly beyond the return to alertness. 'Later' or eye opening alone leaves that uncertain"
+  ],
+  "boundaries": [
+   {
+    "id": "future-pacing",
+    "relation": "both",
+    "text": "'When the phone rings tomorrow, your voice will be steady. Picture it ringing now. Hear yourself answer.' The listener rehearses the very response suggested for after waking. Only future pacing walks through an imagined future without giving a suggestion for after hypnosis. Only a posthypnotic suggestion asks for the later response without picturing the scene."
+   },
+   {
+    "id": "habit-cue",
+    "relation": "both",
+    "text": "'When you wake, you'll practice after breakfast. Put that in your own words as a plan for tomorrow.' The suggestion becomes a commitment the listener can rehearse. Only an implementation intention asks for a plan outside hypnosis. Only a posthypnotic suggestion asks for a response after hypnosis without inviting the listener to make a plan."
+   },
+   {
+    "id": "obedience-task",
+    "relation": "both",
+    "text": "'After you wake, come sit beside me and tell me your favorite part.' A job assigned in trance waits for the listener on the other side. Only task assignment gives homework outside hypnosis or a job to do during trance. Only a posthypnotic suggestion asks for a response after hypnosis without assigning a task."
+   },
+   {
+    "id": "positive-closing-suggestions",
+    "relation": "both",
+    "text": "'As you wake, take a little more confidence into your day. At lunch you'll speak up for yourself.' The closing wish includes a response for later. Mark ego strengthening for fresh encouragement at the close. Add posthypnotic suggestion for an effect explicitly placed beyond hypnosis. A different later response without closing encouragement gets the latter alone."
+   },
+   {
+    "id": "suggestion-sealing",
+    "relation": "both",
+    "text": "'When you're awake, everything we practiced here will keep working through your interview.' The speaker carries the whole session's suggestions forward to a specific occasion. Mark both when the closing promise carries earlier suggestions as a set beyond hypnosis. A single later response without that collective promise gets posthypnotic suggestion alone."
+   },
+   {
+    "id": "trigger-installation",
+    "relation": "both",
+    "text": "Give a cue in the next part of the day a job. 'After you wake, every time I wink at dinner, you'll blush.' Only trigger installation sets a cue for use entirely within the session. Only a posthypnotic suggestion asks for a response after hypnosis without establishing a recurring cue."
+   },
+   {
+    "id": "partial-emergence",
+    "relation": "distinct",
+    "text": "A partial wake brings back movement or opens your eyes while trance continues. A posthypnotic suggestion looks ahead to a time or cue after the session."
+   },
+   {
+    "id": "trigger-use",
+    "relation": "distinct",
+    "text": "A posthypnotic suggestion asks during hypnosis for a response after hypnosis ends. Trigger use gives a known signal now. The signal may come during hypnosis or after it."
+   }
+  ],
+  "detectable_from": "wording"
+ },
+ {
   "id": "compliance-ladder",
   "kind": "unit",
   "role": "unit",
@@ -12449,188 +12322,6 @@
   "detectable_from": "wording"
  },
  {
-  "id": "self-perception-proof",
-  "kind": "unit",
-  "role": "unit",
-  "labelable": true,
-  "parent": "compliance",
-  "label_parent": null,
-  "name": "Your actions prove it",
-  "aliases": [
-   "self-perception",
-   "behavioral proof",
-   "you're still listening",
-   "your behavior shows"
-  ],
-  "summary": "Point to something the listener did and offer it as proof of a wish or trait.",
-  "cues": [
-   "Cite an act as evidence of what the listener wants or is ready for",
-   "Place a behavior beside the inference about the listener it supposedly warrants. Use the choice variant if freedom of choice is stressed"
-  ],
-  "boundaries": [
-   {
-    "id": "complex-equivalence",
-    "relation": "both",
-    "text": "'You put the collar on yourself. That tells me you like belonging to me.' The speaker reads a particular desire into an action. Only complex equivalence gives an outside event a meaning or draws a conclusion unrelated to the listener's wishes or traits. Only 'your actions prove it' puts the act and inference side by side without an equation, as in 'you filled the book, you must love drawing.'"
-   },
-   {
-    "id": "desire-attribution",
-    "relation": "both",
-    "text": "'You wore my collar here, so you must want to show it off.' The speaker names a wish and treats the listener's behavior as proof. Only it's what you want when the wish is simply asserted with no act cited as evidence; only your actions prove it when the act is used to prove a readiness or state rather than a want ('you spotted the change of key, so you've got a good ear')."
-   },
-   {
-    "id": "enthymeme",
-    "relation": "both",
-    "text": "'You got down on your knees before I even asked. What does that tell you about yourself?' The listener gets to draw the conclusion from the act. Mark the inference from behavior alone when an act explicitly proves a wish or trait with no missing step. Mark both when the listener must supply a link or conclusion about themselves. A gap in an argument about something else gives the unstated premise alone."
-   },
-   {
-    "id": "humiliation",
-    "relation": "both",
-    "text": "'You got on your knees before I asked. You must love begging. How embarrassing.' The speaker turns a gesture into proof of desire and teases you for it. Only humiliation when the speaker evokes embarrassment without claiming the act proves anything. Only your actions prove it when the claim carries no shame."
-   },
-   {
-    "id": "commitment-consistency",
-    "relation": "distinct",
-    "text": "A promise gives the speaker a claim on your next move. 'You said you'd practice. Give me a minute now.' An action can also be turned into evidence about you. 'You practiced every day. You must love this.'"
-   },
-   {
-    "id": "convincer",
-    "relation": "distinct",
-    "text": "A convincer uses a response the listener has just tested as evidence that a suggestion worked. 'Your actions prove it' draws a conclusion about desire or identity from an earlier choice."
-   },
-   {
-    "id": "gratitude-induction",
-    "relation": "distinct",
-    "text": "Thanking asks for a response, as in 'Thank me for your collar.' 'Your actions prove it' treats a response as evidence of desire, as in 'You thanked me, so you must have wanted it.'"
-   },
-   {
-    "id": "if-then-implication",
-    "relation": "distinct",
-    "text": "Look at the timing. 'If you kneel, you might feel proud' offers a possible consequence. 'You knelt, so you must like serving' interprets something you've already done."
-   },
-   {
-    "id": "post-session-proof",
-    "relation": "distinct",
-    "text": "Once you're awake, a glance at the clock can test your guess about time in trance. A claim like 'You asked for another turn, so you must love giving orders' tells you what your behavior means."
-   },
-   {
-    "id": "ratifying-trance-signs",
-    "relation": "distinct",
-    "text": "'Those loose shoulders could be a sign of trance' interprets a physical change. 'You asked for another round. You like taking orders' reads desire into a choice."
-   },
-   {
-    "id": "sunk-cost",
-    "relation": "distinct",
-    "text": "'Your actions prove it' draws a conclusion about what you want from something you did. A sunk-cost appeal uses the effort you've already spent as a reason to keep going."
-   }
-  ],
-  "detectable_from": "wording"
- },
- {
-  "id": "choice-as-ownership",
-  "kind": "unit",
-  "role": "variant",
-  "labelable": true,
-  "parent": "self-perception-proof",
-  "label_parent": "self-perception-proof",
-  "name": "You chose this",
-  "aliases": [
-   "choice attribution",
-   "chosen descent",
-   "you pressed play"
-  ],
-  "summary": "Point to a choice the listener made freely and present it as proof they want the outcome.",
-  "cues": [
-   "[both required] Emphasize that the listener freely chose an act or picked among alternatives",
-   "[both required] Draw or invite a conclusion about what they want from that choice"
-  ],
-  "boundaries": [
-   {
-    "id": "commitment-consistency",
-    "relation": "both",
-    "text": "'You picked the collar. You must want to wear it. Lift your chin.' The choice supplies both a motive and a reason to follow through. You chose this alone draws a desire from the choice without asking for a matching step. Commitment and consistency alone cites a prior decision or promise without inferring desire."
-   },
-   {
-    "id": "desire-attribution",
-    "relation": "both",
-    "text": "'You chose the blindfold because you want to be surprised.' The speaker names a desire and points to the choice as evidence. Only 'you chose this' when the choice is cited and the conclusion left implied ('that tells you something'); only it's what you want when 'you want', 'deep down' or 'part of you wants' appears with no act of choosing cited."
-   },
-   {
-    "id": "pre-agreement",
-    "relation": "both",
-    "text": "'You pressed play, so you want this. Promise you'll follow every order before I give you the first one.' A past choice backs a request for blanket agreement. A claim about desire based on a choice is You chose this alone. Advance agreement alone asks for a blanket yes without claiming an earlier choice proves desire."
-   },
-   {
-    "id": "consent-check",
-    "relation": "distinct",
-    "text": "'You chose this' looks back and treats an earlier choice as evidence of desire. A consent check asks what the listener wants next and waits for an answer."
-   },
-   {
-    "id": "credit-the-listener",
-    "relation": "distinct",
-    "text": "Who gets credit for what? 'You wanted the collar. You picked it' interprets your decision. 'What a clever idea you had' can credit you with the hypnotist's idea."
-   },
-   {
-    "id": "forced-choice",
-    "relation": "distinct",
-    "text": "A forced choice offers options and waits for a decision. 'You chose this' looks back and treats the decision as evidence of desire."
-   },
-   {
-    "id": "source-amnesia",
-    "relation": "distinct",
-    "text": "'You chose the collar because you wanted it' reads desire into a decision. 'You'll remember the rule but forget who gave it' predicts a gap in memory."
-   },
-   {
-    "id": "trait-generalization",
-    "relation": "distinct",
-    "text": "After 'You picked the blindfold,' listen for the conclusion. 'You wanted a surprise' names a desire. 'You're adventurous' gives you a lasting trait."
-   }
-  ],
-  "detectable_from": "wording"
- },
- {
-  "id": "trait-generalization",
-  "kind": "unit",
-  "role": "variant",
-  "labelable": true,
-  "parent": "self-perception-proof",
-  "label_parent": "self-perception-proof",
-  "name": "From act to trait",
-  "aliases": [
-   "you did X so you are X",
-   "act-to-trait inference",
-   "behavioral attribution"
-  ],
-  "summary": "Take one thing the listener just did and declare it proof of a standing trait.",
-  "cues": [
-   "[both required] Cite a particular act just performed",
-   "[both required] Turn it into a lasting ability, disposition or kind of person"
-  ],
-  "boundaries": [
-   {
-    "id": "labeling",
-    "relation": "both",
-    "text": "'You caught that tiny change in pitch. You've got a good ear. Tell me when I do it again.' An observation earns a label and a matching request. Only from act to trait when the act-to-trait inference stands with no request built on it; only labeling when the trait is stated with no prior act cited and a request follows."
-   },
-   {
-    "id": "ratification",
-    "relation": "both",
-    "text": "A confirmation of a response is followed directly by a trait ('that's right, you're a natural'). Only ratification when the line stops at acknowledging the response ('good', 'just like that'); only from act to trait when a lasting quality is drawn from an act without a confirming phrase."
-   },
-   {
-    "id": "choice-as-ownership",
-    "relation": "distinct",
-    "text": "After 'You picked the blindfold,' listen for the conclusion. 'You wanted a surprise' names a desire. 'You're adventurous' gives you a lasting trait."
-   },
-   {
-    "id": "convincer",
-    "relation": "distinct",
-    "text": "'Your hands moved closer. See the pull working?' points to a response here and now. 'You spotted that tiny shift. You're an observant person' takes one success as evidence of a lasting trait."
-   }
-  ],
-  "detectable_from": "wording"
- },
- {
   "id": "obedience-task",
   "kind": "unit",
   "role": "unit",
@@ -12902,7 +12593,7 @@
    {
     "id": "phobia-of-leaving",
     "relation": "both",
-    "text": "Stopping is framed as throwing away what has been built ('after all this, stopping would undo everything'). Only fear of leaving when dread, emptiness or being unable to stop is attached to leaving with no mention of time or effort already spent; only sunk-cost appeal when time or effort already spent ('you've come this far', 'might as well') is the reason given to continue and stopping is at most called a waste, with no bad feeling or undoing predicted."
+    "text": "'After all this, stopping would undo everything.' The effort already spent becomes a threat about leaving. Only fear of leaving when dread, emptiness or being unable to stop is attached to leaving with no mention of time or effort already spent; only sunk-cost appeal when time or effort already spent ('you've come this far', 'might as well') is the reason given to continue and stopping is at most called a waste, with no bad feeling or undoing predicted."
    },
    {
     "id": "inevitability-framing",
@@ -13103,6 +12794,293 @@
     "id": "trigger-expiry",
     "relation": "distinct",
     "text": "A trial period invites a decision after a short try. An expiry clause gives the instruction an end point when the cue is introduced, such as 'for the next three turns.'"
+   }
+  ],
+  "detectable_from": "wording"
+ },
+ {
+  "id": "pre-agreement",
+  "kind": "unit",
+  "role": "unit",
+  "labelable": true,
+  "parent": "compliance",
+  "label_parent": null,
+  "name": "Advance agreement",
+  "aliases": [
+   "content-blind agreement",
+   "agree to everything I say",
+   "blanket consent",
+   "yes in advance"
+  ],
+  "summary": "The speaker asks for a blanket yes before revealing what comes next.",
+  "cues": [
+   "Seek a promise to comply before revealing the order",
+   "Ask for agreement to whichever option is revealed while the content is still hidden"
+  ],
+  "boundaries": [
+   {
+    "id": "choice-as-ownership",
+    "relation": "both",
+    "text": "'You pressed play, so you want this. Promise you'll follow every order before I give you the first one.' A past choice backs a request for blanket agreement. A claim about desire based on a choice is You chose this alone. Advance agreement alone asks for a blanket yes without claiming an earlier choice proves desire."
+   },
+   {
+    "id": "low-ball",
+    "relation": "both",
+    "text": "'Promise you'll do anything I ask on our date. Yes? Good. You're paying for both of us.' The speaker gets a blanket yes before adding a cost. Only low-ball when the earlier yes concerned a specific request whose terms change later. Only advance agreement when the speaker asks for or recalls a blanket yes without adding a new term."
+   },
+   {
+    "id": "agreement-harvest",
+    "relation": "distinct",
+    "text": "'Nod if you can hear me' asks for a yes about the present. 'Promise you'll do whatever I ask next' asks for agreement before you know the request."
+   },
+   {
+    "id": "covert-induction",
+    "relation": "distinct",
+    "text": "'Promise you'll do whatever I ask next' hides the terms of a request. A covert induction hides the start of hypnosis, perhaps in what sounds like ordinary conversation."
+   },
+   {
+    "id": "public-commitment",
+    "relation": "distinct",
+    "text": "Advance agreement asks for a blanket yes before the listener hears what's proposed. Stated commitment asks for a specific promise ('say it out loud, I will practice tomorrow')."
+   },
+   {
+    "id": "yes-set",
+    "relation": "distinct",
+    "text": "How much does the yes cover? Advance agreement asks for everything at once. A yes set leads through easy agreements to a particular request."
+   }
+  ],
+  "detectable_from": "wording"
+ },
+ {
+  "id": "fear-then-relief",
+  "kind": "unit",
+  "role": "unit",
+  "labelable": true,
+  "parent": "compliance",
+  "label_parent": null,
+  "name": "Fear then relief",
+  "aliases": [
+   "scare and rescue",
+   "fear-then-relief technique",
+   "alarm and release"
+  ],
+  "summary": "Raise a brief alarm, take it away, and make the request in the moment of relief that follows.",
+  "cues": [
+   "[both required] Raise a brief alarm and resolve it immediately",
+   "[both required] Make a request just after the relief"
+  ],
+  "boundaries": [
+   {
+    "id": "comfort-safety",
+    "relation": "both",
+    "text": "'Oh, the door's open. No, it's locked. We're safe in here. Come sit beside me.' The speaker reassures you just before making the request. Reassurance alone needs no alarm or immediate request. Fear then relief alone can settle a brief worry without a broader assurance of safety or comfort, then make the request."
+   },
+   {
+    "id": "emotional-peak-timing",
+    "relation": "both",
+    "text": "A brief alarm gives way to relief, and the speaker saves a request for the moment that relief reaches its peak. Only peak timing when a pleasant or deepening feeling is built to a marked climax ('at the very top') and the suggestion lands there; only fear then relief when a worry sentence is canceled ('you're safe') and the request comes in the next sentence without a built climax."
+   },
+   {
+    "id": "manufactured-problem",
+    "relation": "distinct",
+    "text": "Fear then relief settles a brief worry before making a request. In 'You've always felt empty. Only I can help,' the speaker claims to have the cure for a long-standing lack."
+   },
+   {
+    "id": "negative-reinforcement",
+    "relation": "distinct",
+    "text": "In negative reinforcement relief depends on something you do. In fear then relief the speaker reassures you regardless of your actions and makes a request only after the alarm has passed."
+   },
+   {
+    "id": "phobia-of-leaving",
+    "relation": "distinct",
+    "text": "In fear then relief, the danger passes before the request. Fear of leaving keeps a threat hanging over the decision, as in 'Walk away and you'll lose everything we've built.'"
+   },
+   {
+    "id": "shock-surprise",
+    "relation": "distinct",
+    "text": "Surprise follows a sudden jolt like a snap immediately with a suggestion. Fear then relief raises a worry and reassures you before making a request."
+   }
+  ],
+  "detectable_from": "wording"
+ },
+ {
+  "id": "self-perception-proof",
+  "kind": "unit",
+  "role": "unit",
+  "labelable": true,
+  "parent": "compliance",
+  "label_parent": null,
+  "name": "Your actions prove it",
+  "aliases": [
+   "self-perception",
+   "behavioral proof",
+   "you're still listening",
+   "your behavior shows"
+  ],
+  "summary": "Point to something the listener did and offer it as proof of a wish or trait.",
+  "cues": [
+   "Cite an act as evidence of what the listener wants or is ready for",
+   "Place a behavior beside the inference about the listener it supposedly warrants. Use the choice variant if freedom of choice is stressed"
+  ],
+  "boundaries": [
+   {
+    "id": "complex-equivalence",
+    "relation": "both",
+    "text": "'You put the collar on yourself. That tells me you like belonging to me.' The speaker reads a particular desire into an action. Only complex equivalence gives an outside event a meaning or draws a conclusion unrelated to the listener's wishes or traits. Only 'your actions prove it' puts the act and inference side by side without an equation, as in 'you filled the book, you must love drawing.'"
+   },
+   {
+    "id": "desire-attribution",
+    "relation": "both",
+    "text": "'You wore my collar here, so you must want to show it off.' The speaker names a wish and treats the listener's behavior as proof. Only it's what you want when the wish is simply asserted with no act cited as evidence; only your actions prove it when the act is used to prove a readiness or state rather than a want ('you spotted the change of key, so you've got a good ear')."
+   },
+   {
+    "id": "enthymeme",
+    "relation": "both",
+    "text": "'You got down on your knees before I even asked. What does that tell you about yourself?' The listener gets to draw the conclusion from the act. Mark the inference from behavior alone when an act explicitly proves a wish or trait with no missing step. Mark both when the listener must supply a link or conclusion about themselves. A gap in an argument about something else gives the unstated premise alone."
+   },
+   {
+    "id": "humiliation",
+    "relation": "both",
+    "text": "'You got on your knees before I asked. You must love begging. How embarrassing.' The speaker turns a gesture into proof of desire and teases you for it. Only humiliation when the speaker evokes embarrassment without claiming the act proves anything. Only your actions prove it when the claim carries no shame."
+   },
+   {
+    "id": "commitment-consistency",
+    "relation": "distinct",
+    "text": "A promise gives the speaker a claim on your next move. 'You said you'd practice. Give me a minute now.' An action can also be turned into evidence about you. 'You practiced every day. You must love this.'"
+   },
+   {
+    "id": "convincer",
+    "relation": "distinct",
+    "text": "A convincer uses a response the listener has just tested as evidence that a suggestion worked. 'Your actions prove it' draws a conclusion about desire or identity from an earlier choice."
+   },
+   {
+    "id": "gratitude-induction",
+    "relation": "distinct",
+    "text": "Thanking asks for a response, as in 'Thank me for your collar.' 'Your actions prove it' treats a response as evidence of desire, as in 'You thanked me, so you must have wanted it.'"
+   },
+   {
+    "id": "if-then-implication",
+    "relation": "distinct",
+    "text": "Look at the timing. 'If you kneel, you might feel proud' offers a possible consequence. 'You knelt, so you must like serving' interprets something you've already done."
+   },
+   {
+    "id": "post-session-proof",
+    "relation": "distinct",
+    "text": "Once you're awake, a glance at the clock can test your guess about time in trance. A claim like 'You asked for another turn, so you must love giving orders' tells you what your behavior means."
+   },
+   {
+    "id": "ratifying-trance-signs",
+    "relation": "distinct",
+    "text": "'Those loose shoulders could be a sign of trance' interprets a physical change. 'You asked for another round. You like taking orders' reads desire into a choice."
+   },
+   {
+    "id": "sunk-cost",
+    "relation": "distinct",
+    "text": "'Your actions prove it' draws a conclusion about what you want from something you did. A sunk-cost appeal uses the effort you've already spent as a reason to keep going."
+   }
+  ],
+  "detectable_from": "wording"
+ },
+ {
+  "id": "choice-as-ownership",
+  "kind": "unit",
+  "role": "variant",
+  "labelable": true,
+  "parent": "self-perception-proof",
+  "label_parent": "self-perception-proof",
+  "name": "You chose this",
+  "aliases": [
+   "choice attribution",
+   "chosen descent",
+   "you pressed play"
+  ],
+  "summary": "Point to a choice the listener made freely and present it as proof they want the outcome.",
+  "cues": [
+   "[both required] Emphasize that the listener freely chose an act or picked among alternatives",
+   "[both required] Draw or invite a conclusion about what they want from that choice"
+  ],
+  "boundaries": [
+   {
+    "id": "commitment-consistency",
+    "relation": "both",
+    "text": "'You picked the collar. You must want to wear it. Lift your chin.' The choice supplies both a motive and a reason to follow through. You chose this alone draws a desire from the choice without asking for a matching step. Commitment and consistency alone cites a prior decision or promise without inferring desire."
+   },
+   {
+    "id": "desire-attribution",
+    "relation": "both",
+    "text": "'You chose the blindfold because you want to be surprised.' The speaker names a desire and points to the choice as evidence. Only 'you chose this' when the choice is cited and the conclusion left implied ('that tells you something'); only it's what you want when 'you want', 'deep down' or 'part of you wants' appears with no act of choosing cited."
+   },
+   {
+    "id": "pre-agreement",
+    "relation": "both",
+    "text": "'You pressed play, so you want this. Promise you'll follow every order before I give you the first one.' A past choice backs a request for blanket agreement. A claim about desire based on a choice is You chose this alone. Advance agreement alone asks for a blanket yes without claiming an earlier choice proves desire."
+   },
+   {
+    "id": "consent-check",
+    "relation": "distinct",
+    "text": "'You chose this' looks back and treats an earlier choice as evidence of desire. A consent check asks what the listener wants next and waits for an answer."
+   },
+   {
+    "id": "credit-the-listener",
+    "relation": "distinct",
+    "text": "Who gets credit for what? 'You wanted the collar. You picked it' interprets your decision. 'What a clever idea you had' can credit you with the hypnotist's idea."
+   },
+   {
+    "id": "forced-choice",
+    "relation": "distinct",
+    "text": "A forced choice offers options and waits for a decision. 'You chose this' looks back and treats the decision as evidence of desire."
+   },
+   {
+    "id": "source-amnesia",
+    "relation": "distinct",
+    "text": "'You chose the collar because you wanted it' reads desire into a decision. 'You'll remember the rule but forget who gave it' predicts a gap in memory."
+   },
+   {
+    "id": "trait-generalization",
+    "relation": "distinct",
+    "text": "After 'You picked the blindfold,' listen for the conclusion. 'You wanted a surprise' names a desire. 'You're adventurous' gives you a lasting trait."
+   }
+  ],
+  "detectable_from": "wording"
+ },
+ {
+  "id": "trait-generalization",
+  "kind": "unit",
+  "role": "variant",
+  "labelable": true,
+  "parent": "self-perception-proof",
+  "label_parent": "self-perception-proof",
+  "name": "From act to trait",
+  "aliases": [
+   "you did X so you are X",
+   "act-to-trait inference",
+   "behavioral attribution"
+  ],
+  "summary": "Take one thing the listener just did and declare it proof of a standing trait.",
+  "cues": [
+   "[both required] Cite a particular act just performed",
+   "[both required] Turn it into a lasting ability, disposition or kind of person"
+  ],
+  "boundaries": [
+   {
+    "id": "labeling",
+    "relation": "both",
+    "text": "'You caught that tiny change in pitch. You've got a good ear. Tell me when I do it again.' An observation earns a label and a matching request. Only from act to trait when the act-to-trait inference stands with no request built on it; only labeling when the trait is stated with no prior act cited and a request follows."
+   },
+   {
+    "id": "ratification",
+    "relation": "both",
+    "text": "A confirmation of a response is followed directly by a trait ('that's right, you're a natural'). Only ratification when the line stops at acknowledging the response ('good', 'just like that'); only from act to trait when a lasting quality is drawn from an act without a confirming phrase."
+   },
+   {
+    "id": "choice-as-ownership",
+    "relation": "distinct",
+    "text": "After 'You picked the blindfold,' listen for the conclusion. 'You wanted a surprise' names a desire. 'You're adventurous' gives you a lasting trait."
+   },
+   {
+    "id": "convincer",
+    "relation": "distinct",
+    "text": "'Your hands moved closer. See the pull working?' points to a response here and now. 'You spotted that tiny shift. You're an observant person' takes one success as evidence of a lasting trait."
    }
   ],
   "detectable_from": "wording"
@@ -14194,7 +14172,7 @@
    {
     "id": "comfort-safety",
     "relation": "distinct",
-    "text": "Failure reframing reassures you about the outcome, as in 'there's no wrong way to respond.' Safety and comfort reassures you about your surroundings or how others will treat you."
+    "text": "Failure reframing reassures you about the outcome, as in 'there's no wrong way to respond.' Reassurance speaks to your surroundings or how others will treat you."
    },
    {
     "id": "myth-correction",
@@ -14251,7 +14229,7 @@
    {
     "id": "comfort-safety",
     "relation": "distinct",
-    "text": "Surrender as freedom puts the relief in giving up control or following directions. Safety and comfort offers reassurance without saying anything about who decides."
+    "text": "Surrender as freedom puts the relief in giving up control or following directions. Reassurance settles a worry without saying anything about who decides."
    }
   ],
   "detectable_from": "wording"
@@ -14495,54 +14473,6 @@
     "id": "failure-reframing",
     "relation": "distinct",
     "text": "Myth correction challenges a belief about hypnosis in general ('hypnosis and sleep are different'). Failure reframing welcomes a particular outcome in this exercise ('hearing every word is fine')."
-   }
-  ],
-  "detectable_from": "wording"
- },
- {
-  "id": "objection-preemption",
-  "kind": "unit",
-  "role": "unit",
-  "labelable": true,
-  "parent": "framing",
-  "label_parent": null,
-  "name": "Preempting objections",
-  "aliases": [
-   "you might think",
-   "answering the objection first",
-   "prolepsis",
-   "procatalepsis"
-  ],
-  "summary": "Name the listener's likely objection before they raise it, and answer it.",
-  "cues": [
-   "Voice a possible concern before the listener raises it and answer it. Give each concern and answer its own span",
-   "Answer an anticipated objection phrased as a question. Add hypophora for the self-answer and mind reading only if the thought is claimed as known"
-  ],
-  "boundaries": [
-   {
-    "id": "doubt-reframing",
-    "relation": "both",
-    "text": "The speaker anticipates a question like 'Is this working?' and treats the very fact that you're wondering as a sign of success. Only doubt as a sign when a doubt is turned into evidence without first being voiced as the listener's objection ('people who doubt often go deepest'); only preempting objections when the voiced objection ('you might be thinking', 'some of you will say') is answered with a reason or reassurance rather than turned into evidence ('...you've never been hypnotized. That's ideal; you have no habits to unlearn')."
-   },
-   {
-    "id": "hypophora",
-    "relation": "both",
-    "text": "Give the beginner's objection both parts of the conversation. 'Will I miss something if I drift? I'll say every instruction twice.' Only hypophora when the self-answered question is not a doubt or objection ('Where does that tension go? Down through your arms'); only preempting objections when the doubt is named as a statement ('you might be thinking...') and answered, with no question."
-   },
-   {
-    "id": "mind-reading",
-    "relation": "both",
-    "text": "The speaker claims to know the listener's objection and answers it. 'I know you're thinking you need more time. A minute will do.' Mark mind reading for a thought or feeling claimed as known, even without an answer. Answering a possible concern ('you might be thinking', 'maybe you're wondering') gives preemption alone. Mark both for a claimed objection answered before the listener raises it."
-   },
-   {
-    "id": "myth-correction",
-    "relation": "both",
-    "text": "Answer the worry before it's voiced. 'You might think hearing every word means you failed. Plenty of people hear the whole session in trance.' Only myth correction addresses a general belief without voicing a worry. Only preempting objections answers a personal concern without challenging a myth."
-   },
-   {
-    "id": "thought-terminating-cliche",
-    "relation": "distinct",
-    "text": "'You might wonder about the noise' raises a concern early. Listen for what follows. An explanation answers it, while 'that's just how it goes' closes the subject."
    }
   ],
   "detectable_from": "wording"
@@ -15021,43 +14951,6 @@
   "detectable_from": "passage"
  },
  {
-  "id": "covert-induction",
-  "kind": "unit",
-  "role": "unit",
-  "labelable": true,
-  "parent": "framing",
-  "label_parent": null,
-  "name": "Covert induction",
-  "aliases": [
-   "disguised induction",
-   "stealth induction",
-   "unannounced induction"
-  ],
-  "summary": "Present the agreed induction as another activity, such as a bedtime story or a sound check.",
-  "cues": [
-   "[both required] Present the opening as a preliminary check or different activity",
-   "[both required] Within that activity, quote the cover and the opening exercise through the first clear sign of induction, such as the lids closing or other sounds fading"
-  ],
-  "boundaries": [
-   {
-    "id": "fiction-frame",
-    "relation": "both",
-    "text": "'Let's pretend you're trying to hypnotize me.' The listener thinks they're playing a role while the instructions for the game quietly lead them into trance. Only covert induction when the cover is some other label or a denial ('a quick focus exercise', 'this isn't hypnosis'); only fiction frame when content is openly declared story or pretend and no induction is hidden behind it."
-   },
-   {
-    "id": "my-friend-john",
-    "relation": "both",
-    "text": "A story about a friend's first trance disguises the induction, and the listener hears each suggestion as the friend receives it. Only My friend John passes them through a third person without disguising the induction. Only covert induction uses a cover such as a focus exercise and speaks directly to the listener."
-   },
-   {
-    "id": "pre-agreement",
-    "relation": "distinct",
-    "text": "'Promise you'll do whatever I ask next' hides the terms of a request. A covert induction hides the start of hypnosis, perhaps in what sounds like ordinary conversation."
-   }
-  ],
-  "detectable_from": "passage"
- },
- {
   "id": "mind-reading",
   "kind": "unit",
   "role": "unit",
@@ -15114,6 +15007,112 @@
     "id": "truism",
     "relation": "distinct",
     "text": "Compare 'people sometimes wonder what comes next' with 'you're wondering what comes next.' The first is easy to agree with. The second claims to know a private thought."
+   }
+  ],
+  "detectable_from": "wording"
+ },
+ {
+  "id": "normalizing",
+  "kind": "unit",
+  "role": "unit",
+  "labelable": true,
+  "parent": "framing",
+  "label_parent": null,
+  "name": "Normalizing",
+  "aliases": [
+   "it's natural",
+   "natural-state framing",
+   "normalization",
+   "it's perfectly normal"
+  ],
+  "summary": "Describe the response as ordinary, natural and expected.",
+  "cues": [
+   "Call a response normal, common or expected, including a range declared ordinary",
+   "Reassure by saying the same difficulty happens to plenty of people"
+  ],
+  "boundaries": [
+   {
+    "id": "expectation-setting",
+    "relation": "both",
+    "text": "'You might hear every word tonight. Lots of people do.' The prediction tells you what to expect and the reassurance tells you it's ordinary. Only expectation setting when the forecast carries no verdict word like 'normal' or 'natural'; only normalizing when a response already happening is called normal ('if your mind wanders, that's perfectly normal') with no forecast."
+   },
+   {
+    "id": "lost-performative",
+    "relation": "both",
+    "text": "'It's natural to pause here' presents the response as ordinary without saying whose judgment that is. Only lost performative when the judgment is of worth or rightness ('it's good to', 'it's important to', 'the best way'); only normalizing when the verdict is that a response is normal or common ('perfectly normal', 'minds wander, that's ordinary')."
+   },
+   {
+    "id": "myth-correction",
+    "relation": "both",
+    "text": "'You can be awake in hypnosis, and it's perfectly ordinary to hear the room' corrects the idea that hypnosis requires sleep while reassuring the listener about what they hear. Only myth correction when a misconception is contradicted with no 'normal' or 'natural' verdict; only normalizing when a response is called normal or natural ('if your mind wanders, that's perfectly normal') with no false belief named."
+   },
+   {
+    "id": "permission-giving",
+    "relation": "both",
+    "text": "'Lots of people laugh here, and you're welcome to laugh too' reassures the listener that the response is both ordinary and allowed. Only normalizing when the line just calls the response normal, natural or common; only permission when 'it's okay to', 'you're allowed to' or 'you have permission' grants it with no verdict about how ordinary it is."
+   },
+   {
+    "id": "social-proof",
+    "relation": "both",
+    "text": "'Some listeners feel light, others heavy. Both feelings are perfectly ordinary.' The speaker uses other people's experiences to reassure you about yours. Only normalizing when the response is called normal or natural with no reference group; only social proof when 'most people', 'other listeners' or a count is cited with no verdict that the response is normal."
+   },
+   {
+    "id": "truism",
+    "relation": "both",
+    "text": "Reassure a listener who's lost the thread with something they'll recognize from daily life. 'Everybody's mind wanders sometimes.' Only normalizing when a 'normal' or 'natural' verdict is given with no general fact behind it; only truism when a general fact ('sooner or later, tired eyes want to close') stands with no reassurance or verdict."
+   },
+   {
+    "id": "assumed-common-ground",
+    "relation": "distinct",
+    "text": "'Of course you can hear the room' treats the point as something you both know. 'It's perfectly ordinary to hear the room' reassures someone who wonders whether that's unusual."
+   },
+   {
+    "id": "doubt-reframing",
+    "relation": "distinct",
+    "text": "'Lots of people wonder if it's working' makes doubt ordinary. 'That question tells me you're drifting' treats the doubt itself as evidence of trance."
+   },
+   {
+    "id": "failure-reframing",
+    "relation": "distinct",
+    "text": "'It's common to hear every word' says others share the experience. 'Hearing every word means you followed perfectly' counts what seemed like a failure as a success."
+   }
+  ],
+  "detectable_from": "wording"
+ },
+ {
+  "id": "trance-as-everyday",
+  "kind": "unit",
+  "role": "variant",
+  "labelable": true,
+  "parent": "normalizing",
+  "label_parent": "normalizing",
+  "name": "Everyday trance",
+  "aliases": [
+   "highway hypnosis",
+   "you've done this before",
+   "common everyday trance",
+   "trance is natural"
+  ],
+  "summary": "Liken trance to familiar moments of absorption, like being lost in a book.",
+  "cues": [
+   "Compare trance explicitly with a familiar experience of absorption",
+   "Identify a specific ordinary state like being lost in a book as a form of hypnosis"
+  ],
+  "boundaries": [
+   {
+    "id": "analogy",
+    "relation": "both",
+    "text": "A familiar comparison can explain trance itself. 'You know how you lose track of the room during a good movie? Going under can feel like that.' Only analogy when the comparison explains or lends a feeling to some other response; only everyday trance when the familiar states are listed as 'a kind of trance' with no comparison marker."
+   },
+   {
+    "id": "myth-correction",
+    "relation": "both",
+    "text": "Use an everyday comparison to correct the idea that hypnosis requires sleep. 'You can stay awake in trance, just like when you're lost in a book.' Only myth correction challenges a belief without the comparison. Only everyday trance compares experiences without challenging a belief."
+   },
+   {
+    "id": "revivification-induction",
+    "relation": "both",
+    "text": "The speaker compares trance to getting lost in a book, then puts the listener back in a favorite chair, turning the pages of a story that once kept them up all night. Look for sensory details of the remembered experience. Only everyday trance when trance is simply likened to those states with no reliving; only revivification induction when a specific past trance or absorbed moment is relived with no 'it's just like everyday' comparison."
    }
   ],
   "detectable_from": "wording"
@@ -15319,10 +15318,12 @@
   "aliases": [
    "hand stuck",
    "stuck to the chair",
+   "stuck to the floor",
    "frozen feet",
    "hand lock",
    "glued hand",
-   "stuck hand"
+   "stuck hand",
+   "hand stick"
   ],
   "summary": "Suggest that a hand, foot or other body part feels fixed to something it touches.",
   "cues": [
@@ -15515,7 +15516,7 @@
   "label_parent": null,
   "name": "Mirroring hands",
   "aliases": [],
-  "summary": "Give each hand a different side of a question and let the listener discover what the hands do with it.",
+  "summary": "Let each hand stand for one side of a question, then watch for movements or sensations to appear in them.",
   "cues": [
    "compare sensations in the two hands",
    "'one hand holds the question', 'the other holds possible answers'",
@@ -15989,6 +15990,76 @@
   "detectable_from": "wording"
  },
  {
+  "id": "skill-capacity-suggestion",
+  "kind": "unit",
+  "role": "unit",
+  "labelable": true,
+  "parent": "suggested-phenomena",
+  "label_parent": null,
+  "name": "Capacity suggestion",
+  "aliases": [
+   "IQ reduction",
+   "dumbing down",
+   "can't think",
+   "ability suggestion",
+   "skill enhancement"
+  ],
+  "summary": "Suggest that a mental or physical ability is stronger, weaker or gone.",
+  "cues": [
+   "Make a specific skill easier or sharper, even without naming a duration",
+   "Describe losing a particular ability or having more difficulty with a mental or physical task. Include any stated limit"
+  ],
+  "boundaries": [
+   {
+    "id": "cognitive-quieting",
+    "relation": "both",
+    "text": "'Until I finish counting, your mind goes blank and you can't think of a thing' ties the quiet to a temporary loss of ability. Look for 'can't think' or 'harder to think' with a duration such as 'during the game.' Only mind-blanking when thoughts slow or go blank as the present state with nothing said about later; only capacity suggestion when an ability (focus, speech, calculation) is made stronger or weaker without thoughts going quiet."
+   },
+   {
+    "id": "hypermnesia",
+    "relation": "both",
+    "text": "'You'll have a sharper memory tonight. Every order I gave you will come back word for word.' The speaker names both the ability and what to recall. Only memory enhancement names material to recall without suggesting a broader change in ability. Only capacity suggestion changes a general ability without naming anything to recall."
+   },
+   {
+    "id": "speech-inhibition",
+    "relation": "distinct",
+    "text": "With a speech lock, the listener knows the word and can't say it. A capacity suggestion changes how easy a task feels, like finding a rhyme."
+   }
+  ],
+  "detectable_from": "wording"
+ },
+ {
+  "id": "hypnotic-dream",
+  "kind": "unit",
+  "role": "unit",
+  "labelable": true,
+  "parent": "suggested-phenomena",
+  "label_parent": null,
+  "name": "Hypnotic dream",
+  "aliases": [
+   "dream in hypnosis",
+   "in-session dream suggestion"
+  ],
+  "summary": "Invite the listener to have a dream during hypnosis and turn back to the voice when it ends.",
+  "cues": [
+   "Invite a dream to unfold now during hypnosis, even without a written pause. A dream for later sleep gives dream incubation",
+   "Include any quiet left for the dream and the immediate call back to the session. Stop before the next exercise"
+  ],
+  "boundaries": [
+   {
+    "id": "dream-suggestion",
+    "relation": "distinct",
+    "text": "Dream incubation places a theme in a later sleeping dream. A hypnotic dream unfolds during the session, often in a pause before attention returns to the speaker."
+   },
+   {
+    "id": "guided-imagery",
+    "relation": "distinct",
+    "text": "Guided imagery supplies details of a scene to imagine. A hypnotic dream invites a dream to unfold during hypnosis and gives the listener time to discover what happens."
+   }
+  ],
+  "detectable_from": "wording"
+ },
+ {
   "id": "amnesia-suggestion",
   "kind": "unit",
   "role": "unit",
@@ -16092,7 +16163,9 @@
    "number amnesia",
    "number block",
    "missing number",
-   "lost seven"
+   "lost seven",
+   "forget a name",
+   "forget a number"
   ],
   "summary": "Suggest that one familiar name, number or word briefly slips out of reach.",
   "cues": [
@@ -16421,74 +16494,6 @@
    },
    {
     "id": "retroactive-framing",
-    "relation": "distinct",
-    "text": "From today, 'You've always had that confidence' stretches a trait back into the past. Future progression moves you to a later date to look back on a change from there."
-   }
-  ],
-  "detectable_from": "wording"
- },
- {
-  "id": "retroactive-framing",
-  "kind": "unit",
-  "role": "unit",
-  "labelable": true,
-  "parent": "memory-time",
-  "label_parent": null,
-  "name": "It was always so",
-  "aliases": [
-   "retroactive framing",
-   "you've always been",
-   "retroactive continuity",
-   "retcon"
-  ],
-  "summary": "Describe a newly suggested trait or response as something the listener has always had.",
-  "cues": [
-   "Present a newly noticed quality as having been there all along",
-   "Deny a trait was just acquired and point to its presence throughout earlier events"
-  ],
-  "boundaries": [
-   {
-    "id": "desire-attribution",
-    "relation": "both",
-    "text": "Listen for 'always' in 'You've always wanted this.' The speaker claims to know what you want and how far back that wish goes. Only it's what you want when the wanting is asserted in the present with no backdating; only it was always so when a trait or response, not a wish, is said to have always been there ('you've always been this calm')."
-   },
-   {
-    "id": "source-amnesia",
-    "relation": "both",
-    "text": "'You've always known this, and you'll forget I told you' joins a claim about the past with source amnesia. Only 'it was always so' claims a long history without forgetting. Only source amnesia predicts forgetting the source without claiming a long history."
-   },
-   {
-    "id": "gaslighting",
-    "relation": "distinct",
-    "text": "Gaslighting denies something you think, felt or remember. 'It was always so' describes a new trait as something you've had all along without contradicting your account."
-   },
-   {
-    "id": "identity-statement",
-    "relation": "distinct",
-    "text": "An identity statement describes who you are now. 'It was always so' stretches the trait into the past with words like 'all along,' even if you're just noticing it."
-   },
-   {
-    "id": "old-self-new-self",
-    "relation": "distinct",
-    "text": "Old self and new self contrasts who you were with who you are now. 'It was always so' describes a trait as present all along, even if you're just noticing it."
-   },
-   {
-    "id": "permanence-claim",
-    "relation": "distinct",
-    "text": "'You've always liked being told what to do' reaches into the past. 'From tonight on, you'll love taking orders for the rest of your life' claims the future."
-   },
-   {
-    "id": "presupposed-completion",
-    "relation": "distinct",
-    "text": "Already-happened framing puts the change in the recent past, perhaps a few breaths ago. 'It was always so' says the trait was there long before the session."
-   },
-   {
-    "id": "suggested-memory",
-    "relation": "distinct",
-    "text": "'It was always so' describes a trait as present all along without naming an event. Suggested memory supplies a specific event or scene as something the listener remembers."
-   },
-   {
-    "id": "time-progression",
     "relation": "distinct",
     "text": "From today, 'You've always had that confidence' stretches a trait back into the past. Future progression moves you to a later date to look back on a change from there."
    }
@@ -17372,45 +17377,6 @@
   "detectable_from": "passage"
  },
  {
-  "id": "skill-capacity-suggestion",
-  "kind": "unit",
-  "role": "unit",
-  "labelable": true,
-  "parent": "identity-belief",
-  "label_parent": null,
-  "name": "Capacity suggestion",
-  "aliases": [
-   "IQ reduction",
-   "dumbing down",
-   "can't think",
-   "ability suggestion",
-   "skill enhancement"
-  ],
-  "summary": "Suggest that a mental or physical ability is stronger, weaker or gone.",
-  "cues": [
-   "Make a specific skill easier or sharper, even without naming a duration",
-   "Describe losing a particular ability or having more difficulty with a mental or physical task. Include any stated limit"
-  ],
-  "boundaries": [
-   {
-    "id": "cognitive-quieting",
-    "relation": "both",
-    "text": "'Until I finish counting, your mind goes blank and you can't think of a thing' ties the quiet to a temporary loss of ability. Look for 'can't think' or 'harder to think' with a duration such as 'during the game.' Only mind-blanking when thoughts slow or go blank as the present state with nothing said about later; only capacity suggestion when an ability (focus, speech, calculation) is made stronger or weaker without thoughts going quiet."
-   },
-   {
-    "id": "hypermnesia",
-    "relation": "both",
-    "text": "'You'll have a sharper memory tonight. Every order I gave you will come back word for word.' The speaker names both the ability and what to recall. Only memory enhancement names material to recall without suggesting a broader change in ability. Only capacity suggestion changes a general ability without naming anything to recall."
-   },
-   {
-    "id": "speech-inhibition",
-    "relation": "distinct",
-    "text": "With a speech lock, the listener knows the word and can't say it. A capacity suggestion changes how easy a task feels, like finding a rhyme."
-   }
-  ],
-  "detectable_from": "wording"
- },
- {
   "id": "category-drift",
   "kind": "unit",
   "role": "unit",
@@ -17454,6 +17420,101 @@
    }
   ],
   "detectable_from": "passage"
+ },
+ {
+  "id": "third-person-self-reference",
+  "kind": "unit",
+  "role": "unit",
+  "labelable": true,
+  "parent": "identity-belief",
+  "label_parent": null,
+  "name": "Third-person self-reference",
+  "aliases": [
+   "illeism",
+   "no more I",
+   "speaking in third person"
+  ],
+  "summary": "Ask the listener to speak about themselves by name, title or another agreed term.",
+  "cues": [
+   "Have the listener answer with their name or title as grammatical subject instead of 'I'",
+   "Give third-person self-talk to say about oneself by name"
+  ],
+  "boundaries": [
+   {
+    "id": "renaming",
+    "relation": "distinct",
+    "text": "Renaming gives the listener a name. Third-person self-reference appears when the listener gets words to say using the name or 'this one' in place of 'I,' or when the speaker corrects an 'I.'"
+   }
+  ],
+  "detectable_from": "wording"
+ },
+ {
+  "id": "retroactive-framing",
+  "kind": "unit",
+  "role": "unit",
+  "labelable": true,
+  "parent": "identity-belief",
+  "label_parent": null,
+  "name": "It was always so",
+  "aliases": [
+   "retroactive framing",
+   "you've always been",
+   "retroactive continuity",
+   "retcon"
+  ],
+  "summary": "Describe a newly suggested trait or response as something the listener has always had.",
+  "cues": [
+   "Present a newly noticed quality as having been there all along",
+   "Deny a trait was just acquired and point to its presence throughout earlier events"
+  ],
+  "boundaries": [
+   {
+    "id": "desire-attribution",
+    "relation": "both",
+    "text": "Listen for 'always' in 'You've always wanted this.' The speaker claims to know what you want and how far back that wish goes. Only it's what you want when the wanting is asserted in the present with no backdating; only it was always so when a trait or response, not a wish, is said to have always been there ('you've always been this calm')."
+   },
+   {
+    "id": "source-amnesia",
+    "relation": "both",
+    "text": "'You've always known this, and you'll forget I told you' joins a claim about the past with source amnesia. Only 'it was always so' claims a long history without forgetting. Only source amnesia predicts forgetting the source without claiming a long history."
+   },
+   {
+    "id": "gaslighting",
+    "relation": "distinct",
+    "text": "Gaslighting denies something you think, felt or remember. 'It was always so' describes a new trait as something you've had all along without contradicting your account."
+   },
+   {
+    "id": "identity-statement",
+    "relation": "distinct",
+    "text": "An identity statement describes who you are now. 'It was always so' stretches the trait into the past with words like 'all along,' even if you're just noticing it."
+   },
+   {
+    "id": "old-self-new-self",
+    "relation": "distinct",
+    "text": "Old self and new self contrasts who you were with who you are now. 'It was always so' describes a trait as present all along, even if you're just noticing it."
+   },
+   {
+    "id": "permanence-claim",
+    "relation": "distinct",
+    "text": "'You've always liked being told what to do' reaches into the past. 'From tonight on, you'll love taking orders for the rest of your life' claims the future."
+   },
+   {
+    "id": "presupposed-completion",
+    "relation": "distinct",
+    "text": "Already-happened framing puts the change in the recent past, perhaps a few breaths ago. 'It was always so' says the trait was there long before the session."
+   },
+   {
+    "id": "suggested-memory",
+    "relation": "distinct",
+    "text": "'It was always so' describes a trait as present all along without naming an event. Suggested memory supplies a specific event or scene as something the listener remembers."
+   },
+   {
+    "id": "time-progression",
+    "relation": "distinct",
+    "text": "From today, 'You've always had that confidence' stretches a trait back into the past. Future progression moves you to a later date to look back on a change from there."
+   }
+  ],
+  "detectable_from": "wording"
  },
  {
   "id": "reverse-psychology",
@@ -17714,59 +17775,6 @@
   "detectable_from": "passage"
  },
  {
-  "id": "pre-agreement",
-  "kind": "unit",
-  "role": "unit",
-  "labelable": true,
-  "parent": "resistance",
-  "label_parent": null,
-  "name": "Advance agreement",
-  "aliases": [
-   "content-blind agreement",
-   "agree to everything I say",
-   "blanket consent",
-   "yes in advance"
-  ],
-  "summary": "The speaker asks for a blanket yes before revealing what comes next.",
-  "cues": [
-   "Seek a promise to comply before revealing the order",
-   "Ask for agreement to whichever option is revealed while the content is still hidden"
-  ],
-  "boundaries": [
-   {
-    "id": "choice-as-ownership",
-    "relation": "both",
-    "text": "'You pressed play, so you want this. Promise you'll follow every order before I give you the first one.' A past choice backs a request for blanket agreement. A claim about desire based on a choice is You chose this alone. Advance agreement alone asks for a blanket yes without claiming an earlier choice proves desire."
-   },
-   {
-    "id": "low-ball",
-    "relation": "both",
-    "text": "'Promise you'll do anything I ask on our date. Yes? Good. You're paying for both of us.' The speaker gets a blanket yes before adding a cost. Only low-ball when the earlier yes concerned a specific request whose terms change later. Only advance agreement when the speaker asks for or recalls a blanket yes without adding a new term."
-   },
-   {
-    "id": "agreement-harvest",
-    "relation": "distinct",
-    "text": "'Nod if you can hear me' asks for a yes about the present. 'Promise you'll do whatever I ask next' asks for agreement before you know the request."
-   },
-   {
-    "id": "covert-induction",
-    "relation": "distinct",
-    "text": "'Promise you'll do whatever I ask next' hides the terms of a request. A covert induction hides the start of hypnosis, perhaps in what sounds like ordinary conversation."
-   },
-   {
-    "id": "public-commitment",
-    "relation": "distinct",
-    "text": "Advance agreement asks for a blanket yes before the listener hears what's proposed. Stated commitment asks for a specific promise ('say it out loud, I will practice tomorrow')."
-   },
-   {
-    "id": "yes-set",
-    "relation": "distinct",
-    "text": "How much does the yes cover? Advance agreement asks for everything at once. A yes set leads through easy agreements to a particular request."
-   }
-  ],
-  "detectable_from": "wording"
- },
- {
   "id": "protected-core",
   "kind": "unit",
   "role": "unit",
@@ -17789,7 +17797,7 @@
    {
     "id": "comfort-safety",
     "relation": "both",
-    "text": "A speaker offers reassurance by claiming the mind automatically filters out unwanted suggestions. Only safety and comfort when the speaker offers reassurance without that claim. Only protected core when the speaker promises a filter without a general statement about safety."
+    "text": "A speaker offers reassurance by claiming the mind automatically filters out unwanted suggestions. Only reassurance when the speaker reassures without that claim. Only protected core when the speaker promises a filter without a general statement about safety."
    },
    {
     "id": "myth-correction",
@@ -17820,6 +17828,54 @@
     "id": "values-linking",
     "relation": "distinct",
     "text": "In 'Give yourself a turn because you value fairness,' a value supports the suggestion. In 'Your sense of fairness will block any unfair suggestion,' it becomes an imaginary filter."
+   }
+  ],
+  "detectable_from": "wording"
+ },
+ {
+  "id": "objection-preemption",
+  "kind": "unit",
+  "role": "unit",
+  "labelable": true,
+  "parent": "resistance",
+  "label_parent": null,
+  "name": "Preempting objections",
+  "aliases": [
+   "you might think",
+   "answering the objection first",
+   "prolepsis",
+   "procatalepsis"
+  ],
+  "summary": "Name the listener's likely objection before they raise it, and answer it.",
+  "cues": [
+   "Voice a possible concern before the listener raises it and answer it. Give each concern and answer its own span",
+   "Answer an anticipated objection phrased as a question. Add hypophora for the self-answer and mind reading only if the thought is claimed as known"
+  ],
+  "boundaries": [
+   {
+    "id": "doubt-reframing",
+    "relation": "both",
+    "text": "The speaker anticipates a question like 'Is this working?' and treats the very fact that you're wondering as a sign of success. Only doubt as a sign when a doubt is turned into evidence without first being voiced as the listener's objection ('people who doubt often go deepest'); only preempting objections when the voiced objection ('you might be thinking', 'some of you will say') is answered with a reason or reassurance rather than turned into evidence ('...you've never been hypnotized. That's ideal; you have no habits to unlearn')."
+   },
+   {
+    "id": "hypophora",
+    "relation": "both",
+    "text": "Give the beginner's objection both parts of the conversation. 'Will I miss something if I drift? I'll say every instruction twice.' Only hypophora when the self-answered question is not a doubt or objection ('Where does that tension go? Down through your arms'); only preempting objections when the doubt is named as a statement ('you might be thinking...') and answered, with no question."
+   },
+   {
+    "id": "mind-reading",
+    "relation": "both",
+    "text": "The speaker claims to know the listener's objection and answers it. 'I know you're thinking you need more time. A minute will do.' Mark mind reading for a thought or feeling claimed as known, even without an answer. Answering a possible concern ('you might be thinking', 'maybe you're wondering') gives preemption alone. Mark both for a claimed objection answered before the listener raises it."
+   },
+   {
+    "id": "myth-correction",
+    "relation": "both",
+    "text": "Answer the worry before it's voiced. 'You might think hearing every word means you failed. Plenty of people hear the whole session in trance.' Only myth correction addresses a general belief without voicing a worry. Only preempting objections answers a personal concern without challenging a myth."
+   },
+   {
+    "id": "thought-terminating-cliche",
+    "relation": "distinct",
+    "text": "'You might wonder about the noise' raises a concern early. Listen for what follows. An explanation answers it, while 'that's just how it goes' closes the subject."
    }
   ],
   "detectable_from": "wording"
@@ -17950,58 +18006,6 @@
   "detectable_from": "wording"
  },
  {
-  "id": "fear-then-relief",
-  "kind": "unit",
-  "role": "unit",
-  "labelable": true,
-  "parent": "motivation-emotion",
-  "label_parent": null,
-  "name": "Fear then relief",
-  "aliases": [
-   "scare and rescue",
-   "fear-then-relief technique",
-   "alarm and release"
-  ],
-  "summary": "Raise a brief alarm, take it away, and make the request in the moment of relief that follows.",
-  "cues": [
-   "[both required] Raise a brief alarm and resolve it immediately",
-   "[both required] Make a request just after the relief"
-  ],
-  "boundaries": [
-   {
-    "id": "comfort-safety",
-    "relation": "both",
-    "text": "'Oh, the door's open. No, it's locked. We're safe in here. Come sit beside me.' The speaker reassures you just before making the request. Reassurance alone needs no alarm or immediate request. Fear then relief alone can settle a brief worry without a broader assurance of safety or comfort, then make the request."
-   },
-   {
-    "id": "emotional-peak-timing",
-    "relation": "both",
-    "text": "A brief alarm gives way to relief, and the speaker saves a request for the moment that relief reaches its peak. Only peak timing when a pleasant or deepening feeling is built to a marked climax ('at the very top') and the suggestion lands there; only fear then relief when a worry sentence is canceled ('you're safe') and the request comes in the next sentence without a built climax."
-   },
-   {
-    "id": "manufactured-problem",
-    "relation": "distinct",
-    "text": "Fear then relief settles a brief worry before making a request. In 'You've always felt empty. Only I can help,' the speaker claims to have the cure for a long-standing lack."
-   },
-   {
-    "id": "negative-reinforcement",
-    "relation": "distinct",
-    "text": "In negative reinforcement relief depends on something you do. In fear then relief the speaker reassures you regardless of your actions and makes a request only after the alarm has passed."
-   },
-   {
-    "id": "phobia-of-leaving",
-    "relation": "distinct",
-    "text": "In fear then relief, the danger passes before the request. Fear of leaving keeps a threat hanging over the decision, as in 'Walk away and you'll lose everything we've built.'"
-   },
-   {
-    "id": "shock-surprise",
-    "relation": "distinct",
-    "text": "Surprise follows a sudden jolt like a snap immediately with a suggestion. Fear then relief raises a worry and reassures you before making a request."
-   }
-  ],
-  "detectable_from": "wording"
- },
- {
   "id": "craving-framing",
   "kind": "unit",
   "role": "unit",
@@ -18056,10 +18060,10 @@
   "labelable": true,
   "parent": "motivation-emotion",
   "label_parent": null,
-  "name": "Safety and comfort",
+  "name": "Reassurance",
   "aliases": [
+   "Safety and comfort",
    "you're safe",
-   "reassurance",
    "safety statements"
   ],
   "summary": "Offer a little reassurance about the listener's comfort or how you'll treat them.",
@@ -18071,7 +18075,7 @@
    {
     "id": "aftercare",
     "relation": "both",
-    "text": "'That scolding was part of the scene. I'm proud of you.' The speaker drops the role and reassures the listener that they're still held in high regard. Reassurance immediately after humiliation or dominance can do both even without an explicit change of role. Only aftercare when that settling passage gives practical care or steps out of role (water, a minute before standing) without safety statements; only safety and comfort when safety and comfort are stated elsewhere in the session, not following intense content."
+    "text": "'That scolding was part of the scene. I'm proud of you.' The speaker drops the role and reassures the listener that they're still held in high regard. Reassurance immediately after humiliation or dominance can do both even without an explicit change of role. Only aftercare when that settling passage gives practical care or steps out of role (water, a minute before standing) without safety statements; only reassurance when it comes elsewhere in the session, not following intense content."
    },
    {
     "id": "fear-then-relief",
@@ -18081,32 +18085,32 @@
    {
     "id": "permission-giving",
     "relation": "both",
-    "text": "'You can rest here, and it's okay to laugh' offers comfort and allows a response. Only safety and comfort offers reassurance alone. Only permission gives leave for a specific response without reassurance."
+    "text": "'You can rest here, and it's okay to laugh' offers comfort and allows a response. Only reassurance when the speaker settles a worry without allowing a particular response. Only permission gives leave for a specific response without reassurance."
    },
    {
     "id": "protected-core",
     "relation": "both",
-    "text": "A speaker offers reassurance by claiming the mind automatically filters out unwanted suggestions. Only safety and comfort when the speaker offers reassurance without that claim. Only protected core when the speaker promises a filter without a general statement about safety."
+    "text": "A speaker offers reassurance by claiming the mind automatically filters out unwanted suggestions. Only reassurance when the speaker reassures without that claim. Only protected core when the speaker promises a filter without a general statement about safety."
    },
    {
     "id": "safe-place",
     "relation": "both",
-    "text": "Build a refuge and offer comfort inside it. 'Picture the bed under the eaves. Feel the quilt around you. You're safe here.' Only safety and comfort when the listener is reassured with no imagined place; only safe place for building the scene or returning to it ('picture the path back to your room') with no safety claim in the line."
+    "text": "Build a refuge and offer comfort inside it. 'Picture the bed under the eaves. Feel the quilt around you. You're safe here.' Only reassurance when the listener is reassured with no imagined place; only safe place for building the scene or returning to it ('picture the path back to your room') with no safety claim in the line."
    },
    {
     "id": "failure-reframing",
     "relation": "distinct",
-    "text": "Failure reframing reassures you about the outcome, as in 'there's no wrong way to respond.' Safety and comfort reassures you about your surroundings or how others will treat you."
+    "text": "Failure reframing reassures you about the outcome, as in 'there's no wrong way to respond.' Reassurance speaks to your surroundings or how others will treat you."
    },
    {
     "id": "not-doing-not-knowing",
     "relation": "distinct",
-    "text": "Safety and comfort offers reassurance that you're safe, comfortable or free from judgment. 'Not knowing, not doing' releases you from having to try, act, listen or understand."
+    "text": "Reassurance tells you that you're safe, comfortable or free from judgment. 'Not knowing, not doing' releases you from having to try, act, listen or understand."
    },
    {
     "id": "surrender-as-freedom",
     "relation": "distinct",
-    "text": "Surrender as freedom puts the relief in giving up control or following directions. Safety and comfort offers reassurance without saying anything about who decides."
+    "text": "Surrender as freedom puts the relief in giving up control or following directions. Reassurance settles a worry without saying anything about who decides."
    }
   ],
   "detectable_from": "wording"
@@ -19942,7 +19946,7 @@
    {
     "id": "sunk-cost",
     "relation": "both",
-    "text": "Stopping is framed as throwing away what has been built ('after all this, stopping would undo everything'). Only fear of leaving when dread, emptiness or being unable to stop is attached to leaving with no mention of time or effort already spent; only sunk-cost appeal when time or effort already spent ('you've come this far', 'might as well') is the reason given to continue and stopping is at most called a waste, with no bad feeling or undoing predicted."
+    "text": "'After all this, stopping would undo everything.' The effort already spent becomes a threat about leaving. Only fear of leaving when dread, emptiness or being unable to stop is attached to leaving with no mention of time or effort already spent; only sunk-cost appeal when time or effort already spent ('you've come this far', 'might as well') is the reason given to continue and stopping is at most called a waste, with no bad feeling or undoing predicted."
    },
    {
     "id": "vicarious-punishment",
@@ -20376,7 +20380,7 @@
    {
     "id": "comfort-safety",
     "relation": "both",
-    "text": "'That scolding was part of the scene. I'm proud of you.' The speaker drops the role and reassures the listener that they're still held in high regard. Reassurance immediately after humiliation or dominance can do both even without an explicit change of role. Only aftercare when that settling passage gives practical care or steps out of role (water, a minute before standing) without safety statements; only safety and comfort when safety and comfort are stated elsewhere in the session, not following intense content."
+    "text": "'That scolding was part of the scene. I'm proud of you.' The speaker drops the role and reassures the listener that they're still held in high regard. Reassurance immediately after humiliation or dominance can do both even without an explicit change of role. Only aftercare when that settling passage gives practical care or steps out of role (water, a minute before standing) without safety statements; only reassurance when it comes elsewhere in the session, not following intense content."
    },
    {
     "id": "gentle-reorientation",

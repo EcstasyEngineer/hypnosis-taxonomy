@@ -16,7 +16,7 @@ function elsewhere() {
 if (elsewhere()) location.replace(elsewhere());
 </script>
 <link rel="icon" href="icon.svg">
-<link rel="stylesheet" href="page.css?v=916a6347">
+<link rel="stylesheet" href="page.css?v=03848ee6">
 <style>
 *{box-sizing:border-box}
 html,body{margin:0;height:100%;overflow:hidden}
@@ -107,12 +107,12 @@ canvas.drag{cursor:grabbing}canvas.hit{cursor:pointer}
     <div id="msg">Loading.</div>
   </div>
 </main>
-<script src="search.js?v=916a6347"></script>
+<script src="search.js?v=03848ee6"></script>
 <script>
 "use strict";
 /* The map: where a device sits in the whole subject, and what it goes with or is mistaken for. One canvas, no libraries, nothing but
-   devices.json. Tree lines are `parent`. A solid curve is "Used with", a dashed one "Easily confused with"; a curve is drawn only for a
-   pair that has a sentence, and pointing at it shows the sentence. Routes are the list page's own (#/e/<id>), so tree.html#/e/praise and
+   devices.json. Tree lines are `parent`. A solid curve is "Used with", a dashed one "Easily confused with", and a dark one joins a
+   combination to a device it is made of; every curve has a sentence, and pointing at it shows the sentence. Routes are the list page's own (#/e/<id>), so tree.html#/e/praise and
    index.html#/e/praise are the same device seen two ways. The pane is the list page itself, in a frame. */
 const $ = (s, r = document) => r.querySelector(s);
 // quotes as print sets them, by the rule in pages.py (curly)
@@ -126,14 +126,14 @@ const LIST = "index.html";                                   // the list page, n
 const CALM = matchMedia("(prefers-reduced-motion:reduce)").matches;
 
 const WORDS = {family: "Family", unit: "Device", variant: "Narrower form", recipe: "Example"};     // init() takes the last from dimensions.json
-const LINE = {used: "Used with", confused: "Easily confused with"};
+const LINE = {used: "Used with", confused: "Easily confused with", part: "Made of"};
 
 let D, by = {}, kids = {}, pairs = {}, roots = [];     // pairs: id -> [{to, type, text}]
 const N = [], nk = {};                       // every node that can be drawn, and by key
-let links = [], extent = 1500, layoutR = [], famSpan = {};
-let atFit = true, anim = null, H = null, dim = 0, hover = null, selected = null, ping = 0, hot = null, said = null, chips = [];     // hot: the line pointed at; said: the tip a tap leaves behind; chips: name boxes on screen, which are targets too
+let sections = [], links = [], extent = 1500, layoutR = [], famSpan = {};
+let atFit = true, framed = false, anim = null, H = null, dim = 0, hover = null, selected = null, ping = 0, hot = null, said = null, chips = [];     // framed: the view was chosen around a selection, not by the reader; hot: the line pointed at; said: the tip a tap leaves behind; chips: name boxes on screen, which are targets too
 const T = {k: .3, x: 0, y: 0}, Tt = {k: .3, x: 0, y: 0};
-let W = 0, Hh = 0, dpr = 1, fitK = .3, raf = 0, C = {}, FAM = [], fontUI = "sans-serif", fontSerif = "serif";
+let W = 0, Hh = 0, dpr = 1, fitK = .3, raf = 0, C = {}, LINK = {}, FAM = [], fontUI = "sans-serif", fontSerif = "serif";
 const cv = $("#cv"), ctx = cv.getContext("2d"), stage = $("#stage"), tip = $("#tip");
 
 const load = base => fetch(base + "devices.json", {cache: "no-cache"}).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); });
@@ -151,7 +151,8 @@ function init() {
   for (const p of D.boundaries) pair(p, p.relation === "both" ? "used" : "confused");
   for (const p of D.related || []) pair(p, "used");
   WORDS.recipe = D.meta.dimensions.find(d => d.id === "examples").one;
-  roots = kids[""] || [];
+  sections = D.meta.dimensions.find(d => d.id === "devices").sections;     // the list's headings and order
+  const order = sections.flatMap(s => s.families); roots = (kids[""] || []).sort((a, b) => order.indexOf(a.id) - order.indexOf(b.id));
   mk("root", {type: "root", name: "Devices", rad: 13});
   roots.forEach((r, i) => r._fam = i);
   for (const e of D.entries) {
@@ -193,7 +194,7 @@ function grow() {     // place every node, then let the tree grow from its centr
   layoutR = layout({n: nk.root, ch: roots.map(entrySpec)}, 1000);
   for (const e of D.entries) if (!isFam(e)) { const a = nk["e:" + e.id].to.a, f = rootOf(e).id, s = famSpan[f] || (famSpan[f] = [a, a]); s[0] = Math.min(s[0], a); s[1] = Math.max(s[1], a); }
   links = N.filter(n => n.parentV).map(n => ({c: n, p: n.parentV, deep: n.parentV.depth >= 2}));
-  extent = Math.max(...N.map(n => n.to.r)) + 46;
+  extent = Math.max(...N.map(n => n.to.r)) + 110;     // room for the headings outside the last ring
   for (const n of N) { n.from = {a: n.to.a, r: 0, al: 0}; n.delay = CALM ? 0 : ((n.to.a + Math.PI / 2) / TAU) * 520 + Math.min(n.depth, 4) * 150; }
   anim = {t0: performance.now(), dur: CALM ? 1 : 1100};
   fit(true);
@@ -206,6 +207,8 @@ function connect(key) {
   for (let c = n; c.parentV; c = c.parentV) { ln.add(c.key); if (!lv.has(c.parentV.key)) lv.set(c.parentV.key, 3); }
   const down = m => { for (const c of m.kidsV) { ln.add(c.key); if (!lv.has(c.key)) lv.set(c.key, 3); down(c); } }; down(n);
   for (const p of pairs[n.id] || []) { const b = nk["e:" + p.to]; curves.push({a: n, b, type: p.type, text: p.text}); lv.set(b.key, 2); }
+  const parts = new Map(); (by[n.id].steps || []).forEach((s, i) => { if (by[s.device]) parts.set(s.device, [...(parts.get(s.device) || []), `Step ${i + 1}. ${s.text}`]); });
+  for (const [id, said] of parts) { const b = nk["e:" + id]; curves.push({a: n, b, type: "part", text: said.join(" ")}); lv.set(b.key, 2); }     // one line to a device, whatever the number of steps it takes
   if (n.kidsV.length < 14 && n.role !== "family") for (const c of n.kidsV) lv.set(c.key, 2);     // its narrower forms are named too
   return {key, lv, ln, curves, t0: performance.now()};
 }
@@ -219,6 +222,7 @@ function refocus() {     // the selection holds; pointing only lights a node whe
 function theme() {
   const cs = getComputedStyle(document.documentElement), v = k => cs.getPropertyValue("--" + k).trim();
   for (const k of ["bg", "panel", "ink", "muted", "line", "accent", "warn"]) C[k] = v(k);
+  LINK = {used: C.accent, confused: C.warn, part: C.ink};
   fontUI = v("font"); fontSerif = v("serif");
   const dark = parseInt(C.bg.slice(1, 3), 16) < 128, ok = window.CSS && CSS.supports && CSS.supports("color", "oklch(0.5 0.1 100)");
   FAM = Array.from({length: Math.max(1, roots.length)}, (_, i) => { const h = (28 + i * 360 / Math.max(1, roots.length)) % 360; return ok ? `oklch(${dark ? .78 : .5} ${dark ? .105 : .12} ${h.toFixed(1)})` : C.ink; });
@@ -229,11 +233,18 @@ function resize() {
   dpr = Math.min(window.devicePixelRatio || 1, 2);
   if (W) { T.x += (w - W) / 2; Tt.x += (w - W) / 2; T.y += (h - Hh) / 2; Tt.y += (h - Hh) / 2; }
   W = w; Hh = h; cv.width = Math.round(w * dpr); cv.height = Math.round(h * dpr);
-  aboutState(); if (atFit) fit(); else { fitSize(); kick(); }
+  aboutState(); if (framed && selected) frame(selected); else if (atFit) fit(); else { fitSize(); kick(); }
 }
 const PAD = () => W < 700 ? [44, 52] : [14, 24 + $("#legend").offsetHeight + 14];     // room the cards take at the top and the bottom
 function fitSize() { const [t, b] = PAD(); fitK = Math.max(.02, Math.min(W - 16, Hh - t - b) / (2 * extent)); return [W / 2, t + (Hh - t - b) / 2]; }
-function fit(now) { const [x, y] = fitSize(); Tt.k = fitK; Tt.x = x; Tt.y = y; atFit = true; if (now) Object.assign(T, Tt); kick(); }
+function fit(now) { const [x, y] = fitSize(); Tt.k = fitK; Tt.x = x; Tt.y = y; atFit = true; framed = false; if (now) Object.assign(T, Tt); kick(); }
+function frame(key) {     // the chosen device and everything named with it, as large as the room and its names allow
+  fit();
+  const at = [...connect(key).lv].filter(([, l]) => l < 3).map(([m]) => pol(nk[m].to.a, nk[m].to.r)), lo = i => Math.min(...at.map(p => p[i])), hi = i => Math.max(...at.map(p => p[i])), [t, b] = PAD();
+  const z = Math.min((W - 360) / (hi(0) - lo(0) + 1), (Hh - t - b - 80) / (hi(1) - lo(1) + 1), .55);     // past .55 the tree's own names take over; a gain too small to see is not worth losing the whole wheel for
+  if (z > fitK * 1.1) { Tt.k = z; Tt.x = W / 2 - z * (lo(0) + hi(0)) / 2; Tt.y = t + (Hh - t - b) / 2 - z * (lo(1) + hi(1)) / 2; atFit = false; }
+  framed = true;
+}
 function hold() {     // however it is dragged, the middle of the tree stays in reach
   const r = layoutR[2] * Tt.k * .8, x = clamp(Tt.x, -r + 60, W + r - 60), y = clamp(Tt.y, -r + 60, Hh + r - 60);
   T.x += x - Tt.x; T.y += y - Tt.y; Tt.x = x; Tt.y = y;
@@ -303,6 +314,13 @@ function draw(now) {
   ctx.lineWidth = 1 / k; ctx.strokeStyle = C.line; ctx.globalAlpha = .75 * inA;
   ctx.beginPath(); ctx.arc(0, 0, layoutR[2], 0, TAU); ctx.stroke();
 
+  // the list's headings, around the outside
+  for (const s of sections) {
+    const l = s.families.map(f => famSpan[f]).filter(Boolean), a = Math.min(...l.map(x => x[0])), b = Math.max(...l.map(x => x[1])), r = extent - 62;
+    ctx.strokeStyle = C.line; ctx.globalAlpha = inA; ctx.lineWidth = 2 / k; ctx.beginPath(); ctx.arc(0, 0, r, a, b); ctx.stroke();
+    arcText(s.name, r + 30, (a + b) / 2, clamp(13 / k, 20, 46), C.muted, inA * (1 - dim * .6));
+  }
+
   // tree lines, one stroke per colour
   const strokeSet = (set, alpha, hi) => {
     const groups = new Map();
@@ -320,9 +338,10 @@ function draw(now) {
       ctx.strokeStyle = col; ctx.globalAlpha = alpha * dim * (hot ? .3 : 1); ctx.lineWidth = width / k; ctx.setLineDash(dash ? [5 / k, 4 / k] : []);
       ctx.beginPath(); for (const c of list) curvePath(c.a, c.b, clamp(grow * 2, 0, 1)); ctx.stroke(); ctx.setLineDash([]);
     };
-    pass("used", C.accent, .8, 1.5);
-    pass("confused", C.warn, .9, 1.5, true);
-    if (hot) { ctx.strokeStyle = hot.type === "used" ? C.accent : C.warn; ctx.globalAlpha = dim; ctx.lineWidth = 3 / k; ctx.setLineDash(hot.type === "confused" ? [5 / k, 4 / k] : []); ctx.beginPath(); curvePath(hot.a, hot.b, 1); ctx.stroke(); ctx.setLineDash([]); }
+    pass("part", LINK.part, .75, 1.5);
+    pass("used", LINK.used, .8, 1.5);
+    pass("confused", LINK.confused, .9, 1.5, true);
+    if (hot) { ctx.strokeStyle = LINK[hot.type]; ctx.globalAlpha = dim; ctx.lineWidth = 3 / k; ctx.setLineDash(hot.type === "confused" ? [5 / k, 4 / k] : []); ctx.beginPath(); curvePath(hot.a, hot.b, 1); ctx.stroke(); ctx.setLineDash([]); }
   }
 
   // nodes
@@ -386,7 +405,7 @@ function draw(now) {
       if (self) ctx.font = `600 13px ${fontUI}`;
       const w = ctx.measureText(n.name).width + 12, out = Math.cos(n.cur.a) >= 0, y0 = sy + Math.sin(n.cur.a) * 7 - 9;
       let spot = null;     // beside its dot; if that is taken, the nearest free place above, below or on the other side
-      for (const d of [0, 20, -20, 40, -40, 60, -60, 80, -80]) for (const right of [out, !out]) {
+      for (const d of [0, 20, -20, 40, -40, 60, -60, 80, -80, 100, -100, 120, -120]) for (const right of [out, !out]) {
         const x = right ? sx + n.rs + 6 : sx - n.rs - 6 - w, y = y0 + d;
         if (!spot && x > 2 && x + w < W - 2 && y > 2 && y + 18 < Hh - 2 && !boxes.some(b => x < b[0] + b[2] + 2 && x + w + 2 > b[0] && y < b[1] + b[3] + 1 && y + 19 > b[1])) spot = [x, y, d, right];
       }
@@ -459,12 +478,12 @@ function tipFor(n, sx, sy, line) {
   tip.style.left = clamp(sx + 16 + tw > W ? sx - tw - 14 : sx + 16, 6, Math.max(6, W - tw - 6)) + "px";
   tip.style.top = clamp(sy + 18 + thh > Hh ? sy - thh - 12 : sy + 18, 6, Math.max(6, Hh - thh - 6)) + "px";
 }
-function zoomAt(sx, sy, f) { if (Tt.k * f <= fitK) return fit(); const k = Math.min(Tt.k * f, 5), g = k / Tt.k; Tt.x = sx - (sx - Tt.x) * g; Tt.y = sy - (sy - Tt.y) * g; Tt.k = k; atFit = false; kick(); }
+function zoomAt(sx, sy, f) { if (Tt.k * f <= fitK) return fit(); const k = Math.min(Tt.k * f, 5), g = k / Tt.k; Tt.x = sx - (sx - Tt.x) * g; Tt.y = sy - (sy - Tt.y) * g; Tt.k = k; atFit = framed = false; kick(); }
 function showBranch(n) {     // everything under a family, with the names that run out from it, inside the room the cards leave
   const inside = id => [id, ...(kids[id] || []).flatMap(c => inside(c.id))], ids = new Set(inside(n.id)); ids.delete(n.id);
   const at = N.filter(m => ids.has(m.id) && m.to && m.to.al).flatMap(m => [-24, 20 + m.name.length * 6.8].map(d => pol(m.to.a, m.to.r + d))); if (!at.length) return;
   const lo = i => Math.min(...at.map(p => p[i])), hi = i => Math.max(...at.map(p => p[i])), top = 52, foot = $("#legend").offsetHeight + 28, high = Hh - top - foot;
-  Tt.k = clamp(Math.min((W - 60) / (hi(0) - lo(0)), high / (hi(1) - lo(1))), fitK, 1.6); Tt.x = (W - 8) / 2 - Tt.k * (lo(0) + hi(0)) / 2; Tt.y = top + high / 2 - Tt.k * (lo(1) + hi(1)) / 2; atFit = false; kick();
+  Tt.k = clamp(Math.min((W - 60) / (hi(0) - lo(0)), high / (hi(1) - lo(1))), fitK, 1.6); Tt.x = (W - 8) / 2 - Tt.k * (lo(0) + hi(0)) / 2; Tt.y = top + high / 2 - Tt.k * (lo(1) + hi(1)) / 2; atFit = framed = false; kick();
 }
 function wire() {
   const pts = new Map(); let moved = false, down = null, pinch = 0, last = -1e9;
@@ -481,7 +500,7 @@ function wire() {
       cv.classList.toggle("hit", !!(n || c)); if (key !== hover || c !== hot) { hover = key; hot = c; refocus(); } tipFor(n, p[0], p[1], c); return;
     }
     pts.set(ev.pointerId, p);
-    if (pts.size === 1) { if (!moved && Math.hypot(p[0] - down[0], p[1] - down[1]) > (ev.pointerType === "mouse" ? 4 : 10)) { moved = true; cv.classList.add("drag"); tipFor(null); } if (moved) { atFit = false; T.x = Tt.x += p[0] - was[0]; T.y = Tt.y += p[1] - was[1]; hold(); kick(); } }
+    if (pts.size === 1) { if (!moved && Math.hypot(p[0] - down[0], p[1] - down[1]) > (ev.pointerType === "mouse" ? 4 : 10)) { moved = true; cv.classList.add("drag"); tipFor(null); } if (moved) { atFit = framed = false; T.x = Tt.x += p[0] - was[0]; T.y = Tt.y += p[1] - was[1]; hold(); kick(); } }
     else if (pts.size === 2) { const [a, b] = [...pts.values()], d = Math.hypot(a[0] - b[0], a[1] - b[1]); if (pinch) zoomAt((a[0] + b[0]) / 2, (a[1] + b[1]) / 2, d / pinch); pinch = d; moved = true; if (!atFit) Object.assign(T, Tt); }
   });
   const up = ev => {
@@ -503,7 +522,7 @@ function wire() {
     if (ev.target.id === "q" || ev.ctrlKey || ev.metaKey || ev.altKey) return;
     if (ev.key === "/") { ev.preventDefault(); $("#q").focus(); } else if (ev.key === "Escape") leave();
     else if (ev.key === "+" || ev.key === "=") zoomAt(W / 2, Hh / 2, 1.4); else if (ev.key === "-") zoomAt(W / 2, Hh / 2, 1 / 1.4); else if (ev.key === "0") fit();
-    else if (ev.target === cv && ev.key.startsWith("Arrow")) { ev.preventDefault(); atFit = false; const s = 80; Tt.x += ev.key === "ArrowLeft" ? s : ev.key === "ArrowRight" ? -s : 0; Tt.y += ev.key === "ArrowUp" ? s : ev.key === "ArrowDown" ? -s : 0; hold(); kick(); }
+    else if (ev.target === cv && ev.key.startsWith("Arrow")) { ev.preventDefault(); atFit = framed = false; const s = 80; Tt.x += ev.key === "ArrowLeft" ? s : ev.key === "ArrowRight" ? -s : 0; Tt.y += ev.key === "ArrowUp" ? s : ev.key === "ArrowDown" ? -s : 0; hold(); kick(); }
   });
   $("#paneClose").onclick = leave;
   $("#about").addEventListener("click", ev => { if (!ev.target.closest(".tog")) return; const shut = !$("#about").classList.contains("shut"); try { localStorage.setItem("tree-about", shut ? "shut" : "open"); } catch (e) {} $("#about").classList.toggle("shut", shut); });
@@ -512,10 +531,10 @@ function wire() {
   const shut = () => { hits.classList.remove("open"); hits.innerHTML = $("#found").textContent = ""; };
   q.addEventListener("input", () => {
     const found = q.value.trim() ? Search.rank(idx, q.value).slice(0, 12).map(x => x[1]) : []; if (!q.value.trim()) return shut();
-    hits.innerHTML = found.map(r => `<a href="${r.href}"><b>${esc(r.o.name)}</b><small>${esc(r.o.summary)}</small></a>`).join("") || `<small style="display:block;padding:8px">No device has that name.</small>`;
-    hits.classList.add("open"); $("#found").textContent = found.length ? found[0].o.name + " is the first result" : "Nothing found";
+    hits.innerHTML = found.map(r => `<a href="${r.href}"><b>${esc(r.o.name)}</b><small>${esc(r.o.summary)}</small></a>`).join("") || `<small style="padding:8px;white-space:normal">Nothing found on the map. Try one plain word, or search the list, which has lessons and a glossary too.</small>`;
+    hits.classList.add("open"); $("#found").textContent = found.length ? `${found.length} ${found.length === 1 ? "result" : "results"} shown. First is ${found[0].o.name}. Press Down Arrow to reach it.` : "Nothing found on the map";
   });
-  const choose = a => { const path = a.getAttribute("href").slice(2); shut(); q.value = ""; cv.focus({preventScroll: true}); go(path, true); };
+  const choose = a => { const path = a.getAttribute("href").slice(2), name = $("b", a).textContent; shut(); q.value = ""; cv.focus({preventScroll: true}); go(path, true); $("#found").textContent = name + " opened in the entry panel"; };
   box.addEventListener("keydown", ev => {
     const l = [...hits.querySelectorAll("a")], i = l.indexOf(document.activeElement), to = {ArrowDown: l[i + 1], ArrowUp: i > 0 ? l[i - 1] : q}[ev.key];
     if (to) { ev.preventDefault(); to.focus(); } else if (ev.key === "Enter" && i < 0 && l[0]) { ev.preventDefault(); choose(l[0]); } else if (ev.key === "Escape") { ev.stopPropagation(); shut(); q.value = ""; q.focus(); }
@@ -528,7 +547,12 @@ function wire() {
   $("#frame").addEventListener("load", () => { try {
     const fd = $("#frame").contentDocument, st = fd.createElement("style");
     st.textContent = "aside,#mbar{display:none!important}.app{display:block!important}main{padding:18px 20px 70px!important;max-width:none!important}";
-    fd.head.appendChild(st); $("#frame").contentWindow.addEventListener("keydown", paneKey); frameUp = true; $("#frame").contentWindow.addEventListener("hashchange", () => setTimeout(fromFrame, 0)); setTimeout(fromFrame, 0);
+    fd.head.appendChild(st);
+    for (const [ev, on] of [["pointerover", 1], ["focusin", 1], ["pointerout", 0], ["focusout", 0]]) fd.addEventListener(ev, e => {     // a partner in the article lights its line
+      const a = on && e.target.closest && (e.target.closest("a[href]") || $("a[href]", e.target.closest(".rows li") || fd.createElement("i"))), key = a && keyOf((a.hash || "").replace(/^#\/?/, "")), c = key && H && H.curves.find(c => c.b.key === key) || null;
+      if (c !== hot) { hot = c; kick(); }
+    });
+    $("#frame").contentWindow.addEventListener("keydown", paneKey); frameUp = true; $("#frame").contentWindow.addEventListener("hashchange", () => setTimeout(fromFrame, 0)); setTimeout(fromFrame, 0);
   } catch (e) {} });
 }
 
@@ -555,8 +579,8 @@ function route(fromPane, first) {
   if (key !== was) { hover = hot = null; tipFor(...(said && said[0].key === key ? said : [null])); said = null; ping = key && !CALM ? performance.now() : 0; refocus(); }
   const n = key && nk[key];
   if (n && (flyNext || first || key !== was)) {     // show a chosen device together with everything it is joined to
-    const pts = [n, ...connect(key).curves.map(c => c.b)].map(m => [Math.cos(m.to.a) * m.to.r, Math.sin(m.to.a) * m.to.r]), out = ([x, y]) => { const sx = x * Tt.k + Tt.x, sy = y * Tt.k + Tt.y; return sx < 70 || sx > W - 70 || sy < 50 || sy > Hh - PAD()[1] - 10; };
-    if (flyNext || first ? pts.some(out) : out(pts[0])) fit();
+    const [x, y] = pol(n.to.a, n.to.r), sx = x * Tt.k + Tt.x, sy = y * Tt.k + Tt.y;
+    if (flyNext || first || atFit || framed || sx < 70 || sx > W - 70 || sy < 50 || sy > Hh - PAD()[1] - 10) frame(key);     // a view the reader zoomed to stays, unless the device is outside it
   }
   flyNext = false;
   if (n && n.role === "family" && key !== was) setTimeout(() => { if (selected === key) showBranch(n); }, CALM ? 60 : 380);     // once the pane has opened
@@ -573,10 +597,10 @@ function route(fromPane, first) {
   kick();
 }
 function chrome() {     // the help and the key
-  $("#about").innerHTML = `<h1>How devices connect</h1><p>Try <a href="#/e/eye-fixation">eye fixation</a>. How is watching a dot different from <a href="#/e/narrowing-attention">narrowing attention</a>? Point at a solid line to read what two devices do together, at a dashed one to tell them apart.</p><p>Or choose a family to open it.</p><p class="n">Scroll to zoom, drag to move, click empty space to let go. Double-click zooms in, with Ctrl it zooms out.</p><button class="tog" aria-label="Show or hide this help"></button>`;
+  $("#about").innerHTML = `<h1>How devices connect</h1><p>Try <a href="#/e/eye-fixation">eye fixation</a>. How is watching a dot different from <a href="#/e/narrowing-attention">narrowing attention</a>? Point at a solid line to read what two devices do together, at a dashed one to tell them apart. A dark line joins a combination to its parts.</p><p>Or choose a family to open it.</p><p class="n">Scroll to zoom, drag to move, click empty space to let go. Double-click zooms in, with Ctrl it zooms out.</p><button class="tog" aria-label="Show or hide this help"></button>`;
   const key = (w, body, name) => `<span class="k"><svg width="${w}" height="12">${body}</svg>${esc(name)}</span>`, m = 'fill="var(--muted)"';
   $("#legend").innerHTML = `<div class="row">${key(12, `<circle cx="6" cy="6" r="5.5" ${m}/>`, WORDS.family)}${key(12, `<circle cx="6" cy="6" r="4" ${m}/>`, WORDS.unit)}${key(12, '<circle cx="6" cy="6" r="3.6" fill="none" stroke="var(--muted)" stroke-width="1.8"/>', WORDS.variant)}${key(12, `<path d="M6 1 11 6 6 11 1 6Z" ${m}/>`, WORDS.recipe)}<span class="k">Color is the family</span></div>
-    <div class="row">${key(22, '<path d="M1 8 Q11 0 21 8" fill="none" stroke="var(--accent)" stroke-width="1.8"/>', LINE.used)}${key(22, '<path d="M1 8 Q11 0 21 8" fill="none" stroke="var(--warn)" stroke-width="1.8" stroke-dasharray="4 3"/>', LINE.confused)}</div>`;
+    <div class="row">${key(22, '<path d="M1 8 Q11 0 21 8" fill="none" stroke="var(--accent)" stroke-width="1.8"/>', LINE.used)}${key(22, '<path d="M1 8 Q11 0 21 8" fill="none" stroke="var(--warn)" stroke-width="1.8" stroke-dasharray="4 3"/>', LINE.confused)}${key(22, '<path d="M1 8 Q11 0 21 8" fill="none" stroke="var(--ink)" stroke-width="1.8"/>', LINE.part)}${key(22, '<path d="M1 6H21" fill="none" stroke="var(--muted)" stroke-width="1"/>', "Branch of the tree")}</div>`;
   aboutState();
 }
 </script>
