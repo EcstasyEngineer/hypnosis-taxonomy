@@ -34,7 +34,7 @@
   {
    "line_start": 2,
    "line_end": 2,
-   "quote": "and you can begin to relax.",
+   "quote": "you can hear my voice, and you can begin to relax",
    "device": "compound-suggestion",
    "confidence": "high",
    "cue": "'and' joins a suggestion to statements the listener can check"
@@ -83,7 +83,7 @@
   {
    "line_start": 7,
    "line_end": 13,
-   "quote": "With each number, you can drift a little deeper.",
+   "quote": "In a moment I'm going to count from five down to one.\nWith each number, you can drift a little deeper.\nFive. Deeper.\nFour. Heavier now.\nThree. Further still.\nTwo. Almost there.\nOne. All the way down.",
    "device": "countdown-deepener",
    "confidence": "high",
    "cue": "'with each number' and a descending count after trance is established"
@@ -107,7 +107,7 @@
   {
    "line_start": 9,
    "line_end": 13,
-   "quote": "Five. Deeper.",
+   "quote": "Five. Deeper.\nFour. Heavier now.\nThree. Further still.\nTwo. Almost there.\nOne. All the way down.",
    "device": "sentence-shortening",
    "confidence": "high",
    "cue": "four or more consecutive sentences of one to three words"
@@ -122,12 +122,20 @@
   },
   {
    "line_start": 16,
-   "line_end": 17,
+   "line_end": 16,
    "quote": "Imagine a quiet room with a single window.",
    "device": "guided-imagery",
    "confidence": "high",
    "cue": "'imagine' and a place the listener is not in",
-   "note": "The sense words in line 17 belong to the scene, so sensory language is not added."
+   "note": "The room is guided imagery. The warmth and stillness on line 17 give the listener sensations to imagine, and are labeled there."
+  },
+  {
+   "line_start": 17,
+   "line_end": 17,
+   "quote": "Warm light falls across the floor, and the air is still.",
+   "device": "sensory-specific-language",
+   "confidence": "high",
+   "cue": "warmth and stillness described as if felt"
   },
   {
    "line_start": 18,
@@ -139,16 +147,24 @@
   },
   {
    "line_start": 19,
+   "line_end": 19,
+   "quote": "Settle.",
+   "device": "trigger-use",
+   "confidence": "high",
+   "cue": "the established word given for its effect, with no check of the response"
+  },
+  {
+   "line_start": 20,
    "line_end": 20,
    "quote": "Settle.",
-   "device": "trigger-test",
-   "confidence": "medium",
-   "cue": "the installed word said alone straight after the rule"
+   "device": "trigger-use",
+   "confidence": "high",
+   "cue": "a second delivery is a fresh use of the same cue"
   },
   {
    "line_start": 22,
    "line_end": 23,
-   "quote": "at five you will be wide awake",
+   "quote": "I will count from one to five, and at five you will be wide awake.\nOne. Two. Three. Four. Five. Eyes open, wide awake.",
    "device": "count-up-emergence",
    "confidence": "high",
    "cue": "a count with alertness on the last number"

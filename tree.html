@@ -16,7 +16,7 @@ function elsewhere() {
 if (elsewhere()) location.replace(elsewhere());
 </script>
 <link rel="icon" href="icon.svg">
-<link rel="stylesheet" href="page.css?v=c8fa45cc">
+<link rel="stylesheet" href="page.css?v=916a6347">
 <style>
 *{box-sizing:border-box}
 html,body{margin:0;height:100%;overflow:hidden}
@@ -91,7 +91,7 @@ canvas.drag{cursor:grabbing}canvas.hit{cursor:pointer}
 <header class="bar">
   <a class="brand" id="brand" href="index.html#/">Hypnotic Devices</a>
   <nav class="seg" aria-label="View"><a id="toList" href="index.html#/">List</a><span class="on" aria-current="page">Map</span></nav>
-  <div class="search"><input id="q" type="search" placeholder="Search" autocomplete="off" aria-label="Find a device on the map"><div class="hits" id="hits"></div><span id="found" class="vh" role="status"></span></div>
+  <div class="search"><input id="q" type="search" placeholder="Find a device" autocomplete="off" aria-label="Find a device on the map"><div class="hits" id="hits"></div><span id="found" class="vh" role="status"></span></div>
 </header>
 <main class="work">
   <section class="pane" id="pane" aria-label="Entry" inert>
@@ -107,7 +107,7 @@ canvas.drag{cursor:grabbing}canvas.hit{cursor:pointer}
     <div id="msg">Loading.</div>
   </div>
 </main>
-<script src="search.js?v=c8fa45cc"></script>
+<script src="search.js?v=916a6347"></script>
 <script>
 "use strict";
 /* The map: where a device sits in the whole subject, and what it goes with or is mistaken for. One canvas, no libraries, nothing but
@@ -573,7 +573,7 @@ function route(fromPane, first) {
   kick();
 }
 function chrome() {     // the help and the key
-  $("#about").innerHTML = `<h1>Explore the connections</h1><p>Choose a family to see its devices, or search for one by name. Then point at a line to read what the two do together, or how to tell them apart.</p><p class="n">Scroll to zoom, drag to move, click empty space to let go. Double-click zooms in, with Ctrl it zooms out.</p><button class="tog" aria-label="Show or hide this help"></button>`;
+  $("#about").innerHTML = `<h1>How devices connect</h1><p>Try <a href="#/e/eye-fixation">eye fixation</a>. How is watching a dot different from <a href="#/e/narrowing-attention">narrowing attention</a>? Point at a solid line to read what two devices do together, at a dashed one to tell them apart.</p><p>Or choose a family to open it.</p><p class="n">Scroll to zoom, drag to move, click empty space to let go. Double-click zooms in, with Ctrl it zooms out.</p><button class="tog" aria-label="Show or hide this help"></button>`;
   const key = (w, body, name) => `<span class="k"><svg width="${w}" height="12">${body}</svg>${esc(name)}</span>`, m = 'fill="var(--muted)"';
   $("#legend").innerHTML = `<div class="row">${key(12, `<circle cx="6" cy="6" r="5.5" ${m}/>`, WORDS.family)}${key(12, `<circle cx="6" cy="6" r="4" ${m}/>`, WORDS.unit)}${key(12, '<circle cx="6" cy="6" r="3.6" fill="none" stroke="var(--muted)" stroke-width="1.8"/>', WORDS.variant)}${key(12, `<path d="M6 1 11 6 6 11 1 6Z" ${m}/>`, WORDS.recipe)}<span class="k">Color is the family</span></div>
     <div class="row">${key(22, '<path d="M1 8 Q11 0 21 8" fill="none" stroke="var(--accent)" stroke-width="1.8"/>', LINE.used)}${key(22, '<path d="M1 8 Q11 0 21 8" fill="none" stroke="var(--warn)" stroke-width="1.8" stroke-dasharray="4 3"/>', LINE.confused)}</div>`;

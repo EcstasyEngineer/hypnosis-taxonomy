@@ -195,6 +195,7 @@ https://ecstasyengineer.github.io/hypnosis-taxonomy/e/eye-contact-imagery.html
 https://ecstasyengineer.github.io/hypnosis-taxonomy/e/novelty-orienting.html
 https://ecstasyengineer.github.io/hypnosis-taxonomy/e/imagery-story.html
 https://ecstasyengineer.github.io/hypnosis-taxonomy/e/guided-imagery.html
+https://ecstasyengineer.github.io/hypnosis-taxonomy/e/split-screen.html
 https://ecstasyengineer.github.io/hypnosis-taxonomy/e/hypnotic-dream.html
 https://ecstasyengineer.github.io/hypnosis-taxonomy/e/safe-place.html
 https://ecstasyengineer.github.io/hypnosis-taxonomy/e/metaphor.html
@@ -288,6 +289,7 @@ https://ecstasyengineer.github.io/hypnosis-taxonomy/e/trigger-removal.html
 https://ecstasyengineer.github.io/hypnosis-taxonomy/e/trigger-expiry.html
 https://ecstasyengineer.github.io/hypnosis-taxonomy/e/stimulus-generalization.html
 https://ecstasyengineer.github.io/hypnosis-taxonomy/e/two-sided-anchor.html
+https://ecstasyengineer.github.io/hypnosis-taxonomy/e/circle-of-excellence.html
 https://ecstasyengineer.github.io/hypnosis-taxonomy/e/compliance.html
 https://ecstasyengineer.github.io/hypnosis-taxonomy/e/compliance-ladder.html
 https://ecstasyengineer.github.io/hypnosis-taxonomy/e/yes-set.html
@@ -361,6 +363,7 @@ https://ecstasyengineer.github.io/hypnosis-taxonomy/e/suggested-phenomena.html
 https://ecstasyengineer.github.io/hypnosis-taxonomy/e/motor-suggestions.html
 https://ecstasyengineer.github.io/hypnosis-taxonomy/e/suggested-movement.html
 https://ecstasyengineer.github.io/hypnosis-taxonomy/e/ideomotor-signal.html
+https://ecstasyengineer.github.io/hypnosis-taxonomy/e/mirroring-hands.html
 https://ecstasyengineer.github.io/hypnosis-taxonomy/e/suggested-sensation.html
 https://ecstasyengineer.github.io/hypnosis-taxonomy/e/suggested-anesthesia.html
 https://ecstasyengineer.github.io/hypnosis-taxonomy/e/suggested-analgesia.html
@@ -386,6 +389,7 @@ https://ecstasyengineer.github.io/hypnosis-taxonomy/e/source-amnesia.html
 https://ecstasyengineer.github.io/hypnosis-taxonomy/e/amnesia-by-distraction.html
 https://ecstasyengineer.github.io/hypnosis-taxonomy/e/age-regression.html
 https://ecstasyengineer.github.io/hypnosis-taxonomy/e/revivification.html
+https://ecstasyengineer.github.io/hypnosis-taxonomy/e/affect-bridge.html
 https://ecstasyengineer.github.io/hypnosis-taxonomy/e/time-progression.html
 https://ecstasyengineer.github.io/hypnosis-taxonomy/e/retroactive-framing.html
 https://ecstasyengineer.github.io/hypnosis-taxonomy/e/suggested-memory.html
@@ -713,6 +717,7 @@ https://ecstasyengineer.github.io/hypnosis-taxonomy/learn/induction.html
 https://ecstasyengineer.github.io/hypnosis-taxonomy/learn/deepening.html
 https://ecstasyengineer.github.io/hypnosis-taxonomy/learn/suggestion.html
 https://ecstasyengineer.github.io/hypnosis-taxonomy/learn/emergence.html
+https://ecstasyengineer.github.io/hypnosis-taxonomy/learn/drop-file.html
 https://ecstasyengineer.github.io/hypnosis-taxonomy/learn/live-session.html
 https://ecstasyengineer.github.io/hypnosis-taxonomy/learn/whatever-happens.html
 https://ecstasyengineer.github.io/hypnosis-taxonomy/learn/pressure.html
