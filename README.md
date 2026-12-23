@@ -7,8 +7,8 @@ research says about both. It is for people who want to try hypnosis, people who 
 
 ## Finding your way
 
-- **Want to be hypnotized?** Open Learn and choose "Try it as a subject". It covers choosing a partner, limits, agency and aftercare.
-- **Want to guide or write a session?** The other course there starts with one good line and ends with a complete script.
+- **Curious, or want to be hypnotized?** Open Learn and pick what you would like. Each choice opens a short path, from what trance is to choosing a partner, limits and aftercare.
+- **Want to hypnotize someone or make a recording?** Two more paths there start with one good line and end with a session or a script of your own. The lesson tree shows what helps to know first.
 - **Met a word you don't know?** Look in the Glossary, or type the word, or your question, in the search box.
 - **Know the name?** Type it in the search box. Other names people use for the same thing work too.
 - **Just looking?** Open any family of devices, then follow the links from page to page.
