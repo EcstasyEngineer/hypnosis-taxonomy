@@ -11,7 +11,8 @@
    "fixation induction",
    "Braid induction",
    "staring induction",
-   "fixed-gaze induction"
+   "fixed-gaze induction",
+   "eye-fixation induction"
   ],
   "summary": "Give the listener one spot to watch and draw attention to how their eyes feel as they look.",
   "cues": [
@@ -139,7 +140,8 @@
   "aliases": [
    "flame gazing",
    "candle induction",
-   "light fixation"
+   "light fixation",
+   "candle gazing"
   ],
   "summary": "Have the listener gaze at a flame or small point of light until the eyes tire.",
   "cues": [
@@ -229,7 +231,9 @@
   "aliases": [
    "heavy eyelids",
    "eyes closing",
-   "eyelid heaviness"
+   "eyelid heaviness",
+   "eye closure",
+   "eye closure induction"
   ],
   "summary": "Suggest the eyelids growing heavy and closing, then treat the closing as the start of trance.",
   "cues": [
@@ -275,7 +279,8 @@
   "name": "Progressive relaxation by suggestion",
   "aliases": [
    "body relaxation induction",
-   "suggested progressive relaxation"
+   "suggested progressive relaxation",
+   "progressive relaxation"
   ],
   "summary": "Name body regions in order and suggest that each one loosens in turn.",
   "cues": [
@@ -382,11 +387,11 @@
   "labelable": true,
   "parent": "induction",
   "label_parent": null,
-  "name": "Autogenic phrases",
+  "name": "Autogenic training",
   "aliases": [
-   "autogenic training",
    "heavy and warm",
-   "autogenic formulae"
+   "autogenic formulae",
+   "Autogenic phrases"
   ],
   "summary": "Give the listener a short phrase about a body sensation to repeat silently in their own voice.",
   "cues": [
@@ -854,7 +859,8 @@
   "aliases": [
    "fake it till you make it induction",
    "pretend game",
-   "as-if induction"
+   "as-if induction",
+   "role-play induction"
   ],
   "summary": "Ask the listener to act out being hypnotized, and keep the act going in the hope that it starts to feel real.",
   "cues": [
@@ -1288,6 +1294,28 @@
     "text": "Waking hypnosis keeps the eyes open and the listener alert for suggestions. In eye fixation, staring at a spot leads toward tired eyes and a long blink."
    }
   ],
+  "detectable_from": "passage"
+ },
+ {
+  "id": "nonverbal-induction",
+  "kind": "unit",
+  "role": "unit",
+  "labelable": true,
+  "parent": "induction",
+  "label_parent": null,
+  "name": "Nonverbal induction",
+  "aliases": [
+   "silent induction",
+   "non-verbal induction",
+   "wordless induction",
+   "pantomime induction"
+  ],
+  "summary": "Lead someone into hypnosis with gestures, gaze, breath and touch, without speaking.",
+  "cues": [
+   "Stage directions or narration in which gesture, gaze, breath or touch alone brings on trance, with no spoken suggestion",
+   "Demonstrate the wanted response, such as closing your own eyes, and wait for the listener to copy it in silence"
+  ],
+  "boundaries": [],
   "detectable_from": "passage"
  },
  {
@@ -1953,7 +1981,8 @@
   "aliases": [
    "arousal deepener",
    "the better it feels the deeper you go",
-   "feel-good deepener"
+   "feel-good deepener",
+   "pleasure deepener"
   ],
   "summary": "Suggest that pleasure takes the listener deeper, that depth feels good, or that each strengthens the other.",
   "cues": [
@@ -2831,7 +2860,9 @@
   "name": "Direct suggestion",
   "aliases": [
    "direct command",
-   "imperative suggestion"
+   "imperative suggestion",
+   "authoritarian suggestion",
+   "authoritarian approach"
   ],
   "summary": "Tell the listener what to do or state outright what they feel or will feel.",
   "cues": [
@@ -3873,12 +3904,15 @@
   "aliases": [
    "resistance loses",
    "struggling makes it stronger",
-   "the more you fight it"
+   "the more you fight it",
+   "resistance as proof",
+   "the harder you try"
   ],
   "summary": "Suggest that the harder the listener fights a response, the stronger it gets.",
   "cues": [
    "Effort to resist a response is said to increase that very response",
-   "Defying the speaker makes yielding more appealing as the struggle grows"
+   "Defying the speaker makes yielding more appealing as the struggle grows",
+   "Dare the listener to get rid of a sensation and say the effort makes it stronger"
   ],
   "boundaries": [
    {
@@ -3994,7 +4028,8 @@
    "because",
    "the because heuristic",
    "placebic reason",
-   "reason-attached suggestion"
+   "reason-attached suggestion",
+   "persuasive suggestion"
   ],
   "summary": "Give the listener a reason to follow the suggestion, using words like \"because\" or \"since\".",
   "cues": [
@@ -4193,7 +4228,8 @@
   "name": "Permissive suggestion",
   "aliases": [
    "permissive phrasing",
-   "invitational suggestion"
+   "invitational suggestion",
+   "permissive language"
   ],
   "summary": "Name a response and offer it to the listener as an option.",
   "cues": [
@@ -4409,7 +4445,8 @@
    "try and fail",
    "try to open your eyes",
    "challenge item",
-   "test suggestion"
+   "test suggestion",
+   "challenge test"
   ],
   "summary": "Invite the listener to try something you've suggested they cannot do.",
   "cues": [
@@ -4487,7 +4524,8 @@
    "that's right",
    "good",
    "ratifying the response",
-   "confirmation"
+   "confirmation",
+   "ratify"
   ],
   "summary": "Confirm a response the moment it happens, marking it as real and as the right thing.",
   "cues": [
@@ -6340,6 +6378,27 @@
   "detectable_from": "wording"
  },
  {
+  "id": "clean-language",
+  "kind": "unit",
+  "role": "unit",
+  "labelable": true,
+  "parent": "pacing-utilization",
+  "label_parent": null,
+  "name": "Clean language",
+  "aliases": [
+   "clean questions",
+   "clean language questions",
+   "Grovian questions"
+  ],
+  "summary": "Ask about the listener's own words and images, adding as few of yours as you can.",
+  "cues": [
+   "Repeat the listener's exact word or image and ask about its kind, place, sequence or likeness",
+   "Keep the question free of new images, explanations and advice. Asking 'How heavy is the stone?' after they said only 'tight' adds one"
+  ],
+  "boundaries": [],
+  "detectable_from": "passage"
+ },
+ {
   "id": "double-bind",
   "kind": "unit",
   "role": "unit",
@@ -6351,11 +6410,16 @@
    "therapeutic double bind",
    "Ericksonian double bind",
    "no-lose bind",
-   "bind"
+   "bind",
+   "illusion of choice",
+   "bind of comparable alternatives",
+   "alternative choice close",
+   "this chair or that",
+   "simple bind"
   ],
   "summary": "Offer two or more alternatives that all lead to the same response.",
   "cues": [
-   "Offer alternatives joined by 'or' with the same required response, such as gradual or sudden release",
+   "Offer alternatives with the same required response, such as gradual or sudden release, or this chair or that one",
    "Ask which route to take while every answer entails the same act. Prefer a specific variant when it fits"
   ],
   "boundaries": [
@@ -6385,6 +6449,11 @@
     "text": "'Will the calm start in your shoulders or your hands?' assumes calm is coming and gives you two ways to arrive at it. Only double bind when each option states the response in its own main verb ('drift down slowly, or let go all at once'); only presupposition when a noun phrase or clause assumes the response and no alternatives are offered ('the heaviness in your hands can spread')."
    },
    {
+    "id": "choose-your-own-structure",
+    "relation": "distinct",
+    "text": "In branching, each option leads to a different track or passage. A double bind offers different ways to do the same thing, and the session continues the same way either way."
+   },
+   {
     "id": "false-dilemma",
     "relation": "distinct",
     "text": "Both answers in a double bind lead to the same response. A false dilemma rules out other options, often making one of two different outcomes sound terrible."
@@ -6398,44 +6467,6 @@
     "id": "paradox",
     "relation": "distinct",
     "text": "A double bind offers two or more workable options joined by 'or.' A paradox leaves a contradiction unresolved, as in 'don't follow this instruction,' where obeying would mean disobeying."
-   }
-  ],
-  "detectable_from": "wording"
- },
- {
-  "id": "illusion-of-choice",
-  "kind": "unit",
-  "role": "variant",
-  "labelable": true,
-  "parent": "double-bind",
-  "label_parent": "double-bind",
-  "name": "Illusion of choice",
-  "aliases": [
-   "bind of comparable alternatives",
-   "alternative choice close",
-   "this chair or that",
-   "simple bind"
-  ],
-  "summary": "Offer two ways to do the same thing and let the listener choose a detail.",
-  "cues": [
-   "Offer alternative ways to do the same thing, such as which seat, hand or tool to use, with no separate answer required",
-   "Leave a practical detail to the listener while the session proceeds the same way. Choices of when belong to time bind"
-  ],
-  "boundaries": [
-   {
-    "id": "choose-your-own-structure",
-    "relation": "distinct",
-    "text": "In branching, each option leads to a different track or passage. An illusion of choice offers different ways to do the same thing and the session continues the same way either way."
-   },
-   {
-    "id": "forced-choice",
-    "relation": "distinct",
-    "text": "Does the choice change what happens next? Forced choice offers different outcomes. An illusion of choice lets you pick how to do something that happens either way."
-   },
-   {
-    "id": "time-bind",
-    "relation": "distinct",
-    "text": "A time bind offers different times for the same response, like 'now or on the next breath.' An illusion of choice varies the method, object or position, like which hand to lift."
    }
   ],
   "detectable_from": "wording"
@@ -6515,11 +6546,6 @@
     "id": "temporal-presupposition",
     "relation": "both",
     "text": "'Would you like to stretch before you settle or after you settle?' offers a choice of timing while taking the settling for granted. Only time-clause presupposition when a single 'before', 'after', 'when' or 'as' clause assumes the response with no alternatives offered; only time bind when alternative times are joined by 'or' without a time clause ('now or in a moment')."
-   },
-   {
-    "id": "illusion-of-choice",
-    "relation": "distinct",
-    "text": "A time bind offers different times for the same response, like 'now or on the next breath.' An illusion of choice varies the method, object or position, like which hand to lift."
    }
   ],
   "detectable_from": "wording"
@@ -6658,7 +6684,7 @@
   "summary": "Give the listener a short, closed list of options that really differ, and tell them to pick one.",
   "cues": [
    "[both required] Give a closed list of different options and require a selection",
-   "[both required] Ask for the answer by word, gesture or silent decision with room to respond. A choice of method without a required answer gives illusion of choice"
+   "[both required] Ask for the answer by word, gesture or silent decision with room to respond. A choice of method without a required answer is a double bind"
   ],
   "boundaries": [
    {
@@ -6685,11 +6711,6 @@
     "id": "choice-as-ownership",
     "relation": "distinct",
     "text": "A forced choice offers options and waits for a decision. 'You chose this' looks back and treats the decision as evidence of desire."
-   },
-   {
-    "id": "illusion-of-choice",
-    "relation": "distinct",
-    "text": "Does the choice change what happens next? Forced choice offers different outcomes. An illusion of choice lets you pick how to do something that happens either way."
    }
   ],
   "detectable_from": "wording"
@@ -7988,7 +8009,9 @@
    "vault",
    "put it in a box",
    "safe",
-   "worry box"
+   "worry box",
+   "container technique",
+   "container exercise"
   ],
   "summary": "Have the listener imagine a box, vault or other container and put a thought, worry or memory inside it.",
   "cues": [
@@ -8050,6 +8073,27 @@
    }
   ],
   "detectable_from": "wording"
+ },
+ {
+  "id": "mapping-across",
+  "kind": "unit",
+  "role": "unit",
+  "labelable": true,
+  "parent": "imagery-story",
+  "label_parent": null,
+  "name": "Mapping across",
+  "aliases": [
+   "map across",
+   "mapping across submodalities",
+   "submodality mapping"
+  ],
+  "summary": "Find how two inner pictures differ in size, distance, brightness or sound, then give one the qualities of the other.",
+  "cues": [
+   "[both required] Compare the look, place or sound of two imagined experiences",
+   "[both required] Give one of them the qualities found in the other while its content stays the same"
+  ],
+  "boundaries": [],
+  "detectable_from": "passage"
  },
  {
   "id": "narrative-transportation",
@@ -9114,7 +9158,8 @@
   "name": "Persona",
   "aliases": [
    "alternate self",
-   "hypnotic persona"
+   "hypnotic persona",
+   "personality play"
   ],
   "summary": "Give the listener a named character with traits of their own who steps forward while the everyday self steps back.",
   "cues": [
@@ -10403,11 +10448,6 @@
     "text": "'Good, you held still for ten seconds. Let's try twenty.' The requests grow, and the same praise takes a little more stillness to earn. Look for praise between requests and a stated increase in what earns it, such as 'that was enough last time.' Only compliance ladder when requests escalate with acknowledgement but no stated rising bar for reward; only shaping when one repeated response is rewarded at a rising criterion with no series of different requests."
    },
    {
-    "id": "escalation",
-    "relation": "both",
-    "text": "A trainer praises a five-second pose, then asks for ten seconds to earn the same praise. The demand grows as the listener improves. Escalation alone asks for more than an earlier level without tying a reward to progress. Shaping alone rewards closer approximations within a single exercise. Mark both when the reward standard rises across sections or sessions."
-   },
-   {
     "id": "chaining",
     "relation": "distinct",
     "text": "Does each bow cue a different action, or does a deeper bow earn the same praise? Look for a sequence in chaining and improvements in shaping."
@@ -11247,7 +11287,8 @@
    "firing a trigger",
    "firing the trigger",
    "activating a trigger",
-   "using an anchor"
+   "using an anchor",
+   "firing an anchor"
   ],
   "summary": "Give a cue the listener already knows to bring back the response you practiced.",
   "cues": [
@@ -11833,12 +11874,17 @@
    "agreement ladder",
    "escalating compliance",
    "compliance ratchet",
-   "graded compliance"
+   "graded compliance",
+   "graded escalation",
+   "step by step",
+   "a little further each time",
+   "gradual escalation",
+   "incremental commitment"
   ],
   "summary": "Ask for a series of small agreements or acts, ordered easy to hard, so each one makes the next easier.",
   "cues": [
-   "[both required] Make at least three requests in sequence",
-   "[both required] Each adds something to the last, such as more notes, a longer hold or a more personal request. End at the last increase"
+   "In one passage, make at least three requests in sequence, each adding something to the last, such as more notes, a longer hold or a more personal request. End at the last increase",
+   "Or, across sessions or sections, cite the earlier level and ask for a specific increase. One such increase is enough"
   ],
   "boundaries": [
    {
@@ -11847,9 +11893,24 @@
     "text": "'Take my hand. When you've got it, pull me close. Once I'm close, tell me what you want.' Each step sets up the next, bolder request. Look for at least three different acts in fixed order, each finish signaling the next. Only behavior chaining links steps without increasing difficulty, often ending in one reward. Only a compliance ladder raises the difficulty and acknowledges each success without making it a signal."
    },
    {
+    "id": "purity-demand",
+    "relation": "both",
+    "text": "Every step asks for more, yet even the latest improvement falls short of the perfection the speaker demands. Only compliance ladder when the ask grows in small steps toward a reachable amount; only demand for purity when a total standard ('perfectly', 'no thoughts at all') is set and the listener is told they fall short, without a growing ask."
+   },
+   {
+    "id": "series-structure",
+    "relation": "both",
+    "text": "Give each installment a bigger request. 'In lesson one you gave me an order. Today you're going to run the warm-up.' Only series when the cross-file references are there but the ask does not grow; only compliance ladder when the asks rise across sections of a single file."
+   },
+   {
     "id": "shaping",
     "relation": "both",
     "text": "'Good, you held still for ten seconds. Let's try twenty.' The requests grow, and the same praise takes a little more stillness to earn. Look for praise between requests and a stated increase in what earns it, such as 'that was enough last time.' Only compliance ladder when requests escalate with acknowledgement but no stated rising bar for reward; only shaping when one repeated response is rewarded at a rising criterion with no series of different requests."
+   },
+   {
+    "id": "progressive-transformation",
+    "relation": "distinct",
+    "text": "'Today you'll hold the pose twice as long' raises the demand. 'First your posture changes, then your voice, then your walk' traces a transformation."
    }
   ],
   "detectable_from": "passage"
@@ -11955,7 +12016,9 @@
    "micro-compliance",
    "take a breath for me",
    "simple instructions",
-   "compliance warm-up"
+   "compliance warm-up",
+   "compliance check",
+   "compliance set"
   ],
   "summary": "Give a few easy movement instructions to get the listener used to following the voice.",
   "cues": [
@@ -11982,49 +12045,6 @@
     "id": "tension-release",
     "relation": "distinct",
     "text": "Progressive muscle relaxation asks you to tighten, hold and release a muscle group. Small physical tasks involve different simple movements like a nod or a swallow without a cycle of tension and release."
-   }
-  ],
-  "detectable_from": "passage"
- },
- {
-  "id": "escalation",
-  "kind": "unit",
-  "role": "variant",
-  "labelable": true,
-  "parent": "compliance-ladder",
-  "label_parent": "compliance-ladder",
-  "name": "Graded escalation",
-  "aliases": [
-   "step by step",
-   "a little further each time",
-   "gradual escalation",
-   "incremental commitment"
-  ],
-  "summary": "Make each section or session ask slightly more than the one before it.",
-  "cues": [
-   "Cite a previous level and ask for a specific increase this time",
-   "Across sessions or sections, quote each increase with its immediate comparison. Leave out intervening exercises"
-  ],
-  "boundaries": [
-   {
-    "id": "purity-demand",
-    "relation": "both",
-    "text": "Every step asks for more, yet even the latest improvement falls short of the perfection the speaker demands. Only escalation when the ask grows in small steps toward a reachable amount; only demand for purity when a total standard ('perfectly', 'no thoughts at all') is set and the listener is told they fall short, without a growing ask."
-   },
-   {
-    "id": "series-structure",
-    "relation": "both",
-    "text": "Give each installment a bigger request. 'In lesson one you gave me an order. Today you're going to run the warm-up.' Only series when the cross-file references are there but the ask does not grow; only escalation when the asks rise across sections of a single file."
-   },
-   {
-    "id": "shaping",
-    "relation": "both",
-    "text": "A trainer praises a five-second pose, then asks for ten seconds to earn the same praise. The demand grows as the listener improves. Escalation alone asks for more than an earlier level without tying a reward to progress. Shaping alone rewards closer approximations within a single exercise. Mark both when the reward standard rises across sections or sessions."
-   },
-   {
-    "id": "progressive-transformation",
-    "relation": "distinct",
-    "text": "'Today you'll hold the pose twice as long' raises the demand. 'First your posture changes, then your voice, then your walk' traces a transformation."
    }
   ],
   "detectable_from": "passage"
@@ -12082,7 +12102,8 @@
   "aliases": [
    "low-balling",
    "lowball technique",
-   "commitment then cost"
+   "commitment then cost",
+   "low-ball technique"
   ],
   "summary": "Get a yes to a request, then reveal an extra cost or condition.",
   "cues": [
@@ -12577,7 +12598,8 @@
    "you've come this far",
    "don't waste it",
    "investment appeal",
-   "too late to stop now"
+   "too late to stop now",
+   "sunk cost fallacy"
   ],
   "summary": "Cite the time or effort the listener has already put in as the reason to keep going.",
   "cues": [
@@ -14021,7 +14043,9 @@
    "reframe",
    "meaning reframe",
    "context reframe",
-   "positive connotation"
+   "positive connotation",
+   "context reframing",
+   "content reframe"
   ],
   "summary": "Give an experience, behavior or sensation a different meaning so the listener responds to the new meaning.",
   "cues": [
@@ -15012,6 +15036,27 @@
   "detectable_from": "wording"
  },
  {
+  "id": "barnum-statement",
+  "kind": "unit",
+  "role": "variant",
+  "labelable": true,
+  "parent": "mind-reading",
+  "label_parent": "mind-reading",
+  "name": "Barnum statement",
+  "aliases": [
+   "Barnum statements",
+   "Forer statement",
+   "Barnum profile"
+  ],
+  "summary": "Offer a description that fits almost anyone as if it were a personal insight.",
+  "cues": [
+   "Tell the listener something about their character or life, presented as particular to them, that would fit almost anyone",
+   "Leave the detail for the listener to fill in, as with 'you know the one' or a pair of opposite traits"
+  ],
+  "boundaries": [],
+  "detectable_from": "wording"
+ },
+ {
   "id": "normalizing",
   "kind": "unit",
   "role": "unit",
@@ -15128,7 +15173,8 @@
   "aliases": [
    "suggested involuntary movement",
    "involuntary movement",
-   "ideomotor movement"
+   "ideomotor movement",
+   "ideomotor suggestion"
   ],
   "summary": "Suggest that a movement starts or continues without the listener deliberately making it happen.",
   "cues": [
@@ -15276,7 +15322,8 @@
    "arm catalepsy",
    "stiff arm",
    "iron bar arm",
-   "arm rigidity"
+   "arm rigidity",
+   "steel arm"
   ],
   "summary": "Suggest that an arm stiffens and feels unable to bend at the elbow.",
   "cues": [
@@ -15323,7 +15370,8 @@
    "hand lock",
    "glued hand",
    "stuck hand",
-   "hand stick"
+   "hand stick",
+   "floor stick"
   ],
   "summary": "Suggest that a hand, foot or other body part feels fixed to something it touches.",
   "cues": [
@@ -15553,7 +15601,10 @@
    "kinesthetic hallucination",
    "phantom touch",
    "tingling",
-   "suggested feeling"
+   "suggested feeling",
+   "sensory play",
+   "sensory suggestion",
+   "kinesthetic suggestion"
   ],
   "summary": "Suggest a change in how a particular part of the body feels.",
   "cues": [
@@ -15622,7 +15673,8 @@
    "hypnotic anesthesia",
    "numbing",
    "suggested anesthesia",
-   "tactile anesthesia"
+   "tactile anesthesia",
+   "glove anaesthesia"
   ],
   "summary": "Suggest that ordinary touch in a particular area becomes faint or disappears.",
   "cues": [
@@ -15905,7 +15957,10 @@
    "postural sway",
    "Chevreul pendulum",
    "finger magnets",
-   "imagination test"
+   "imagination test",
+   "lemon slice test",
+   "hand clasp test",
+   "hand clasp"
   ],
   "summary": "Before induction, try a short imagination exercise and ask whether the listener noticed an automatic response.",
   "cues": [
@@ -17364,7 +17419,7 @@
     "text": "One moving sensation or substance is what converts each part as it arrives ('the warmth rises through your legs, and everything it touches is smooth plastic now'). Only traveling sensation when the moving feeling changes how each region feels (warm, heavy, tingling) and no part is said to become something else; only piece-by-piece transformation when parts, traits or habits are declared changed one after another with no moving sensation as the subject ('first your posture, then your voice... that part is done')."
    },
    {
-    "id": "escalation",
+    "id": "compliance-ladder",
     "relation": "distinct",
     "text": "'Today you'll hold the pose twice as long' raises the demand. 'First your posture changes, then your voice, then your walk' traces a transformation."
    },
@@ -20103,9 +20158,9 @@
   ],
   "boundaries": [
    {
-    "id": "escalation",
+    "id": "compliance-ladder",
     "relation": "both",
-    "text": "Every step asks for more, yet even the latest improvement falls short of the perfection the speaker demands. Only escalation when the ask grows in small steps toward a reachable amount; only demand for purity when a total standard ('perfectly', 'no thoughts at all') is set and the listener is told they fall short, without a growing ask."
+    "text": "Every step asks for more, yet even the latest improvement falls short of the perfection the speaker demands. Only compliance ladder when the ask grows in small steps toward a reachable amount; only demand for purity when a total standard ('perfectly', 'no thoughts at all') is set and the listener is told they fall short, without a growing ask."
    },
    {
     "id": "shaping",
@@ -20489,7 +20544,8 @@
   "name": "Self-cancellation cue",
   "aliases": [
    "self-release cue",
-   "cancel word"
+   "cancel word",
+   "release trigger"
   ],
   "summary": "Offer a word or action the listener can use to invite an effect to fade or to start coming out of trance.",
   "cues": [
@@ -20541,7 +20597,9 @@
   "aliases": [
    "canceling a suggestion",
    "withdrawal of a suggestion",
-   "release of a suggestion"
+   "release of a suggestion",
+   "removal of suggestions",
+   "cancelling suggestions"
   ],
   "summary": "Name the temporary suggestion you're withdrawing and invite the listener to notice how they feel now.",
   "cues": [
@@ -20728,9 +20786,9 @@
   ],
   "boundaries": [
    {
-    "id": "escalation",
+    "id": "compliance-ladder",
     "relation": "both",
-    "text": "Give each installment a bigger request. 'In lesson one you gave me an order. Today you're going to run the warm-up.' Only series when the cross-file references are there but the ask does not grow; only escalation when the asks rise across sections of a single file."
+    "text": "Give each installment a bigger request. 'In lesson one you gave me an order. Today you're going to run the warm-up.' Only series when the cross-file references are there but the ask does not grow; only compliance ladder when the asks rise across sections of a single file."
    },
    {
     "id": "choose-your-own-structure",
@@ -20928,9 +20986,9 @@
     "text": "The listener picks one of the paths on offer, and that choice determines which track or passage comes next. Only branching when the branch is a 'skip to / go to track' instruction with no demand to choose now; only forced choice when the listener picks and the same passage continues whatever the pick."
    },
    {
-    "id": "illusion-of-choice",
+    "id": "double-bind",
     "relation": "distinct",
-    "text": "In branching, each option leads to a different track or passage. An illusion of choice offers different ways to do the same thing and the session continues the same way either way."
+    "text": "In branching, each option leads to a different track or passage. A double bind offers different ways to do the same thing, and the session continues the same way either way."
    },
    {
     "id": "series-structure",
@@ -21430,13 +21488,14 @@
   "labelable": true,
   "parent": "delivery",
   "label_parent": null,
-  "name": "Music bed",
+  "name": "Background music",
   "aliases": [
+   "background sound",
    "drone",
    "ambient",
    "pad",
    "soundscape",
-   "background music"
+   "Music bed"
   ],
   "summary": "Lay music, a drone or ambient sound under the voice for the whole session or a section.",
   "cues": [
@@ -21458,7 +21517,10 @@
    "snap",
    "bell",
    "chime",
-   "SFX"
+   "SFX",
+   "sound cue",
+   "finger snap",
+   "snapping fingers"
   ],
   "summary": "Insert short non-speech sounds, such as a snap, bell or chime, as cues at chosen moments.",
   "cues": [
@@ -21659,7 +21721,8 @@
    "naturalistic induction",
    "Ericksonian induction",
    "indirect induction",
-   "conversational hypnosis"
+   "conversational hypnosis",
+   "hypnotic conversation"
   ],
   "summary": "Start hypnosis with ordinary talk about the moment, a story and hints of what the listener might notice.",
   "cues": [
@@ -21733,7 +21796,9 @@
    "3-2-1 induction",
    "5-4-3-2-1",
    "sensory countdown",
-   "Betty Erickson self-hypnosis"
+   "Betty Erickson self-hypnosis",
+   "Betty Erickson induction",
+   "5-4-3-2-1 induction"
   ],
   "summary": "Have the listener name five things they see, hear and feel, then four of each, down to one, as attention turns inward.",
   "cues": [
@@ -21944,7 +22009,8 @@
    "pace and lead",
    "pace pace lead",
    "pacing and leading statements",
-   "pace-lead"
+   "pace-lead",
+   "leading"
   ],
   "summary": "Follow two or three observations the listener can check with a suggestion in the same tone.",
   "cues": [
@@ -22080,6 +22146,60 @@
    "parts-work",
    "future-pacing",
    "ideomotor-signal"
+  ]
+ },
+ {
+  "id": "parts-integration",
+  "kind": "unit",
+  "role": "recipe",
+  "labelable": false,
+  "parent": "dissociation",
+  "label_parent": null,
+  "name": "Parts integration",
+  "aliases": [
+   "visual squash",
+   "integration of conflicting parts",
+   "NLP parts integration"
+  ],
+  "summary": "Give each side of an inner conflict a hand, find what both want, and bring the hands together as the two become one.",
+  "cues": [
+   "[both required] Place two conflicting wants or parts in the two hands and ask what good each is trying to do",
+   "[both required] Bring the hands together as the two merge into one, then take it into the body"
+  ],
+  "boundaries": [],
+  "detectable_from": "passage",
+  "steps": [
+   "parts-work",
+   "positive-intention",
+   "future-pacing"
+  ]
+ },
+ {
+  "id": "fast-phobia-cure",
+  "kind": "unit",
+  "role": "recipe",
+  "labelable": false,
+  "parent": "dissociation",
+  "label_parent": null,
+  "name": "Fast phobia cure",
+  "aliases": [
+   "rapid phobia cure",
+   "NLP phobia cure",
+   "rewind technique",
+   "visual-kinesthetic dissociation",
+   "V/K dissociation",
+   "movie theater technique"
+  ],
+  "summary": "Have the listener watch a frightening memory as a distant black-and-white movie, then step into the safe ending and run it backward fast.",
+  "cues": [
+   "[both required] Watch a feared scene as a movie from a distant seat or booth, often in black and white",
+   "[both required] Enter the safe ending and run the scene backward at speed"
+  ],
+  "boundaries": [],
+  "detectable_from": "passage",
+  "steps": [
+   "watching-from-outside",
+   "future-pacing"
   ]
  },
  {
@@ -22319,30 +22439,6 @@
   "steps": [
    "cognitive-quieting",
    "inner-voice"
-  ]
- },
- {
-  "id": "resistance-as-proof",
-  "kind": "unit",
-  "role": "recipe",
-  "labelable": false,
-  "parent": "resistance",
-  "label_parent": null,
-  "name": "Resistance as proof",
-  "aliases": [
-   "the harder you try"
-  ],
-  "summary": "Build a body sensation, invite the listener to fight it, and say every effort makes it stronger.",
-  "cues": [
-   "[both required] Establish a specific body sensation and invite an effort to remove it",
-   "[both required] Say that very effort makes the sensation stronger"
-  ],
-  "boundaries": [],
-  "detectable_from": "passage",
-  "steps": [
-   "suggested-sensation",
-   "challenge-suggestion",
-   "resistance-deepens"
   ]
  },
  {

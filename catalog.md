@@ -93,7 +93,7 @@ Give the listener a first focus for hypnosis, such as a sound, a sensation or a 
   - Tell apart (`micro-compliance`): Progressive muscle relaxation asks you to tighten, hold and release a muscle group. Small physical tasks involve different simple movements like a nod or a swallow without a cycle of tension and release.
   - Tell apart (`negative-reinforcement`): Squeezing a fist and letting go works the muscle itself. When a nagging sound stops as soon as you make a fist, the relief rewards the squeeze.
   - See above: tell apart `progressive-relaxation`
-- `autogenic-phrases` (unit) **Autogenic phrases** - Give the listener a short phrase about a body sensation to repeat silently in their own voice.
+- `autogenic-phrases` (unit) **Autogenic training** - Give the listener a short phrase about a body sensation to repeat silently in their own voice.
   - Cues: Silently repeat a first-person formula for heavy or warm limbs, a warm abdomen or a cool forehead; Repeat 'my breathing' or 'my heartbeat' with a calm, even rhythm as the suggested state
   - Both when (`first-person-scripting`): The listener silently repeats lines like 'my right arm is heavy,' describing each part of the body in their own voice. Only first-person suggestion when the 'I' or 'my' lines carry any other suggestion ('I am calm and confident') or are not the fixed body-state set (heavy, warm, calm heartbeat, easy breathing, warm abdomen, cool forehead); never only autogenic phrases, since the formulae are first person by definition.
   - Both when (`mantra`): Five or more repetitions of 'my right arm is heavy' turn one line of the body exercise into a mantra. Only autogenic phrases when the formulae move from body part to body part with a few repetitions each rather than one phrase looped; only mantra when the repeated fixed phrase is anything other than a first-person body-state formula (heavy, warm, calm heartbeat, easy breathing, cool forehead).
@@ -220,6 +220,8 @@ Give the listener a first focus for hypnosis, such as a sound, a sensation or a 
   - Both when (`suggestibility-test`): 'Eyes open, wide awake. Let's see what your imagination can do. Picture magnets between your fingers.' A waking experiment leads straight into hypnosis with the eyes still open. A preliminary test alone ends before a separate induction begins. Waking hypnosis alone keeps the listener alert for direct suggestions without framing an exercise as a test.
   - Tell apart (`conversational-induction`): Waking hypnosis tells the listener to stay alert with eyes open and gives plain instructions. A conversational induction starts in ordinary talk and hints at settling through a story.
   - See above: tell apart `eye-fixation`
+- `nonverbal-induction` (unit) [needs: the surrounding passage] **Nonverbal induction** - Lead someone into hypnosis with gestures, gaze, breath and touch, without speaking.
+  - Cues: Stage directions or narration in which gesture, gaze, breath or touch alone brings on trance, with no spoken suggestion; Demonstrate the wanted response, such as closing your own eyes, and wait for the listener to copy it in silence
 - `covert-induction` (unit) [needs: the surrounding passage] **Covert induction** - Present the agreed induction as another activity, such as a bedtime story or a sound check.
   - Cues: [both required] Present the opening as a preliminary check or different activity; [both required] Within that activity, quote the cover and the opening exercise through the first clear sign of induction, such as the lids closing or other sounds fading
   - Both when (`fiction-frame`): 'Let's pretend you're trying to hypnotize me.' The listener thinks they're playing a role while the instructions for the game quietly lead them into trance. Only covert induction when the cover is some other label or a denial ('a quick focus exercise', 'this isn't hypnosis'); only fiction frame when content is openly declared story or pretend and no induction is hidden behind it.
@@ -609,7 +611,7 @@ Tie the suggestion to something else: a fact, a breath, a reason or another chan
   - Tell apart (`trigger-reinforcement`): 'Every snap drops you faster' needs another snap. 'Pleasure takes you deeper and depth feels even better' can keep going all by itself.
   - See above: both when `pleasure-deepener`; tell apart `stepwise-doubling`
 - `resistance-deepens` (variant, variant of `the-more-the-more`) **The harder you resist** - Suggest that the harder the listener fights a response, the stronger it gets.
-  - Cues: Effort to resist a response is said to increase that very response; Defying the speaker makes yielding more appealing as the struggle grows
+  - Cues: Effort to resist a response is said to increase that very response; Defying the speaker makes yielding more appealing as the struggle grows; Dare the listener to get rid of a sensation and say the effort makes it stronger
   - Both when (`challenge-suggestion`): 'Try to open your eyes. The harder you try, the tighter they lock.' The invitation to test the lock makes the effort part of the suggestion. Only challenge suggestion invites a test without that link. Only 'the harder you resist' links effort to the effect without inviting a test.
   - Both when (`inevitability-framing`): 'That grin is coming. The harder you fight it, the wider it gets.' The grin is certain and resistance only helps it along. Only inevitability predicts certainty without linking it to effort. Only 'the harder you resist' links effort to a stronger response without predicting certainty.
   - Tell apart (`exhausting-resistance`): 'The harder you resist' makes the effort itself deepen trance. Wearing down draws out the struggle and mentions time or fatigue without saying resistance takes you deeper.
@@ -955,22 +957,20 @@ Start from what is already true for the listener: say it, accept it or put it to
   - Both when (`yes-set`): 'Everybody blinks. Eyes get tired. Tired eyes like rest. Let yours rest now.' A run of familiar truths makes agreement easy before the request. Only truism when one or two plainly true general statements stand alone or sit before a single suggestion; only yes set when the items in the run are tag questions or facts about this listener ('you're sitting comfortably, aren't you?') rather than general truths.
   - Tell apart (`mind-reading`): Compare 'people sometimes wonder what comes next' with 'you're wondering what comes next.' The first is easy to agree with. The second claims to know a private thought.
   - See above: both when `assumed-common-ground`, `lost-performative`, `pacing`, `universal-quantifier`, `unspecified-referent`; tell apart `presupposition-unit`
+- `clean-language` (unit) [needs: the surrounding passage] **Clean language** - Ask about the listener's own words and images, adding as few of yours as you can.
+  - Cues: Repeat the listener's exact word or image and ask about its kind, place, sequence or likeness; Keep the question free of new images, explanations and advice. Asking 'How heavy is the stone?' after they said only 'tight' adds one
 
 ## Binds and choices (`binds`)
 
 Offer a choice that shapes what the listener does next.
 
 - `double-bind` (unit) **Double bind** - Offer two or more alternatives that all lead to the same response.
-  - Cues: Offer alternatives joined by 'or' with the same required response, such as gradual or sudden release; Ask which route to take while every answer entails the same act. Prefer a specific variant when it fits
+  - Cues: Offer alternatives with the same required response, such as gradual or sudden release, or this chair or that one; Ask which route to take while every answer entails the same act. Prefer a specific variant when it fits
   - Both when (`forced-choice`): The speaker asks for an answer about which hand will lift first. A different hand might lead, but either answer includes a lift. Look for an instruction to choose and answer, even silently, among options that all include the same response. Only double bind when the alternatives are offered with no demand to answer ('I don't mind which', 'find out which'); only forced choice when the options lead to different outcomes ('rest, focus, or confidence; pick one').
+  - Tell apart (`choose-your-own-structure`): In branching, each option leads to a different track or passage. A double bind offers different ways to do the same thing, and the session continues the same way either way.
   - Tell apart (`false-dilemma`): Both answers in a double bind lead to the same response. A false dilemma rules out other options, often making one of two different outcomes sound terrible.
   - Tell apart (`paradox`): A double bind offers two or more workable options joined by 'or.' A paradox leaves a contradiction unresolved, as in 'don't follow this instruction,' where obeying would mean disobeying.
   - See above: both when `covering-all-possibilities`, `loaded-question`, `ordinal-presupposition`, `presupposition-unit`; tell apart `open-ended-suggestion`
-- `illusion-of-choice` (variant, variant of `double-bind`) **Illusion of choice** - Offer two ways to do the same thing and let the listener choose a detail.
-  - Cues: Offer alternative ways to do the same thing, such as which seat, hand or tool to use, with no separate answer required; Leave a practical detail to the listener while the session proceeds the same way. Choices of when belong to time bind
-  - Tell apart (`choose-your-own-structure`): In branching, each option leads to a different track or passage. An illusion of choice offers different ways to do the same thing and the session continues the same way either way.
-  - Tell apart (`forced-choice`): Does the choice change what happens next? Forced choice offers different outcomes. An illusion of choice lets you pick how to do something that happens either way.
-  - Tell apart (`time-bind`): A time bind offers different times for the same response, like 'now or on the next breath.' An illusion of choice varies the method, object or position, like which hand to lift.
 - `conscious-unconscious-bind` (variant, variant of `double-bind`) **Conscious-unconscious double bind** - Give the conscious mind a choice and suggest that the unconscious can do the same job either way.
   - Cues: [both required] Give the conscious mind alternatives; [both required] Assign the same response to the unconscious either way
   - Both when (`distraction-of-conscious-mind`): 'Your conscious mind can count the snaps or lose count. Either way, your unconscious can follow my voice.' Counting is one way to keep busy. One of the alternatives joined by 'or' must give the conscious mind a specific job. Only the bind when the alternatives are bare permissions with no job assigned ('can listen, or wander', 'whether or not you consciously notice'); only distraction when the conscious mind gets a job with no 'or' / 'whether or not' alternatives, even if the unconscious is named in the other half.
@@ -980,7 +980,7 @@ Offer a choice that shapes what the listener does next.
 - `time-bind` (variant, variant of `double-bind`) **Time bind** - Offer two possible times for the same response.
   - Cues: Offer two times for the same response, such as 'now or in a moment', with no option to skip it; Ask whether the same act comes before or after an event. Include an immediate assignment when the choice is when to do it
   - Both when (`inevitability-framing`): 'You're going to smile, either now or when I turn around' leaves a choice of timing while treating the smile as certain. Look for a statement of certainty plus at least two named times. Only time bind when the times are simply offered with 'or' and nothing says it is certain ('your eyes can close now, or in a few more breaths'); only inevitability when certainty is asserted without offering alternative times ('it's only a matter of time').
-  - See above: both when `self-paced-emergence`, `temporal-presupposition`; tell apart `illusion-of-choice`
+  - See above: both when `self-paced-emergence`, `temporal-presupposition`
 - `non-sequitur-bind` (variant, variant of `double-bind`) **Non-sequitur double bind** - Offer an apparent choice between two ways of saying the same thing or between unrelated alternatives.
   - Cues: An 'or' question reverses the words but offers exactly the same sequence twice; An 'or' question pairs a response with an unrelated absurd alternative
   - Both when (`non-sequitur`): 'Will you close your eyes or does Tuesday have an elbow?' The word 'or' offers a choice, and the second half breaks away from the subject. Look for alternatives joined by 'or' with a break in logic inside the choice. Only non sequitur when a stray unrelated sentence stands alone with no choice grammar ('a door only has two sides'); only non-sequitur double bind when the two halves just swap the same terms ('settle before you relax, or relax while you settle').
@@ -995,11 +995,11 @@ Offer a choice that shapes what the listener does next.
   - Tell apart (`antithesis`): Antithesis sets opposites side by side in matching clauses. A false dilemma insists those are the only possibilities, as in 'either you agree or you're against me.'
   - See above: tell apart `double-bind`
 - `forced-choice` (unit) **Forced choice** - Give the listener a short, closed list of options that really differ, and tell them to pick one.
-  - Cues: [both required] Give a closed list of different options and require a selection; [both required] Ask for the answer by word, gesture or silent decision with room to respond. A choice of method without a required answer gives illusion of choice
+  - Cues: [both required] Give a closed list of different options and require a selection; [both required] Ask for the answer by word, gesture or silent decision with room to respond. A choice of method without a required answer is a double bind
   - Both when (`choose-your-own-structure`): The listener picks one of the paths on offer, and that choice determines which track or passage comes next. Only branching when the branch is a 'skip to / go to track' instruction with no demand to choose now; only forced choice when the listener picks and the same passage continues whatever the pick.
   - Tell apart (`agreement-harvest`): Forced choice offers several options and calls for one pick. Asking for a yes seeks a word or nod of agreement with a single point.
   - Tell apart (`choice-as-ownership`): A forced choice offers options and waits for a decision. 'You chose this' looks back and treats the decision as evidence of desire.
-  - See above: both when `double-bind`, `false-dilemma`; tell apart `illusion-of-choice`
+  - See above: both when `double-bind`, `false-dilemma`
 
 ## Confusion and overload (`confusion-overload`)
 
@@ -1179,6 +1179,8 @@ Carry the suggestion in something the listener imagines: a scene, a picture, a c
   - Cues: Adjust an imagined instrument that sets the level of an internal state; Operate an imagined switch assigned to a particular feeling
   - Tell apart (`anchoring-number`): Numeric anchoring offers a reference number before asking you to estimate an amount. Dial imagery invites you to turn an imaginary dial or move a switch or slider to change a feeling.
   - See above: both when `depth-scale`
+- `mapping-across` (unit) [needs: the surrounding passage] **Mapping across** - Find how two inner pictures differ in size, distance, brightness or sound, then give one the qualities of the other.
+  - Cues: [both required] Compare the look, place or sound of two imagined experiences; [both required] Give one of them the qualities found in the other while its content stays the same
 - `narrative-transportation` (unit) [needs: the surrounding passage] **Immersive story** - Tell a story with enough plot, character and concrete detail that the listener gets lost in it.
   - Cues: Follow a character through connected events in a specific setting with a goal or obstacle. Quote from the scene setup through the last connected event; Stay in one viewpoint as sensory details and a turn of events change a character's situation. Stop at a break in the story
   - Both when (`second-person-narrative`): 'You're halfway through your first induction when someone knocks on the door. Your volunteer opens one eye. Now what?' You're the one who has to find out. An immersive story can follow a third person through a plot without making 'you' the protagonist. Second-person narration alone can describe a brief action with little plot or suspense.
@@ -1499,7 +1501,6 @@ Devices that change how often the listener does something by controlling what fo
 - `shaping` (unit) [needs: the surrounding passage] **Shaping** - Reward an easy version of a skill, then raise the standard in small steps as the listener improves.
   - Cues: Reward an easier version then require more of the same performance to earn the reward again; Praise successive approximations as the standard for the final behavior advances
   - Both when (`compliance-ladder`): 'Good, you held still for ten seconds. Let's try twenty.' The requests grow, and the same praise takes a little more stillness to earn. Look for praise between requests and a stated increase in what earns it, such as 'that was enough last time.' Only compliance ladder when requests escalate with acknowledgement but no stated rising bar for reward; only shaping when one repeated response is rewarded at a rising criterion with no series of different requests.
-  - Both when (`escalation`): A trainer praises a five-second pose, then asks for ten seconds to earn the same praise. The demand grows as the listener improves. Escalation alone asks for more than an earlier level without tying a reward to progress. Shaping alone rewards closer approximations within a single exercise. Mark both when the reward standard rises across sections or sessions.
   - Tell apart (`chaining`): Does each bow cue a different action, or does a deeper bow earn the same praise? Look for a sequence in chaining and improvements in shaping.
   - Tell apart (`intermittent-reinforcement`): When a full bow earns praise only sometimes, the reward is intermittent. When the next 'beautiful' takes a lower bow, the speaker is shaping the response.
   - Tell apart (`purity-demand`): Shaping praises each improvement and sets a slightly higher goal. A demand for purity sets an absolute standard like 'never doubting' and keeps pointing out how far short you fall.
@@ -1661,7 +1662,10 @@ Use the order of your requests, what the listener has already said or done, or a
   - Tell apart (`social-influence`): Compliance and commitment works from the run of requests and from the listener's own words, acts or named identity. Social influence brings in something else: other people's example, the speaker's authority or bond, a gift that asks for a return, or an offer that is running out.
 
 - `compliance-ladder` (unit) [needs: the surrounding passage] **Compliance ladder** - Ask for a series of small agreements or acts, ordered easy to hard, so each one makes the next easier.
-  - Cues: [both required] Make at least three requests in sequence; [both required] Each adds something to the last, such as more notes, a longer hold or a more personal request. End at the last increase
+  - Cues: In one passage, make at least three requests in sequence, each adding something to the last, such as more notes, a longer hold or a more personal request. End at the last increase; Or, across sessions or sections, cite the earlier level and ask for a specific increase. One such increase is enough
+  - Both when (`purity-demand`): Every step asks for more, yet even the latest improvement falls short of the perfection the speaker demands. Only compliance ladder when the ask grows in small steps toward a reachable amount; only demand for purity when a total standard ('perfectly', 'no thoughts at all') is set and the listener is told they fall short, without a growing ask.
+  - Both when (`series-structure`): Give each installment a bigger request. 'In lesson one you gave me an order. Today you're going to run the warm-up.' Only series when the cross-file references are there but the ask does not grow; only compliance ladder when the asks rise across sections of a single file.
+  - Tell apart (`progressive-transformation`): 'Today you'll hold the pose twice as long' raises the demand. 'First your posture changes, then your voice, then your walk' traces a transformation.
   - See above: both when `chaining`, `shaping`
 - `yes-set` (variant, variant of `compliance-ladder`) [needs: the surrounding passage] **Yes set** - Invite a run of easy yeses, then ask the main question in the same rhythm.
   - Cues: [both required] At least three consecutive statements or questions the listener can confirm from present facts, common knowledge or what they just did; [both required] Follow in the same rhythm with a request or a claim those facts don't establish. Quote from the first check through that claim or request
@@ -1679,12 +1683,6 @@ Use the order of your requests, what the listener has already said or done, or a
   - Cues: Ask for two or more separate small physical acts in a row, like planting the feet and resting the hands on a table. Tighten, hold and release are phases of one exercise; Follow one easy bodily act with another and point out the ease of following
   - Tell apart (`obedience-task`): With small physical tasks you make several easy movements on the spot. Task assignment sets one specific action with a purpose of its own, often for later or with a time or count.
   - See above: tell apart `foot-in-the-door`, `pacing`, `tension-release`
-- `escalation` (variant, variant of `compliance-ladder`) [needs: the surrounding passage] **Graded escalation** - Make each section or session ask slightly more than the one before it.
-  - Cues: Cite a previous level and ask for a specific increase this time; Across sessions or sections, quote each increase with its immediate comparison. Leave out intervening exercises
-  - Both when (`purity-demand`): Every step asks for more, yet even the latest improvement falls short of the perfection the speaker demands. Only escalation when the ask grows in small steps toward a reachable amount; only demand for purity when a total standard ('perfectly', 'no thoughts at all') is set and the listener is told they fall short, without a growing ask.
-  - Both when (`series-structure`): Give each installment a bigger request. 'In lesson one you gave me an order. Today you're going to run the warm-up.' Only series when the cross-file references are there but the ask does not grow; only escalation when the asks rise across sections of a single file.
-  - Tell apart (`progressive-transformation`): 'Today you'll hold the pose twice as long' raises the demand. 'First your posture changes, then your voice, then your walk' traces a transformation.
-  - See above: both when `shaping`
 - `door-in-the-face` (unit) [needs: the surrounding passage] **Door in the face** - Ask for more than you expect to get, let the listener refuse, and come back at once with the smaller request you wanted.
   - Cues: [both required] Actually make a large request and encounter refusal or reluctance; [both required] Retreat immediately to a smaller related request
   - Both when (`contrast-principle`): The speaker asks for an hour, hears that's too much and settles for ten minutes. Beside the first request, the second can sound especially modest. Contrast alone can mention a larger effort in passing. Look for an actual larger request, refusal and retreat for door in the face. Use both when the first request also makes the second look small by comparison.
@@ -2024,6 +2022,8 @@ Shape what the listener expects to happen and what they take it to mean.
   - Cues: Claim to know or detect a particular private thought, wish, feeling or expectation; State the listener's thoughts as fact. 'You might be thinking' and 'maybe you're wondering' float possibilities. Answering a possible objection gives preempting objections alone
   - Both when (`objection-preemption`): The speaker claims to know the listener's objection and answers it. 'I know you're thinking you need more time. A minute will do.' Mark mind reading for a thought or feeling claimed as known, even without an answer. Answering a possible concern ('you might be thinking', 'maybe you're wondering') gives preemption alone. Mark both for a claimed objection answered before the listener raises it.
   - See above: both when `assumed-common-ground`, `awareness-presupposition`, `embedded-question`; tell apart `pacing`, `parasocial-intimacy`, `ratifying-trance-signs`, `truism`
+- `barnum-statement` (variant, variant of `mind-reading`) **Barnum statement** - Offer a description that fits almost anyone as if it were a personal insight.
+  - Cues: Tell the listener something about their character or life, presented as particular to them, that would fit almost anyone; Leave the detail for the listener to fill in, as with 'you know the one' or a pair of opposite traits
 - `normalizing` (unit) **Normalizing** - Describe the response as ordinary, natural and expected.
   - Cues: Call a response normal, common or expected, including a range declared ordinary; Reassure by saying the same difficulty happens to plenty of people
   - See above: both when `expectation-setting`, `lost-performative`, `myth-correction`, `permission-giving`, `social-proof`, `truism`; tell apart `assumed-common-ground`, `doubt-reframing`, `failure-reframing`
@@ -2264,7 +2264,7 @@ Suggest a way for the listener to describe themselves, take on a role or see the
   - See above: both when `fiction-into-life`, `suggestion-sealing`; tell apart `inevitability-framing`, `trigger-expiry`, `trigger-reinforcement`
 - `progressive-transformation` (unit) [needs: the surrounding passage] **Piece-by-piece transformation** - Describe the change taking over one body part, trait or habit at a time until it is complete.
   - Cues: [both required] Successive parts or traits change into a new form; [both required] One change takes hold before the next starts. Include any final naming of the new form. A finished transformation needn't be shown
-  - See above: both when `travelling-sensation`; tell apart `escalation`, `progressive-relaxation`
+  - See above: both when `travelling-sensation`; tell apart `compliance-ladder`, `progressive-relaxation`
 - `category-drift` (unit) [needs: the surrounding passage] **Category drift** - Describe a kind of person in the third person, then let the wording drift onto 'you' without ever saying the listener is one.
   - Cues: [both required] Describe what a group does in the third person; [both required] Continue the same action as 'you' without explicitly assigning membership
   - See above: both when `labeling`, `unspecified-referent`; tell apart `character-identification`, `identity-statement`, `pronoun-shift`
@@ -2545,7 +2545,7 @@ These patterns put pressure on whom you trust, what you believe about yourself a
   - See above: both when `isolation`; tell apart `narrowing-attention`, `voice-focus`
 - `purity-demand` (unit) **Demand for purity** - The speaker holds up an ideal of perfection and finds a shortfall in every success.
   - Cues: Treat a met standard as insufficient by invoking a still more exacting ideal; Giving up on perfection needs the prior judgment that even success falls short. Mark that judgment
-  - See above: both when `escalation`; tell apart `shaping`
+  - See above: both when `compliance-ladder`; tell apart `shaping`
 - `self-surveillance` (unit) **Self-policing** - The speaker makes you responsible for spotting and reporting or correcting every lapse in their rules.
   - Cues: Require ongoing monitoring of one's own lapses to count, correct or report them; A refusal to continue counting or reporting needs the earlier demand to monitor breaches. Mark that demand
   - See above: both when `confession`, `parts-work`; tell apart `self-reinforcement`
@@ -2610,7 +2610,7 @@ Choose how the parts of a session fit together and how the listener moves from o
 - `series-structure` (unit) [needs: the surrounding passage] **Series** - Spread the work over several recordings meant to be heard in order, each building on the ones before.
   - Cues: Refer to a skill or cue from an earlier installment and pick it up again. Quote the reference through the handoff to the current exercise; Connect today's lesson to the next recording. End at the preview and mark later links separately
   - Tell apart (`choose-your-own-structure`): Branching lets you pick which track or passage comes next. A series takes you through numbered parts in a fixed order.
-  - See above: both when `escalation`; tell apart `practice-schedule`
+  - See above: both when `compliance-ladder`; tell apart `practice-schedule`
 - `story-frame-structure` (unit) [needs: the surrounding passage] **Story frame** - Set the whole session inside one fictional scene, so induction, suggestions and wake all happen as events in the story.
   - Cues: [both required] The same fictional situation carries entry, the exercise and the return. A shared theme or host alone falls short; [both required] Entry and waking happen as plot events. Quote from the event leading in through the event bringing the listener back. Mark separated story passages individually if ordinary instructions interrupt the plot
   - See above: both when `fiction-frame`, `fiction-into-life`, `guided-imagery`, `narrative-transportation`; tell apart `borrowed-form`, `extended-metaphor`, `guide-in-character`
@@ -2625,7 +2625,7 @@ Choose how the parts of a session fit together and how the listener moves from o
   - See above: both when `repetition-of-suggestion`; tell apart `refrain`, `suggestion-sealing`
 - `choose-your-own-structure` (unit) **Branching** - Let the listener choose what comes next by offering distinct paths through the session.
   - Cues: Quote the choice and the destination for each option through the last branch instruction; Different choices lead to different tracks or passages, even if the paths later rejoin. Leave the passages themselves out
-  - See above: both when `forced-choice`; tell apart `illusion-of-choice`, `series-structure`
+  - See above: both when `forced-choice`; tell apart `double-bind`, `series-structure`
 
 ## Delivery and production (`delivery`)
 
@@ -2687,7 +2687,7 @@ Put a regular pulse under the voice using one tone or a pair of tones.
 - `metronome` (unit) [needs: a stage direction or the audio] **Metronome** - Run a steady tick, pulse or beat under the voice, and slow it if you want the session to slow with it.
   - Cues: Direct a regular clock or metronome tick under speech; A marked repeating tick sets the timing of successive phrases or pauses
   - See above: tell apart `isochronic-tones`, `meter`, `pendulum-fixation`
-- `background-music` (unit) [needs: a stage direction or the audio] **Music bed** - Lay music, a drone or ambient sound under the voice for the whole session or a section.
+- `background-music` (unit) [needs: a stage direction or the audio] **Background music** - Lay music, a drone or ambient sound under the voice for the whole session or a section.
   - Cues: Mark the direction that starts, sustains or changes a musical bed under speech; Include a direction for continuing ambient sound under narration. A stop alone only locates the end
 - `sound-effects` (unit) [needs: a stage direction or the audio] **Sound effects** - Insert short non-speech sounds, such as a snap, bell or chime, as cues at chosen moments.
   - Cues: Mark a brief nonverbal sound for playback at a particular word or event; A stage direction calls for a discrete sound such as a snap, chime or buckle click within the scene
@@ -2749,6 +2749,10 @@ the window, in order where the steps are joined by >. Listed so a labeller knows
 - `six-step-reframing` (recipe, under `dissociation`) [needs: the surrounding passage] **Six-step reframing** - Use a signal to explore what a habit offers, find other ways to meet that need, rehearse one and check for objections.
   - Steps: `parts-work` > `ideomotor-signal` > `positive-intention` > `parts-work` > `future-pacing` > `ideomotor-signal` (within 150 lines)
   - See above: tell apart `reframing`
+- `parts-integration` (recipe, under `dissociation`) [needs: the surrounding passage] **Parts integration** - Give each side of an inner conflict a hand, find what both want, and bring the hands together as the two become one.
+  - Steps: `parts-work` > `positive-intention` > `future-pacing` (within 80 lines)
+- `fast-phobia-cure` (recipe, under `dissociation`) [needs: the surrounding passage] **Fast phobia cure** - Have the listener watch a frightening memory as a distant black-and-white movie, then step into the safe ending and run it backward fast.
+  - Steps: `watching-from-outside` > `future-pacing` (within 80 lines)
 - `pleasant-blankness` (recipe, under `classical-conditioning`) [needs: the surrounding passage] **Pleasant blankness** - Suggest a brief gap in recall and describe the gap itself as pleasurable.
   - Steps: `amnesia-suggestion` > `cognitive-quieting` > `pleasure-pairing` (within 12 lines)
 - `systematic-desensitization` (recipe, under `classical-conditioning`) [needs: the surrounding passage] **Systematic desensitization** - Relax the listener deeply, then have them picture a feared thing in graded steps, moving up only while the calm holds.
@@ -2772,8 +2776,6 @@ the window, in order where the steps are joined by >. Listed so a labeller knows
 - `empty-then-fill` (recipe, under `identity-belief`) [needs: the surrounding passage] **Empty, then fill** - Invite the listener to imagine an empty mind and hear the words that fill it as their own thoughts.
   - Steps: `cognitive-quieting` > `inner-voice` (within 12 lines)
   - See above: tell apart `thought-replacement`
-- `resistance-as-proof` (recipe, under `resistance`) [needs: the surrounding passage] **Resistance as proof** - Build a body sensation, invite the listener to fight it, and say every effort makes it stronger.
-  - Steps: `suggested-sensation` > `challenge-suggestion` > `resistance-deepens` (within 8 lines)
 - `manufactured-problem` (recipe, under `coercive`) **Create the need, sell the cure** - The speaker claims to know what's missing from your life and presents themselves as the only remedy.
   - Steps: `mind-reading` > `dependency-building` (within 12 lines)
   - See above: tell apart `fear-then-relief`
