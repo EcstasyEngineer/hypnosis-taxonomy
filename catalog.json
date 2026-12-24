@@ -271,6 +271,11 @@
     "id": "fractionation",
     "relation": "distinct",
     "text": "'Let that long blink take you into trance' uses the first closing. 'Open, close and go deeper each time' brings the listener up and back down repeatedly."
+   },
+   {
+    "id": "three-handshake-induction",
+    "relation": "distinct",
+    "text": "An eye-closure suggestion can bring the lids down with words alone. The three-handshake method announces three shakes in advance and gives each one a step on the way to closed eyes."
    }
   ],
   "scope": "wording",
@@ -579,6 +584,11 @@
     "id": "losing-numbers",
     "relation": "distinct",
     "text": "A counting induction uses the speaker's count to mark arrival in trance at a particular number. In losing the numbers you count backward from about a hundred until the numbers fade."
+   },
+   {
+    "id": "three-handshake-induction",
+    "relation": "distinct",
+    "text": "In a counting induction spoken numbers carry the listener into trance. With three handshakes, each number belongs to a real shake of the hand and to a promised change in the eyes."
    }
   ],
   "scope": "passage",
@@ -658,8 +668,6 @@
   "label_parent": null,
   "name": "Overload induction",
   "aliases": [
-   "7 plus or minus 2",
-   "sensory overload",
    "cognitive overload induction"
   ],
   "summary": "Open by giving the listener more things to track than they can hold, then tell them to drop everything and follow your voice.",
@@ -692,7 +700,6 @@
   "name": "Rapid induction",
   "aliases": [
    "instant induction",
-   "shock induction",
    "snap induction",
    "speed induction"
   ],
@@ -726,6 +733,11 @@
     "id": "reinduction-trigger",
     "relation": "distinct",
     "text": "A re-induction trigger draws on a cue you already know. A rapid induction sets up a pattern on the spot and breaks it with a surprise or interruption just before the command."
+   },
+   {
+    "id": "three-handshake-induction",
+    "relation": "distinct",
+    "text": "A rapid induction cuts an action short or startles, then drops in a command at that instant. The three-handshake method is brisk too, but it tells the listener what is coming and finishes every step."
    }
   ],
   "scope": "wording",
@@ -759,6 +771,11 @@
     "id": "hand-drop-induction",
     "relation": "distinct",
     "text": "In a hand drop you press down on the hypnotist's palm and the support suddenly disappears. A handshake induction interrupts a handshake and leaves your hand suspended."
+   },
+   {
+    "id": "three-handshake-induction",
+    "relation": "distinct",
+    "text": "The three-handshake method says in advance what each shake will do, then completes all three. A handshake induction breaks off a single shake without warning and works with the hand left hanging."
    }
   ],
   "scope": "wording",
@@ -812,7 +829,8 @@
   "name": "Arm pull",
   "aliases": [
    "arm jerk induction",
-   "arm-pull sleep"
+   "arm-pull sleep",
+   "arm pull induction"
   ],
   "summary": "Pair a small, sudden tug on the arm with the command 'sleep' in the same instant.",
   "cues": [
@@ -1037,6 +1055,11 @@
     "text": "Try bending the elbow in a rigid arm and it feels stiff. With arm levitation, the hand floats up on its own and takes you into trance."
    },
    {
+    "id": "arm-lowering",
+    "relation": "distinct",
+    "text": "Which way does the hand travel on its way into trance? In arm levitation it starts at rest, grows light and floats up. In arm lowering it starts in the air, grows heavy and sinks. Resting a levitated hand in the lap at the end adds nothing new, but if the speaker says it sinks by itself and takes the listener deeper as it goes, the passage uses both."
+   },
+   {
     "id": "chiasson-induction",
     "relation": "distinct",
     "text": "Check where the hand starts. Arm levitation lifts a resting hand. In the Chiasson induction the hand is already up and moves toward the face as the fingers spread."
@@ -1103,6 +1126,44 @@
     "id": "stuck-convincer",
     "relation": "distinct",
     "text": "Magnetic hands draws two hands together and ties their meeting to trance. A stuck suggestion holds surfaces together once they touch."
+   }
+  ],
+  "scope": "wording",
+  "needs_audio": false
+ },
+ {
+  "id": "arm-lowering",
+  "kind": "unit",
+  "role": "variant",
+  "labelable": true,
+  "parent": "ideomotor-induction",
+  "label_parent": "ideomotor-induction",
+  "name": "Arm lowering",
+  "aliases": [
+   "reverse arm levitation",
+   "reverse levitation",
+   "hand de-levitation"
+  ],
+  "summary": "Start with the arm raised, suggest that it slowly sinks by itself, and tie its descent and landing to going into trance.",
+  "cues": [
+   "[both required] A raised hand or arm is suggested to sink slowly, seemingly by itself",
+   "[both required] The way down or the landing takes the listener into trance or further under"
+  ],
+  "boundaries": [
+   {
+    "id": "arm-levitation",
+    "relation": "distinct",
+    "text": "Which way does the hand travel on its way into trance? In arm levitation it starts at rest, grows light and floats up. In arm lowering it starts in the air, grows heavy and sinks. Resting a levitated hand in the lap at the end adds nothing new, but if the speaker says it sinks by itself and takes the listener deeper as it goes, the passage uses both."
+   },
+   {
+    "id": "heavy-light-arms",
+    "relation": "distinct",
+    "text": "Book and balloon sends two hands in opposite directions, then has the listener open their eyes and compare. Arm lowering follows one sinking arm, and each inch down leads further into trance."
+   },
+   {
+    "id": "physical-deepener",
+    "relation": "distinct",
+    "text": "Look at how the hand gets down. In a physical deepener it is lifted a little and dropped, and the landing takes the listener deeper. In arm lowering it sinks slowly, seemingly by itself, and the journey counts as well as the landing."
    }
   ],
   "scope": "wording",
@@ -1193,10 +1254,12 @@
   "label_parent": null,
   "name": "Re-induction trigger",
   "aliases": [
-   "instant re-induction",
    "drop trigger",
    "sleep trigger",
-   "re-induction cue"
+   "re-induction cue",
+   "trance trigger",
+   "drop cue",
+   "reinduction cue"
   ],
   "summary": "Give a cue learned earlier as an invitation to return to trance.",
   "cues": [
@@ -1389,6 +1452,49 @@
   "needs_audio": false
  },
  {
+  "id": "three-handshake-induction",
+  "kind": "unit",
+  "role": "unit",
+  "labelable": true,
+  "parent": "induction",
+  "label_parent": null,
+  "name": "Three-handshake induction",
+  "aliases": [
+   "Elman handshake",
+   "Elman handshake induction",
+   "three handshakes induction"
+  ],
+  "summary": "Announce three handshakes and what each will do to the listener's eyes, then shake three times and let it happen.",
+  "cues": [
+   "[both required] Tell the listener ahead of time what each of three handshakes will do, ending with the eyes closed",
+   "[both required] Give the handshakes in order, each one completed and tied to its promised effect"
+  ],
+  "boundaries": [
+   {
+    "id": "counting-induction",
+    "relation": "distinct",
+    "text": "In a counting induction spoken numbers carry the listener into trance. With three handshakes, each number belongs to a real shake of the hand and to a promised change in the eyes."
+   },
+   {
+    "id": "eye-closure",
+    "relation": "distinct",
+    "text": "An eye-closure suggestion can bring the lids down with words alone. The three-handshake method announces three shakes in advance and gives each one a step on the way to closed eyes."
+   },
+   {
+    "id": "handshake-induction",
+    "relation": "distinct",
+    "text": "The three-handshake method says in advance what each shake will do, then completes all three. A handshake induction breaks off a single shake without warning and works with the hand left hanging."
+   },
+   {
+    "id": "rapid-induction",
+    "relation": "distinct",
+    "text": "A rapid induction cuts an action short or startles, then drops in a command at that instant. The three-handshake method is brisk too, but it tells the listener what is coming and finishes every step."
+   }
+  ],
+  "scope": "passage",
+  "needs_audio": false
+ },
+ {
   "id": "countdown-deepener",
   "kind": "unit",
   "role": "unit",
@@ -1475,13 +1581,7 @@
   "label_parent": null,
   "name": "Descent imagery",
   "aliases": [
-   "staircase",
-   "staircase deepener",
-   "elevator",
-   "escalator",
-   "sinking",
-   "falling",
-   "going down"
+   "staircase deepener"
   ],
   "summary": "Tie each step of an imagined descent to going deeper into trance.",
   "cues": [
@@ -1597,6 +1697,11 @@
     "text": "Each time the listener comes partway up, a familiar signal invites them back into a trance described as deeper than before. Only fractionation when the drop is a plain instruction ('close your eyes and go deeper') rather than an installed cue; only re-induction trigger when the cue is fired once to bring the listener into trance, with no repeated coming up."
    },
    {
+    "id": "break-state",
+    "relation": "distinct",
+    "text": "Fractionation brings the listener up so the next drop can go deeper than the last. A break state is there so that nothing from the last exercise carries into the next one."
+   },
+   {
     "id": "eye-closure",
     "relation": "distinct",
     "text": "'Let that long blink take you into trance' uses the first closing. 'Open, close and go deeper each time' brings the listener up and back down repeatedly."
@@ -1615,6 +1720,43 @@
     "id": "partial-emergence",
     "relation": "distinct",
     "text": "Fractionation brings you up and drops you deeper several times. In a partial wake you can open your eyes and speak while the same trance continues."
+   }
+  ],
+  "scope": "passage",
+  "needs_audio": false
+ },
+ {
+  "id": "emotional-fractionation",
+  "kind": "unit",
+  "role": "variant",
+  "labelable": true,
+  "parent": "fractionation",
+  "label_parent": "fractionation",
+  "name": "Emotional fractionation",
+  "aliases": [
+   "emotion fractionation",
+   "fractionating emotions"
+  ],
+  "summary": "Move the listener back and forth between two feelings, saying that a feeling is stronger each time it returns.",
+  "cues": [
+   "[both required] Send the listener from one feeling to another and back again, named or shown through the body, with at least one of them visited twice. Quote from the first feeling through the last return",
+   "[both required] Say that a feeling is stronger when it returns, as in 'smugger than before' or 'even softer'"
+  ],
+  "boundaries": [
+   {
+    "id": "fear-then-relief",
+    "relation": "distinct",
+    "text": "Fear then relief swings once and puts a request in the calm. Emotional fractionation goes around again, and the point is how strong the feelings get."
+   },
+   {
+    "id": "hot-and-cold",
+    "relation": "distinct",
+    "text": "Whose feeling changes? In hot and cold the speaker turns warm and then distant without explanation. In emotional fractionation the listener is led from one feeling to another and told that it comes back stronger. A change in the speaker's warmth doesn't do that by itself."
+   },
+   {
+    "id": "tease-and-denial",
+    "relation": "distinct",
+    "text": "Teasing keeps approaching one pleasure and stopping short. Emotional fractionation lets each of two feelings arrive in full before it switches to the other."
    }
   ],
   "scope": "passage",
@@ -2000,6 +2142,11 @@
     "id": "arm-catalepsy",
     "relation": "distinct",
     "text": "Listen for what happens at the elbow. A rigid arm resists bending. In a physical drop deepener, the arm falls limp and takes you deeper as it lands."
+   },
+   {
+    "id": "arm-lowering",
+    "relation": "distinct",
+    "text": "Look at how the hand gets down. In a physical deepener it is lifted a little and dropped, and the landing takes the listener deeper. In arm lowering it sinks slowly, seemingly by itself, and the journey counts as well as the landing."
    },
    {
     "id": "arm-pull-induction",
@@ -2493,6 +2640,11 @@
     "id": "trigger-removal",
     "relation": "both",
     "text": "'That chime is just a sound again. Feel your feet on the rug.' The speaker retires a cue and brings attention back to the room. Only reorientation helps the listener find their bearings without retiring a cue. Only trigger removal withdraws the rule without pointing out the surroundings."
+   },
+   {
+    "id": "break-state",
+    "relation": "distinct",
+    "text": "Both can have the listener name things in the room. 'Three colors, please, and now the second scene' is a break state, because another exercise follows. 'Three colors, please, and that's our session' is reorientation, bringing them back at the end."
    }
   ],
   "scope": "wording",
@@ -2589,6 +2741,11 @@
     "id": "hypermnesia",
     "relation": "distinct",
     "text": "Memory enhancement suggests recalling something clearly, like a line from a poem. Suggestion sealing says that suggestions will keep working after waking without mentioning recall."
+   },
+   {
+    "id": "hypnotic-seal",
+    "relation": "distinct",
+    "text": "'Everything we practiced stays with you' is meant to keep the session's changes going. 'Nobody else can put you under' is meant to keep other hypnotists out."
    },
    {
     "id": "positive-closing-suggestions",
@@ -3075,6 +3232,11 @@
     "text": "A change of voice can bring out the command 'close your eyes' tucked inside 'I wonder when you'll close your eyes.' Italics, capitals, dots or a voice direction can single out the command. Only embedded command when the inner command is unmarked; only analog marking when the marked words are not a command."
    },
    {
+    "id": "command-tonality",
+    "relation": "both",
+    "text": "'People can learn to speak up' tucks an order into a remark. Letting the voice fall on 'speak up' makes the ending sound like that order. Only embedded command when the inner order is there in the words but no falling ending is shown. Only command tonality when the line falls at the end and hides no order inside a remark."
+   },
+   {
     "id": "embedded-question",
     "relation": "both",
     "text": "'I wonder when you'll sit back' sounds like a passing thought but contains an instruction you can hear on its own, 'sit back.' The wondering takes statement form ('I wonder' or 'I'm curious' ending in a period). Only embedded command when the liftable order sits in a carrier with no wondering frame ('people can, you know, relax completely'); only embedded question when the wondered clause holds no liftable order ('I wonder which hand will feel lighter first.')."
@@ -3491,6 +3653,11 @@
    "A question about willingness or objections functions as a request to do the named action"
   ],
   "boundaries": [
+   {
+    "id": "command-tonality",
+    "relation": "both",
+    "text": "'Can you put the phone away' asks politely in its words, and a falling voice on 'away' makes it plain that the phone should go now. Only conversational postulate when nothing shows how the question is spoken. Only command tonality when the falling line isn't a question about ability or willingness."
+   },
    {
     "id": "suggestion-by-question",
     "relation": "both",
@@ -4364,6 +4531,11 @@
     "id": "open-ended-suggestion",
     "relation": "distinct",
     "text": "'Something will change' leaves the response unnamed. 'Your hands might warm up' names the response and leaves open whether it happens."
+   },
+   {
+    "id": "response-coaching",
+    "relation": "distinct",
+    "text": "'You can let your hand rise' offers the response itself. 'When I tell your hand to rise, picture a balloon and let it go' explains how to take an offer that hasn't been made yet."
    }
   ],
   "scope": "wording",
@@ -4404,6 +4576,11 @@
     "id": "permission-giving",
     "relation": "both",
     "text": "'It's fine to let your mind wander because you don't have to follow every word' gives the listener permission to drift and relief from trying to keep up. Only not knowing, not doing when effort, knowing or listening is negated with no 'it's okay' or 'allowed' phrase ('you don't have to do anything at all', 'you don't need to know how; it simply does'); only permission when 'it's okay to', 'you're allowed to' or 'you have permission' grants a specific response and no effort or knowing is negated ('you have permission to let your shoulders drop')."
+   },
+   {
+    "id": "response-coaching",
+    "relation": "both",
+    "text": "'When I say your hand is floating, you don't have to lift it. Just keep looking at the balloon.' One job is taken away and another is handed over. Only not knowing, not doing when the listener is released from effort and given nothing to do instead ('there's nothing to figure out'); only teaching how to respond when they are told how to take part and no effort is waved away ('picture the glue, then try to stand')."
    },
    {
     "id": "surrender-as-freedom",
@@ -4734,6 +4911,11 @@
     "id": "state-labeling",
     "relation": "both",
     "text": "'Your hands have settled in your lap. You might call that trance' names a sign and the state together. Mark the trance sign alone when a bodily change indicates going under without a separate name for the state. Mark naming alone for a state label without a bodily sign."
+   },
+   {
+    "id": "cold-reading",
+    "relation": "distinct",
+    "text": "Both comment on something the speaker has just seen. 'Your blink slowed, so you're drifting' treats it as a sign of trance. 'A friend talked you into coming? There's that smile. You talked them into it, didn't you?' uses it to improve a guess about the person."
    },
    {
     "id": "doubt-reframing",
@@ -5326,7 +5508,8 @@
    "commentary adjective",
    "adverbial presupposition",
    "easily/deeply/already/still",
-   "adjective presupposition"
+   "adjective presupposition",
+   "adverb-adjective presupposition"
   ],
   "summary": "Use a word like \"easily\", \"still\" or \"fortunately\" to draw attention to one aspect of a response, so the response itself is taken for granted.",
   "cues": [
@@ -5472,6 +5655,11 @@
     "id": "post-session-proof",
     "relation": "distinct",
     "text": "'You've already changed' takes the result for granted. 'Now you're awake, compare the two drawings. What do you notice?' leaves the result open to inspection."
+   },
+   {
+    "id": "problem-in-the-past",
+    "relation": "distinct",
+    "text": "'Up until now you've found it hard to sit still' describes the trouble up to the present and leaves the change unsaid. 'Your legs have already gone still' reports the change you wanted as done."
    },
    {
     "id": "ratification",
@@ -5764,6 +5952,36 @@
     "id": "social-proof",
     "relation": "distinct",
     "text": "With 'as we both know,' the speaker assumes you agree. 'Most listeners close their eyes' points to what other people do."
+   }
+  ],
+  "scope": "wording",
+  "needs_audio": false
+ },
+ {
+  "id": "problem-in-the-past",
+  "kind": "unit",
+  "role": "unit",
+  "labelable": true,
+  "parent": "presupposition",
+  "label_parent": null,
+  "name": "Putting the problem in the past",
+  "aliases": [],
+  "summary": "Describe a difficulty the listener has now by what has happened so far, and leave open what happens next.",
+  "cues": [
+   "A past or perfect verb describes a limitation the listener has now, as in 'you've found that hard'",
+   "'Up until now' or 'so far' limits the account of a difficulty to the time leading up to the present",
+   "A question asks about a present problem as if it were over, as in 'how was that a problem?'"
+  ],
+  "boundaries": [
+   {
+    "id": "old-self-new-self",
+    "relation": "distinct",
+    "text": "'So far you've ducked out of every photo' moves one difficulty into the past and stops there. 'The old you ducked out of photos, the new you stands in the middle' goes on to describe who you are instead and sets the two side by side."
+   },
+   {
+    "id": "presupposed-completion",
+    "relation": "distinct",
+    "text": "'Up until now you've found it hard to sit still' describes the trouble up to the present and leaves the change unsaid. 'Your legs have already gone still' reports the change you wanted as done."
    }
   ],
   "scope": "wording",
@@ -6318,7 +6536,8 @@
   "name": "Using resistance",
   "aliases": [
    "utilizing resistance",
-   "resistance utilization"
+   "resistance utilization",
+   "utilization of resistance"
   ],
   "summary": "Put the effort of resisting to work on the suggestion.",
   "cues": [
@@ -7112,6 +7331,11 @@
     "text": "'Five, four, three ... [sharp clap] Sleep!' The clap startles and takes the place of the expected 'two.' Only pattern interrupt replaces the expected step without a jolt. Only surprise breaks the calm without a sequence to interrupt."
    },
    {
+    "id": "break-state",
+    "relation": "distinct",
+    "text": "'Five, four, three, sleep' breaks a count to slip in an instruction, a pattern interrupt. 'We're done counting. What did you have for lunch?' lets the count finish and clears the air before something new."
+   },
+   {
     "id": "incomplete-sentence",
     "relation": "distinct",
     "text": "A pattern interrupt replaces the next expected word in a count, refrain or familiar phrase with a command. An unfinished sentence leaves a gap where the word should be and starts a new thought."
@@ -7826,6 +8050,11 @@
     "text": "Listen for when the pitch changes. A sudden lift just before an important line calls attention back. The same lift on scattered words picks out a second message."
    },
    {
+    "id": "mismatching",
+    "relation": "distinct",
+    "text": "Novelty orienting is a brief change that points to the next line, like a chime before 'listen'. Mismatching answers how the other person is sitting or speaking and holds the difference for a while."
+   },
+   {
     "id": "voice-focus",
     "relation": "distinct",
     "text": "Voice focus asks you to keep following the speaker's voice. Novelty orienting uses a brief change like a chime or 'listen' just before a key line without giving you an ongoing focus."
@@ -8234,6 +8463,11 @@
     "id": "anchoring-number",
     "relation": "distinct",
     "text": "Numeric anchoring offers a reference number before asking you to estimate an amount. Dial imagery invites you to turn an imaginary dial or move a switch or slider to change a feeling."
+   },
+   {
+    "id": "compulsion-blowout",
+    "relation": "distinct",
+    "text": "Dial imagery gives the listener a control for a feeling and moves it to a chosen setting. A compulsion blowout changes the craved picture or sound itself and keeps pushing until it breaks."
    }
   ],
   "scope": "wording",
@@ -8257,7 +8491,18 @@
    "[both required] Compare the look, place or sound of two imagined experiences",
    "[both required] Give one of them the qualities found in the other while its content stays the same"
   ],
-  "boundaries": [],
+  "boundaries": [
+   {
+    "id": "compulsion-blowout",
+    "relation": "distinct",
+    "text": "Mapping across copies the look or sound of one imagined thing onto another. A compulsion blowout works on one craved picture or sound and drives one of its own qualities to an absurd extreme."
+   },
+   {
+    "id": "swish-pattern",
+    "relation": "distinct",
+    "text": "Mapping across keeps the first picture and gives it the look of another. A swish throws the first picture out and puts a picture of the person you'd like to be in its place."
+   }
+  ],
   "scope": "passage",
   "needs_audio": false
  },
@@ -8356,12 +8601,53 @@
     "text": "Character identification puts you inside a particular story character, perhaps as 'she' becomes 'you.' Category drift transfers traits from a general group like 'good learners' to 'you' without a story or an individual character."
    },
    {
+    "id": "perceptual-positions",
+    "relation": "distinct",
+    "text": "Being the night baker for a whole story is character identification. In perceptual positions you borrow the eyes of someone you're dealing with, look back at yourself, then step out and watch you both."
+   },
+   {
     "id": "role-assignment",
     "relation": "distinct",
     "text": "Character identification invites you to see through a story character's eyes or feel what they feel. Role assignment names your role and spells out how to act in it without telling a story."
    }
   ],
   "scope": "wording",
+  "needs_audio": false
+ },
+ {
+  "id": "deep-trance-identification",
+  "kind": "unit",
+  "role": "variant",
+  "labelable": true,
+  "parent": "character-identification",
+  "label_parent": "character-identification",
+  "name": "Deep trance identification",
+  "aliases": [
+   "DTI"
+  ],
+  "summary": "In trance, have the listener become a real person who is good at something, see through their eyes and try the skill as they would.",
+  "cues": [
+   "[both required] Have the listener take the inside view of a particular real person known for a skill, whether or not they are told to forget who they are",
+   "[both required] Have the listener try the skill as that person, in the room or in imagination"
+  ],
+  "boundaries": [
+   {
+    "id": "rehearsal-imagery",
+    "relation": "both",
+    "text": "'You're the diver you admire, on the end of the board. Three steps, lift, tuck, open.' The listener practices the dive in order while being someone who does it well. Only mental rehearsal when the listener practices as themselves. Only deep trance identification when they become the expert and try the skill without first being led through its steps in order."
+   },
+   {
+    "id": "alter-persona",
+    "relation": "distinct",
+    "text": "'Vera steps forward, and Vera never explains herself' brings out an invented character. 'You're the guitarist you saw on Friday, so play her opening' borrows a real person for the sake of what she can do."
+   },
+   {
+    "id": "modeling",
+    "relation": "distinct",
+    "text": "'Watch how she waits before the first note' has you learn from the outside. 'You're her now. Feel the keys, wait that beat and play the opening phrase' puts you behind her eyes and has you try it."
+   }
+  ],
+  "scope": "passage",
   "needs_audio": false
  },
  {
@@ -8498,6 +8784,11 @@
     "id": "counterconditioning",
     "relation": "both",
     "text": "As the listener rehearses a dreaded speech step by step, the guide keeps returning to a feeling of calm, from walking onstage to saying the first words. Only counterconditioning when a feared thing is just brought into view or nearer ('picture the spider across the room... a little closer') with nothing to perform; only mental rehearsal when a task is run through step by step as practice with no feared cue named and no 'stay calm' refrain."
+   },
+   {
+    "id": "deep-trance-identification",
+    "relation": "both",
+    "text": "'You're the diver you admire, on the end of the board. Three steps, lift, tuck, open.' The listener practices the dive in order while being someone who does it well. Only mental rehearsal when the listener practices as themselves. Only deep trance identification when they become the expert and try the skill without first being led through its steps in order."
    },
    {
     "id": "future-pacing",
@@ -8856,9 +9147,7 @@
   "label_parent": null,
   "name": "Sensory language",
   "aliases": [
-   "VAKOG",
    "sensory-rich description",
-   "representational systems",
    "sensory predicates",
    "concrete sensory wording"
   ],
@@ -8966,6 +9255,76 @@
   "needs_audio": false
  },
  {
+  "id": "compulsion-blowout",
+  "kind": "unit",
+  "role": "unit",
+  "labelable": true,
+  "parent": "imagery-story",
+  "label_parent": null,
+  "name": "Compulsion blowout",
+  "aliases": [
+   "compulsion blow-out",
+   "blowout pattern"
+  ],
+  "summary": "Have the listener push one quality of a craved picture or sound, such as its size, further and faster until it turns absurd and the pull gives out.",
+  "cues": [
+   "[both required] Make one quality of a craved picture or sound grow quickly, well past what makes sense",
+   "[both required] Keep going until the image breaks, turns ridiculous or loses its pull"
+  ],
+  "boundaries": [
+   {
+    "id": "control-device-imagery",
+    "relation": "distinct",
+    "text": "Dial imagery gives the listener a control for a feeling and moves it to a chosen setting. A compulsion blowout changes the craved picture or sound itself and keeps pushing until it breaks."
+   },
+   {
+    "id": "mapping-across",
+    "relation": "distinct",
+    "text": "Mapping across copies the look or sound of one imagined thing onto another. A compulsion blowout works on one craved picture or sound and drives one of its own qualities to an absurd extreme."
+   }
+  ],
+  "scope": "passage",
+  "needs_audio": false
+ },
+ {
+  "id": "swish-pattern",
+  "kind": "unit",
+  "role": "unit",
+  "labelable": true,
+  "parent": "imagery-story",
+  "label_parent": null,
+  "name": "Swish pattern",
+  "aliases": [
+   "swish",
+   "NLP swish",
+   "swish technique"
+  ],
+  "summary": "Have the listener picture what sets off a habit, then make a small picture of who they'd like to be rush up and cover it, again and again.",
+  "cues": [
+   "[both required] Swap a picture of what sets off a habit or reaction, in one quick move, for a picture of the listener as they'd like to be",
+   "[both required] Clear the view after the swap, then start again from the first picture"
+  ],
+  "boundaries": [
+   {
+    "id": "mapping-across",
+    "relation": "distinct",
+    "text": "Mapping across keeps the first picture and gives it the look of another. A swish throws the first picture out and puts a picture of the person you'd like to be in its place."
+   },
+   {
+    "id": "new-behavior-generator",
+    "relation": "distinct",
+    "text": "In a new behavior generator you watch yourself do something, fix the scene and then step inside to rehearse it. In a swish you stay outside the picture of yourself, and it rushes in to cover whatever sets off the habit."
+   },
+   {
+    "id": "thought-replacement",
+    "relation": "distinct",
+    "text": "Thought replacement suggests that a certain sentence in your head will stop or change whenever it turns up. A swish has you practice the swap now, with pictures, clearing the view between rounds."
+   }
+  ],
+  "scope": "passage",
+  "needs_audio": false
+ },
+ {
   "id": "watching-from-outside",
   "kind": "unit",
   "role": "unit",
@@ -9016,6 +9375,11 @@
     "id": "observer-self",
     "relation": "distinct",
     "text": "A quiet part of you can watch your hand move from right where you sit. Seeing yourself in the chair from the ceiling changes the viewpoint itself."
+   },
+   {
+    "id": "perceptual-positions",
+    "relation": "distinct",
+    "text": "'From the balcony, see yourself arguing' gives one outside view. Perceptual positions also goes through the argument from your own eyes and from the other person's."
    }
   ],
   "scope": "wording",
@@ -9081,7 +9445,8 @@
    "automatic",
    "feels automatic",
    "all by itself",
-   "non-volitional framing"
+   "non-volitional framing",
+   "turning a doing into a happening"
   ],
   "summary": "Word a response as something that happens to the listener, separate from their own doing.",
   "cues": [
@@ -9118,6 +9483,11 @@
     "id": "personification",
     "relation": "both",
     "text": "A body part or state acts on its own and is given will or knowledge ('your eyelids know how to close by themselves'). Only it happens by itself when the response just happens ('the eyes close') with no wanting or knowing attributed; only personification when a non-person wants, knows or speaks ('the trance is waiting for you') without being described as moving or changing on its own."
+   },
+   {
+    "id": "response-coaching",
+    "relation": "both",
+    "text": "'When I say lift, don't raise the hand yourself. Picture the string and it will go up on its own.' The listener learns what to do and hears that the hand will do the rest. Only it happens by itself when a response is described as happening on its own with no advice about taking part ('the hand lifts all by itself'); only teaching how to respond when the listener is told what to imagine or do and nothing is said to happen on its own."
    },
    {
     "id": "body-dissociation",
@@ -9365,9 +9735,19 @@
     "text": "'Your new name is Max. Max is bold and greedy. Step back and let Max take over.' The listener gets a name and someone to go with it. Only renaming when the listener themselves gets a new name, number or title with no separate self described; only persona when an already-named persona's traits or switching in and out are described and no name is being assigned in that passage."
    },
    {
+    "id": "deep-trance-identification",
+    "relation": "distinct",
+    "text": "'Vera steps forward, and Vera never explains herself' brings out an invented character. 'You're the guitarist you saw on Friday, so play her opening' borrows a real person for the sake of what she can do."
+   },
+   {
     "id": "parts-work",
     "relation": "distinct",
     "text": "A persona takes your place and has a name and traits of their own. Parts work addresses a part by its job, like 'the part that worries.'"
+   },
+   {
+    "id": "perceptual-positions",
+    "relation": "distinct",
+    "text": "'Vera steps forward and you rest behind her' brings out a character of your own. 'Now be your boss, looking at you across the desk' borrows a real person's seat for one of three looks at the same meeting."
    },
    {
     "id": "role-assignment",
@@ -9469,6 +9849,43 @@
    }
   ],
   "scope": "wording",
+  "needs_audio": false
+ },
+ {
+  "id": "perceptual-positions",
+  "kind": "unit",
+  "role": "unit",
+  "labelable": true,
+  "parent": "dissociation",
+  "label_parent": null,
+  "name": "Perceptual positions",
+  "aliases": [
+   "three perceptual positions",
+   "first, second and third position"
+  ],
+  "summary": "Take the listener through one encounter three times, through their own eyes, through the other person's, and as an observer watching both.",
+  "cues": [
+   "[both required] Go through the same encounter from inside the listener and again from inside the other person, looking back at the listener",
+   "[both required] Go through it once more as an onlooker who can see both people"
+  ],
+  "boundaries": [
+   {
+    "id": "alter-persona",
+    "relation": "distinct",
+    "text": "'Vera steps forward and you rest behind her' brings out a character of your own. 'Now be your boss, looking at you across the desk' borrows a real person's seat for one of three looks at the same meeting."
+   },
+   {
+    "id": "character-identification",
+    "relation": "distinct",
+    "text": "Being the night baker for a whole story is character identification. In perceptual positions you borrow the eyes of someone you're dealing with, look back at yourself, then step out and watch you both."
+   },
+   {
+    "id": "watching-from-outside",
+    "relation": "distinct",
+    "text": "'From the balcony, see yourself arguing' gives one outside view. Perceptual positions also goes through the argument from your own eyes and from the other person's."
+   }
+  ],
+  "scope": "passage",
   "needs_audio": false
  },
  {
@@ -9904,7 +10321,8 @@
    "arousal pairing",
    "eroticized association",
    "pleasure association",
-   "pleasure linking"
+   "pleasure linking",
+   "pleasure conditioning"
   ],
   "summary": "Name a word, act or idea again and again while the listener feels pleasure or arousal, so that it may come to feel good itself.",
   "cues": [
@@ -9985,6 +10403,11 @@
     "id": "stimulus-pairing",
     "relation": "both",
     "text": "A word like 'practice' keeps returning as the listener feels a wave of pleasure, in the hope that the word itself will start to sound inviting. Only pairing when a bare cue word or sound recurs beside a present body state and nothing is being made more or less liked; only evaluative conditioning when the target is set beside liked or disliked things (sunlight, a friend's laugh, stale air) with no present body state described."
+   },
+   {
+    "id": "covert-sensitization",
+    "relation": "distinct",
+    "text": "Is the listener imagining the act itself? Lifting the cigarette and tasting wet ash is covert sensitization. Setting the word 'cigarette' beside stale air and cold coffee, over and over, is evaluative conditioning."
    },
    {
     "id": "liking",
@@ -10076,6 +10499,11 @@
     "id": "collapsing-anchors",
     "relation": "both",
     "text": "'Picture the podium. Press the finger that brings back the nerves and the thumb that brings back calm. Hold both.' The listener meets the feared scene with both cues active. Collapsing anchors alone brings two previously paired cues together without rehearsing a feared situation. Counterconditioning alone pairs the feared stimulus with a competing response without activating two anchors."
+   },
+   {
+    "id": "covert-sensitization",
+    "relation": "both",
+    "text": "Counterconditioning pairs a familiar cue with a response meant to compete with the old one. Covert sensitization does it with disgust, by having the listener imagine starting the habit. Only counterconditioning when the new response is calm or pleasure, or no habit is acted out in imagination. Only covert sensitization when the disgust rides on the imagined act and nothing is said about an old response to replace."
    },
    {
     "id": "evaluative-conditioning",
@@ -10224,6 +10652,40 @@
   "needs_audio": false
  },
  {
+  "id": "covert-sensitization",
+  "kind": "unit",
+  "role": "unit",
+  "labelable": true,
+  "parent": "classical-conditioning",
+  "label_parent": null,
+  "name": "Covert sensitization",
+  "aliases": [],
+  "summary": "Have the listener imagine starting a habit they want to drop and feel nausea, a foul taste or disgust right then, often with relief as they turn away.",
+  "cues": [
+   "[both required] Imagine beginning a habit the listener wants to stop, such as reaching, lifting or lighting",
+   "[both required] Bring nausea, a foul taste or smell, or disgust at that same moment. Include the relief on turning away when it is given"
+  ],
+  "boundaries": [
+   {
+    "id": "counterconditioning",
+    "relation": "both",
+    "text": "Counterconditioning pairs a familiar cue with a response meant to compete with the old one. Covert sensitization does it with disgust, by having the listener imagine starting the habit. Only counterconditioning when the new response is calm or pleasure, or no habit is acted out in imagination. Only covert sensitization when the disgust rides on the imagined act and nothing is said about an old response to replace."
+   },
+   {
+    "id": "negative-reinforcement",
+    "relation": "both",
+    "text": "'The taste fills your mouth as you lift it. Put it down and the taste stops.' The disgust spoils the reaching, and its ending rewards putting the thing down. Covert sensitization needs an imagined habit and disgust as it begins, even if no relief follows. Negative reinforcement needs a wanted response that ends something unpleasant, whether or not any habit is pictured."
+   },
+   {
+    "id": "evaluative-conditioning",
+    "relation": "distinct",
+    "text": "Is the listener imagining the act itself? Lifting the cigarette and tasting wet ash is covert sensitization. Setting the word 'cigarette' beside stale air and cold coffee, over and over, is evaluative conditioning."
+   }
+  ],
+  "scope": "passage",
+  "needs_audio": false
+ },
+ {
   "id": "positive-reinforcement",
   "kind": "unit",
   "role": "unit",
@@ -10348,7 +10810,8 @@
    "wave of pleasure",
    "reward pulse",
    "pleasure on compliance",
-   "bliss reward"
+   "bliss reward",
+   "pleasure reward"
   ],
   "summary": "Suggest a burst of pleasant feeling that arrives the moment the listener complies.",
   "cues": [
@@ -10450,6 +10913,11 @@
    "Doing the requested thing releases the listener from an existing effort or burden"
   ],
   "boundaries": [
+   {
+    "id": "covert-sensitization",
+    "relation": "both",
+    "text": "'The taste fills your mouth as you lift it. Put it down and the taste stops.' The disgust spoils the reaching, and its ending rewards putting the thing down. Covert sensitization needs an imagined habit and disgust as it begins, even if no relief follows. Negative reinforcement needs a wanted response that ends something unpleasant, whether or not any habit is pictured."
+   },
    {
     "id": "exhausting-resistance",
     "relation": "both",
@@ -11128,6 +11596,30 @@
   "needs_audio": false
  },
  {
+  "id": "spatial-anchoring",
+  "kind": "unit",
+  "role": "variant",
+  "labelable": true,
+  "parent": "anchoring",
+  "label_parent": "anchoring",
+  "name": "Spatial anchoring",
+  "aliases": [],
+  "summary": "Keep one spot in the room for one feeling or kind of talk, then go back to it when you want that feeling again.",
+  "cues": [
+   "[both required] The speaker sets aside one spot or seat in the room, on stage or in a scene for one feeling, point of view or kind of talk",
+   "[both required] The speaker or listener goes back to it on purpose to bring the same thing up again"
+  ],
+  "boundaries": [
+   {
+    "id": "environmental-trigger",
+    "relation": "distinct",
+    "text": "'Every time you step through your front door, your shoulders drop' hands the cue to daily life. Spatial anchoring keeps a spot for one purpose and someone goes back to it on purpose, as when the hypnotist returns to the stool."
+   }
+  ],
+  "scope": "passage",
+  "needs_audio": false
+ },
+ {
   "id": "trigger-installation",
   "kind": "unit",
   "role": "unit",
@@ -11413,6 +11905,11 @@
     "id": "visual-trigger",
     "relation": "both",
     "text": "Put the spiral sticker inside the closet door. 'Every morning when you see that spiral, stand a little taller.' Daily life supplies the picture. Seeing a particular image or object as the signal gives visual trigger. A routine event alone gives everyday cue. Mark both when seeing that specific sight is itself a recurring everyday event."
+   },
+   {
+    "id": "spatial-anchoring",
+    "relation": "distinct",
+    "text": "'Every time you step through your front door, your shoulders drop' hands the cue to daily life. Spatial anchoring keeps a spot for one purpose and someone goes back to it on purpose, as when the hypnotist returns to the stool."
    }
   ],
   "scope": "wording",
@@ -11499,6 +11996,11 @@
     "id": "inner-voice",
     "relation": "distinct",
     "text": "Thought replacement makes a particular thought the signal to stop it or swap it for another. Inner-voice suggestion describes the speaker's words becoming your inner speech without naming a thought as a cue."
+   },
+   {
+    "id": "swish-pattern",
+    "relation": "distinct",
+    "text": "Thought replacement suggests that a certain sentence in your head will stop or change whenever it turns up. A swish has you practice the swap now, with pictures, clearing the view between rounds."
    }
   ],
   "scope": "wording",
@@ -11815,6 +12317,11 @@
   ],
   "boundaries": [
    {
+    "id": "hypnotic-seal",
+    "relation": "both",
+    "text": "'\"Lantern\" drops you only in my voice, and no one else can hypnotize you by any other road tonight.' One line guards the word and then shuts out every other hypnotist. Only trigger conditions when the limit covers a particular cue. Only hypnotic seal when other people are said to be unable to hypnotize the listener at all, with no cue named."
+   },
+   {
     "id": "stimulus-discrimination",
     "relation": "both",
     "text": "'Only my voice can drop you.' Let the listener hear a second voice give the cue first and practice waiting for yours. Only discrimination offers the contrast without stating a rule. Only trigger conditions states the rule without a contrast trial."
@@ -12098,6 +12605,47 @@
     "id": "trigger-use",
     "relation": "distinct",
     "text": "A posthypnotic suggestion asks during hypnosis for a response after hypnosis ends. Trigger use gives a known signal now. The signal may come during hypnosis or after it."
+   }
+  ],
+  "scope": "wording",
+  "needs_audio": false
+ },
+ {
+  "id": "hypnotic-seal",
+  "kind": "unit",
+  "role": "unit",
+  "labelable": true,
+  "parent": "triggers-anchors",
+  "label_parent": null,
+  "name": "Hypnotic seal",
+  "aliases": [
+   "seal against other hypnotists"
+  ],
+  "summary": "Suggest that nobody else, or nobody without the listener's permission, will be able to hypnotize the listener.",
+  "cues": [
+   "Say that another hypnotist, or anyone else, will be unable to hypnotize the listener",
+   "Allow hypnosis only by a named person or only with the listener's permission, with everyone else shut out"
+  ],
+  "boundaries": [
+   {
+    "id": "dependency-building",
+    "relation": "both",
+    "text": "'No one else can put you under now, and you'll never feel that peace without me.' The first half shuts out other hypnotists. The second says the listener needs this one. Only hypnotic seal when others are said to be unable to hypnotize the listener, with no need attached. Only sole-source claim when the speaker is called the one source of a feeling or relief and hypnosis by others isn't blocked."
+   },
+   {
+    "id": "trigger-scope",
+    "relation": "both",
+    "text": "'\"Lantern\" drops you only in my voice, and no one else can hypnotize you by any other road tonight.' One line guards the word and then shuts out every other hypnotist. Only trigger conditions when the limit covers a particular cue. Only hypnotic seal when other people are said to be unable to hypnotize the listener at all, with no cue named."
+   },
+   {
+    "id": "isolation",
+    "relation": "distinct",
+    "text": "Isolation runs down the people in your life, as in 'your friends would laugh at you.' A seal says other people can't hypnotize you and may have nothing bad to say about them."
+   },
+   {
+    "id": "suggestion-sealing",
+    "relation": "distinct",
+    "text": "'Everything we practiced stays with you' is meant to keep the session's changes going. 'Nobody else can put you under' is meant to keep other hypnotists out."
    }
   ],
   "scope": "wording",
@@ -13003,6 +13551,11 @@
     "text": "Self-persuasion leaves room after a question like 'What makes this worth trying?' for reasons of your own. Asking for a yes seeks a word or nod of agreement with a closed question."
    },
    {
+    "id": "cartesian-questions",
+    "relation": "distinct",
+    "text": "Self-persuasion asks for reasons in favor. Cartesian questions give both sides equal room, so the answers may argue against the change."
+   },
+   {
     "id": "confession",
     "relation": "distinct",
     "text": "Confession asks the listener to admit something private or embarrassing. Self-persuasion invites the listener to come up with reasons of their own for wanting a change."
@@ -13163,6 +13716,11 @@
     "id": "emotional-peak-timing",
     "relation": "both",
     "text": "A brief alarm gives way to relief, and the speaker saves a request for the moment that relief reaches its peak. Only peak timing when a pleasant or deepening feeling is built to a marked climax ('at the very top') and the suggestion lands there; only fear then relief when a worry sentence is canceled ('you're safe') and the request comes in the next sentence without a built climax."
+   },
+   {
+    "id": "emotional-fractionation",
+    "relation": "distinct",
+    "text": "Fear then relief swings once and puts a request in the calm. Emotional fractionation goes around again, and the point is how strong the feelings get."
    },
    {
     "id": "manufactured-problem",
@@ -13427,6 +13985,11 @@
     "id": "modeling",
     "relation": "distinct",
     "text": "Modeling shows how someone performs an action. Social proof points to how many people do it or how common it is."
+   },
+   {
+    "id": "triangulation",
+    "relation": "distinct",
+    "text": "'The last group got as far as seven' tells you what others did, as a guide or a mark to aim for. 'My favorite got to seven, and I do miss her' puts the speaker's affection up for grabs."
    },
    {
     "id": "unity",
@@ -14000,6 +14563,11 @@
     "text": "An earlier listener's account can show a newcomer how to try the exercise. Listen for the steps they took as well as what happened. Only a testimonial reports an experience without demonstrating how to do anything. Only modeling demonstrates an action without reporting an earlier listener's experience."
    },
    {
+    "id": "deep-trance-identification",
+    "relation": "distinct",
+    "text": "'Watch how she waits before the first note' has you learn from the outside. 'You're her now. Feel the keys, wait that beat and play the opening phrase' puts you behind her eyes and has you try it."
+   },
+   {
     "id": "metaphor",
     "relation": "distinct",
     "text": "Modeling shows a person doing the very thing the listener might try or avoid. A metaphor offers a parallel, like a river finding a way around a rock."
@@ -14118,7 +14686,6 @@
   "aliases": [
    "here's what will happen",
    "setting expectations",
-   "expectancy",
    "previewing the session"
   ],
   "summary": "Preview what the listener might feel and when to look for it.",
@@ -14146,6 +14713,11 @@
     "id": "normalizing",
     "relation": "both",
     "text": "'You might hear every word tonight. Lots of people do.' The prediction tells you what to expect and the reassurance tells you it's ordinary. Only expectation setting when the forecast carries no verdict word like 'normal' or 'natural'; only normalizing when a response already happening is called normal ('if your mind wanders, that's perfectly normal') with no forecast."
+   },
+   {
+    "id": "response-coaching",
+    "relation": "both",
+    "text": "'Your arm may feel light in a moment. When it does, don't help it and don't hold it down.' The first sentence says what may come, and the second says what to do about it. Only expectation setting when the line predicts a feeling and leaves the listener no job ('you may feel a tingle first'); only teaching how to respond when it says how to handle a suggestion without predicting what it will feel like ('picture it, and let your hand do what it likes')."
    },
    {
     "id": "warning-as-lure",
@@ -14331,7 +14903,8 @@
    "context reframe",
    "positive connotation",
    "context reframing",
-   "content reframe"
+   "content reframe",
+   "content reframing"
   ],
   "summary": "Give an experience, behavior or sensation a different meaning so the listener responds to the new meaning.",
   "cues": [
@@ -14791,6 +15364,11 @@
     "id": "failure-reframing",
     "relation": "distinct",
     "text": "Myth correction challenges a belief about hypnosis in general ('hypnosis and sleep are different'). Failure reframing welcomes a particular outcome in this exercise ('hearing every word is fine')."
+   },
+   {
+    "id": "response-coaching",
+    "relation": "distinct",
+    "text": "'You won't be asleep' fixes a wrong idea about hypnosis. 'When I say your eyes are heavy, think about the weight and let them droop' gives the listener something to do."
    }
   ],
   "scope": "wording",
@@ -15105,6 +15683,11 @@
     "text": "'Like the moment you find your balance' offers a comparison. 'Suppose you've already found your balance. What do you notice?' invites you to try on the result."
    },
    {
+    "id": "cartesian-questions",
+    "relation": "distinct",
+    "text": "'Suppose you'd said yes. What do you notice?' stays inside one outcome. Cartesian questions also ask about saying no, and about what wouldn't happen either way."
+   },
+   {
     "id": "pretend-induction",
     "relation": "distinct",
     "text": "A pretend induction asks you to act hypnotized or play out a trance response like heavy eyelids. An as-if frame asks you to suppose you've achieved a goal and explore what you notice."
@@ -15359,8 +15942,46 @@
    "Tell the listener something about their character or life, presented as particular to them, that would fit almost anyone",
    "Leave the detail for the listener to fill in, as with 'you know the one' or a pair of opposite traits"
   ],
-  "boundaries": [],
+  "boundaries": [
+   {
+    "id": "cold-reading",
+    "relation": "both",
+    "text": "'You're kinder than you let on. That made you look down. Somebody told you so this week.' The first sentence would suit almost anyone. The listener's glance at the floor chooses what comes next. A line that fits nearly everyone, with no use of a reaction, gives a Barnum statement alone. A guess made for this person and then refined gives cold reading alone. Mark both when a line that fits nearly everyone is refined from their reaction."
+   }
+  ],
   "scope": "wording",
+  "needs_audio": false
+ },
+ {
+  "id": "cold-reading",
+  "kind": "unit",
+  "role": "variant",
+  "labelable": true,
+  "parent": "mind-reading",
+  "label_parent": "mind-reading",
+  "name": "Cold reading",
+  "aliases": [
+   "cold read",
+   "cold readings"
+  ],
+  "summary": "Offer a likely guess about someone you barely know, watch how they react, and refine it until it sounds like knowledge.",
+  "cues": [
+   "[both required] Offer a guess about the listener's life, character or wishes, as a statement or a question that sounds like one",
+   "[both required] Use their answer or visible reaction to narrow, swap or build on that guess, and give the result back as insight"
+  ],
+  "boundaries": [
+   {
+    "id": "barnum-statement",
+    "relation": "both",
+    "text": "'You're kinder than you let on. That made you look down. Somebody told you so this week.' The first sentence would suit almost anyone. The listener's glance at the floor chooses what comes next. A line that fits nearly everyone, with no use of a reaction, gives a Barnum statement alone. A guess made for this person and then refined gives cold reading alone. Mark both when a line that fits nearly everyone is refined from their reaction."
+   },
+   {
+    "id": "ratifying-trance-signs",
+    "relation": "distinct",
+    "text": "Both comment on something the speaker has just seen. 'Your blink slowed, so you're drifting' treats it as a sign of trance. 'A friend talked you into coming? There's that smile. You talked them into it, didn't you?' uses it to improve a guess about the person."
+   }
+  ],
+  "scope": "passage",
   "needs_audio": false
  },
  {
@@ -15469,6 +16090,86 @@
    }
   ],
   "scope": "wording",
+  "needs_audio": false
+ },
+ {
+  "id": "cartesian-questions",
+  "kind": "unit",
+  "role": "unit",
+  "labelable": true,
+  "parent": "framing",
+  "label_parent": null,
+  "name": "Cartesian questions",
+  "aliases": [
+   "Cartesian coordinates",
+   "Cartesian questioning"
+  ],
+  "summary": "Ask what would happen if the listener did something, what would happen if they didn't, and what wouldn't happen in each case.",
+  "cues": [
+   "[both required] Ask about the results of doing one particular thing and of not doing it",
+   "[both required] For each side, ask what would happen and also what wouldn't, in those words or plain ones. 'What would happen if you did?' alone falls short"
+  ],
+  "boundaries": [
+   {
+    "id": "as-if-frame",
+    "relation": "distinct",
+    "text": "'Suppose you'd said yes. What do you notice?' stays inside one outcome. Cartesian questions also ask about saying no, and about what wouldn't happen either way."
+   },
+   {
+    "id": "self-persuasion",
+    "relation": "distinct",
+    "text": "Self-persuasion asks for reasons in favor. Cartesian questions give both sides equal room, so the answers may argue against the change."
+   }
+  ],
+  "scope": "passage",
+  "needs_audio": false
+ },
+ {
+  "id": "response-coaching",
+  "kind": "unit",
+  "role": "unit",
+  "labelable": true,
+  "parent": "framing",
+  "label_parent": null,
+  "name": "Teaching how to respond",
+  "aliases": [
+   "response coaching",
+   "coaching the response",
+   "strategy instruction"
+  ],
+  "summary": "Before giving a suggestion, tell the listener what to do with it when it comes, such as picturing it and letting the response arrive.",
+  "cues": [
+   "Tell the listener how to carry out a suggestion that hasn't been given yet: what to picture, what to do or what to leave alone",
+   "Word the advice as a plan for what comes next, as in 'when I say your hand is light, don't lift it and don't hold it down'"
+  ],
+  "boundaries": [
+   {
+    "id": "automaticity-framing",
+    "relation": "both",
+    "text": "'When I say lift, don't raise the hand yourself. Picture the string and it will go up on its own.' The listener learns what to do and hears that the hand will do the rest. Only it happens by itself when a response is described as happening on its own with no advice about taking part ('the hand lifts all by itself'); only teaching how to respond when the listener is told what to imagine or do and nothing is said to happen on its own."
+   },
+   {
+    "id": "expectation-setting",
+    "relation": "both",
+    "text": "'Your arm may feel light in a moment. When it does, don't help it and don't hold it down.' The first sentence says what may come, and the second says what to do about it. Only expectation setting when the line predicts a feeling and leaves the listener no job ('you may feel a tingle first'); only teaching how to respond when it says how to handle a suggestion without predicting what it will feel like ('picture it, and let your hand do what it likes')."
+   },
+   {
+    "id": "not-doing-not-knowing",
+    "relation": "both",
+    "text": "'When I say your hand is floating, you don't have to lift it. Just keep looking at the balloon.' One job is taken away and another is handed over. Only not knowing, not doing when the listener is released from effort and given nothing to do instead ('there's nothing to figure out'); only teaching how to respond when they are told how to take part and no effort is waved away ('picture the glue, then try to stand')."
+   },
+   {
+    "id": "myth-correction",
+    "relation": "distinct",
+    "text": "'You won't be asleep' fixes a wrong idea about hypnosis. 'When I say your eyes are heavy, think about the weight and let them droop' gives the listener something to do."
+   },
+   {
+    "id": "permissive-suggestion",
+    "relation": "distinct",
+    "text": "'You can let your hand rise' offers the response itself. 'When I tell your hand to rise, picture a balloon and let it go' explains how to take an offer that hasn't been made yet."
+   }
+  ],
+  "scope": "passage",
   "needs_audio": false
  },
  {
@@ -15685,7 +16386,8 @@
    "glued hand",
    "stuck hand",
    "hand stick",
-   "floor stick"
+   "floor stick",
+   "hypnotic glue"
   ],
   "summary": "Suggest that a hand, foot or other body part feels fixed to something it touches.",
   "cues": [
@@ -15725,7 +16427,8 @@
    "mute",
    "verbal inhibition",
    "only one word",
-   "word lock"
+   "word lock",
+   "unable to speak"
   ],
   "summary": "Suggest that a word or a stretch of speech feels impossible to say.",
   "cues": [
@@ -15765,7 +16468,9 @@
    "statue",
    "body lock",
    "total catalepsy",
-   "frozen"
+   "frozen",
+   "full body catalepsy",
+   "hypno-statue"
   ],
   "summary": "Suggest that the body holds its pose as though it had turned to stone.",
   "cues": [
@@ -15917,9 +16622,6 @@
   "label_parent": null,
   "name": "Suggested sensation",
   "aliases": [
-   "kinesthetic hallucination",
-   "phantom touch",
-   "tingling",
    "suggested feeling",
    "sensory play",
    "sensory suggestion",
@@ -16351,7 +17053,8 @@
    "heavy arm light arm",
    "bucket and balloon",
    "dictionary and balloon",
-   "hand heaviness and lightness"
+   "hand heaviness and lightness",
+   "balloon and book"
   ],
   "summary": "Suggest a weight pulling one hand down and a balloon lifting the other, then invite the listener to compare their heights.",
   "cues": [
@@ -16363,6 +17066,11 @@
     "id": "arm-levitation",
     "relation": "both",
     "text": "As one arm bears the weight of an imaginary book, the other floats up with a balloon. Its rise leads into trance before the listener looks at the gap. Only arm levitation when a single hand floats up with no weighted partner and no eyes-open look at the gap; only book and balloon when one arm is weighted and the other lifted and the listener opens their eyes to see the distance, with no trance tied to the rise."
+   },
+   {
+    "id": "arm-lowering",
+    "relation": "distinct",
+    "text": "Book and balloon sends two hands in opposite directions, then has the listener open their eyes and compare. Arm lowering follows one sinking arm, and each inch down leads further into trance."
    },
    {
     "id": "heaviness-lightness",
@@ -17327,6 +18035,11 @@
     "text": "'You used to rush, now you linger' uses the matching halves of a line to set the listener's past self against the person they are today. Only antithesis when the balanced opposites are about anything other than who the listener was and is; only old self and new self when the old self is left behind in unbalanced narrative ('let the person who used to doubt stay behind on that path')."
    },
    {
+    "id": "problem-in-the-past",
+    "relation": "distinct",
+    "text": "'So far you've ducked out of every photo' moves one difficulty into the past and stops there. 'The old you ducked out of photos, the new you stands in the middle' goes on to describe who you are instead and sets the two side by side."
+   },
+   {
     "id": "retroactive-framing",
     "relation": "distinct",
     "text": "Old self and new self contrasts who you were with who you are now. 'It was always so' describes a trait as present all along, even if you're just noticing it."
@@ -17764,7 +18477,8 @@
    "gradual change",
    "one part at a time",
    "progressive change",
-   "spreading change"
+   "spreading change",
+   "progressive transformation"
   ],
   "summary": "Describe the change taking over one body part, trait or habit at a time until it is complete.",
   "cues": [
@@ -18343,6 +19057,11 @@
     "id": "hot-and-cold",
     "relation": "both",
     "text": "The speaker almost gives a kiss, turns cold, then leans in again. It's their own affection they keep bringing close and snatching away. Only hot and cold when the speaker's affection switches on and off without a build toward a named release; only tease and denial when a named release or reward is built toward and stopped short ('closer... not yet') while the speaker's warmth stays unchanged."
+   },
+   {
+    "id": "emotional-fractionation",
+    "relation": "distinct",
+    "text": "Teasing keeps approaching one pleasure and stopping short. Emotional fractionation lets each of two feelings arrive in full before it switches to the other."
    },
    {
     "id": "gated-pleasure",
@@ -19398,7 +20117,8 @@
   "aliases": [
    "cadence",
    "metrical pacing",
-   "rhythmic language"
+   "rhythmic language",
+   "meter"
   ],
   "summary": "Write lines with a regular, repeating pattern of stressed and unstressed syllables.",
   "cues": [
@@ -20183,6 +20903,16 @@
     "text": "Exclusivity flatters you as one of a chosen few. Isolation puts down other people in your life until the speaker seems like the only person left to turn to."
    },
    {
+    "id": "hypnotic-seal",
+    "relation": "distinct",
+    "text": "Isolation runs down the people in your life, as in 'your friends would laugh at you.' A seal says other people can't hypnotize you and may have nothing bad to say about them."
+   },
+   {
+    "id": "triangulation",
+    "relation": "distinct",
+    "text": "Isolation runs down the people you might turn to, as in 'your friends would laugh at you.' Triangulation praises someone else, as in 'she never makes me ask twice,' so you'll try to win."
+   },
+   {
     "id": "unity",
     "relation": "distinct",
     "text": "Listen for what happens to outsiders. 'You're one of us' offers belonging. 'Your friends will never understand you the way I do' uses a claim of closeness to undermine other relationships."
@@ -20367,6 +21097,11 @@
     "text": "'You ache to go under again, and I'm the only one who can take you there.' The speaker claims exclusive power to satisfy the craving. Only craving frame when the pull to come back is called a need, ache or addiction without saying nothing else can meet it; only sole-source claim when the speaker is named the only source ('only I', 'you can't reach it on your own') without craving vocabulary."
    },
    {
+    "id": "hypnotic-seal",
+    "relation": "both",
+    "text": "'No one else can put you under now, and you'll never feel that peace without me.' The first half shuts out other hypnotists. The second says the listener needs this one. Only hypnotic seal when others are said to be unable to hypnotize the listener, with no need attached. Only sole-source claim when the speaker is called the one source of a feeling or relief and hypnosis by others isn't blocked."
+   },
+   {
     "id": "isolation",
     "relation": "both",
     "text": "A speaker who claims to be the only source of comfort may also dismiss friends and family as people who could never understand. Mark isolation when other people are discredited as support. Add a sole-source claim only when one provider is said to be necessary for a particular need. That claim alone need not disparage anyone."
@@ -20511,9 +21246,19 @@
     "text": "The speaker almost gives a kiss, turns cold, then leans in again. It's their own affection they keep bringing close and snatching away. Only hot and cold when the speaker's affection switches on and off without a build toward a named release; only tease and denial when a named release or reward is built toward and stopped short ('closer... not yet') while the speaker's warmth stays unchanged."
    },
    {
+    "id": "emotional-fractionation",
+    "relation": "distinct",
+    "text": "Whose feeling changes? In hot and cold the speaker turns warm and then distant without explanation. In emotional fractionation the listener is led from one feeling to another and told that it comes back stronger. A change in the speaker's warmth doesn't do that by itself."
+   },
+   {
     "id": "love-bombing",
     "relation": "distinct",
     "text": "Hot and cold switches from affection to withdrawal within the same passage. Love bombing keeps the affection and lavish praise coming without a break."
+   },
+   {
+    "id": "triangulation",
+    "relation": "distinct",
+    "text": "In hot and cold the speaker's own warmth comes and goes without a reason. Triangulation gives you a named reason to worry: somebody else is ahead of you."
    }
   ],
   "scope": "passage",
@@ -20626,6 +21371,40 @@
     "id": "self-reinforcement",
     "relation": "distinct",
     "text": "Self-administered reinforcement invites you to reward yourself for a particular action. Self-policing asks you to watch for lapses and report or correct them."
+   }
+  ],
+  "scope": "wording",
+  "needs_audio": false
+ },
+ {
+  "id": "triangulation",
+  "kind": "unit",
+  "role": "unit",
+  "labelable": true,
+  "parent": "coercive",
+  "label_parent": null,
+  "name": "Triangulation",
+  "aliases": [],
+  "summary": "The speaker brings up a rival, often someone who isn't there, so you feel jealous and compete for approval.",
+  "cues": [
+   "Hold up a rival, a favorite or an ex as more pleasing to the speaker, so the listener must compete for approval or attention",
+   "A refusal to compete needs the preceding comparison with a rival. Mark the comparison, never a passing mention of someone else"
+  ],
+  "boundaries": [
+   {
+    "id": "hot-and-cold",
+    "relation": "distinct",
+    "text": "In hot and cold the speaker's own warmth comes and goes without a reason. Triangulation gives you a named reason to worry: somebody else is ahead of you."
+   },
+   {
+    "id": "isolation",
+    "relation": "distinct",
+    "text": "Isolation runs down the people you might turn to, as in 'your friends would laugh at you.' Triangulation praises someone else, as in 'she never makes me ask twice,' so you'll try to win."
+   },
+   {
+    "id": "social-proof",
+    "relation": "distinct",
+    "text": "'The last group got as far as seven' tells you what others did, as a guide or a mark to aim for. 'My favorite got to seven, and I do miss her' puts the speaker's affection up for grabs."
    }
   ],
   "scope": "wording",
@@ -21054,6 +21833,11 @@
     "text": "End the pose and retire the signal. 'You're free to move again, and my snap no longer freezes you.' Ending a current effect or restoring movement alone gives suggestion cancellation. Withdrawing the assigned meaning of an established cue alone gives removal. Mark both when the speaker also ends the current effect."
    },
    {
+    "id": "break-state",
+    "relation": "distinct",
+    "text": "'Your hand moves freely again' names an effect and ends it. 'Quick, spell your street backwards' never mentions the hand. It only gives the listener something else to think about."
+   },
+   {
     "id": "scope-limits",
     "relation": "distinct",
     "text": "'Only here in the bedroom' limits where a suggestion applies. 'You can move again now' calls off the freeze that's in effect."
@@ -21440,6 +22224,50 @@
   "needs_audio": false
  },
  {
+  "id": "break-state",
+  "kind": "unit",
+  "role": "unit",
+  "labelable": true,
+  "parent": "structure",
+  "label_parent": null,
+  "name": "Break state",
+  "aliases": [
+   "state breaker",
+   "breaker state",
+   "separator state",
+   "state break"
+  ],
+  "summary": "Between two exercises, give the listener something plain and unrelated to do so the first feeling fades before the next one starts.",
+  "cues": [
+   "[both required] After one exercise or feeling has finished, set a neutral, unrelated task or question, such as naming colors, a sum or what was for lunch",
+   "[both required] Go on to a separate exercise, or test a cue, once that small task is done"
+  ],
+  "boundaries": [
+   {
+    "id": "fractionation",
+    "relation": "distinct",
+    "text": "Fractionation brings the listener up so the next drop can go deeper than the last. A break state is there so that nothing from the last exercise carries into the next one."
+   },
+   {
+    "id": "gentle-reorientation",
+    "relation": "distinct",
+    "text": "Both can have the listener name things in the room. 'Three colors, please, and now the second scene' is a break state, because another exercise follows. 'Three colors, please, and that's our session' is reorientation, bringing them back at the end."
+   },
+   {
+    "id": "pattern-interrupt",
+    "relation": "distinct",
+    "text": "'Five, four, three, sleep' breaks a count to slip in an instruction, a pattern interrupt. 'We're done counting. What did you have for lunch?' lets the count finish and clears the air before something new."
+   },
+   {
+    "id": "suggestion-cancellation",
+    "relation": "distinct",
+    "text": "'Your hand moves freely again' names an effect and ends it. 'Quick, spell your street backwards' never mentions the hand. It only gives the listener something else to think about."
+   }
+  ],
+  "scope": "passage",
+  "needs_audio": false
+ },
+ {
   "id": "binaural-beats",
   "kind": "unit",
   "role": "unit",
@@ -21558,6 +22386,11 @@
   ],
   "boundaries": [
    {
+    "id": "command-tonality",
+    "relation": "both",
+    "text": "In 'I wonder if you'll let go now', dropping the voice on 'let go now' picks out a hidden instruction and also ends the line like an order. Only analog marking when the voice returns to normal before the line ends or picks out scattered words. Only command tonality when the line drops at its end and no words are set apart as a separate message."
+   },
+   {
     "id": "echo-reverb",
     "relation": "both",
     "text": "An echo on selected words can pick out a second message within a sentence. Only analog marking when pitch, pauses or volume do the highlighting. Only echo when the repeats pick out no hidden phrase."
@@ -21617,6 +22450,11 @@
    "Adjust voice timing or pace to follow the listener's actual breathing or speech as it changes"
   ],
   "boundaries": [
+   {
+    "id": "mismatching",
+    "relation": "distinct",
+    "text": "Compare the direction with what the listener is doing. Matching leans in when they lean in. Mismatching sits back, or speaks slowly to someone who is talking fast."
+   },
    {
     "id": "pacing",
     "relation": "distinct",
@@ -21731,7 +22569,8 @@
    "voice change",
    "change of register",
    "command voice",
-   "trance voice"
+   "trance voice",
+   "tonal shift"
   ],
   "summary": "Change the voice's register for a passage: lower, firmer, softer or flatter than the lines before it.",
   "cues": [
@@ -21743,6 +22582,16 @@
     "id": "analog-marking",
     "relation": "both",
     "text": "The voice stays firm through a whole passage but dips briefly on 'sleep deeply' to give those words extra weight. Mark analog marking alone for directed emphasis on a short suggestion followed by an immediate reset. Mark tone shift alone for a sustained register change. Mark both for a separate emphasis within that change."
+   },
+   {
+    "id": "command-tonality",
+    "relation": "both",
+    "text": "The speaker turns firm for a whole scene, and each instruction in it also drops at the end: '[firm from here on] Stand up. [voice falls on \"up\"] Look at me. [voice falls on \"me\"]' Only tone shift when a new voice is held for a passage with no direction about how lines end. Only command tonality when the pitch falls at the end of a line and the voice is otherwise unchanged."
+   },
+   {
+    "id": "mismatching",
+    "relation": "both",
+    "text": "The listener is whispering, and the speaker moves to a full, bright voice and stays there. The register changes, and it changes away from theirs. Only tone shift changes the speaker's voice from the lines before without looking at the listener's manner. Only mismatching departs from the listener in posture or pace while the voice keeps its register."
    },
    {
     "id": "novelty-orienting",
@@ -22171,6 +23020,84 @@
   "needs_audio": true
  },
  {
+  "id": "command-tonality",
+  "kind": "unit",
+  "role": "unit",
+  "labelable": true,
+  "parent": "delivery",
+  "label_parent": null,
+  "name": "Command tonality",
+  "aliases": [
+   "command inflection"
+  ],
+  "summary": "Let the voice drop at the end of a question or suggestion so that it lands as a command.",
+  "cues": [
+   "A direction or the recording has the pitch fall at the end of a suggestion, such as '[voice falls]' on its last word",
+   "The same line is marked to rise when it is a real question and to fall when it asks for an action"
+  ],
+  "boundaries": [
+   {
+    "id": "analog-marking",
+    "relation": "both",
+    "text": "In 'I wonder if you'll let go now', dropping the voice on 'let go now' picks out a hidden instruction and also ends the line like an order. Only analog marking when the voice returns to normal before the line ends or picks out scattered words. Only command tonality when the line drops at its end and no words are set apart as a separate message."
+   },
+   {
+    "id": "conversational-postulate",
+    "relation": "both",
+    "text": "'Can you put the phone away' asks politely in its words, and a falling voice on 'away' makes it plain that the phone should go now. Only conversational postulate when nothing shows how the question is spoken. Only command tonality when the falling line isn't a question about ability or willingness."
+   },
+   {
+    "id": "embedded-command",
+    "relation": "both",
+    "text": "'People can learn to speak up' tucks an order into a remark. Letting the voice fall on 'speak up' makes the ending sound like that order. Only embedded command when the inner order is there in the words but no falling ending is shown. Only command tonality when the line falls at the end and hides no order inside a remark."
+   },
+   {
+    "id": "tone-shift",
+    "relation": "both",
+    "text": "The speaker turns firm for a whole scene, and each instruction in it also drops at the end: '[firm from here on] Stand up. [voice falls on \"up\"] Look at me. [voice falls on \"me\"]' Only tone shift when a new voice is held for a passage with no direction about how lines end. Only command tonality when the pitch falls at the end of a line and the voice is otherwise unchanged."
+   }
+  ],
+  "scope": null,
+  "needs_audio": true
+ },
+ {
+  "id": "mismatching",
+  "kind": "unit",
+  "role": "unit",
+  "labelable": true,
+  "parent": "delivery",
+  "label_parent": null,
+  "name": "Mismatching",
+  "aliases": [
+   "nonverbal mismatching",
+   "deliberate mismatching"
+  ],
+  "summary": "Deliberately depart from the other person's pace, posture or tone to loosen rapport, change the energy or close an exchange.",
+  "cues": [
+   "[both required] Notice the other person's present pace, posture or tone",
+   "[both required] Direct the speaker to take up a clearly different one on purpose, such as sitting up while they slump or slowing down while they rush"
+  ],
+  "boundaries": [
+   {
+    "id": "tone-shift",
+    "relation": "both",
+    "text": "The listener is whispering, and the speaker moves to a full, bright voice and stays there. The register changes, and it changes away from theirs. Only tone shift changes the speaker's voice from the lines before without looking at the listener's manner. Only mismatching departs from the listener in posture or pace while the voice keeps its register."
+   },
+   {
+    "id": "matching",
+    "relation": "distinct",
+    "text": "Compare the direction with what the listener is doing. Matching leans in when they lean in. Mismatching sits back, or speaks slowly to someone who is talking fast."
+   },
+   {
+    "id": "novelty-orienting",
+    "relation": "distinct",
+    "text": "Novelty orienting is a brief change that points to the next line, like a chime before 'listen'. Mismatching answers how the other person is sitting or speaking and holds the difference for a while."
+   }
+  ],
+  "scope": null,
+  "needs_audio": true
+ },
+ {
   "id": "conversational-induction",
   "kind": "unit",
   "role": "recipe",
@@ -22426,47 +23353,6 @@
   ]
  },
  {
-  "id": "implied-directive",
-  "kind": "unit",
-  "role": "recipe",
-  "labelable": false,
-  "parent": "linked-suggestions",
-  "label_parent": null,
-  "name": "Implied directive",
-  "aliases": [
-   "as soon as... then",
-   "signal-contingent directive"
-  ],
-  "summary": "Suggest that a small movement may come on its own when the listener finishes an inner task.",
-  "cues": [
-   "[both required] A time clause assumes completion of a private mental task",
-   "[both required] An observable movement is to happen as the sign of completion"
-  ],
-  "boundaries": [
-   {
-    "id": "conscious-unconscious-bind",
-    "relation": "distinct",
-    "text": "Let the conscious mind choose while the unconscious gets the same task either way. An implied directive predicts a visible sign when an inner job is done."
-   },
-   {
-    "id": "if-then-implication",
-    "relation": "distinct",
-    "text": "An if-then implication starts with 'if' and an action you can choose. An implied directive uses 'when' or 'as soon as' for a private mental task and predicts an outward sign of completion."
-   },
-   {
-    "id": "implication",
-    "relation": "distinct",
-    "text": "'You can leave your eyes open for now' hints they'll close later. 'When you've picked a color, a finger may lift' quietly assigns a task and offers a movement to mark its end."
-   }
-  ],
-  "scope": "wording",
-  "needs_audio": false,
-  "steps": [
-   "temporal-presupposition",
-   "ideomotor-signal"
-  ]
- },
- {
   "id": "pacing-and-leading",
   "kind": "unit",
   "role": "recipe",
@@ -22478,8 +23364,7 @@
    "pace and lead",
    "pace pace lead",
    "pacing and leading statements",
-   "pace-lead",
-   "leading"
+   "pace-lead"
   ],
   "summary": "Follow two or three observations the listener can check with a suggestion in the same tone.",
   "cues": [
@@ -22512,7 +23397,8 @@
    "nested stories",
    "multiple embedded metaphor",
    "stacked stories",
-   "story within a story"
+   "story within a story",
+   "stacking realities"
   ],
   "summary": "Start several stories without finishing them, give the suggestions in the middle, then finish the stories in reverse order.",
   "cues": [
@@ -22577,7 +23463,13 @@
    "[both required] Watch oneself performing an act, edit the scene and replay it",
    "[both required] Practice the revised act from inside the scene and picture using it at the next real opportunity"
   ],
-  "boundaries": [],
+  "boundaries": [
+   {
+    "id": "swish-pattern",
+    "relation": "distinct",
+    "text": "In a new behavior generator you watch yourself do something, fix the scene and then step inside to rehearse it. In a swish you stay outside the picture of yourself, and it rushes in to cover whatever sets off the habit."
+   }
+  ],
   "scope": "passage",
   "needs_audio": false,
   "steps": [
@@ -22712,7 +23604,8 @@
   "label_parent": null,
   "name": "Systematic desensitization",
   "aliases": [
-   "graded desensitization"
+   "graded desensitization",
+   "systematic desensitisation"
   ],
   "summary": "Relax the listener deeply, then have them picture a feared thing in graded steps, moving up only while the calm holds.",
   "cues": [
@@ -22795,38 +23688,44 @@
   ]
  },
  {
-  "id": "forget-all-but-one",
+  "id": "implied-directive",
   "kind": "unit",
   "role": "recipe",
   "labelable": false,
-  "parent": "memory-time",
-  "label_parent": null,
-  "name": "Forget all but one",
+  "parent": "ideomotor-signal",
+  "label_parent": "ideomotor-signal",
+  "name": "Implied directive",
   "aliases": [
-   "keep one thing"
+   "as soon as... then",
+   "signal-contingent directive"
   ],
-  "summary": "Invite most of an exercise to fade from memory while one detail stays with the listener and continues to have an effect.",
+  "summary": "Suggest that a small movement may come on its own when the listener finishes an inner task.",
   "cues": [
-   "[both required] Let most of a particular experience fade from memory on waking",
-   "[both required] Single out one element to keep working afterward"
+   "[both required] A time clause assumes completion of a private mental task",
+   "[both required] An observable movement is to happen as the sign of completion"
   ],
   "boundaries": [
    {
-    "id": "forgotten-command",
+    "id": "conscious-unconscious-bind",
     "relation": "distinct",
-    "text": "Forget all but one keeps a single detail working as the rest fades. A forgotten command leaves you ready to act after waking with no memory of the instruction."
+    "text": "Let the conscious mind choose while the unconscious gets the same task either way. An implied directive predicts a visible sign when an inner job is done."
    },
    {
-    "id": "screen-memory",
+    "id": "if-then-implication",
     "relation": "distinct",
-    "text": "What fills the gap? Forget all but one leaves a single detail in reach. A screen memory gives you a different account of the same stretch of time."
+    "text": "An if-then implication starts with 'if' and an action you can choose. An implied directive uses 'when' or 'as soon as' for a private mental task and predicts an outward sign of completion."
+   },
+   {
+    "id": "implication",
+    "relation": "distinct",
+    "text": "'You can leave your eyes open for now' hints they'll close later. 'When you've picked a color, a finger may lift' quietly assigns a task and offers a movement to mark its end."
    }
   ],
-  "scope": "passage",
+  "scope": "wording",
   "needs_audio": false,
   "steps": [
-   "amnesia-suggestion",
-   "suggestion-sealing"
+   "temporal-presupposition",
+   "ideomotor-signal"
   ]
  },
  {
@@ -22845,13 +23744,7 @@
    "[both required] Assign an action for after waking and keep the action available",
    "[both required] Explicitly lose the memory of receiving that instruction or who gave it"
   ],
-  "boundaries": [
-   {
-    "id": "forget-all-but-one",
-    "relation": "distinct",
-    "text": "Forget all but one keeps a single detail working as the rest fades. A forgotten command leaves you ready to act after waking with no memory of the instruction."
-   }
-  ],
+  "boundaries": [],
   "scope": "passage",
   "needs_audio": false,
   "steps": [
@@ -22877,11 +23770,6 @@
    "[both required] Supply a replacement recollection covering the very same interval"
   ],
   "boundaries": [
-   {
-    "id": "forget-all-but-one",
-    "relation": "distinct",
-    "text": "What fills the gap? Forget all but one leaves a single detail in reach. A screen memory gives you a different account of the same stretch of time."
-   },
    {
     "id": "suggested-memory",
     "relation": "distinct",

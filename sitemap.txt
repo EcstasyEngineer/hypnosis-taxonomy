@@ -37,6 +37,7 @@ https://ecstasyengineer.github.io/hypnosis-taxonomy/e/repetition-induction.html
 https://ecstasyengineer.github.io/hypnosis-taxonomy/e/ideomotor-induction.html
 https://ecstasyengineer.github.io/hypnosis-taxonomy/e/arm-levitation.html
 https://ecstasyengineer.github.io/hypnosis-taxonomy/e/magnetic-hands.html
+https://ecstasyengineer.github.io/hypnosis-taxonomy/e/arm-lowering.html
 https://ecstasyengineer.github.io/hypnosis-taxonomy/e/elman-induction.html
 https://ecstasyengineer.github.io/hypnosis-taxonomy/e/betty-erickson-induction.html
 https://ecstasyengineer.github.io/hypnosis-taxonomy/e/double-induction.html
@@ -50,11 +51,13 @@ https://ecstasyengineer.github.io/hypnosis-taxonomy/e/flowers-induction.html
 https://ecstasyengineer.github.io/hypnosis-taxonomy/e/chiasson-induction.html
 https://ecstasyengineer.github.io/hypnosis-taxonomy/e/nonverbal-induction.html
 https://ecstasyengineer.github.io/hypnosis-taxonomy/e/covert-induction.html
+https://ecstasyengineer.github.io/hypnosis-taxonomy/e/three-handshake-induction.html
 https://ecstasyengineer.github.io/hypnosis-taxonomy/e/deepening.html
 https://ecstasyengineer.github.io/hypnosis-taxonomy/e/countdown-deepener.html
 https://ecstasyengineer.github.io/hypnosis-taxonomy/e/staircase-deepener.html
 https://ecstasyengineer.github.io/hypnosis-taxonomy/e/false-bottom.html
 https://ecstasyengineer.github.io/hypnosis-taxonomy/e/fractionation.html
+https://ecstasyengineer.github.io/hypnosis-taxonomy/e/emotional-fractionation.html
 https://ecstasyengineer.github.io/hypnosis-taxonomy/e/breath-deepener.html
 https://ecstasyengineer.github.io/hypnosis-taxonomy/e/deepening-by-linkage.html
 https://ecstasyengineer.github.io/hypnosis-taxonomy/e/silence-deepener.html
@@ -100,7 +103,6 @@ https://ecstasyengineer.github.io/hypnosis-taxonomy/e/negative-suggestion.html
 https://ecstasyengineer.github.io/hypnosis-taxonomy/e/not-doing-not-knowing.html
 https://ecstasyengineer.github.io/hypnosis-taxonomy/e/open-ended-suggestion.html
 https://ecstasyengineer.github.io/hypnosis-taxonomy/e/covering-all-possibilities.html
-https://ecstasyengineer.github.io/hypnosis-taxonomy/e/implied-directive.html
 https://ecstasyengineer.github.io/hypnosis-taxonomy/e/quoted-suggestion.html
 https://ecstasyengineer.github.io/hypnosis-taxonomy/e/my-friend-john.html
 https://ecstasyengineer.github.io/hypnosis-taxonomy/e/challenge-suggestion.html
@@ -141,6 +143,7 @@ https://ecstasyengineer.github.io/hypnosis-taxonomy/e/implication.html
 https://ecstasyengineer.github.io/hypnosis-taxonomy/e/if-then-implication.html
 https://ecstasyengineer.github.io/hypnosis-taxonomy/e/enthymeme.html
 https://ecstasyengineer.github.io/hypnosis-taxonomy/e/assumed-common-ground.html
+https://ecstasyengineer.github.io/hypnosis-taxonomy/e/problem-in-the-past.html
 https://ecstasyengineer.github.io/hypnosis-taxonomy/e/vague-language.html
 https://ecstasyengineer.github.io/hypnosis-taxonomy/e/nominalization.html
 https://ecstasyengineer.github.io/hypnosis-taxonomy/e/unspecified-verb.html
@@ -204,6 +207,7 @@ https://ecstasyengineer.github.io/hypnosis-taxonomy/e/mapping-across.html
 https://ecstasyengineer.github.io/hypnosis-taxonomy/e/nested-loops.html
 https://ecstasyengineer.github.io/hypnosis-taxonomy/e/narrative-transportation.html
 https://ecstasyengineer.github.io/hypnosis-taxonomy/e/character-identification.html
+https://ecstasyengineer.github.io/hypnosis-taxonomy/e/deep-trance-identification.html
 https://ecstasyengineer.github.io/hypnosis-taxonomy/e/second-person-narrative.html
 https://ecstasyengineer.github.io/hypnosis-taxonomy/e/symbolic-ritual.html
 https://ecstasyengineer.github.io/hypnosis-taxonomy/e/rehearsal-imagery.html
@@ -218,6 +222,8 @@ https://ecstasyengineer.github.io/hypnosis-taxonomy/e/guide-in-character.html
 https://ecstasyengineer.github.io/hypnosis-taxonomy/e/sensory-specific-language.html
 https://ecstasyengineer.github.io/hypnosis-taxonomy/e/new-behavior-generator.html
 https://ecstasyengineer.github.io/hypnosis-taxonomy/e/sensory-detail-immersion.html
+https://ecstasyengineer.github.io/hypnosis-taxonomy/e/compulsion-blowout.html
+https://ecstasyengineer.github.io/hypnosis-taxonomy/e/swish-pattern.html
 https://ecstasyengineer.github.io/hypnosis-taxonomy/e/dissociation.html
 https://ecstasyengineer.github.io/hypnosis-taxonomy/e/watching-from-outside.html
 https://ecstasyengineer.github.io/hypnosis-taxonomy/e/observer-self.html
@@ -232,6 +238,7 @@ https://ecstasyengineer.github.io/hypnosis-taxonomy/e/six-step-reframing.html
 https://ecstasyengineer.github.io/hypnosis-taxonomy/e/parts-integration.html
 https://ecstasyengineer.github.io/hypnosis-taxonomy/e/fast-phobia-cure.html
 https://ecstasyengineer.github.io/hypnosis-taxonomy/e/pronoun-shift.html
+https://ecstasyengineer.github.io/hypnosis-taxonomy/e/perceptual-positions.html
 https://ecstasyengineer.github.io/hypnosis-taxonomy/e/conditioning.html
 https://ecstasyengineer.github.io/hypnosis-taxonomy/e/practice-schedule.html
 https://ecstasyengineer.github.io/hypnosis-taxonomy/e/habit-cue.html
@@ -248,6 +255,7 @@ https://ecstasyengineer.github.io/hypnosis-taxonomy/e/stimulus-discrimination.ht
 https://ecstasyengineer.github.io/hypnosis-taxonomy/e/extinction.html
 https://ecstasyengineer.github.io/hypnosis-taxonomy/e/pleasant-blankness.html
 https://ecstasyengineer.github.io/hypnosis-taxonomy/e/systematic-desensitization.html
+https://ecstasyengineer.github.io/hypnosis-taxonomy/e/covert-sensitization.html
 https://ecstasyengineer.github.io/hypnosis-taxonomy/e/operant-conditioning.html
 https://ecstasyengineer.github.io/hypnosis-taxonomy/e/positive-reinforcement.html
 https://ecstasyengineer.github.io/hypnosis-taxonomy/e/praise.html
@@ -269,6 +277,7 @@ https://ecstasyengineer.github.io/hypnosis-taxonomy/e/self-reinforcement.html
 https://ecstasyengineer.github.io/hypnosis-taxonomy/e/group-contingency.html
 https://ecstasyengineer.github.io/hypnosis-taxonomy/e/triggers-anchors.html
 https://ecstasyengineer.github.io/hypnosis-taxonomy/e/anchoring.html
+https://ecstasyengineer.github.io/hypnosis-taxonomy/e/spatial-anchoring.html
 https://ecstasyengineer.github.io/hypnosis-taxonomy/e/trigger-installation.html
 https://ecstasyengineer.github.io/hypnosis-taxonomy/e/trigger-word.html
 https://ecstasyengineer.github.io/hypnosis-taxonomy/e/sound-trigger.html
@@ -291,6 +300,7 @@ https://ecstasyengineer.github.io/hypnosis-taxonomy/e/stimulus-generalization.ht
 https://ecstasyengineer.github.io/hypnosis-taxonomy/e/two-sided-anchor.html
 https://ecstasyengineer.github.io/hypnosis-taxonomy/e/circle-of-excellence.html
 https://ecstasyengineer.github.io/hypnosis-taxonomy/e/posthypnotic-suggestion.html
+https://ecstasyengineer.github.io/hypnosis-taxonomy/e/hypnotic-seal.html
 https://ecstasyengineer.github.io/hypnosis-taxonomy/e/compliance.html
 https://ecstasyengineer.github.io/hypnosis-taxonomy/e/compliance-ladder.html
 https://ecstasyengineer.github.io/hypnosis-taxonomy/e/yes-set.html
@@ -360,7 +370,10 @@ https://ecstasyengineer.github.io/hypnosis-taxonomy/e/hidden-change-claim.html
 https://ecstasyengineer.github.io/hypnosis-taxonomy/e/credit-the-listener.html
 https://ecstasyengineer.github.io/hypnosis-taxonomy/e/mind-reading.html
 https://ecstasyengineer.github.io/hypnosis-taxonomy/e/barnum-statement.html
+https://ecstasyengineer.github.io/hypnosis-taxonomy/e/cold-reading.html
 https://ecstasyengineer.github.io/hypnosis-taxonomy/e/normalizing.html
+https://ecstasyengineer.github.io/hypnosis-taxonomy/e/cartesian-questions.html
+https://ecstasyengineer.github.io/hypnosis-taxonomy/e/response-coaching.html
 https://ecstasyengineer.github.io/hypnosis-taxonomy/e/trance-as-everyday.html
 https://ecstasyengineer.github.io/hypnosis-taxonomy/e/suggested-phenomena.html
 https://ecstasyengineer.github.io/hypnosis-taxonomy/e/motor-suggestions.html
@@ -386,6 +399,7 @@ https://ecstasyengineer.github.io/hypnosis-taxonomy/e/suggestibility-test.html
 https://ecstasyengineer.github.io/hypnosis-taxonomy/e/heavy-light-arms.html
 https://ecstasyengineer.github.io/hypnosis-taxonomy/e/skill-capacity-suggestion.html
 https://ecstasyengineer.github.io/hypnosis-taxonomy/e/hypnotic-dream.html
+https://ecstasyengineer.github.io/hypnosis-taxonomy/e/implied-directive.html
 https://ecstasyengineer.github.io/hypnosis-taxonomy/e/memory-time.html
 https://ecstasyengineer.github.io/hypnosis-taxonomy/e/amnesia-suggestion.html
 https://ecstasyengineer.github.io/hypnosis-taxonomy/e/amnesia-on-waking.html
@@ -400,7 +414,6 @@ https://ecstasyengineer.github.io/hypnosis-taxonomy/e/suggested-memory.html
 https://ecstasyengineer.github.io/hypnosis-taxonomy/e/dream-suggestion.html
 https://ecstasyengineer.github.io/hypnosis-taxonomy/e/dream-recall.html
 https://ecstasyengineer.github.io/hypnosis-taxonomy/e/hypermnesia.html
-https://ecstasyengineer.github.io/hypnosis-taxonomy/e/forget-all-but-one.html
 https://ecstasyengineer.github.io/hypnosis-taxonomy/e/forgotten-command.html
 https://ecstasyengineer.github.io/hypnosis-taxonomy/e/screen-memory.html
 https://ecstasyengineer.github.io/hypnosis-taxonomy/e/name-amnesia.html
@@ -493,6 +506,7 @@ https://ecstasyengineer.github.io/hypnosis-taxonomy/e/hot-and-cold.html
 https://ecstasyengineer.github.io/hypnosis-taxonomy/e/milieu-control.html
 https://ecstasyengineer.github.io/hypnosis-taxonomy/e/purity-demand.html
 https://ecstasyengineer.github.io/hypnosis-taxonomy/e/self-surveillance.html
+https://ecstasyengineer.github.io/hypnosis-taxonomy/e/triangulation.html
 https://ecstasyengineer.github.io/hypnosis-taxonomy/e/safety-consent.html
 https://ecstasyengineer.github.io/hypnosis-taxonomy/e/scope-limits.html
 https://ecstasyengineer.github.io/hypnosis-taxonomy/e/safety-override.html
@@ -513,6 +527,7 @@ https://ecstasyengineer.github.io/hypnosis-taxonomy/e/call-and-response-structur
 https://ecstasyengineer.github.io/hypnosis-taxonomy/e/instructional-structure.html
 https://ecstasyengineer.github.io/hypnosis-taxonomy/e/recap-structure.html
 https://ecstasyengineer.github.io/hypnosis-taxonomy/e/choose-your-own-structure.html
+https://ecstasyengineer.github.io/hypnosis-taxonomy/e/break-state.html
 https://ecstasyengineer.github.io/hypnosis-taxonomy/e/delivery.html
 https://ecstasyengineer.github.io/hypnosis-taxonomy/e/auditory-beats.html
 https://ecstasyengineer.github.io/hypnosis-taxonomy/e/analog-marking.html
@@ -535,6 +550,8 @@ https://ecstasyengineer.github.io/hypnosis-taxonomy/e/reverb.html
 https://ecstasyengineer.github.io/hypnosis-taxonomy/e/breath-synced-delivery.html
 https://ecstasyengineer.github.io/hypnosis-taxonomy/e/visual-accompaniment.html
 https://ecstasyengineer.github.io/hypnosis-taxonomy/e/silence.html
+https://ecstasyengineer.github.io/hypnosis-taxonomy/e/command-tonality.html
+https://ecstasyengineer.github.io/hypnosis-taxonomy/e/mismatching.html
 https://ecstasyengineer.github.io/hypnosis-taxonomy/t/t-hypnosis-and-trance.html
 https://ecstasyengineer.github.io/hypnosis-taxonomy/t/t-hypnotic-induction.html
 https://ecstasyengineer.github.io/hypnosis-taxonomy/t/t-hypnotizability.html
@@ -654,6 +671,7 @@ https://ecstasyengineer.github.io/hypnosis-taxonomy/t/t-inoculation-theory.html
 https://ecstasyengineer.github.io/hypnosis-taxonomy/t/t-confirmation-bias.html
 https://ecstasyengineer.github.io/hypnosis-taxonomy/t/t-continued-influence-effect.html
 https://ecstasyengineer.github.io/hypnosis-taxonomy/t/t-sleeper-effect.html
+https://ecstasyengineer.github.io/hypnosis-taxonomy/t/t-emotional-contagion.html
 https://ecstasyengineer.github.io/hypnosis-taxonomy/stages/pretalk.html
 https://ecstasyengineer.github.io/hypnosis-taxonomy/stages/suggestion.html
 https://ecstasyengineer.github.io/hypnosis-taxonomy/intent/relaxation.html

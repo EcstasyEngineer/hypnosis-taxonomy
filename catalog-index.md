@@ -89,6 +89,8 @@ Give the listener a first focus for hypnosis, such as a sound, a sensation or a 
   - Cues: [both required] A hand or arm floats up without effort; [both required] The rise or eventual touch marks going under
 - `magnetic-hands` (variant, variant of `ideomotor-induction`) **Magnetic hands** - Suggest that the hands or fingers are pulled together as if by magnets, and tie trance to the moment they touch.
   - Cues: [both required] Imagine magnetic attraction closing the gap between palms or fingers; [both required] The moment they meet signals a drop into trance, even when the exercise starts as a test
+- `arm-lowering` (variant, variant of `ideomotor-induction`) **Arm lowering** - Start with the arm raised, suggest that it slowly sinks by itself, and tie its descent and landing to going into trance.
+  - Cues: [both required] A raised hand or arm is suggested to sink slowly, seemingly by itself; [both required] The way down or the landing takes the listener into trance or further under
 - `kinesthetic-induction` (unit) [needs: the surrounding passage] **Sensation-focus induction** - Narrow the listener's attention onto one bodily sensation, then let that sensation grow and spread.
   - Cues: [both required] Open by studying one existing point of contact or bodily feeling; [both required] Sustained attention makes that feeling stronger or wider
 - `arousal-induction` (variant, variant of `kinesthetic-induction`) [needs: the surrounding passage] **Arousal-focus induction** - Direct the listener's attention to their rising arousal, and tie its growth to narrowing focus and going into trance.
@@ -103,6 +105,8 @@ Give the listener a first focus for hypnosis, such as a sound, a sensation or a 
   - Cues: Stage directions or narration in which gesture, gaze, breath or touch alone brings on trance, with no spoken suggestion; Demonstrate the wanted response, such as closing your own eyes, and wait for the listener to copy it in silence
 - `covert-induction` (unit) [needs: the surrounding passage] **Covert induction** - Present the agreed induction as another activity, such as a bedtime story or a sound check.
   - Cues: [both required] Present the opening as a preliminary check or different activity; [both required] Within that activity, quote the cover and the opening exercise through the first clear sign of induction, such as the lids closing or other sounds fading
+- `three-handshake-induction` (unit) [needs: the surrounding passage] **Three-handshake induction** - Announce three handshakes and what each will do to the listener's eyes, then shake three times and let it happen.
+  - Cues: [both required] Tell the listener ahead of time what each of three handshakes will do, ending with the eyes closed; [both required] Give the handshakes in order, each one completed and tied to its promised effect
 
 ## Deepening (`deepening`)
 
@@ -116,6 +120,8 @@ Invite someone already in trance to become more absorbed.
   - Cues: Reveal a further descent on reaching the supposed bottom; A promised final step gives way to an endless drop
 - `fractionation` (unit) [needs: the surrounding passage] **Fractionation** - Bring the listener partly up, then send them back down, several times, saying each return goes deeper than the last.
   - Cues: [both required] At least two rises toward waking and returns to trance. Quote the consecutive rounds from the first rise through the last drop; [both required] Returns explicitly go further each time. Also mark a practiced return signal when given
+- `emotional-fractionation` (variant, variant of `fractionation`) [needs: the surrounding passage] **Emotional fractionation** - Move the listener back and forth between two feelings, saying that a feeling is stronger each time it returns.
+  - Cues: [both required] Send the listener from one feeling to another and back again, named or shown through the body, with at least one of them visited twice. Quote from the first feeling through the last return; [both required] Say that a feeling is stronger when it returns, as in 'smugger than before' or 'even softer'
 - `breath-deepener` (unit) **Breath-linked deepening** - Tell the listener that every breath out takes them a little deeper, so their own breathing does the deepening.
   - Cues: Each exhale carries the listener further into trance; Successive breaths out each stand for another step down
 - `deepening-by-linkage` (unit) **Everything deepens** - Turn every passing thought, background sound or small sensation into a cue to go deeper.
@@ -313,6 +319,8 @@ Put a claim in the background of what you say, where it is taken for granted or 
   - Cues: A fact and conclusion leave the listener to supply the rule connecting them; A rule and case, or a fact and a pointed question, leave the conclusion unstated
 - `assumed-common-ground` (unit) **Assumed common ground** - Mark a claim as something speaker and listener already agree on, so it passes as a reminder instead of a new assertion.
   - Cues: 'As you know' or 'we both know' presents a full claim as shared knowledge; 'Of course' or 'obviously' treats the assertion as already agreed
+- `problem-in-the-past` (unit) **Putting the problem in the past** - Describe a difficulty the listener has now by what has happened so far, and leave open what happens next.
+  - Cues: A past or perfect verb describes a limitation the listener has now, as in 'you've found that hard'; 'Up until now' or 'so far' limits the account of a difficulty to the time leading up to the present; A question asks about a present problem as if it were over, as in 'how was that a problem?'
 
 ### Artful vagueness (`vague-language`)
 
@@ -453,6 +461,8 @@ Carry the suggestion in something the listener imagines: a scene, a picture, a c
   - Cues: Follow a character through connected events in a specific setting with a goal or obstacle. Quote from the scene setup through the last connected event; Stay in one viewpoint as sensory details and a turn of events change a character's situation. Stop at a break in the story
 - `character-identification` (unit) **Character identification** - Give the listener a character to be, or to feel with, so that the character's responses become the listener's own.
   - Cues: Invite the listener into a story character's place to experience their motives or sensations; Switch from observing a character to sharing their perceptions or actions as 'you'
+- `deep-trance-identification` (variant, variant of `character-identification`) [needs: the surrounding passage] **Deep trance identification** - In trance, have the listener become a real person who is good at something, see through their eyes and try the skill as they would.
+  - Cues: [both required] Have the listener take the inside view of a particular real person known for a skill, whether or not they are told to forget who they are; [both required] Have the listener try the skill as that person, in the room or in imagination
 - `second-person-narrative` (unit) **Second-person narration** - Tell the story with 'you' as the protagonist, narrating the listener's actions, perceptions and feelings as they happen.
   - Cues: Start with the first event involving 'you' in an unfolding story, even someone looking your way. Skip a preceding invitation to imagine; Follow the action through the last connected event. Picturing a detail inside the scene keeps the same story going
 - `symbolic-ritual` (unit) **Imagined ritual** - Have the listener perform, in imagination, one symbolic act that stands for the change and marks it as done.
@@ -477,6 +487,10 @@ Carry the suggestion in something the listener imagines: a scene, a picture, a c
   - Cues: Begin with the first concrete color, sound, texture, taste, smell or temperature offered to imagine. Include nearby descriptions even if 'imagine' came earlier; Give a suggested feeling a specific quality or sensory comparison. Include adjacent repetitions and similes describing that same feeling
 - `sensory-detail-immersion` (unit) **Multi-sensory description** - Describe a scene or sensation in dense detail across several senses so it takes over attention.
   - Cues: Describe one scene through at least three senses in quick succession; Lead the listener through three or more senses of the same experience with successive perception verbs
+- `compulsion-blowout` (unit) [needs: the surrounding passage] **Compulsion blowout** - Have the listener push one quality of a craved picture or sound, such as its size, further and faster until it turns absurd and the pull gives out.
+  - Cues: [both required] Make one quality of a craved picture or sound grow quickly, well past what makes sense; [both required] Keep going until the image breaks, turns ridiculous or loses its pull
+- `swish-pattern` (unit) [needs: the surrounding passage] **Swish pattern** - Have the listener picture what sets off a habit, then make a small picture of who they'd like to be rush up and cover it, again and again.
+  - Cues: [both required] Swap a picture of what sets off a habit or reaction, in one quick move, for a picture of the listener as they'd like to be; [both required] Clear the view after the swap, then start again from the first picture
 
 ## Dissociation and parts (`dissociation`)
 
@@ -502,6 +516,8 @@ Separate the listener from part of their experience, or divide the self into par
   - Cues: Turn an inner experience into a distinct physical object outside the listener to examine, set down or hand over; Put a feeling outside as a separate character the listener can face
 - `pronoun-shift` (unit) **Pronoun shift** - Change the pronoun used for the listener partway through, so the grammar itself separates them from who they were a moment ago.
   - Cues: Switch from 'you' to 'I' for the listener's own experience; Replace 'you' mid-passage with 'we' including the listener or 'it' referring to that same listener
+- `perceptual-positions` (unit) [needs: the surrounding passage] **Perceptual positions** - Take the listener through one encounter three times, through their own eyes, through the other person's, and as an observer watching both.
+  - Cues: [both required] Go through the same encounter from inside the listener and again from inside the other person, looking back at the listener; [both required] Go through it once more as an onlooker who can see both people
 
 ## Conditioning (`conditioning`)
 
@@ -536,6 +552,8 @@ Devices that pair a cue with an experience or change an association through prac
   - Cues: Present similar signals in contrast, letting one pass while the other evokes the response; Demonstrate the same word in different voices or contexts with the response reserved for one
 - `extinction` (unit) [needs: the surrounding passage] **Extinction** - Present a familiar cue several times without the event it used to predict.
   - Cues: Repeat a familiar signal while explicitly withholding the event it used to predict; Run repeated imagined trials in which the expected follow-up never comes
+- `covert-sensitization` (unit) [needs: the surrounding passage] **Covert sensitization** - Have the listener imagine starting a habit they want to drop and feel nausea, a foul taste or disgust right then, often with relief as they turn away.
+  - Cues: [both required] Imagine beginning a habit the listener wants to stop, such as reaching, lifting or lighting; [both required] Bring nausea, a foul taste or smell, or disgust at that same moment. Include the relief on turning away when it is given
 
 ### Operant conditioning (`operant-conditioning`)
 
@@ -584,6 +602,8 @@ Link a cue to a response, call it up, limit its use, or leave a response for aft
 
 - `anchoring` (unit) **Anchoring** - Build or recall a state, and at its strongest moment attach a distinct cue so the cue can bring the state back.
   - Cues: Build or recall a feeling and introduce a distinct signal at its strongest point; Pair a gesture or word with the return of a particularly clear feeling so the two go together
+- `spatial-anchoring` (variant, variant of `anchoring`) [needs: the surrounding passage] **Spatial anchoring** - Keep one spot in the room for one feeling or kind of talk, then go back to it when you want that feeling again.
+  - Cues: [both required] The speaker sets aside one spot or seat in the room, on stage or in a scene for one feeling, point of view or kind of talk; [both required] The speaker or listener goes back to it on purpose to bring the same thing up again
 - `trigger-installation` (unit) **Trigger installation** - Tell the listener what response a particular cue is meant to bring each time it appears.
   - Cues: Give a specific signal a standing meaning by naming the response it will call up; Assign a response for later occurrences of a signal. 'Each time' alone adds no contingency. A familiar cue getting faster or stronger with use gives trigger strengthening
 - `trigger-word` (variant, variant of `trigger-installation`) **Trigger word** - Choose a word or short phrase and tell the listener what will happen whenever they hear, read or say it.
@@ -624,6 +644,8 @@ Link a cue to a response, call it up, limit its use, or leave a response for aft
   - Cues: Carry an established response to a new setting with the same signal; Extend an existing response to another form, speaker or version of its cue
 - `posthypnotic-suggestion` (unit) **Posthypnotic suggestion** - Suggest during hypnosis a response meant to occur after hypnosis ends, often when a particular cue appears.
   - Cues: During hypnosis suggest a response explicitly after waking or after the session; Suggest an everyday response clearly beyond the return to alertness. 'Later' or eye opening alone leaves that uncertain
+- `hypnotic-seal` (unit) **Hypnotic seal** - Suggest that nobody else, or nobody without the listener's permission, will be able to hypnotize the listener.
+  - Cues: Say that another hypnotist, or anyone else, will be unable to hypnotize the listener; Allow hypnosis only by a named person or only with the listener's permission, with everyone else shut out
 
 ## Compliance and commitment (`compliance`)
 
@@ -771,10 +793,16 @@ Shape what the listener expects to happen and what they take it to mean.
   - Cues: Claim to know or detect a particular private thought, wish, feeling or expectation; State the listener's thoughts as fact. 'You might be thinking' and 'maybe you're wondering' float possibilities. Answering a possible objection gives preempting objections alone
 - `barnum-statement` (variant, variant of `mind-reading`) **Barnum statement** - Offer a description that fits almost anyone as if it were a personal insight.
   - Cues: Tell the listener something about their character or life, presented as particular to them, that would fit almost anyone; Leave the detail for the listener to fill in, as with 'you know the one' or a pair of opposite traits
+- `cold-reading` (variant, variant of `mind-reading`) [needs: the surrounding passage] **Cold reading** - Offer a likely guess about someone you barely know, watch how they react, and refine it until it sounds like knowledge.
+  - Cues: [both required] Offer a guess about the listener's life, character or wishes, as a statement or a question that sounds like one; [both required] Use their answer or visible reaction to narrow, swap or build on that guess, and give the result back as insight
 - `normalizing` (unit) **Normalizing** - Describe the response as ordinary, natural and expected.
   - Cues: Call a response normal, common or expected, including a range declared ordinary; Reassure by saying the same difficulty happens to plenty of people
 - `trance-as-everyday` (variant, variant of `normalizing`) **Everyday trance** - Liken trance to familiar moments of absorption, like being lost in a book.
   - Cues: Compare trance explicitly with a familiar experience of absorption; Identify a specific ordinary state like being lost in a book as a form of hypnosis
+- `cartesian-questions` (unit) [needs: the surrounding passage] **Cartesian questions** - Ask what would happen if the listener did something, what would happen if they didn't, and what wouldn't happen in each case.
+  - Cues: [both required] Ask about the results of doing one particular thing and of not doing it; [both required] For each side, ask what would happen and also what wouldn't, in those words or plain ones. 'What would happen if you did?' alone falls short
+- `response-coaching` (unit) [needs: the surrounding passage] **Teaching how to respond** - Before giving a suggestion, tell the listener what to do with it when it comes, such as picturing it and letting the response arrive.
+  - Cues: Tell the listener how to carry out a suggestion that hasn't been given yet: what to picture, what to do or what to leave alone; Word the advice as a plan for what comes next, as in 'when I say your hand is light, don't lift it and don't hold it down'
 
 ## Suggested phenomena (`suggested-phenomena`)
 
@@ -1063,6 +1091,8 @@ These patterns put pressure on whom you trust, what you believe about yourself a
   - Cues: Treat a met standard as insufficient by invoking a still more exacting ideal; Giving up on perfection needs the prior judgment that even success falls short. Mark that judgment
 - `self-surveillance` (unit) **Self-policing** - The speaker makes you responsible for spotting and reporting or correcting every lapse in their rules.
   - Cues: Require ongoing monitoring of one's own lapses to count, correct or report them; A refusal to continue counting or reporting needs the earlier demand to monitor breaches. Mark that demand
+- `triangulation` (unit) **Triangulation** - The speaker brings up a rival, often someone who isn't there, so you feel jealous and compete for approval.
+  - Cues: Hold up a rival, a favorite or an ex as more pleasing to the speaker, so the listener must compete for approval or attention; A refusal to compete needs the preceding comparison with a rival. Mark the comparison, never a passing mention of someone else
 
 ## Safety and consent (`safety-consent`)
 
@@ -1109,6 +1139,8 @@ Choose how the parts of a session fit together and how the listener moves from o
   - Cues: Gather earlier instructions into a short review near the close. Start at the review announcement or first restated step; Follow one last run through familiar steps to the last restatement. Leave out the original exercises and any waking count
 - `choose-your-own-structure` (unit) **Branching** - Let the listener choose what comes next by offering distinct paths through the session.
   - Cues: Quote the choice and the destination for each option through the last branch instruction; Different choices lead to different tracks or passages, even if the paths later rejoin. Leave the passages themselves out
+- `break-state` (unit) [needs: the surrounding passage] **Break state** - Between two exercises, give the listener something plain and unrelated to do so the first feeling fades before the next one starts.
+  - Cues: [both required] After one exercise or feeling has finished, set a neutral, unrelated task or question, such as naming colors, a sum or what was for lunch; [both required] Go on to a separate exercise, or test a cue, once that small task is done
 
 ## Delivery and production (`delivery`)
 
@@ -1159,3 +1191,7 @@ Put a regular pulse under the voice using one tone or a pair of tones.
   - Cues: Direct a video, pattern or scene to appear on screen alongside speech; Display words, captions or flashes in sync with the script by production direction
 - `silence` (unit) [needs: a stage direction or the audio] **Silence** - Leave deliberate stretches of silence in the recording, from a few seconds to minutes.
   - Cues: Specify a timed interval without speech in a stage direction; Direct a sustained break such as '[long pause]' or '[music only]'. A bare beat or pause is insufficient
+- `command-tonality` (unit) [needs: a stage direction or the audio] **Command tonality** - Let the voice drop at the end of a question or suggestion so that it lands as a command.
+  - Cues: A direction or the recording has the pitch fall at the end of a suggestion, such as '[voice falls]' on its last word; The same line is marked to rise when it is a real question and to fall when it asks for an action
+- `mismatching` (unit) [needs: a stage direction or the audio] **Mismatching** - Deliberately depart from the other person's pace, posture or tone to loosen rapport, change the energy or close an exchange.
+  - Cues: [both required] Notice the other person's present pace, posture or tone; [both required] Direct the speaker to take up a clearly different one on purpose, such as sitting up while they slump or slowing down while they rush
