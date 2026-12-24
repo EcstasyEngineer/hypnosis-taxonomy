@@ -628,37 +628,6 @@
   "needs_audio": false
  },
  {
-  "id": "overload-induction",
-  "kind": "unit",
-  "role": "unit",
-  "labelable": true,
-  "parent": "induction",
-  "label_parent": null,
-  "name": "Overload induction",
-  "aliases": [
-   "cognitive overload induction"
-  ],
-  "summary": "Open by giving the listener more things to track than they can hold, then tell them to drop everything and follow your voice.",
-  "cues": [
-   "[both required] Stack simultaneous tasks as the way into trance",
-   "[both required] Drop the whole set in favor of one simple instruction"
-  ],
-  "boundaries": [
-   {
-    "id": "betty-erickson-induction",
-    "relation": "distinct",
-    "text": "The Betty Erickson 5-4-3-2-1 takes one sense at a time and asks for fewer items each round. An overload induction piles up simultaneous tasks until the listener lets go of tracking them."
-   },
-   {
-    "id": "confusion-technique",
-    "relation": "distinct",
-    "text": "The confusion technique tangles the meaning of the words, perhaps mixing up left and right. An overload induction gives instructions that are clear on their own but hard to follow all at once."
-   }
-  ],
-  "scope": "passage",
-  "needs_audio": false
- },
- {
   "id": "rapid-induction",
   "kind": "unit",
   "role": "unit",
@@ -897,53 +866,6 @@
    }
   ],
   "scope": "wording",
-  "needs_audio": false
- },
- {
-  "id": "repetition-induction",
-  "kind": "unit",
-  "role": "unit",
-  "labelable": true,
-  "parent": "induction",
-  "label_parent": null,
-  "name": "Repetition induction",
-  "aliases": [
-   "mantra induction",
-   "loop induction"
-  ],
-  "summary": "Start hypnosis by repeating a short phrase or sequence of lines in an even rhythm.",
-  "cues": [
-   "Start hypnosis with one short phrase repeated verbatim at least four times in a row",
-   "Cycle a short fixed set of lines in the same order and rhythm as the opening exercise. Quote the continuous run and any direction to repeat it"
-  ],
-  "boundaries": [
-   {
-    "id": "boredom-monotony",
-    "relation": "both",
-    "text": "One short line or loop is repeated word for word through a long, uneventful opening. Only monotony when the run is flat and same-shaped but the lines are not verbatim repeats; only repetition induction when a fixed phrase repeats as the way in while the passage around it brings new images or stakes."
-   },
-   {
-    "id": "loop-structure",
-    "relation": "both",
-    "text": "A short set of opening lines leads the listener into trance, then circles straight back to the beginning to start again. A direction to play on repeat can stand in for an audible join. The lines repeat in a fixed order. Only loop when the repeating block is a longer passage of varied suggestions whose end rejoins its start; only repetition induction when one phrase or a short set of lines is said over and over in an opening passage and the script then moves on, with no end-to-start join."
-   },
-   {
-    "id": "mantra",
-    "relation": "both",
-    "text": "Begin the induction with 'soft and slow' and keep repeating those words until following the chant becomes the way into trance. Mark mantra for sustained chanting of a phrase or fixed set of lines. Add repetition induction when that chant is the way in. An opening built from a few cycles short of a chant gives repetition induction alone."
-   },
-   {
-    "id": "deepening-by-repetition",
-    "relation": "distinct",
-    "text": "In a repetition induction one phrase returns word for word through the opening. 'Deeper and deeper' can scatter words of descent through sentences that change every time."
-   },
-   {
-    "id": "refrain",
-    "relation": "distinct",
-    "text": "'Down you go' returning between scenes is a refrain. Repeat it steadily at the start to draw the listener into trance and it's a repetition induction."
-   }
-  ],
-  "scope": "passage",
   "needs_audio": false
  },
  {
@@ -2487,9 +2409,9 @@
     "text": "In the middle of a descent, 'down, down, down' gives one of the recurring words of depth a beat of its own. Epizeuxis for the back-to-back run itself. Deeper and deeper when depth words are spread across separate sentences with other words between."
    },
    {
-    "id": "repetition-induction",
+    "id": "mantra",
     "relation": "distinct",
-    "text": "In a repetition induction one phrase returns word for word through the opening. 'Deeper and deeper' can scatter words of descent through sentences that change every time."
+    "text": "A mantra comes back word for word in an unbroken run. 'Deeper and deeper' can scatter words of descent through sentences that change every time."
    }
   ],
   "scope": "passage",
@@ -3260,6 +3182,11 @@
     "id": "sentence-shortening",
     "relation": "distinct",
     "text": "A direct suggestion can be one complete command or statement naming the response. Shortening sentences takes a whole passage from full sentences down to fragments of one to three words."
+   },
+   {
+    "id": "super-suggestion",
+    "relation": "distinct",
+    "text": "'Your foot is stuck' names the response. 'Whatever I say about your feet comes true' names none, and leaves the listener waiting to hear what it will be."
    }
   ],
   "scope": "wording",
@@ -5192,6 +5119,11 @@
     "id": "suggestion-sealing",
     "relation": "distinct",
     "text": "'Each success strengthens the next suggestion' links responses to one another. 'Take everything we practiced into tomorrow's lesson' carries the session's work beyond waking."
+   },
+   {
+    "id": "super-suggestion",
+    "relation": "distinct",
+    "text": "Compounding builds step by step, as in 'each one you accept makes the next one stronger'. A super suggestion claims it all at once: everything from here on simply works."
    }
   ],
   "scope": "wording",
@@ -5310,6 +5242,45 @@
   "needs_audio": false
  },
  {
+  "id": "super-suggestion",
+  "kind": "unit",
+  "role": "unit",
+  "labelable": true,
+  "parent": "confirming-and-strengthening",
+  "label_parent": null,
+  "name": "Super suggestion",
+  "aliases": [],
+  "summary": "Tell the listener that the suggestions you give from here on will all take effect, usually as soon as you say them.",
+  "cues": [
+   "[both required] Cover suggestions still to come as a group, as in 'whatever I say' or 'everything I tell you about your hands', without naming a particular response",
+   "[both required] State that they will work, come true or be felt, usually at once"
+  ],
+  "boundaries": [
+   {
+    "id": "pre-agreement",
+    "relation": "both",
+    "text": "'Whatever I describe becomes real to you. Promise you'll go along with all of it.' The first sentence predicts that the words will work. The second asks for a blanket yes. Only super suggestion when the speaker states that later suggestions will work and asks for no promise. Only advance agreement when the speaker asks for a promise and makes no claim about the words taking effect."
+   },
+   {
+    "id": "universal-quantifier",
+    "relation": "both",
+    "text": "In 'everything I tell you comes true,' the word 'everything' covers all the suggestions to come. Only universal quantifier when the sweeping word covers something else, or covers later suggestions without saying they will work, as in 'you can consider every suggestion I give you'. Only super suggestion when the line has no such word, as in 'from now on, my words come true for you'."
+   },
+   {
+    "id": "direct-suggestion",
+    "relation": "distinct",
+    "text": "'Your foot is stuck' names the response. 'Whatever I say about your feet comes true' names none, and leaves the listener waiting to hear what it will be."
+   },
+   {
+    "id": "suggestion-compounding",
+    "relation": "distinct",
+    "text": "Compounding builds step by step, as in 'each one you accept makes the next one stronger'. A super suggestion claims it all at once: everything from here on simply works."
+   }
+  ],
+  "scope": "wording",
+  "needs_audio": false
+ },
+ {
   "id": "universal-quantifier",
   "kind": "unit",
   "role": "unit",
@@ -5348,6 +5319,11 @@
     "id": "stimulus-generalization",
     "relation": "both",
     "text": "'In every room' extends a familiar cue beyond its original setting without leaving any room out. Only extending a trigger names particular new forms without a sweeping word. Only a universal quantifier covers all of something without widening an existing cue."
+   },
+   {
+    "id": "super-suggestion",
+    "relation": "both",
+    "text": "In 'everything I tell you comes true,' the word 'everything' covers all the suggestions to come. Only universal quantifier when the sweeping word covers something else, or covers later suggestions without saying they will work, as in 'you can consider every suggestion I give you'. Only super suggestion when the line has no such word, as in 'from now on, my words come true for you'."
    },
    {
     "id": "truism",
@@ -7218,11 +7194,6 @@
     "text": "Cognitive overload asks you to track several clear tasks at once. The confusion technique gives you a single stream of sentences that sound grammatical but never quite make sense, then offers a short, clear instruction."
    },
    {
-    "id": "overload-induction",
-    "relation": "distinct",
-    "text": "The confusion technique tangles the meaning of the words, perhaps mixing up left and right. An overload induction gives instructions that are clear on their own but hard to follow all at once."
-   },
-   {
     "id": "rapid-induction",
     "relation": "distinct",
     "text": "A snap, a tug or an interrupted gesture can lead straight to 'sleep' in seconds. In the confusion technique the command follows a long stretch of puzzling language."
@@ -7645,14 +7616,14 @@
   ],
   "boundaries": [
    {
+    "id": "mantra",
+    "relation": "both",
+    "text": "One short line is repeated word for word through a long, uneventful stretch, until there is nothing new to wait for. Only monotony when the passage is long and even but the words keep changing. Only a mantra when one short phrase repeats without a long, uneventful passage around it."
+   },
+   {
     "id": "parallelism",
     "relation": "both",
     "text": "A long stretch of lines built on the same pattern can sound almost unchanging, even as a few words shift from breath to breath. Only monotony when the sameness comes from near-identical words rather than a repeated sentence shape; only parallelism when matching clauses carry new, changing content in a passage that is not flat."
-   },
-   {
-    "id": "repetition-induction",
-    "relation": "both",
-    "text": "One short line or loop is repeated word for word through a long, uneventful opening. Only monotony when the run is flat and same-shaped but the lines are not verbatim repeats; only repetition induction when a fixed phrase repeats as the way in while the passage around it brings new images or stakes."
    },
    {
     "id": "deepening-by-repetition",
@@ -9074,6 +9045,11 @@
     "text": "'Follow the ribbon to Thursday and drop in. The phone rings, and your voice comes out steady.' You travel a line to the day, then practice the response there. Only future pacing when the coming moment is pictured without a line. Only timeline work when the listener visits a day on the line and no cue brings back a response."
    },
    {
+    "id": "miracle-question",
+    "relation": "distinct",
+    "text": "'Tomorrow the phone rings, and your voice stays steady' supplies the response. 'The worry left while you slept. Tomorrow the phone rings. What tells you it's gone?' asks the listener to find the response."
+   },
+   {
     "id": "stimulus-generalization",
     "relation": "distinct",
     "text": "Future pacing walks through an imagined occasion as it happens. Extending a trigger states that a cue can bring the same response in a new setting or form."
@@ -10417,14 +10393,14 @@
     "text": "Five or more repetitions of 'my right arm is heavy' turn one line of the body exercise into a mantra. Only autogenic phrases when the formulae move from body part to body part with a few repetitions each rather than one phrase looped; only mantra when the repeated fixed phrase is anything other than a first-person body-state formula (heavy, warm, calm heartbeat, easy breathing, cool forehead)."
    },
    {
+    "id": "boredom-monotony",
+    "relation": "both",
+    "text": "One short line is repeated word for word through a long, uneventful stretch, until there is nothing new to wait for. Only monotony when the passage is long and even but the words keep changing. Only a mantra when one short phrase repeats without a long, uneventful passage around it."
+   },
+   {
     "id": "repeat-after-me",
     "relation": "both",
     "text": "The listener is told to say a supplied line themselves and keep saying it over and over ('say it with me... again'). Only mantra when the voice alone chants the phrase; only repeat after me when the listener says the supplied words once or a few times, not in a sustained block."
-   },
-   {
-    "id": "repetition-induction",
-    "relation": "both",
-    "text": "Begin the induction with 'soft and slow' and keep repeating those words until following the chant becomes the way into trance. Mark mantra for sustained chanting of a phrase or fixed set of lines. Add repetition induction when that chant is the way in. An opening built from a few cycles short of a chant gives repetition induction alone."
    },
    {
     "id": "trigger-word",
@@ -10435,6 +10411,11 @@
     "id": "anaphora",
     "relation": "distinct",
     "text": "With a mantra you can join in for the whole chant. Anaphora brings back just the opening words of each line."
+   },
+   {
+    "id": "deepening-by-repetition",
+    "relation": "distinct",
+    "text": "A mantra comes back word for word in an unbroken run. 'Deeper and deeper' can scatter words of descent through sentences that change every time."
    },
    {
     "id": "epistrophe",
@@ -14162,6 +14143,11 @@
     "text": "'Promise you'll do anything I ask on our date. Yes? Good. You're paying for both of us.' The speaker gets a blanket yes before adding a cost. Only low-ball when the earlier yes concerned a specific request whose terms change later. Only advance agreement when the speaker asks for or recalls a blanket yes without adding a new term."
    },
    {
+    "id": "super-suggestion",
+    "relation": "both",
+    "text": "'Whatever I describe becomes real to you. Promise you'll go along with all of it.' The first sentence predicts that the words will work. The second asks for a blanket yes. Only super suggestion when the speaker states that later suggestions will work and asks for no promise. Only advance agreement when the speaker asks for a promise and makes no claim about the words taking effect."
+   },
+   {
     "id": "agreement-harvest",
     "relation": "distinct",
     "text": "'Nod if you can hear me' asks for a yes about the present. 'Promise you'll do whatever I ask next' asks for agreement before you know the request."
@@ -15430,6 +15416,11 @@
     "text": "Something the listener brings is given a new meaning and then put to use ('that doubt is just your mind working, so let it carry you deeper'). Only reframing when the new meaning is given with no use in the process; only utilization when the behavior is accepted and used ('if you fidget, that's fine, use it') without being redescribed as something else."
    },
    {
+    "id": "agreement-frame",
+    "relation": "distinct",
+    "text": "'I respect that you're stubborn, and we can go slowly' leaves stubbornness as it was and adds a point. 'Stubborn is what gets you to the end of a marathon' is reframing, because the trait now means something new."
+   },
+   {
     "id": "disrupt-then-reframe",
     "relation": "distinct",
     "text": "Disrupt then reframe follows an oddly worded request, perhaps in unusual units, immediately with a comment like 'that's hardly anything.' Reframing gives an experience or trait a new meaning without an odd request first."
@@ -16190,6 +16181,11 @@
     "text": "'Imagine you're already at ease' invites the listener to suppose the change has happened. A few lines later, 'you're at ease' presents the same change as real. Only as-if frame when the supposition marker stays in the open to the end ('suppose', 'what would it be like if') and the listener is asked what they notice; only from imagining to doing when 'imagine' or 'picture yourself doing' an act slides into plain 'you are doing' with no outcome supposed as already true."
    },
    {
+    "id": "miracle-question",
+    "relation": "both",
+    "text": "'Suppose the stage fright left while you slept. You're in the wings and it isn't there. What tips you off?' The listener supposes a change has already happened and explores what follows. Only miracle question when the listener is asked just for the signs that it's gone. Only as-if frame when an outcome is supposed true with no problem that left overnight."
+   },
+   {
     "id": "rehearsal-imagery",
     "relation": "both",
     "text": "Imagining that the confidence is already there, the listener rehearses walking into the interview, greeting the panel and beginning to speak. Only as-if frame when an outcome is supposed true and explored with no task run through in sequence; only mental rehearsal when a real task is practiced step by step without supposing the outcome is already true."
@@ -16507,6 +16503,79 @@
   "needs_audio": false
  },
  {
+  "id": "desire-attribution",
+  "kind": "unit",
+  "role": "variant",
+  "labelable": true,
+  "parent": "mind-reading",
+  "label_parent": "mind-reading",
+  "name": "It's what you want",
+  "aliases": [
+   "own-desire attribution",
+   "you want this",
+   "deep down you want"
+  ],
+  "summary": "Tell the listener that the suggested response is something they already want.",
+  "cues": [
+   "Assert as fact that the listener wants the response being offered",
+   "Attribute the proposed wish to a hidden or previously unspoken part of the listener"
+  ],
+  "boundaries": [
+   {
+    "id": "choice-as-ownership",
+    "relation": "both",
+    "text": "'You chose the blindfold because you want to be surprised.' The speaker names a desire and points to the choice as evidence. Only 'you chose this' when the choice is cited and the conclusion left implied ('that tells you something'); only it's what you want when 'you want', 'deep down' or 'part of you wants' appears with no act of choosing cited."
+   },
+   {
+    "id": "craving-framing",
+    "relation": "both",
+    "text": "Listen for the claim about an existing desire inside 'Deep down, you've been craving another drop all day.' Mark craving for a compelling urge or need. Mark desire attribution for a wish stated as fact, including a present wish with no 'deep down' wording. Mark both when that wish is described as a craving."
+   },
+   {
+    "id": "credit-the-listener",
+    "relation": "both",
+    "text": "'Your idea to call me Sir, remember? It's what you've wanted all along.' The speaker supplies both the rule and a wish to follow it. Only attributing the idea to the listener claims authorship without desire. Only 'it's what you want' claims desire without authorship."
+   },
+   {
+    "id": "retroactive-framing",
+    "relation": "both",
+    "text": "Listen for 'always' in 'You've always wanted this.' The speaker claims to know what you want and how far back that wish goes. Only it's what you want when the wanting is asserted in the present with no backdating; only it was always so when a trait or response, not a wish, is said to have always been there ('you've always been this calm')."
+   },
+   {
+    "id": "self-perception-proof",
+    "relation": "both",
+    "text": "'You wore my collar here, so you must want to show it off.' The speaker names a wish and treats the listener's behavior as proof. Only it's what you want when the wish is simply asserted with no act cited as evidence; only your actions prove it when the act is used to prove a readiness or state rather than a want ('you spotted the change of key, so you've got a good ear')."
+   },
+   {
+    "id": "surrender-as-freedom",
+    "relation": "both",
+    "text": "Promise relief and claim to know who wants it. 'No decisions tonight. That's just the break you've been longing for.' Mark a wish attributed to the listener without a break from responsibility as desire alone. Presenting obedience as relief from deciding or planning gives surrender as freedom, even without the word 'relief'. Mark both when that relief is said to be wanted."
+   },
+   {
+    "id": "values-linking",
+    "relation": "both",
+    "text": "Appeal to a value while telling the listener what they want. 'You want to give her another turn because fairness matters to you.' Mark linking to values when an action serves something the listener prizes. Add desire attribution if the speaker also says the listener wants that action. A wish alone needs no appeal to values."
+   },
+   {
+    "id": "self-persuasion",
+    "relation": "distinct",
+    "text": "'It's what you want' states the listener's wish as a fact. Self-persuasion asks for the listener's own reasons and leaves a pause without supplying an answer."
+   },
+   {
+    "id": "source-amnesia",
+    "relation": "distinct",
+    "text": "Who wants it and whose idea was it? 'You've wanted this for weeks' claims to know your desire. 'You'll forget who suggested it' predicts a gap in recall."
+   },
+   {
+    "id": "symptom-utilization",
+    "relation": "distinct",
+    "text": "'You told me you love being watched' draws on something the listener supplied. 'What you really want is an audience' supplies a desire for them."
+   }
+  ],
+  "scope": "wording",
+  "needs_audio": false
+ },
+ {
   "id": "normalizing",
   "kind": "unit",
   "role": "unit",
@@ -16694,6 +16763,43 @@
     "id": "permissive-suggestion",
     "relation": "distinct",
     "text": "'You can let your hand rise' offers the response itself. 'When I tell your hand to rise, picture a balloon and let it go' explains how to take an offer that hasn't been made yet."
+   }
+  ],
+  "scope": "passage",
+  "needs_audio": false
+ },
+ {
+  "id": "miracle-question",
+  "kind": "unit",
+  "role": "unit",
+  "labelable": true,
+  "parent": "framing",
+  "label_parent": null,
+  "name": "Miracle question",
+  "aliases": [
+   "the miracle question",
+   "overnight miracle question"
+  ],
+  "summary": "Ask the listener to suppose their problem vanished overnight while they slept, then ask what they would first notice that showed it was gone.",
+  "cues": [
+   "[both required] Suppose a problem has gone away overnight while the listener slept",
+   "[both required] Ask what the listener, or someone who knows them, would notice afterward that shows it has gone"
+  ],
+  "boundaries": [
+   {
+    "id": "as-if-frame",
+    "relation": "both",
+    "text": "'Suppose the stage fright left while you slept. You're in the wings and it isn't there. What tips you off?' The listener supposes a change has already happened and explores what follows. Only miracle question when the listener is asked just for the signs that it's gone. Only as-if frame when an outcome is supposed true with no problem that left overnight."
+   },
+   {
+    "id": "future-pacing",
+    "relation": "distinct",
+    "text": "'Tomorrow the phone rings, and your voice stays steady' supplies the response. 'The worry left while you slept. Tomorrow the phone rings. What tells you it's gone?' asks the listener to find the response."
+   },
+   {
+    "id": "time-progression",
+    "relation": "distinct",
+    "text": "Future progression invites you to live a later moment as if you were there now. The miracle question asks how you'd recognize that a problem disappeared while you slept, and you can answer it without going there."
    }
   ],
   "scope": "passage",
@@ -18205,6 +18311,11 @@
     "text": "Stand in tomorrow's shoes and look back on a change you've made for future progression. Future pacing lets you practice what you'll do tomorrow when the cue arrives."
    },
    {
+    "id": "miracle-question",
+    "relation": "distinct",
+    "text": "Future progression invites you to live a later moment as if you were there now. The miracle question asks how you'd recognize that a problem disappeared while you slept, and you can answer it without going there."
+   },
+   {
     "id": "presupposed-completion",
     "relation": "distinct",
     "text": "Future progression moves you to a later date and asks you to look back from there. Already-happened framing reports the change as complete without moving you forward in time."
@@ -18922,79 +19033,6 @@
     "id": "symptom-utilization",
     "relation": "distinct",
     "text": "'Give her a turn because fairness matters to you' appeals to a value. 'You called it a balancing act. Find that balance now' borrows the listener's words."
-   }
-  ],
-  "scope": "wording",
-  "needs_audio": false
- },
- {
-  "id": "desire-attribution",
-  "kind": "unit",
-  "role": "unit",
-  "labelable": true,
-  "parent": "identity-belief",
-  "label_parent": null,
-  "name": "It's what you want",
-  "aliases": [
-   "own-desire attribution",
-   "you want this",
-   "deep down you want"
-  ],
-  "summary": "Tell the listener that the suggested response is something they already want.",
-  "cues": [
-   "Assert as fact that the listener wants the response being offered",
-   "Attribute the proposed wish to a hidden or previously unspoken part of the listener"
-  ],
-  "boundaries": [
-   {
-    "id": "choice-as-ownership",
-    "relation": "both",
-    "text": "'You chose the blindfold because you want to be surprised.' The speaker names a desire and points to the choice as evidence. Only 'you chose this' when the choice is cited and the conclusion left implied ('that tells you something'); only it's what you want when 'you want', 'deep down' or 'part of you wants' appears with no act of choosing cited."
-   },
-   {
-    "id": "craving-framing",
-    "relation": "both",
-    "text": "Listen for the claim about an existing desire inside 'Deep down, you've been craving another drop all day.' Mark craving for a compelling urge or need. Mark desire attribution for a wish stated as fact, including a present wish with no 'deep down' wording. Mark both when that wish is described as a craving."
-   },
-   {
-    "id": "credit-the-listener",
-    "relation": "both",
-    "text": "'Your idea to call me Sir, remember? It's what you've wanted all along.' The speaker supplies both the rule and a wish to follow it. Only attributing the idea to the listener claims authorship without desire. Only 'it's what you want' claims desire without authorship."
-   },
-   {
-    "id": "retroactive-framing",
-    "relation": "both",
-    "text": "Listen for 'always' in 'You've always wanted this.' The speaker claims to know what you want and how far back that wish goes. Only it's what you want when the wanting is asserted in the present with no backdating; only it was always so when a trait or response, not a wish, is said to have always been there ('you've always been this calm')."
-   },
-   {
-    "id": "self-perception-proof",
-    "relation": "both",
-    "text": "'You wore my collar here, so you must want to show it off.' The speaker names a wish and treats the listener's behavior as proof. Only it's what you want when the wish is simply asserted with no act cited as evidence; only your actions prove it when the act is used to prove a readiness or state rather than a want ('you spotted the change of key, so you've got a good ear')."
-   },
-   {
-    "id": "surrender-as-freedom",
-    "relation": "both",
-    "text": "Promise relief and claim to know who wants it. 'No decisions tonight. That's just the break you've been longing for.' Mark a wish attributed to the listener without a break from responsibility as desire alone. Presenting obedience as relief from deciding or planning gives surrender as freedom, even without the word 'relief'. Mark both when that relief is said to be wanted."
-   },
-   {
-    "id": "values-linking",
-    "relation": "both",
-    "text": "Appeal to a value while telling the listener what they want. 'You want to give her another turn because fairness matters to you.' Mark linking to values when an action serves something the listener prizes. Add desire attribution if the speaker also says the listener wants that action. A wish alone needs no appeal to values."
-   },
-   {
-    "id": "self-persuasion",
-    "relation": "distinct",
-    "text": "'It's what you want' states the listener's wish as a fact. Self-persuasion asks for the listener's own reasons and leaves a pause without supplying an answer."
-   },
-   {
-    "id": "source-amnesia",
-    "relation": "distinct",
-    "text": "Who wants it and whose idea was it? 'You've wanted this for weeks' claims to know your desire. 'You'll forget who suggested it' predicts a gap in recall."
-   },
-   {
-    "id": "symptom-utilization",
-    "relation": "distinct",
-    "text": "'You told me you love being watched' draws on something the listener supplied. 'What you really want is an audience' supplies a desire for them."
    }
   ],
   "scope": "wording",
@@ -19808,6 +19846,11 @@
     "text": "Answer the worry before it's voiced. 'You might think hearing every word means you failed. Plenty of people hear the whole session in trance.' Only myth correction addresses a general belief without voicing a worry. Only preempting objections answers a personal concern without challenging a myth."
    },
    {
+    "id": "agreement-frame",
+    "relation": "distinct",
+    "text": "Who brought up the objection? 'You might think you're too busy, and this takes four minutes' guesses at one and answers it. 'You said you're too busy. I respect that, and this takes four minutes' affirms one the listener voiced."
+   },
+   {
     "id": "devils-advocate",
     "relation": "distinct",
     "text": "Look at who answers. 'You may think you're too busy, but this takes four minutes' settles the objection. A devil's advocate says 'You're far too busy' and leaves the reply to the listener."
@@ -19989,6 +20032,43 @@
    }
   ],
   "scope": "passage",
+  "needs_audio": false
+ },
+ {
+  "id": "agreement-frame",
+  "kind": "unit",
+  "role": "unit",
+  "labelable": true,
+  "parent": "resistance",
+  "label_parent": null,
+  "name": "Agreement frame",
+  "aliases": [
+   "agreement framing",
+   "NLP agreement frame"
+  ],
+  "summary": "Answer an objection by agreeing with, respecting or appreciating something in it, then add your own point with 'and' instead of 'but'.",
+  "cues": [
+   "[both required] Agree with, respect or appreciate something in a doubt, objection or differing view the listener has expressed",
+   "[both required] Add the speaker's own point or invitation with 'and', with no 'but' or 'however' taking the agreement back"
+  ],
+  "boundaries": [
+   {
+    "id": "objection-preemption",
+    "relation": "distinct",
+    "text": "Who brought up the objection? 'You might think you're too busy, and this takes four minutes' guesses at one and answers it. 'You said you're too busy. I respect that, and this takes four minutes' affirms one the listener voiced."
+   },
+   {
+    "id": "pacing-and-leading",
+    "relation": "distinct",
+    "text": "Pacing and leading starts from facts the listener can check, as in 'You're sitting down, you hear me, and your hands relax.' An agreement frame starts from an opinion or doubt they've voiced, meets it with agreement, respect or appreciation, and adds the speaker's point with 'and'."
+   },
+   {
+    "id": "reframing",
+    "relation": "distinct",
+    "text": "'I respect that you're stubborn, and we can go slowly' leaves stubbornness as it was and adds a point. 'Stubborn is what gets you to the end of a marathon' is reframing, because the trait now means something new."
+   }
+  ],
+  "scope": "wording",
   "needs_audio": false
  },
  {
@@ -20722,11 +20802,6 @@
     "id": "recap-structure",
     "relation": "distinct",
     "text": "A recap gathers earlier suggestions into one passage near the end. A refrain brings back the same line word for word at intervals."
-   },
-   {
-    "id": "repetition-induction",
-    "relation": "distinct",
-    "text": "'Down you go' returning between scenes is a refrain. Repeat it steadily at the start to draw the listener into trance and it's a repetition induction."
    },
    {
     "id": "repetition-of-suggestion",
@@ -22970,11 +23045,6 @@
   ],
   "boundaries": [
    {
-    "id": "repetition-induction",
-    "relation": "both",
-    "text": "A short set of opening lines leads the listener into trance, then circles straight back to the beginning to start again. A direction to play on repeat can stand in for an audible join. The lines repeat in a fixed order. Only loop when the repeating block is a longer passage of varied suggestions whose end rejoins its start; only repetition induction when one phrase or a short set of lines is said over and over in an opening passage and the script then moves on, with no end-to-start join."
-   },
-   {
     "id": "refrain",
     "relation": "distinct",
     "text": "A loop sends a whole passage back to its beginning. A refrain brings a line back between passages that keep changing."
@@ -24209,11 +24279,6 @@
     "id": "counting-induction",
     "relation": "distinct",
     "text": "In the Betty Erickson 5-4-3-2-1 you name fewer sights, sounds and sensations each round. A counting induction puts suggestions of depth between spoken numbers and marks the last number as the point of arrival."
-   },
-   {
-    "id": "overload-induction",
-    "relation": "distinct",
-    "text": "The Betty Erickson 5-4-3-2-1 takes one sense at a time and asks for fewer items each round. An overload induction piles up simultaneous tasks until the listener lets go of tracking them."
    }
   ],
   "scope": "passage",
@@ -24381,6 +24446,11 @@
    "[both required] Continue in the same rhythm with a suggested change as if it were one more observation"
   ],
   "boundaries": [
+   {
+    "id": "agreement-frame",
+    "relation": "distinct",
+    "text": "Pacing and leading starts from facts the listener can check, as in 'You're sitting down, you hear me, and your hands relax.' An agreement frame starts from an opinion or doubt they've voiced, meets it with agreement, respect or appreciation, and adds the speaker's point with 'and'."
+   },
    {
     "id": "slow-pacing",
     "relation": "distinct",

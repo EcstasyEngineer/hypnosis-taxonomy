@@ -65,8 +65,6 @@ Give the listener a first focus for hypnosis, such as a sound, a sensation or a 
   - Cues: Count toward a number identified as entry into trance. Include the announcement and the count through that beat; Count breaths or beats into hypnosis, even if entry is stated only on the last one
 - `visualization-induction` (unit) [needs: the surrounding passage] **Visualization induction** - Lead the listener into an imagined scene and let absorption in the scene serve as the trance.
   - Cues: [both required] Enter a place in imagination as the opening exercise; [both required] The sights, sounds or textures of the place displace the real surroundings. Stop when the scene takes over
-- `overload-induction` (unit) [needs: the surrounding passage] **Overload induction** - Open by giving the listener more things to track than they can hold, then tell them to drop everything and follow your voice.
-  - Cues: [both required] Stack simultaneous tasks as the way into trance; [both required] Drop the whole set in favor of one simple instruction
 - `rapid-induction` (unit) **Rapid induction** - Interrupt a familiar action and use the surprise to introduce a brief suggestion of trance.
   - Cues: Interrupt an opening count or gesture with an immediate 'sleep' or 'drop'; A sudden snap, pull or startle launches a one-beat command into trance
 - `handshake-induction` (variant, variant of `rapid-induction`) **Handshake induction** - Start a handshake, break it off partway, and suggest trance while the listener's hand hangs with no next step.
@@ -79,8 +77,6 @@ Give the listener a first focus for hypnosis, such as a sound, a sensation or a 
   - Cues: 'you're there again' followed by a return to trance; Recall a particular trance through its sensations and bring that feeling back now; Relive being lost in music, a story or another activity as the way in
 - `pretend-induction` (unit) **Pretend induction** - Ask the listener to act out being hypnotized, and keep the act going in the hope that it starts to feel real.
   - Cues: Ask for a performance of being hypnotized and have the listener keep it up; Invite pretending a trance response while trying it out
-- `repetition-induction` (unit) [needs: the surrounding passage] **Repetition induction** - Start hypnosis by repeating a short phrase or sequence of lines in an even rhythm.
-  - Cues: Start hypnosis with one short phrase repeated verbatim at least four times in a row; Cycle a short fixed set of lines in the same order and rhythm as the opening exercise. Quote the continuous run and any direction to repeat it
 - `ideomotor-induction` (unit) **Ideomotor induction** - Suggest a small movement that feels as if it happens by itself, and use that movement as the way into trance.
   - Cues: [both required] Watch for movement without deliberate effort; [both required] Tie its progress to entering trance or losing awareness of everything else
 - `arm-levitation` (variant, variant of `ideomotor-induction`) **Arm levitation** - Suggest that one hand grows light and lifts by itself, and tie its rise, or its touching the face, to going deeper.
@@ -290,6 +286,8 @@ Follow a suggestion up: mark a response as it happens, ask the listener to test 
   - Cues: [both required] Ask for a check or comparison of a suggested effect; [both required] Offer the result as evidence that the listener responded
 - `post-session-proof` (variant, variant of `convincer`) [needs: the surrounding passage] **After-the-fact proof** - After waking, invite the listener to check for a sign of a response, like a drawing they made or a difference in how long the session felt.
   - Cues: After waking compare a remembered impression with present evidence of a response; Point to a physical trace of what happened under hypnosis as proof once awake
+- `super-suggestion` (unit) **Super suggestion** - Tell the listener that the suggestions you give from here on will all take effect, usually as soon as you say them.
+  - Cues: [both required] Cover suggestions still to come as a group, as in 'whatever I say' or 'everything I tell you about your hands', without naming a particular response; [both required] State that they will work, come true or be felt, usually at once
 - `universal-quantifier` (unit) **Universal quantifier** - Use all, every, always, never or nothing so the statement covers every case without exception.
   - Cues: 'All', 'each', 'every', 'nothing' or similar covers a whole set without exceptions, even a pair like 'each hand'. Skip a plain total of named things, such as 'when all these parts are dry' or 'both of us'; 'Always', 'never', 'whenever' or equivalent covers every occasion or rules all out
 - `modal-operator` (unit) **Modal operator** - Choose can, may, will, must or can't to set whether the response is possible, permitted, certain or required.
@@ -813,6 +811,8 @@ Shape what the listener expects to happen and what they take it to mean.
   - Cues: Tell the listener something about their character or life, presented as particular to them, that would fit almost anyone; Leave the detail for the listener to fill in, as with 'you know the one' or a pair of opposite traits
 - `cold-reading` (variant, variant of `mind-reading`) [needs: the surrounding passage] **Cold reading** - Offer a likely guess about someone you barely know, watch how they react, and refine it until it sounds like knowledge.
   - Cues: [both required] Offer a guess about the listener's life, character or wishes, as a statement or a question that sounds like one; [both required] Use their answer or visible reaction to narrow, swap or build on that guess, and give the result back as insight
+- `desire-attribution` (variant, variant of `mind-reading`) **It's what you want** - Tell the listener that the suggested response is something they already want.
+  - Cues: Assert as fact that the listener wants the response being offered; Attribute the proposed wish to a hidden or previously unspoken part of the listener
 - `normalizing` (unit) **Normalizing** - Describe the response as ordinary, natural and expected.
   - Cues: Call a response normal, common or expected, including a range declared ordinary; Reassure by saying the same difficulty happens to plenty of people
 - `trance-as-everyday` (variant, variant of `normalizing`) **Everyday trance** - Liken trance to familiar moments of absorption, like being lost in a book.
@@ -821,6 +821,8 @@ Shape what the listener expects to happen and what they take it to mean.
   - Cues: [both required] Ask about the results of doing one particular thing and of not doing it; [both required] For each side, ask what would happen and also what wouldn't, in those words or plain ones. 'What would happen if you did?' alone falls short
 - `response-coaching` (unit) [needs: the surrounding passage] **Teaching how to respond** - Before giving a suggestion, tell the listener what to do with it when it comes, such as picturing it and letting the response arrive.
   - Cues: Tell the listener how to carry out a suggestion that hasn't been given yet: what to picture, what to do or what to leave alone; Word the advice as a plan for what comes next, as in 'when I say your hand is light, don't lift it and don't hold it down'
+- `miracle-question` (unit) [needs: the surrounding passage] **Miracle question** - Ask the listener to suppose their problem vanished overnight while they slept, then ask what they would first notice that showed it was gone.
+  - Cues: [both required] Suppose a problem has gone away overnight while the listener slept; [both required] Ask what the listener, or someone who knows them, would notice afterward that shows it has gone
 
 ## Suggested phenomena (`suggested-phenomena`)
 
@@ -937,8 +939,6 @@ Suggest a way for the listener to describe themselves, take on a role or see the
   - Cues: Move the speaker's words into the listener's thinking voice; Have the listener's own thoughts take on the sound or rhythm of the speaker
 - `values-linking` (unit) **Linking to values** - Connect the suggestion to something the listener already values, so accepting it expresses who they are.
   - Cues: [both required] Name an existing value or source of pride; [both required] Connect a particular action to serving that value
-- `desire-attribution` (unit) **It's what you want** - Tell the listener that the suggested response is something they already want.
-  - Cues: Assert as fact that the listener wants the response being offered; Attribute the proposed wish to a hidden or previously unspoken part of the listener
 - `ownership-language` (unit) **Ownership language** - Use possessive words to present the listener or some part of them as belonging to the speaker.
   - Cues: Claim the listener, their attention or a body part as belonging to the speaker; Treat the listener as a possession through a possessive role and control over it. Ordinary endearments alone fall short
 - `depersonalization-language` (unit) **Object language** - Describe the listener as an object, animal or machine instead of a person.
@@ -984,6 +984,8 @@ Meet a doubt or an urge to hold out: answer it, turn it into play, give it a pla
   - Cues: [both required] Name or point to something the listener has been trying to stop, prevent or get rid of; [both required] Ask them to do that same thing on purpose, as in 'stay awake one more minute' or 'try to blush'
 - `symptom-scheduling` (variant, variant of `symptom-prescription`) [needs: the surrounding passage] **Symptom scheduling** - Ask the listener to do an unwanted habit on purpose, at a set time, for a set length or in a set place.
   - Cues: [both required] Ask the listener to do, on purpose, something they already do and want to do less; [both required] Give it limits: a set time, a set length or a set place
+- `agreement-frame` (unit) **Agreement frame** - Answer an objection by agreeing with, respecting or appreciating something in it, then add your own point with 'and' instead of 'but'.
+  - Cues: [both required] Agree with, respect or appreciate something in a doubt, objection or differing view the listener has expressed; [both required] Add the speaker's own point or invitation with 'and', with no 'but' or 'however' taking the agreement back
 
 ## Motivation and emotion (`motivation-emotion`)
 

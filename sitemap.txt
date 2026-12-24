@@ -24,7 +24,6 @@ https://ecstasyengineer.github.io/hypnosis-taxonomy/e/body-scan.html
 https://ecstasyengineer.github.io/hypnosis-taxonomy/e/breath-induction.html
 https://ecstasyengineer.github.io/hypnosis-taxonomy/e/counting-induction.html
 https://ecstasyengineer.github.io/hypnosis-taxonomy/e/visualization-induction.html
-https://ecstasyengineer.github.io/hypnosis-taxonomy/e/overload-induction.html
 https://ecstasyengineer.github.io/hypnosis-taxonomy/e/rapid-induction.html
 https://ecstasyengineer.github.io/hypnosis-taxonomy/e/handshake-induction.html
 https://ecstasyengineer.github.io/hypnosis-taxonomy/e/hand-drop-induction.html
@@ -32,7 +31,6 @@ https://ecstasyengineer.github.io/hypnosis-taxonomy/e/arm-pull-induction.html
 https://ecstasyengineer.github.io/hypnosis-taxonomy/e/conversational-induction.html
 https://ecstasyengineer.github.io/hypnosis-taxonomy/e/revivification-induction.html
 https://ecstasyengineer.github.io/hypnosis-taxonomy/e/pretend-induction.html
-https://ecstasyengineer.github.io/hypnosis-taxonomy/e/repetition-induction.html
 https://ecstasyengineer.github.io/hypnosis-taxonomy/e/ideomotor-induction.html
 https://ecstasyengineer.github.io/hypnosis-taxonomy/e/arm-levitation.html
 https://ecstasyengineer.github.io/hypnosis-taxonomy/e/magnetic-hands.html
@@ -122,6 +120,7 @@ https://ecstasyengineer.github.io/hypnosis-taxonomy/e/first-person-scripting.htm
 https://ecstasyengineer.github.io/hypnosis-taxonomy/e/affirmation.html
 https://ecstasyengineer.github.io/hypnosis-taxonomy/e/breathe-in-breathe-out.html
 https://ecstasyengineer.github.io/hypnosis-taxonomy/e/convincer.html
+https://ecstasyengineer.github.io/hypnosis-taxonomy/e/super-suggestion.html
 https://ecstasyengineer.github.io/hypnosis-taxonomy/e/post-session-proof.html
 https://ecstasyengineer.github.io/hypnosis-taxonomy/e/cause-effect-claim.html
 https://ecstasyengineer.github.io/hypnosis-taxonomy/e/complex-equivalence.html
@@ -383,7 +382,9 @@ https://ecstasyengineer.github.io/hypnosis-taxonomy/e/cold-reading.html
 https://ecstasyengineer.github.io/hypnosis-taxonomy/e/normalizing.html
 https://ecstasyengineer.github.io/hypnosis-taxonomy/e/cartesian-questions.html
 https://ecstasyengineer.github.io/hypnosis-taxonomy/e/response-coaching.html
+https://ecstasyengineer.github.io/hypnosis-taxonomy/e/miracle-question.html
 https://ecstasyengineer.github.io/hypnosis-taxonomy/e/trance-as-everyday.html
+https://ecstasyengineer.github.io/hypnosis-taxonomy/e/desire-attribution.html
 https://ecstasyengineer.github.io/hypnosis-taxonomy/e/suggested-phenomena.html
 https://ecstasyengineer.github.io/hypnosis-taxonomy/e/motor-suggestions.html
 https://ecstasyengineer.github.io/hypnosis-taxonomy/e/suggested-movement.html
@@ -439,7 +440,6 @@ https://ecstasyengineer.github.io/hypnosis-taxonomy/e/role-assignment.html
 https://ecstasyengineer.github.io/hypnosis-taxonomy/e/old-self-new-self.html
 https://ecstasyengineer.github.io/hypnosis-taxonomy/e/inner-voice.html
 https://ecstasyengineer.github.io/hypnosis-taxonomy/e/values-linking.html
-https://ecstasyengineer.github.io/hypnosis-taxonomy/e/desire-attribution.html
 https://ecstasyengineer.github.io/hypnosis-taxonomy/e/ownership-language.html
 https://ecstasyengineer.github.io/hypnosis-taxonomy/e/depersonalization-language.html
 https://ecstasyengineer.github.io/hypnosis-taxonomy/e/belief-installation.html
@@ -461,6 +461,7 @@ https://ecstasyengineer.github.io/hypnosis-taxonomy/e/objection-preemption.html
 https://ecstasyengineer.github.io/hypnosis-taxonomy/e/devils-advocate.html
 https://ecstasyengineer.github.io/hypnosis-taxonomy/e/prescribing-relapse.html
 https://ecstasyengineer.github.io/hypnosis-taxonomy/e/symptom-prescription.html
+https://ecstasyengineer.github.io/hypnosis-taxonomy/e/agreement-frame.html
 https://ecstasyengineer.github.io/hypnosis-taxonomy/e/symptom-scheduling.html
 https://ecstasyengineer.github.io/hypnosis-taxonomy/e/motivation-emotion.html
 https://ecstasyengineer.github.io/hypnosis-taxonomy/e/tease-and-denial.html
