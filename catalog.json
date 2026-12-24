@@ -628,38 +628,6 @@
   "needs_audio": false
  },
  {
-  "id": "confusion-induction",
-  "kind": "unit",
-  "role": "unit",
-  "labelable": true,
-  "parent": "induction",
-  "label_parent": null,
-  "name": "Confusion induction",
-  "aliases": [
-   "confusional induction",
-   "confusion technique induction"
-  ],
-  "summary": "Open with a tangle of words, then change pace and give one clear instruction.",
-  "cues": [
-   "[both required] Open with words switching meanings or reversing time or logic as the listener follows",
-   "[both required] Break off the puzzle with a simple direction into the exercise"
-  ],
-  "boundaries": [
-   {
-    "id": "overload-induction",
-    "relation": "distinct",
-    "text": "A confusion induction tangles the meaning of the words, perhaps mixing up left and right. An overload induction gives instructions that are clear on their own but hard to follow all at once."
-   },
-   {
-    "id": "rapid-induction",
-    "relation": "distinct",
-    "text": "A snap, a tug or an interrupted gesture can lead straight to 'sleep' in seconds. In a confusion induction the command follows a long stretch of puzzling language."
-   }
-  ],
-  "scope": "passage",
-  "needs_audio": false
- },
- {
   "id": "overload-induction",
   "kind": "unit",
   "role": "unit",
@@ -682,9 +650,9 @@
     "text": "The Betty Erickson 5-4-3-2-1 takes one sense at a time and asks for fewer items each round. An overload induction piles up simultaneous tasks until the listener lets go of tracking them."
    },
    {
-    "id": "confusion-induction",
+    "id": "confusion-technique",
     "relation": "distinct",
-    "text": "A confusion induction tangles the meaning of the words, perhaps mixing up left and right. An overload induction gives instructions that are clear on their own but hard to follow all at once."
+    "text": "The confusion technique tangles the meaning of the words, perhaps mixing up left and right. An overload induction gives instructions that are clear on their own but hard to follow all at once."
    }
   ],
   "scope": "passage",
@@ -720,9 +688,9 @@
     "text": "A rapid induction can use a sudden snap or word to startle just before inviting trance. Only rapid induction breaks an expected action without a sudden word or sound. Only surprise puts the jolt outside an induction."
    },
    {
-    "id": "confusion-induction",
+    "id": "confusion-technique",
     "relation": "distinct",
-    "text": "A snap, a tug or an interrupted gesture can lead straight to 'sleep' in seconds. In a confusion induction the command follows a long stretch of puzzling language."
+    "text": "A snap, a tug or an interrupted gesture can lead straight to 'sleep' in seconds. In the confusion technique the command follows a long stretch of puzzling language."
    },
    {
     "id": "elman-induction",
@@ -762,6 +730,11 @@
    "[both required] Draw attention to the released hand or fading contact on the way into trance"
   ],
   "boundaries": [
+   {
+    "id": "kinesthetic-ambiguity",
+    "relation": "both",
+    "text": "Shake hands, then let go so unevenly, with thumb and little finger brushing by turns, that they can't tell when you left, and leave the hand in the air. The greeting is broken off, and the touches puzzle it into staying. 'As it waits there, let your eyes close and drift into trance.' Only kinesthetic ambiguity when changing touches leave a borrowed hand in the air and its stillness leads into trance, with no greeting broken off. Only a handshake induction when the handshake is broken off with a clean release or a look into the palm."
+   },
    {
     "id": "arm-levitation",
     "relation": "distinct",
@@ -1073,6 +1046,11 @@
     "id": "heaviness-lightness",
     "relation": "distinct",
     "text": "Watch what floats. A hand rising off your knee by itself leads you into trance. Feeling weightless from head to toe gives you a way to tell how deep you're going."
+   },
+   {
+    "id": "kinesthetic-ambiguity",
+    "relation": "distinct",
+    "text": "In arm levitation a resting hand is told it's light and floats up. In kinesthetic ambiguity the hypnotist raises the hand, touches it in puzzling ways and lets go, and it stays where it is."
    },
    {
     "id": "magnetic-hands",
@@ -1409,7 +1387,18 @@
    "Stage directions or narration in which gesture, gaze, breath or touch alone brings on trance, with no spoken suggestion",
    "Demonstrate the wanted response, such as closing your own eyes, and wait for the listener to copy it in silence"
   ],
-  "boundaries": [],
+  "boundaries": [
+   {
+    "id": "kinesthetic-ambiguity",
+    "relation": "both",
+    "text": "Lift a hand without a word, touch it here and there, let go, and let its stillness bring on trance. The whole induction is silent, and the unreadable touches do the leading. Talking the listener down once the hand is hanging leaves only kinesthetic ambiguity. Silent gestures, gaze or breath without puzzling touches on a raised hand are only a nonverbal induction."
+   },
+   {
+    "id": "mesmeric-passes",
+    "relation": "both",
+    "text": "Silent passes that bring on trance do both jobs. The hands sweep down the body again and again, and no words are needed to lead the listener under. Speaking along with the sweeps leaves only mesmeric passes. Silent gestures, gaze or breath without repeated sweeps along the body are only a nonverbal induction."
+   }
+  ],
   "scope": "passage",
   "needs_audio": false
  },
@@ -1446,6 +1435,11 @@
     "id": "pre-agreement",
     "relation": "distinct",
     "text": "'Promise you'll do whatever I ask next' hides the terms of a request. A covert induction hides the start of hypnosis, perhaps in what sounds like ordinary conversation."
+   },
+   {
+    "id": "sleep-transfer",
+    "relation": "distinct",
+    "text": "A covert induction gives an awake listener another activity to follow, such as a sound check. Here the listener is asleep, and the voice openly tells them to keep sleeping and respond."
    }
   ],
   "scope": "passage",
@@ -1489,6 +1483,106 @@
     "id": "rapid-induction",
     "relation": "distinct",
     "text": "A rapid induction cuts an action short or startles, then drops in a command at that instant. The three-handshake method is brisk too, but it tells the listener what is coming and finishes every step."
+   }
+  ],
+  "scope": "passage",
+  "needs_audio": false
+ },
+ {
+  "id": "kinesthetic-ambiguity",
+  "kind": "unit",
+  "role": "unit",
+  "labelable": true,
+  "parent": "induction",
+  "label_parent": null,
+  "name": "Kinesthetic ambiguity",
+  "aliases": [
+   "kinesthetic ambiguity induction"
+  ],
+  "summary": "Hold the listener's hand up, touch it lightly here and there with no clear purpose, let go, and use the way it stays up to lead into trance.",
+  "cues": [
+   "[both required] Hold or support the listener's hand and touch it lightly in changing places, so they can't tell what the touches are asking for",
+   "[both required] Let go so the hand stays up without having been told to, and use its stillness as the way into trance"
+  ],
+  "boundaries": [
+   {
+    "id": "handshake-induction",
+    "relation": "both",
+    "text": "Shake hands, then let go so unevenly, with thumb and little finger brushing by turns, that they can't tell when you left, and leave the hand in the air. The greeting is broken off, and the touches puzzle it into staying. 'As it waits there, let your eyes close and drift into trance.' Only kinesthetic ambiguity when changing touches leave a borrowed hand in the air and its stillness leads into trance, with no greeting broken off. Only a handshake induction when the handshake is broken off with a clean release or a look into the palm."
+   },
+   {
+    "id": "nonverbal-induction",
+    "relation": "both",
+    "text": "Lift a hand without a word, touch it here and there, let go, and let its stillness bring on trance. The whole induction is silent, and the unreadable touches do the leading. Talking the listener down once the hand is hanging leaves only kinesthetic ambiguity. Silent gestures, gaze or breath without puzzling touches on a raised hand are only a nonverbal induction."
+   },
+   {
+    "id": "arm-catalepsy",
+    "relation": "distinct",
+    "text": "'Your arm is a steel bar' tells the arm to stiffen. In kinesthetic ambiguity nobody mentions stiffness beforehand. Light touches stop, and the hand is still in the air."
+   },
+   {
+    "id": "arm-levitation",
+    "relation": "distinct",
+    "text": "In arm levitation a resting hand is told it's light and floats up. In kinesthetic ambiguity the hypnotist raises the hand, touches it in puzzling ways and lets go, and it stays where it is."
+   }
+  ],
+  "scope": "passage",
+  "needs_audio": false
+ },
+ {
+  "id": "mesmeric-passes",
+  "kind": "unit",
+  "role": "unit",
+  "labelable": true,
+  "parent": "induction",
+  "label_parent": null,
+  "name": "Mesmeric passes",
+  "aliases": [
+   "magnetic passes",
+   "hypnotic passes",
+   "mesmeric pass"
+  ],
+  "summary": "Sweep your hands slowly down the listener's body, touching lightly or just above it, over and over, to bring on or deepen trance.",
+  "cues": [
+   "[both required] Hands, real or described, sweep slowly along the listener's body in repeated strokes, touching it or just above it",
+   "[both required] The repeated sweeps are used to bring on trance or take the listener deeper"
+  ],
+  "boundaries": [
+   {
+    "id": "nonverbal-induction",
+    "relation": "both",
+    "text": "Silent passes that bring on trance do both jobs. The hands sweep down the body again and again, and no words are needed to lead the listener under. Speaking along with the sweeps leaves only mesmeric passes. Silent gestures, gaze or breath without repeated sweeps along the body are only a nonverbal induction."
+   }
+  ],
+  "scope": "passage",
+  "needs_audio": false
+ },
+ {
+  "id": "sleep-transfer",
+  "kind": "unit",
+  "role": "unit",
+  "labelable": true,
+  "parent": "induction",
+  "label_parent": null,
+  "name": "Sleep-to-trance induction",
+  "aliases": [
+   "sleep transfer method"
+  ],
+  "summary": "By prior agreement, speak softly to a sleeping person and invite them to answer or follow you without waking.",
+  "cues": [
+   "[both required] Tell someone who is already in natural sleep to go on sleeping",
+   "[both required] Invite the sleeper to hear, answer or follow the voice without waking"
+  ],
+  "boundaries": [
+   {
+    "id": "covert-induction",
+    "relation": "distinct",
+    "text": "A covert induction gives an awake listener another activity to follow, such as a sound check. Here the listener is asleep, and the voice openly tells them to keep sleeping and respond."
+   },
+   {
+    "id": "sleep-ending",
+    "relation": "distinct",
+    "text": "'Stay asleep and lift one finger' speaks to someone already sleeping and asks for a response. 'Let my voice fade as you drift off' sends a listener in trance into sleep and asks for nothing more."
    }
   ],
   "scope": "passage",
@@ -1613,6 +1707,11 @@
     "id": "approach-deepener",
     "relation": "distinct",
     "text": "In an approach deepener you stay still as something draws near. In descent imagery you're the one moving, perhaps down a flight of stairs."
+   },
+   {
+    "id": "drop-down-through",
+    "relation": "distinct",
+    "text": "What changes on the way down? 'Each step takes you deeper' measures depth of trance. 'Sink through the worry and name what's beneath it. Now sink through that' uses the fall to find a new feeling, and trance may not come up at all."
    }
   ],
   "scope": "wording",
@@ -2548,6 +2647,11 @@
     "id": "self-paced-emergence",
     "relation": "distinct",
     "text": "A self-paced wake invites you to wake up when you're ready. Drift into sleep invites ordinary sleep without a wake instruction for the end of the session."
+   },
+   {
+    "id": "sleep-transfer",
+    "relation": "distinct",
+    "text": "'Stay asleep and lift one finger' speaks to someone already sleeping and asks for a response. 'Let my voice fade as you drift off' sends a listener in trance into sleep and asks for nothing more."
    }
   ],
   "scope": "passage",
@@ -3718,6 +3822,11 @@
     "text": "'That feels lighter, doesn't it?' invites agreement, and a follow-up like 'say yes if it does' asks for it aloud. Only tag question when the short ', isn't it?' or ', don't you?' stands alone; only asking for a yes when the instruction to answer ('say yes', 'nod for me') comes with no tag."
    },
    {
+    "id": "no-set",
+    "relation": "both",
+    "text": "'You're not in a hurry, are you? You don't trust me yet, do you? You're not going to sit still, are you? Then would you mind if I counted?' Each tag invites a friendly no, and together they lead to the request. Only tag question when a tag closes one statement with no run toward a request; only no set when the run uses full questions such as 'Is anyone timing us?'"
+   },
+   {
     "id": "ratification",
     "relation": "both",
     "text": "A confirming tag closes a statement about a response that just happened ('that felt good, didn't it?', 'there you go, yes?'). Only ratification when the confirmation is a statement ('that's right', 'good'); only tag question when the tag is attached to a claim about a response not yet shown ('you're beginning to relax, aren't you?')."
@@ -4634,6 +4743,11 @@
     "id": "failure-reframing",
     "relation": "both",
     "text": "One sentence leaves the response unnamed and declares every outcome right ('whatever you notice, or don't notice, is just right'). Only failure reframing when it says there is no wrong way without suggesting any response; only open-ended suggestion when something is suggested 'in your own way' or 'something will change' with no statement that failure is impossible."
+   },
+   {
+    "id": "ambiguous-function-task",
+    "relation": "distinct",
+    "text": "'You'll notice something new this week' promises a discovery and sets no job. 'Keep this peg in your pocket until Friday. I won't say why, and on Friday I'll ask what you made of it' names the job exactly and leaves its meaning open."
    },
    {
     "id": "covering-all-possibilities",
@@ -6518,6 +6632,11 @@
     "text": "Listen for what's put to work. 'Use that urge to argue to spot the flaw' recruits playful resistance. 'You said you love puzzles, so try this one' draws on a personal interest."
    },
    {
+    "id": "symptom-prescription",
+    "relation": "distinct",
+    "text": "Giving a busy mind the job of counting breaths uses the listener's own material for something new. Asking that mind to chatter as hard as it can prescribes the chatter itself."
+   },
+   {
     "id": "values-linking",
     "relation": "distinct",
     "text": "'Give her a turn because fairness matters to you' appeals to a value. 'You called it a balancing act. Find that balance now' borrows the listener's words."
@@ -6968,6 +7087,11 @@
     "text": "'You can't open those eyes. Try' sets a test. 'Bet you won't drop till three' lets you take the dare and drop early or wait for three."
    },
    {
+    "id": "no-set",
+    "relation": "distinct",
+    "text": "'I bet you can't smile before three' is a dare, and smiling proves the speaker wrong. At the end of a run of easy noes, 'Would you mind if I counted to three?' lets one more no give the go-ahead."
+   },
+   {
     "id": "permission-to-resist",
     "relation": "distinct",
     "text": "'Go ahead and fight that grin' invites a playful struggle. 'Bet you can't grin yet' gives a contrary player a way to prove the speaker wrong by producing the very grin they want."
@@ -7092,6 +7216,16 @@
     "id": "cognitive-overload",
     "relation": "distinct",
     "text": "Cognitive overload asks you to track several clear tasks at once. The confusion technique gives you a single stream of sentences that sound grammatical but never quite make sense, then offers a short, clear instruction."
+   },
+   {
+    "id": "overload-induction",
+    "relation": "distinct",
+    "text": "The confusion technique tangles the meaning of the words, perhaps mixing up left and right. An overload induction gives instructions that are clear on their own but hard to follow all at once."
+   },
+   {
+    "id": "rapid-induction",
+    "relation": "distinct",
+    "text": "A snap, a tug or an interrupted gesture can lead straight to 'sleep' in seconds. In the confusion technique the command follows a long stretch of puzzling language."
    }
   ],
   "scope": "wording",
@@ -7480,6 +7614,11 @@
     "id": "reverse-psychology",
     "relation": "distinct",
     "text": "Can you follow the instruction? 'Ignore this instruction' defeats itself. 'Stay awake' is perfectly possible, even if the hypnotist is hoping you'll drift off."
+   },
+   {
+    "id": "symptom-prescription",
+    "relation": "distinct",
+    "text": "'Try not to try' can't be obeyed without breaking it. 'Stay awake one more minute' can be followed exactly. The surprise is only that someone would ask a poor sleeper to do it."
    }
   ],
   "scope": "wording",
@@ -8167,6 +8306,11 @@
   ],
   "boundaries": [
    {
+    "id": "imaginary-screen",
+    "relation": "both",
+    "text": "'On the left half, the bill you haven't opened. On the right, you at the table with a pen. Shrink the left side until you can look from one to the other.' Two pictures are compared, and the listener adjusts one. Only the imaginary screen when there is one picture to adjust. Only split screen when two pictures sit side by side and the listener isn't asked to change how either looks or sounds."
+   },
+   {
     "id": "rehearsal-imagery",
     "relation": "distinct",
     "text": "A split screen keeps the missed note and a possible fingering in view together. Mental rehearsal takes the player through the whole passage with the new fingering."
@@ -8217,6 +8361,47 @@
   "needs_audio": false
  },
  {
+  "id": "imaginary-screen",
+  "kind": "unit",
+  "role": "variant",
+  "labelable": true,
+  "parent": "guided-imagery",
+  "label_parent": "guided-imagery",
+  "name": "Imaginary screen",
+  "aliases": [
+   "imaginary screen technique"
+  ],
+  "summary": "Have the listener put a memory or image on an imagined screen, then change how near, big, loud or clear it is.",
+  "cues": [
+   "[both required] Place a memory, worry or image on an imagined screen, such as a TV, a cinema or the sky",
+   "[both required] Have the listener change how that picture looks or sounds, such as its distance, size, volume or sharpness"
+  ],
+  "boundaries": [
+   {
+    "id": "split-screen",
+    "relation": "both",
+    "text": "'On the left half, the bill you haven't opened. On the right, you at the table with a pen. Shrink the left side until you can look from one to the other.' Two pictures are compared, and the listener adjusts one. Only the imaginary screen when there is one picture to adjust. Only split screen when two pictures sit side by side and the listener isn't asked to change how either looks or sounds."
+   },
+   {
+    "id": "watching-from-outside",
+    "relation": "both",
+    "text": "'There you are on the TV across the room, tripping on the step. Make the set smaller.' The listener watches themselves from outside and controls the picture. Only the imaginary screen when the picture is adjusted but the listener doesn't see themselves in it. Only watching from outside when they see themselves from across the room or above and adjust nothing on a screen."
+   },
+   {
+    "id": "control-device-imagery",
+    "relation": "distinct",
+    "text": "'Turn down the sound on that TV' changes a picture on the imaginary screen. 'Turn your worry down to three' uses dial imagery to set the feeling itself."
+   },
+   {
+    "id": "fast-phobia-cure",
+    "relation": "distinct",
+    "text": "An imaginary screen can stop once the picture has been moved, muted or resized. The fast phobia cure runs a feared scene to its safe ending, then has the listener step into it and rewind the whole thing."
+   }
+  ],
+  "scope": "passage",
+  "needs_audio": false
+ },
+ {
   "id": "metaphor",
   "kind": "unit",
   "role": "unit",
@@ -8251,6 +8436,11 @@
     "id": "narrative-transportation",
     "relation": "both",
     "text": "A sustained story with characters and events also mirrors the change wanted for the listener (a character who stops struggling and settles). Only metaphor when a short image or plotless story (a river going around a rock) stands for the change; only immersive story when a plot-rich, detailed story holds attention with no implied parallel to the listener's goal."
+   },
+   {
+    "id": "ambiguous-function-task",
+    "relation": "distinct",
+    "text": "A metaphor is a story or image built to match the listener's situation. An ambiguous function task is something they go and do, like carrying a clothes peg, with no match planned."
    },
    {
     "id": "analogy",
@@ -8460,6 +8650,11 @@
     "text": "An imagined dial, gauge or meter with settings is used to set trance depth ('turn the dial down to a two'). Only dial imagery when the imagined instrument sets some other inner quantity such as discomfort, chatter or confidence; only depth scale when depth is given a number or level ('you're at a six') with no imagined instrument."
    },
    {
+    "id": "sliding-anchor",
+    "relation": "both",
+    "text": "'There's a volume slider built into your forearm, and my finger is on it. Up toward your elbow, and the thrill gets louder.' The listener pictures a control and feels a real touch moving along it. Only sliding anchor when a real touch moves and nobody imagines a control; only dial imagery when the slider or dial is imagined and no touch moves along the body."
+   },
+   {
     "id": "anchoring-number",
     "relation": "distinct",
     "text": "Numeric anchoring offers a reference number before asking you to estimate an amount. Dial imagery invites you to turn an imaginary dial or move a switch or slider to change a feeling."
@@ -8468,6 +8663,16 @@
     "id": "compulsion-blowout",
     "relation": "distinct",
     "text": "Dial imagery gives the listener a control for a feeling and moves it to a chosen setting. A compulsion blowout changes the craved picture or sound itself and keeps pushing until it breaks."
+   },
+   {
+    "id": "imaginary-screen",
+    "relation": "distinct",
+    "text": "'Turn down the sound on that TV' changes a picture on the imaginary screen. 'Turn your worry down to three' uses dial imagery to set the feeling itself."
+   },
+   {
+    "id": "spinning-feelings",
+    "relation": "distinct",
+    "text": "'Picture a dial from zero to ten and turn the worry down from six to five' works an imagined control. 'Which way is the worry rolling in your chest? Now roll it the other way' has no control in it. The feeling itself moves."
    }
   ],
   "scope": "wording",
@@ -8741,6 +8946,11 @@
     "text": "'Say your promise aloud. Picture yourself signing it. As the ink dries, your training begins.' A spoken commitment gets a ceremony. A spoken or written promise alone needs no symbolic gesture. An imagined ritual alone can mark a change without asking the listener to make an actual pledge."
    },
    {
+    "id": "ambiguous-function-task",
+    "relation": "distinct",
+    "text": "In an imagined ritual the speaker says what the act stands for, as when closing a door means leaving a habit. With an ambiguous function task the listener really does the act, and nobody tells them what it means."
+   },
+   {
     "id": "borrowed-form",
     "relation": "distinct",
     "text": "Signing a vow in imagination can stand for a change. Borrowing the familiar wording of wedding vows can shape a whole passage, even without a ceremony."
@@ -8857,6 +9067,11 @@
     "id": "rehearsal-imagery",
     "relation": "both",
     "text": "Tomorrow the red light comes on and you take a steady breath. You lean toward the microphone, find the first name and introduce your guest. The light brings back the response, and you practice what to do next. Mark future pacing alone for a future event bringing back a response without task practice. Mark mental rehearsal alone for practicing steps without a cue bringing back a response. Mark both when the cue starts the practiced sequence. A date alone gives neither."
+   },
+   {
+    "id": "timeline-work",
+    "relation": "both",
+    "text": "'Follow the ribbon to Thursday and drop in. The phone rings, and your voice comes out steady.' You travel a line to the day, then practice the response there. Only future pacing when the coming moment is pictured without a line. Only timeline work when the listener visits a day on the line and no cue brings back a response."
    },
    {
     "id": "stimulus-generalization",
@@ -9281,6 +9496,11 @@
     "id": "mapping-across",
     "relation": "distinct",
     "text": "Mapping across copies the look or sound of one imagined thing onto another. A compulsion blowout works on one craved picture or sound and drives one of its own qualities to an absurd extreme."
+   },
+   {
+    "id": "spinning-feelings",
+    "relation": "distinct",
+    "text": "A compulsion blowout swells a craved picture or sound until it turns absurd or breaks. Spinning feelings works on a feeling in the body and changes how it turns, with no need to push it to breaking point."
    }
   ],
   "scope": "passage",
@@ -9325,6 +9545,44 @@
   "needs_audio": false
  },
  {
+  "id": "spinning-feelings",
+  "kind": "unit",
+  "role": "unit",
+  "labelable": true,
+  "parent": "imagery-story",
+  "label_parent": null,
+  "name": "Spinning feelings",
+  "aliases": [
+   "spin the feeling",
+   "NLP spin technique",
+   "spinning a feeling"
+  ],
+  "summary": "Ask where a feeling sits in the body and which way it seems to turn, then have the listener spin it faster, slower or the other way.",
+  "cues": [
+   "[both required] Ask the listener to notice which way a feeling in the body turns, rolls or circles",
+   "[both required] Have them change that motion by speeding it up, slowing it, stopping it or reversing it"
+  ],
+  "boundaries": [
+   {
+    "id": "compulsion-blowout",
+    "relation": "distinct",
+    "text": "A compulsion blowout swells a craved picture or sound until it turns absurd or breaks. Spinning feelings works on a feeling in the body and changes how it turns, with no need to push it to breaking point."
+   },
+   {
+    "id": "control-device-imagery",
+    "relation": "distinct",
+    "text": "'Picture a dial from zero to ten and turn the worry down from six to five' works an imagined control. 'Which way is the worry rolling in your chest? Now roll it the other way' has no control in it. The feeling itself moves."
+   },
+   {
+    "id": "sensation-relabeling",
+    "relation": "distinct",
+    "text": "'That flutter is excitement' leaves the flutter alone and changes what it means. 'Which way does the flutter turn? Now send it the other way' leaves the meaning alone and changes how it moves."
+   }
+  ],
+  "scope": "passage",
+  "needs_audio": false
+ },
+ {
   "id": "watching-from-outside",
   "kind": "unit",
   "role": "unit",
@@ -9357,9 +9615,24 @@
     "text": "'Picture your nerves as a knot of string. From up by the ceiling, watch yourself set it down.' The feeling gets a shape and you see yourself handling it. Only watching from outside when the listener's own viewpoint moves ('look down at that body', 'from above', 'see yourself'); only externalization when a worry or feeling is given a shape and set down, handed over or left behind with no change of vantage point."
    },
    {
+    "id": "imagery-rescripting",
+    "relation": "both",
+    "text": "'Stand at the back of the gym as you are today and see yourself at ten, picked last. Now walk over and pick that kid first.' You see yourself from outside, then change the scene. Only watching from outside when you look on and nothing in the scene changes. Only imagery rescripting when the event goes differently and you stay inside your own eyes."
+   },
+   {
+    "id": "imaginary-screen",
+    "relation": "both",
+    "text": "'There you are on the TV across the room, tripping on the step. Make the set smaller.' The listener watches themselves from outside and controls the picture. Only the imaginary screen when the picture is adjusted but the listener doesn't see themselves in it. Only watching from outside when they see themselves from across the room or above and adjust nothing on a screen."
+   },
+   {
     "id": "rehearsal-imagery",
     "relation": "both",
     "text": "The listener watches from outside as their future self walks to the front of the room and begins a speech. Only watching from outside when the self being watched is the one resting now ('look down at that body in the chair'); only mental rehearsal when the task is run through from inside, step by step in first-hand sensation ('your hand on the door, the breath you take')."
+   },
+   {
+    "id": "timeline-work",
+    "relation": "both",
+    "text": "'Rise above the road of your life, drift back to that party and see yourself by the punch bowl.' You move along the line and watch yourself from above. Only watching from outside when the listener sees themselves from an outside viewpoint and no line of time is laid out. Only timeline work when the listener travels the line without seeing themselves from outside."
    },
    {
     "id": "heaviness-lightness",
@@ -9652,6 +9925,42 @@
   "needs_audio": false
  },
  {
+  "id": "core-transformation",
+  "kind": "unit",
+  "role": "variant",
+  "labelable": true,
+  "parent": "positive-intention",
+  "label_parent": "positive-intention",
+  "name": "Core Transformation",
+  "aliases": [
+   "Core Transformation process"
+  ],
+  "summary": "Ask a part what it wants, then what it wants through having that, until it reaches a state like peace, and carry that state back through each answer to the problem.",
+  "cues": [
+   "[both required] Ask a part what it wants, have it imagine having that, and ask what it wants through having it, for at least two rounds toward a deep state",
+   "[both required] Bring the state it reached back through the earlier answers to the habit or situation it started from"
+  ],
+  "boundaries": [
+   {
+    "id": "drop-down-through",
+    "relation": "distinct",
+    "text": "'What feeling lies underneath that sadness?' has the listener drop through feelings. 'Once you have that comfort, what do you want through having it?' follows what a part wants."
+   },
+   {
+    "id": "parts-integration",
+    "relation": "distinct",
+    "text": "Parts integration puts two conflicting sides in two hands and merges them. Core Transformation follows one part's wishes to a deep state, then takes that state back through the same wishes. 'What would that give you?' can appear in both, so look for the joining hands or the trip back."
+   },
+   {
+    "id": "six-step-reframing",
+    "relation": "distinct",
+    "text": "Six-step reframing asks what a habit is for, then collects other ways to get it: 'Give me three ways to feel safe.' Core Transformation asks what the part wants through feeling safe, and brings the final state back to the habit."
+   }
+  ],
+  "scope": "passage",
+  "needs_audio": false
+ },
+ {
   "id": "body-dissociation",
   "kind": "unit",
   "role": "unit",
@@ -9938,6 +10247,11 @@
     "id": "series-structure",
     "relation": "distinct",
     "text": "'Listen every night this week' sets a schedule. 'Welcome to lesson two' tells you where this recording fits in a series."
+   },
+   {
+    "id": "symptom-scheduling",
+    "relation": "distinct",
+    "text": "Both put something on the calendar. Repeat listening sets times for a recording or skill the listener wants more of. Symptom scheduling sets a time for a habit they'd like to see less of."
    }
   ],
   "scope": "wording",
@@ -9993,6 +10307,11 @@
     "id": "internal-trigger",
     "relation": "distinct",
     "text": "'After lunch I'll put my phone away' is a plan you make around a routine. 'Whenever you feel like scrolling, your hand sets the phone down' makes an urge the signal for a response."
+   },
+   {
+    "id": "ordeal",
+    "relation": "distinct",
+    "text": "An if-then plan links a moment to something the listener wants to do more often. An ordeal links a habit they want to lose to a job they'd rather skip."
    }
   ],
   "scope": "wording",
@@ -10680,6 +10999,11 @@
     "id": "evaluative-conditioning",
     "relation": "distinct",
     "text": "Is the listener imagining the act itself? Lifting the cigarette and tasting wet ash is covert sensitization. Setting the word 'cigarette' beside stale air and cold coffee, over and over, is evaluative conditioning."
+   },
+   {
+    "id": "ordeal",
+    "relation": "distinct",
+    "text": "In covert sensitization the unpleasant part is imagined, like a foul taste as the hand goes up. In an ordeal the listener really gets up and does the job."
    }
   ],
   "scope": "passage",
@@ -11048,6 +11372,11 @@
     "text": "\"A full title earns a point. A plain 'yes' earns nothing\" rewards one answer over another. 'Forget my title and lose a point' takes back something already earned."
    },
    {
+    "id": "ordeal",
+    "relation": "distinct",
+    "text": "Response cost takes back a point or privilege the listener already has. An ordeal takes nothing away and adds a dull job."
+   },
+   {
     "id": "tease-and-denial",
     "relation": "distinct",
     "text": "'That slip costs you a point' takes back something earned. 'Almost there. Back off. Closer now. No, back off again' keeps bringing a pleasure close and pulling it away."
@@ -11098,6 +11427,48 @@
    }
   ],
   "scope": "wording",
+  "needs_audio": false
+ },
+ {
+  "id": "ordeal",
+  "kind": "unit",
+  "role": "variant",
+  "labelable": true,
+  "parent": "punishment",
+  "label_parent": "punishment",
+  "name": "Ordeal",
+  "aliases": [
+   "therapeutic ordeal",
+   "ordeal task"
+  ],
+  "summary": "Agree on a dull, harmless job the listener will do every time a small unwanted habit shows up, so that keeping the habit becomes more trouble than dropping it.",
+  "cues": [
+   "[both required] Set a dull, harmless job to be done each time a habit the listener wants to lose shows up",
+   "[both required] Present the job as something the listener has agreed to and can call off"
+  ],
+  "boundaries": [
+   {
+    "id": "covert-sensitization",
+    "relation": "distinct",
+    "text": "In covert sensitization the unpleasant part is imagined, like a foul taste as the hand goes up. In an ordeal the listener really gets up and does the job."
+   },
+   {
+    "id": "habit-cue",
+    "relation": "distinct",
+    "text": "An if-then plan links a moment to something the listener wants to do more often. An ordeal links a habit they want to lose to a job they'd rather skip."
+   },
+   {
+    "id": "obedience-task",
+    "relation": "distinct",
+    "text": "'Sort the socks tonight' is a task, due whatever happens. 'As we agreed, pair up ten socks each time you chew a pen, and call it off whenever you like' is an ordeal. No chewing, no socks."
+   },
+   {
+    "id": "response-cost",
+    "relation": "distinct",
+    "text": "Response cost takes back a point or privilege the listener already has. An ordeal takes nothing away and adds a dull job."
+   }
+  ],
+  "scope": "passage",
   "needs_audio": false
  },
  {
@@ -11620,6 +11991,37 @@
   "needs_audio": false
  },
  {
+  "id": "sliding-anchor",
+  "kind": "unit",
+  "role": "variant",
+  "labelable": true,
+  "parent": "anchoring",
+  "label_parent": "anchoring",
+  "name": "Sliding anchor",
+  "aliases": [
+   "sliding anchors"
+  ],
+  "summary": "Slide a touch along the arm as a feeling grows, so each spot stands for a strength, and the listener can try turning it up or down later.",
+  "cues": [
+   "Move a touch along a line on the body while a feeling builds, so that each position goes with a strength",
+   "Raise or lower a feeling by sliding a touch one way or the other, with its position setting how strong the feeling is"
+  ],
+  "boundaries": [
+   {
+    "id": "control-device-imagery",
+    "relation": "both",
+    "text": "'There's a volume slider built into your forearm, and my finger is on it. Up toward your elbow, and the thrill gets louder.' The listener pictures a control and feels a real touch moving along it. Only sliding anchor when a real touch moves and nobody imagines a control; only dial imagery when the slider or dial is imagined and no touch moves along the body."
+   },
+   {
+    "id": "physical-trigger",
+    "relation": "both",
+    "text": "'Whenever I slide my finger along your arm, your confidence follows it. A little at the wrist, more halfway up, strongest at the elbow.' The touch has a stated rule, and its position sets the strength. Only sliding anchor when the touch simply moves along as the feeling builds and no rule is stated; only physical trigger when the touch has one set effect and moving it along the body doesn't change how strong that is."
+   }
+  ],
+  "scope": "passage",
+  "needs_audio": false
+ },
+ {
   "id": "trigger-installation",
   "kind": "unit",
   "role": "unit",
@@ -11821,6 +12223,11 @@
     "id": "anchoring",
     "relation": "both",
     "text": "The listener presses thumb and finger together at the height of a feeling and hears that the same touch will call it back. Only anchoring when the cue is applied at the felt peak and no 'whenever you...' rule is stated, or when the cue is a word or sound rather than a touch; only physical trigger when the body cue is given as a when-then rule with no state being felt at that moment."
+   },
+   {
+    "id": "sliding-anchor",
+    "relation": "both",
+    "text": "'Whenever I slide my finger along your arm, your confidence follows it. A little at the wrist, more halfway up, strongest at the elbow.' The touch has a stated rule, and its position sets the strength. Only sliding anchor when the touch simply moves along as the feeling builds and no rule is stated; only physical trigger when the touch has one set effect and moving it along the body doesn't change how strong that is."
    }
   ],
   "scope": "wording",
@@ -12212,6 +12619,11 @@
    "[both required] Activate both at the same time"
   ],
   "boundaries": [
+   {
+    "id": "change-personal-history",
+    "relation": "both",
+    "text": "'Squeezing your left fist brings back the calm, and your right brings back the interview jitters. Squeeze both at once now, and go back through that interview with the calm there too.' Two cues meet inside a remembered event. Only collapsing anchors when two cues are set off together and no past event is gone through again. Only change personal history when a quality is carried back into an event without setting off the unwanted feeling on purpose alongside it."
+   },
    {
     "id": "counterconditioning",
     "relation": "both",
@@ -12754,6 +13166,40 @@
   "needs_audio": false
  },
  {
+  "id": "no-set",
+  "kind": "unit",
+  "role": "variant",
+  "labelable": true,
+  "parent": "yes-set",
+  "label_parent": "yes-set",
+  "name": "No set",
+  "aliases": [],
+  "summary": "Ask a run of questions where 'no' is the easy, friendly answer, then make a request in the same rhythm.",
+  "cues": [
+   "[both required] At least three questions in a row where 'no' is the expected answer and goes along with the speaker",
+   "[both required] Follow with a request or suggestion, either as one more question where 'no' means go ahead or as a plain invitation"
+  ],
+  "boundaries": [
+   {
+    "id": "tag-question",
+    "relation": "both",
+    "text": "'You're not in a hurry, are you? You don't trust me yet, do you? You're not going to sit still, are you? Then would you mind if I counted?' Each tag invites a friendly no, and together they lead to the request. Only tag question when a tag closes one statement with no run toward a request; only no set when the run uses full questions such as 'Is anyone timing us?'"
+   },
+   {
+    "id": "permission-to-resist",
+    "relation": "distinct",
+    "text": "'Go ahead, fight it' invites a struggle against a suggestion. 'Is anyone keeping score? Do you have to impress me? You won't make this easy, will you? Then would you mind if I tried?' lets the listener say no all the way and still go along."
+   },
+   {
+    "id": "reverse-set-bind",
+    "relation": "distinct",
+    "text": "'I bet you can't smile before three' is a dare, and smiling proves the speaker wrong. At the end of a run of easy noes, 'Would you mind if I counted to three?' lets one more no give the go-ahead."
+   }
+  ],
+  "scope": "passage",
+  "needs_audio": false
+ },
+ {
   "id": "foot-in-the-door",
   "kind": "unit",
   "role": "variant",
@@ -13188,9 +13634,19 @@
     "text": "With small physical tasks you make several easy movements on the spot. Task assignment sets one specific action with a purpose of its own, often for later or with a time or count."
    },
    {
+    "id": "ordeal",
+    "relation": "distinct",
+    "text": "'Sort the socks tonight' is a task, due whatever happens. 'As we agreed, pair up ten socks each time you chew a pen, and call it off whenever you like' is an ordeal. No chewing, no socks."
+   },
+   {
     "id": "public-commitment",
     "relation": "distinct",
     "text": "'Practice your drop after breakfast' assigns work. 'Say out loud that you'll practice after breakfast' asks for your word before you've done it."
+   },
+   {
+    "id": "symptom-scheduling",
+    "relation": "distinct",
+    "text": "Look at what is being assigned. 'Polish the buckle by noon' is task assignment, a job worth finishing. 'Grumble about the commute at six, for five minutes' is symptom scheduling, because the grumbling is what the listener wants less of."
    }
   ],
   "scope": "wording",
@@ -13253,6 +13709,42 @@
    }
   ],
   "scope": "wording",
+  "needs_audio": false
+ },
+ {
+  "id": "ambiguous-function-task",
+  "kind": "unit",
+  "role": "variant",
+  "labelable": true,
+  "parent": "obedience-task",
+  "label_parent": "obedience-task",
+  "name": "Ambiguous function task",
+  "aliases": [
+   "ambiguous function assignment"
+  ],
+  "summary": "Give the listener a harmless, slightly odd task without saying what it's for, then ask what they made of it.",
+  "cues": [
+   "[both required] Set a specific, slightly odd task while openly giving no reason for it, as in 'I won't tell you why'",
+   "[both required] Ask what the listener made of it, or say that you will, and leave the meaning to them"
+  ],
+  "boundaries": [
+   {
+    "id": "metaphor",
+    "relation": "distinct",
+    "text": "A metaphor is a story or image built to match the listener's situation. An ambiguous function task is something they go and do, like carrying a clothes peg, with no match planned."
+   },
+   {
+    "id": "open-ended-suggestion",
+    "relation": "distinct",
+    "text": "'You'll notice something new this week' promises a discovery and sets no job. 'Keep this peg in your pocket until Friday. I won't say why, and on Friday I'll ask what you made of it' names the job exactly and leaves its meaning open."
+   },
+   {
+    "id": "symbolic-ritual",
+    "relation": "distinct",
+    "text": "In an imagined ritual the speaker says what the act stands for, as when closing a door means leaving a habit. With an ambiguous function task the listener really does the act, and nobody tells them what it means."
+   }
+  ],
+  "scope": "passage",
   "needs_audio": false
  },
  {
@@ -13540,6 +14032,11 @@
    "Ask what makes an option worth pursuing or why a personal rating isn't lower, leaving the listener to supply the case"
   ],
   "boundaries": [
+   {
+    "id": "devils-advocate",
+    "relation": "both",
+    "text": "'Why sign up? You'd miss your Tuesday nap. What am I missing?' argues for staying put and also asks for the listener's own reasons. Only self-persuasion when the speaker asks for reasons without arguing against the change ('what makes this worth trying?'); only playing devil's advocate when the speaker argues for staying put and leaves room with just a pause."
+   },
    {
     "id": "suggestion-by-question",
     "relation": "both",
@@ -14730,6 +15227,11 @@
     "text": "Expectation setting predicts what you'll feel. Naming the technique explains what the speaker is doing, perhaps by pointing out a word they keep repeating on purpose."
    },
    {
+    "id": "prescribing-relapse",
+    "relation": "distinct",
+    "text": "Expectation setting previews what an exercise may feel like, as in 'your hands may tingle first.' Prescribing a relapse forecasts or assigns a step backward after some progress and says where it fits."
+   },
+   {
     "id": "seeding",
     "relation": "distinct",
     "text": "Expectation setting openly predicts what will happen. Seeding makes no prediction or request. An image or word slips into an aside and returns later in a suggestion."
@@ -14943,6 +15445,11 @@
     "text": "Gain-loss framing describes what you stand to keep or miss by acting. Reframing gives an experience a different meaning, as when a pause becomes a chance to listen."
    },
    {
+    "id": "prescribing-relapse",
+    "relation": "distinct",
+    "text": "'That bitten nail showed you what sets you off' is reframing: a new meaning for a slip that already happened. Prescribing a relapse names the slip in advance and plans for it."
+   },
+   {
     "id": "six-step-reframing",
     "relation": "distinct",
     "text": "Six-step reframing addresses a part, sets up a yes or no signal, asks its purpose, explores alternatives and checks for objections from other parts. Reframing offers a new meaning in a sentence or two."
@@ -15005,6 +15512,16 @@
     "id": "pleasure-pairing",
     "relation": "distinct",
     "text": "'That familiar flutter could be excitement' offers a new reading of a feeling. Repeating 'flutter' during several pleasant moments pairs the word with pleasure."
+   },
+   {
+    "id": "sensation-substitution",
+    "relation": "distinct",
+    "text": "'That sting is proof you were brave' leaves the sting alone and changes what it means. 'That sting is turning into warmth' asks for a different feeling in the same spot."
+   },
+   {
+    "id": "spinning-feelings",
+    "relation": "distinct",
+    "text": "'That flutter is excitement' leaves the flutter alone and changes what it means. 'Which way does the flutter turn? Now send it the other way' leaves the meaning alone and changes how it moves."
    }
   ],
   "scope": "wording",
@@ -15043,6 +15560,11 @@
     "id": "open-ended-suggestion",
     "relation": "both",
     "text": "One sentence leaves the response unnamed and declares every outcome right ('whatever you notice, or don't notice, is just right'). Only failure reframing when it says there is no wrong way without suggesting any response; only open-ended suggestion when something is suggested 'in your own way' or 'something will change' with no statement that failure is impossible."
+   },
+   {
+    "id": "prescribing-relapse",
+    "relation": "both",
+    "text": "'You'll miss one practice this week, and that miss is how you'll learn to start again' schedules a particular slip and counts it as progress. Only prescribing a relapse when a particular slip is predicted or assigned without being called a success. Only failure reframing when a miss counts as a success but nobody forecast it or asked for it."
    },
    {
     "id": "utilization",
@@ -16116,6 +16638,11 @@
     "text": "'Suppose you'd said yes. What do you notice?' stays inside one outcome. Cartesian questions also ask about saying no, and about what wouldn't happen either way."
    },
    {
+    "id": "devils-advocate",
+    "relation": "distinct",
+    "text": "Cartesian questions ask what would happen with and without the change and take no side. A devil's advocate openly takes the side of staying put."
+   },
+   {
     "id": "self-persuasion",
     "relation": "distinct",
     "text": "Self-persuasion asks for reasons in favor. Cartesian questions give both sides equal room, so the answers may argue against the change."
@@ -16354,6 +16881,11 @@
     "id": "freeze",
     "relation": "distinct",
     "text": "'Straight as steel' keeps an elbow from bending. 'Freeze right there' can catch the whole body in a pose, even with the elbow bent."
+   },
+   {
+    "id": "kinesthetic-ambiguity",
+    "relation": "distinct",
+    "text": "'Your arm is a steel bar' tells the arm to stiffen. In kinesthetic ambiguity nobody mentions stiffness beforehand. Light touches stop, and the hand is still in the air."
    },
    {
     "id": "physical-deepener",
@@ -16743,6 +17275,11 @@
   ],
   "boundaries": [
    {
+    "id": "sensation-substitution",
+    "relation": "both",
+    "text": "'The ache in your knee fades, and a slow warmth fills the place where it was.' The pain eases and another feeling moves in. Only suggested pain relief when the pain gets weaker or duller and nothing replaces it. Only sensation substitution when a new feeling takes over with no words about hurting less, or when the first feeling was an itch or a scratch and not a pain."
+   },
+   {
     "id": "suggested-anesthesia",
     "relation": "both",
     "text": "The words soften both ordinary touch and pain, as in 'the fabric feels faint and the ache eases'. Only suggested numbness when touch fades. Only suggested pain relief when the words address how much something hurts."
@@ -16771,6 +17308,11 @@
    "Have an established feeling jump a gap and settle in another body part"
   ],
   "boundaries": [
+   {
+    "id": "sensation-substitution",
+    "relation": "distinct",
+    "text": "Sensation transfer keeps the feeling and changes its place, as when warmth passes from palm to cheek. Sensation substitution keeps the place and changes the feeling, as when an itch turns cool."
+   },
    {
     "id": "suggested-anesthesia",
     "relation": "distinct",
@@ -16846,6 +17388,43 @@
     "id": "sensation-transfer",
     "relation": "distinct",
     "text": "Sensation transfer moves an existing feeling to one new spot, often by touch. A traveling sensation follows a path through at least three named body regions in order."
+   }
+  ],
+  "scope": "wording",
+  "needs_audio": false
+ },
+ {
+  "id": "sensation-substitution",
+  "kind": "unit",
+  "role": "variant",
+  "labelable": true,
+  "parent": "suggested-sensation",
+  "label_parent": "suggested-sensation",
+  "name": "Sensation substitution",
+  "aliases": [
+   "substitution of sensations",
+   "replacement of sensations"
+  ],
+  "summary": "Take a sensation that is already there and suggest a different, easier one in its place.",
+  "cues": [
+   "[both required] Point to a sensation the listener already has, such as an itch, a sting, an ache or a scratchy collar",
+   "[both required] Suggest a different kind of sensation taking its place, such as coolness, warmth, pressure or a hum"
+  ],
+  "boundaries": [
+   {
+    "id": "suggested-analgesia",
+    "relation": "both",
+    "text": "'The ache in your knee fades, and a slow warmth fills the place where it was.' The pain eases and another feeling moves in. Only suggested pain relief when the pain gets weaker or duller and nothing replaces it. Only sensation substitution when a new feeling takes over with no words about hurting less, or when the first feeling was an itch or a scratch and not a pain."
+   },
+   {
+    "id": "sensation-relabeling",
+    "relation": "distinct",
+    "text": "'That sting is proof you were brave' leaves the sting alone and changes what it means. 'That sting is turning into warmth' asks for a different feeling in the same spot."
+   },
+   {
+    "id": "sensation-transfer",
+    "relation": "distinct",
+    "text": "Sensation transfer keeps the feeling and changes its place, as when warmth passes from palm to cheek. Sensation substitution keeps the place and changes the feeling, as when an itch turns cool."
    }
   ],
   "scope": "wording",
@@ -17455,6 +18034,16 @@
     "text": "\"Follow that excitement back to another time you felt it. Now be the age you were then.\" The feeling finds the scene and the second invitation makes the listener younger. A feeling can lead to yesterday without a change of age. Naming an age to return to needs no feeling cue."
    },
    {
+    "id": "change-personal-history",
+    "relation": "both",
+    "text": "'You're nine again, at the spelling bee, and you have all the steadiness you've grown since.' The listener is nine and has something nine-year-old them lacked. Only age regression when the listener becomes younger and brings nothing new. Only change personal history when they go back to an event with a missing quality and no younger age is suggested."
+   },
+   {
+    "id": "imagery-rescripting",
+    "relation": "both",
+    "text": "'You're seven again, alone at the lunch table. This time a big kid sits down and shares his fries.' You're younger, and the day turns out better. Only age regression when the listener feels younger and no remembered event is changed. Only imagery rescripting when they change the scene at their present age."
+   },
+   {
     "id": "revivification",
     "relation": "both",
     "text": "Relive your first school concert as the seven-year-old on stage and you do both. The concert is happening again and you're seven again. Age regression alone gives the listener a younger age, even in an invented scene. Revivification alone puts the listener back inside a particular memory without suggesting a younger age. Vivid recall by itself is neither."
@@ -17463,6 +18052,11 @@
     "id": "suggested-memory",
     "relation": "both",
     "text": "'You're twenty again. Remember the night I taught you to beg?' The speaker takes you back in age and supplies a night to remember. An age change alone can leave the scene open. An invented memory alone leaves the listener at their current age. Look for a supplied event presented as remembered, beyond the setting of a younger scene."
+   },
+   {
+    "id": "timeline-work",
+    "relation": "both",
+    "text": "'Walk back along the path to the summer you were nine. Step in. You're nine, and the grass is up to your knees.' The path takes you there, and stepping in invites you to feel nine again. Only age regression when the listener experiences being younger without traveling a line. Only timeline work when they visit an earlier time at their present age."
    }
   ],
   "scope": "wording",
@@ -17496,6 +18090,11 @@
     "text": "Relive your first school concert as the seven-year-old on stage and you do both. The concert is happening again and you're seven again. Age regression alone gives the listener a younger age, even in an invented scene. Revivification alone puts the listener back inside a particular memory without suggesting a younger age. Vivid recall by itself is neither."
    },
    {
+    "id": "change-personal-history",
+    "relation": "both",
+    "text": "'You're back at the podium, the lights are hot, and this time you have the calm from your morning swim.' The old moment happens again, and the calm is new to it. Only revivification when the listener relives a moment as it was. Only change personal history when they go over the event with the missing quality added, without being put back inside it as if it were happening now."
+   },
+   {
     "id": "guided-imagery",
     "relation": "both",
     "text": "The speaker guides you through the sights and sounds of a place you remember as if you're back there now. Use revivification alone for 'be there again' without guiding what to picture. Use guided imagery alone for a scene the listener pictures without reliving a personal event."
@@ -17504,6 +18103,11 @@
     "id": "hypermnesia",
     "relation": "both",
     "text": "The listener revisits a past experience through sights and sounds described as happening now and hears that the details will come back especially clearly. Only memory enhancement when the speaker promises clearer recall without reliving. Only revivification when the listener reenters a remembered event without a promise of better recall."
+   },
+   {
+    "id": "imagery-rescripting",
+    "relation": "both",
+    "text": "'You're back at the school dance, the music's playing, everyone's staring. Now your best friend bursts in and pulls you onto the floor.' You relive the moment, and then it goes another way. Only revivification when the moment is relived as it happened. Only imagery rescripting when the event is recalled and changed without being made to feel present again."
    },
    {
     "id": "affect-bridge",
@@ -17547,6 +18151,11 @@
     "text": "\"Follow that excitement back to another time you felt it. Now be the age you were then.\" The feeling finds the scene and the second invitation makes the listener younger. A feeling can lead to yesterday without a change of age. Naming an age to return to needs no feeling cue."
    },
    {
+    "id": "drop-down-through",
+    "relation": "distinct",
+    "text": "Where does the feeling lead? 'Follow that sulk back to another time you felt it' keeps the feeling and looks for a scene. 'Drop down through the sulk. What's under it? Now drop through that one too' leaves the feeling behind and looks for a different one."
+   },
+   {
     "id": "revivification",
     "relation": "distinct",
     "text": "Which comes first? \"Follow that delight back to another time\" starts with a feeling to find a scene. \"Hear the crowd cheer again and feel that delight\" uses the scene to bring back the feeling."
@@ -17584,6 +18193,11 @@
     "id": "rehearsal-imagery",
     "relation": "both",
     "text": "'It's next June. Watch yourself step up, take the mic and start speaking. Remember when you used to shake?' The listener practices the steps from a future date. Only mental rehearsal when the future task is practiced from the present ('imagine yourself doing') with no date shift; only future progression when the change is looked back on as finished ('a year from now, look back') with no stepwise practice."
+   },
+   {
+    "id": "timeline-work",
+    "relation": "both",
+    "text": "'Float along the line to next June and step down. It's June now, and the exam's behind you. What got you through?' The line carries you there, and then you look back on the change. Only timeline work when the listener travels a line and looks at a later date without looking back on a finished change. Only future progression when the listener is at a later date, looking back on a finished change, with no line to travel."
    },
    {
     "id": "future-pacing",
@@ -17635,9 +18249,19 @@
     "text": "'You imagined that. Trust me. Remember how you asked for the collar?' The speaker rejects your account and supplies a particular event to remember instead. Mark both when repeated attacks on the listener's ability to remember also supply an invented event as their memory. The attacks alone need no substitute event. An invented recollection alone needs no attack on reliability."
    },
    {
+    "id": "change-personal-history",
+    "relation": "distinct",
+    "text": "'Go back to your real audition, and bring your courage' starts from something that happened and adds a strength. 'For our game, you'll remember winning an audition in Paris, though you've never been there' supplies an event that never took place."
+   },
+   {
     "id": "hypermnesia",
     "relation": "distinct",
     "text": "'Remember our first session in vivid detail' asks for sharper recall. 'Remember the night I hypnotized you on the train' can supply a whole invented event."
+   },
+   {
+    "id": "imagery-rescripting",
+    "relation": "distinct",
+    "text": "'You know how it went. Now pretend she hugged you' changes a real event and says so. 'Remember how she hugged you that night?' offers the invented part as something that happened."
    },
    {
     "id": "retroactive-framing",
@@ -17837,6 +18461,149 @@
    }
   ],
   "scope": "wording",
+  "needs_audio": false
+ },
+ {
+  "id": "change-personal-history",
+  "kind": "unit",
+  "role": "unit",
+  "labelable": true,
+  "parent": "memory-time",
+  "label_parent": null,
+  "name": "Change personal history",
+  "aliases": [
+   "change history",
+   "changing personal history",
+   "change history pattern"
+  ],
+  "summary": "Take the listener back to a memory where they lacked something, such as calm or nerve, and have them live it again with that quality in hand.",
+  "cues": [
+   "[both required] Return to an event from the listener's own past where a helpful feeling or skill was missing",
+   "[both required] Have them go through that event again with that feeling or skill now their own"
+  ],
+  "boundaries": [
+   {
+    "id": "age-regression",
+    "relation": "both",
+    "text": "'You're nine again, at the spelling bee, and you have all the steadiness you've grown since.' The listener is nine and has something nine-year-old them lacked. Only age regression when the listener becomes younger and brings nothing new. Only change personal history when they go back to an event with a missing quality and no younger age is suggested."
+   },
+   {
+    "id": "collapsing-anchors",
+    "relation": "both",
+    "text": "'Squeezing your left fist brings back the calm, and your right brings back the interview jitters. Squeeze both at once now, and go back through that interview with the calm there too.' Two cues meet inside a remembered event. Only collapsing anchors when two cues are set off together and no past event is gone through again. Only change personal history when a quality is carried back into an event without setting off the unwanted feeling on purpose alongside it."
+   },
+   {
+    "id": "imagery-rescripting",
+    "relation": "both",
+    "text": "'Go back to the party with the courage you had on opening night. This time your friend comes over and introduces you to the band.' You bring courage into the memory, and the friend's arrival changes what happens there. Only change personal history when the event stays as it was and the listener brings a feeling or skill to it. Only imagery rescripting when somebody arrives, something new happens or the ending changes, and no borrowed feeling is brought in."
+   },
+   {
+    "id": "revivification",
+    "relation": "both",
+    "text": "'You're back at the podium, the lights are hot, and this time you have the calm from your morning swim.' The old moment happens again, and the calm is new to it. Only revivification when the listener relives a moment as it was. Only change personal history when they go over the event with the missing quality added, without being put back inside it as if it were happening now."
+   },
+   {
+    "id": "suggested-memory",
+    "relation": "distinct",
+    "text": "'Go back to your real audition, and bring your courage' starts from something that happened and adds a strength. 'For our game, you'll remember winning an audition in Paris, though you've never been there' supplies an event that never took place."
+   }
+  ],
+  "scope": "passage",
+  "needs_audio": false
+ },
+ {
+  "id": "imagery-rescripting",
+  "kind": "unit",
+  "role": "unit",
+  "labelable": true,
+  "parent": "memory-time",
+  "label_parent": null,
+  "name": "Imagery rescripting",
+  "aliases": [
+   "ImRs",
+   "rescripting a memory",
+   "memory rescripting"
+  ],
+  "summary": "Take the listener back into a painful or embarrassing memory of their own, then have them imagine it going differently, with help, comfort or a better ending.",
+  "cues": [
+   "[both required] Bring back a painful or embarrassing event from the listener's own past",
+   "[both required] Have them imagine it going differently, with help, comfort, protection or an ending that didn't happen"
+  ],
+  "boundaries": [
+   {
+    "id": "age-regression",
+    "relation": "both",
+    "text": "'You're seven again, alone at the lunch table. This time a big kid sits down and shares his fries.' You're younger, and the day turns out better. Only age regression when the listener feels younger and no remembered event is changed. Only imagery rescripting when they change the scene at their present age."
+   },
+   {
+    "id": "change-personal-history",
+    "relation": "both",
+    "text": "'Go back to the party with the courage you had on opening night. This time your friend comes over and introduces you to the band.' You bring courage into the memory, and the friend's arrival changes what happens there. Only change personal history when the event stays as it was and the listener brings a feeling or skill to it. Only imagery rescripting when somebody arrives, something new happens or the ending changes, and no borrowed feeling is brought in."
+   },
+   {
+    "id": "revivification",
+    "relation": "both",
+    "text": "'You're back at the school dance, the music's playing, everyone's staring. Now your best friend bursts in and pulls you onto the floor.' You relive the moment, and then it goes another way. Only revivification when the moment is relived as it happened. Only imagery rescripting when the event is recalled and changed without being made to feel present again."
+   },
+   {
+    "id": "watching-from-outside",
+    "relation": "both",
+    "text": "'Stand at the back of the gym as you are today and see yourself at ten, picked last. Now walk over and pick that kid first.' You see yourself from outside, then change the scene. Only watching from outside when you look on and nothing in the scene changes. Only imagery rescripting when the event goes differently and you stay inside your own eyes."
+   },
+   {
+    "id": "fast-phobia-cure",
+    "relation": "distinct",
+    "text": "Shrinking the wasp to a gray film and running it backward changes how the memory plays, and the events stay the same. Sending in a friend with a flyswatter changes what happens."
+   },
+   {
+    "id": "suggested-memory",
+    "relation": "distinct",
+    "text": "'You know how it went. Now pretend she hugged you' changes a real event and says so. 'Remember how she hugged you that night?' offers the invented part as something that happened."
+   }
+  ],
+  "scope": "passage",
+  "needs_audio": false
+ },
+ {
+  "id": "timeline-work",
+  "kind": "unit",
+  "role": "unit",
+  "labelable": true,
+  "parent": "memory-time",
+  "label_parent": null,
+  "name": "Timeline work",
+  "aliases": [
+   "time line work",
+   "timeline technique"
+  ],
+  "summary": "Lay out the listener's past, future or both as a line in space, then have them float over it or walk along it to visit a moment.",
+  "cues": [
+   "[both required] Set out past, future or both as a line, path or row in space, with times at different places along it",
+   "[both required] Have the listener move along or above that line to a particular time, to look at it, enter it or change it"
+  ],
+  "boundaries": [
+   {
+    "id": "age-regression",
+    "relation": "both",
+    "text": "'Walk back along the path to the summer you were nine. Step in. You're nine, and the grass is up to your knees.' The path takes you there, and stepping in invites you to feel nine again. Only age regression when the listener experiences being younger without traveling a line. Only timeline work when they visit an earlier time at their present age."
+   },
+   {
+    "id": "future-pacing",
+    "relation": "both",
+    "text": "'Follow the ribbon to Thursday and drop in. The phone rings, and your voice comes out steady.' You travel a line to the day, then practice the response there. Only future pacing when the coming moment is pictured without a line. Only timeline work when the listener visits a day on the line and no cue brings back a response."
+   },
+   {
+    "id": "time-progression",
+    "relation": "both",
+    "text": "'Float along the line to next June and step down. It's June now, and the exam's behind you. What got you through?' The line carries you there, and then you look back on the change. Only timeline work when the listener travels a line and looks at a later date without looking back on a finished change. Only future progression when the listener is at a later date, looking back on a finished change, with no line to travel."
+   },
+   {
+    "id": "watching-from-outside",
+    "relation": "both",
+    "text": "'Rise above the road of your life, drift back to that party and see yourself by the punch bowl.' You move along the line and watch yourself from above. Only watching from outside when the listener sees themselves from an outside viewpoint and no line of time is laid out. Only timeline work when the listener travels the line without seeing themselves from outside."
+   }
+  ],
+  "scope": "passage",
   "needs_audio": false
  },
  {
@@ -18692,6 +19459,11 @@
     "text": "A challenge suggestion says you can't do something and invites you to try. Reverse psychology asks you to avoid the desired response, perhaps with 'stay awake,' without claiming you lack the ability."
    },
    {
+    "id": "devils-advocate",
+    "relation": "distinct",
+    "text": "'Don't you dare sign up' is an order to defy. 'Why sign up? You'd miss your Tuesday nap' is a reason to answer. Reverse psychology hopes for the act, and a devil's advocate hopes for an argument."
+   },
+   {
     "id": "double-negative-confusion",
     "relation": "distinct",
     "text": "In stacked negation two or more negatives cancel out to suggest the desired response. Reverse psychology gives one clear instruction to do the opposite, like 'stay awake' when the aim is trance."
@@ -18702,9 +19474,24 @@
     "text": "Can you follow the instruction? 'Ignore this instruction' defeats itself. 'Stay awake' is perfectly possible, even if the hypnotist is hoping you'll drift off."
    },
    {
+    "id": "prescribing-relapse",
+    "relation": "distinct",
+    "text": "Reverse psychology asks for the opposite of what the speaker wants right now, as in 'no smiling.' Prescribing a relapse makes room for one small slip later on, and having that slip still follows the plan."
+   },
+   {
     "id": "satiation",
     "relation": "distinct",
     "text": "Reverse psychology might ask you to hold back the smile the hypnotist wants. Satiation offers you all the praise you want until you lose interest in earning more."
+   },
+   {
+    "id": "symptom-prescription",
+    "relation": "distinct",
+    "text": "Is it something the listener already struggles with? Telling a poor sleeper to practice staying awake is symptom prescription. 'No smiling' in a game is reverse psychology, which hopes they'll break the rule."
+   },
+   {
+    "id": "symptom-scheduling",
+    "relation": "distinct",
+    "text": "'Don't you dare sulk' is reverse psychology, which forbids the very thing it hopes to get. 'Sulk at nine, for three minutes' is symptom scheduling. It asks for the sulk openly and gives it limits."
    },
    {
     "id": "warning-as-lure",
@@ -18755,6 +19542,11 @@
     "text": "'Don't smile yet' names the very response the speaker hopes for. 'Go ahead and fight that smile' invites the listener to make a game of resisting it."
    },
    {
+    "id": "no-set",
+    "relation": "distinct",
+    "text": "'Go ahead, fight it' invites a struggle against a suggestion. 'Is anyone keeping score? Do you have to impress me? You won't make this easy, will you? Then would you mind if I tried?' lets the listener say no all the way and still go along."
+   },
+   {
     "id": "permission-giving",
     "relation": "distinct",
     "text": "Permission to resist invites holding on or pushing back. Permission lets you express something you've held back, like a laugh, a movement or a sigh of relief."
@@ -18768,6 +19560,11 @@
     "id": "reverse-set-bind",
     "relation": "distinct",
     "text": "'Go ahead and fight that grin' invites a playful struggle. 'Bet you can't grin yet' gives a contrary player a way to prove the speaker wrong by producing the very grin they want."
+   },
+   {
+    "id": "symptom-prescription",
+    "relation": "distinct",
+    "text": "'Fight the drop as long as you like' gives permission to resist a suggestion. 'You always try to hold back the giggles when I count, so this time giggle on purpose' prescribes a habit the listener has been trying to stop."
    }
   ],
   "scope": "wording",
@@ -19011,12 +19808,187 @@
     "text": "Answer the worry before it's voiced. 'You might think hearing every word means you failed. Plenty of people hear the whole session in trance.' Only myth correction addresses a general belief without voicing a worry. Only preempting objections answers a personal concern without challenging a myth."
    },
    {
+    "id": "devils-advocate",
+    "relation": "distinct",
+    "text": "Look at who answers. 'You may think you're too busy, but this takes four minutes' settles the objection. A devil's advocate says 'You're far too busy' and leaves the reply to the listener."
+   },
+   {
     "id": "thought-terminating-cliche",
     "relation": "distinct",
     "text": "'You might wonder about the noise' raises a concern early. Listen for what follows. An explanation answers it, while 'that's just how it goes' closes the subject."
    }
   ],
   "scope": "wording",
+  "needs_audio": false
+ },
+ {
+  "id": "devils-advocate",
+  "kind": "unit",
+  "role": "unit",
+  "labelable": true,
+  "parent": "resistance",
+  "label_parent": null,
+  "name": "Playing devil's advocate",
+  "aliases": [
+   "playing the devil's advocate"
+  ],
+  "summary": "Argue for keeping things as they are, and leave room for the listener to argue back with reasons of their own.",
+  "cues": [
+   "[both required] Give at least one reason for staying the same, or against a change the listener has been considering",
+   "[both required] Leave room for the listener to argue back, with a pause, a question like 'what am I missing?' or an invitation to make their case"
+  ],
+  "boundaries": [
+   {
+    "id": "self-persuasion",
+    "relation": "both",
+    "text": "'Why sign up? You'd miss your Tuesday nap. What am I missing?' argues for staying put and also asks for the listener's own reasons. Only self-persuasion when the speaker asks for reasons without arguing against the change ('what makes this worth trying?'); only playing devil's advocate when the speaker argues for staying put and leaves room with just a pause."
+   },
+   {
+    "id": "cartesian-questions",
+    "relation": "distinct",
+    "text": "Cartesian questions ask what would happen with and without the change and take no side. A devil's advocate openly takes the side of staying put."
+   },
+   {
+    "id": "objection-preemption",
+    "relation": "distinct",
+    "text": "Look at who answers. 'You may think you're too busy, but this takes four minutes' settles the objection. A devil's advocate says 'You're far too busy' and leaves the reply to the listener."
+   },
+   {
+    "id": "reverse-psychology",
+    "relation": "distinct",
+    "text": "'Don't you dare sign up' is an order to defy. 'Why sign up? You'd miss your Tuesday nap' is a reason to answer. Reverse psychology hopes for the act, and a devil's advocate hopes for an argument."
+   }
+  ],
+  "scope": "passage",
+  "needs_audio": false
+ },
+ {
+  "id": "prescribing-relapse",
+  "kind": "unit",
+  "role": "unit",
+  "labelable": true,
+  "parent": "resistance",
+  "label_parent": null,
+  "name": "Prescribing a relapse",
+  "aliases": [
+   "prescribe a relapse",
+   "relapse prescription"
+  ],
+  "summary": "Predict or ask for a small setback in advance, so that when it comes it counts as part of the plan.",
+  "cues": [
+   "[both required] Predict or ask for a particular small setback, such as a lapse or a return of an old habit, before it happens",
+   "[both required] Give that slip a place in the plan, such as a day, a purpose or a step that follows it"
+  ],
+  "boundaries": [
+   {
+    "id": "failure-reframing",
+    "relation": "both",
+    "text": "'You'll miss one practice this week, and that miss is how you'll learn to start again' schedules a particular slip and counts it as progress. Only prescribing a relapse when a particular slip is predicted or assigned without being called a success. Only failure reframing when a miss counts as a success but nobody forecast it or asked for it."
+   },
+   {
+    "id": "expectation-setting",
+    "relation": "distinct",
+    "text": "Expectation setting previews what an exercise may feel like, as in 'your hands may tingle first.' Prescribing a relapse forecasts or assigns a step backward after some progress and says where it fits."
+   },
+   {
+    "id": "reframing",
+    "relation": "distinct",
+    "text": "'That bitten nail showed you what sets you off' is reframing: a new meaning for a slip that already happened. Prescribing a relapse names the slip in advance and plans for it."
+   },
+   {
+    "id": "reverse-psychology",
+    "relation": "distinct",
+    "text": "Reverse psychology asks for the opposite of what the speaker wants right now, as in 'no smiling.' Prescribing a relapse makes room for one small slip later on, and having that slip still follows the plan."
+   },
+   {
+    "id": "symptom-prescription",
+    "relation": "distinct",
+    "text": "Symptom prescription asks for the trouble itself, tonight, to take the fight out of it. Prescribing a relapse waits until things are going well and gives one future slip a place in the plan."
+   }
+  ],
+  "scope": "passage",
+  "needs_audio": false
+ },
+ {
+  "id": "symptom-prescription",
+  "kind": "unit",
+  "role": "unit",
+  "labelable": true,
+  "parent": "resistance",
+  "label_parent": null,
+  "name": "Symptom prescription",
+  "aliases": [
+   "prescribing the symptom"
+  ],
+  "summary": "Ask someone to do the very thing they've been fighting, on purpose, so the fight can ease.",
+  "cues": [
+   "[both required] Name or point to something the listener has been trying to stop, prevent or get rid of",
+   "[both required] Ask them to do that same thing on purpose, as in 'stay awake one more minute' or 'try to blush'"
+  ],
+  "boundaries": [
+   {
+    "id": "paradox",
+    "relation": "distinct",
+    "text": "'Try not to try' can't be obeyed without breaking it. 'Stay awake one more minute' can be followed exactly. The surprise is only that someone would ask a poor sleeper to do it."
+   },
+   {
+    "id": "permission-to-resist",
+    "relation": "distinct",
+    "text": "'Fight the drop as long as you like' gives permission to resist a suggestion. 'You always try to hold back the giggles when I count, so this time giggle on purpose' prescribes a habit the listener has been trying to stop."
+   },
+   {
+    "id": "prescribing-relapse",
+    "relation": "distinct",
+    "text": "Symptom prescription asks for the trouble itself, tonight, to take the fight out of it. Prescribing a relapse waits until things are going well and gives one future slip a place in the plan."
+   },
+   {
+    "id": "reverse-psychology",
+    "relation": "distinct",
+    "text": "Is it something the listener already struggles with? Telling a poor sleeper to practice staying awake is symptom prescription. 'No smiling' in a game is reverse psychology, which hopes they'll break the rule."
+   },
+   {
+    "id": "symptom-utilization",
+    "relation": "distinct",
+    "text": "Giving a busy mind the job of counting breaths uses the listener's own material for something new. Asking that mind to chatter as hard as it can prescribes the chatter itself."
+   }
+  ],
+  "scope": "passage",
+  "needs_audio": false
+ },
+ {
+  "id": "symptom-scheduling",
+  "kind": "unit",
+  "role": "variant",
+  "labelable": true,
+  "parent": "symptom-prescription",
+  "label_parent": "symptom-prescription",
+  "name": "Symptom scheduling",
+  "aliases": [
+   "scheduling the symptom"
+  ],
+  "summary": "Ask the listener to do an unwanted habit on purpose, at a set time, for a set length or in a set place.",
+  "cues": [
+   "[both required] Ask the listener to do, on purpose, something they already do and want to do less",
+   "[both required] Give it limits: a set time, a set length or a set place"
+  ],
+  "boundaries": [
+   {
+    "id": "obedience-task",
+    "relation": "distinct",
+    "text": "Look at what is being assigned. 'Polish the buckle by noon' is task assignment, a job worth finishing. 'Grumble about the commute at six, for five minutes' is symptom scheduling, because the grumbling is what the listener wants less of."
+   },
+   {
+    "id": "practice-schedule",
+    "relation": "distinct",
+    "text": "Both put something on the calendar. Repeat listening sets times for a recording or skill the listener wants more of. Symptom scheduling sets a time for a habit they'd like to see less of."
+   },
+   {
+    "id": "reverse-psychology",
+    "relation": "distinct",
+    "text": "'Don't you dare sulk' is reverse psychology, which forbids the very thing it hopes to get. 'Sulk at nine, for three minutes' is symptom scheduling. It asks for the sulk openly and gives it limits."
+   }
+  ],
+  "scope": "passage",
   "needs_audio": false
  },
  {
@@ -19479,6 +20451,43 @@
    }
   ],
   "scope": "wording",
+  "needs_audio": false
+ },
+ {
+  "id": "drop-down-through",
+  "kind": "unit",
+  "role": "unit",
+  "labelable": true,
+  "parent": "motivation-emotion",
+  "label_parent": null,
+  "name": "Drop down through",
+  "aliases": [
+   "drop-down through technique",
+   "dropping down through"
+  ],
+  "summary": "Have the listener name a feeling, drop through it to whatever feeling lies beneath, and repeat, hoping to come out somewhere pleasant.",
+  "cues": [
+   "[both required] Invite the listener to drop, sink or pass through a feeling they have now and find the feeling on the other side of it",
+   "[both required] Repeat the move with the newly found feeling at least once, or offer to. No answer need be written"
+  ],
+  "boundaries": [
+   {
+    "id": "affect-bridge",
+    "relation": "distinct",
+    "text": "Where does the feeling lead? 'Follow that sulk back to another time you felt it' keeps the feeling and looks for a scene. 'Drop down through the sulk. What's under it? Now drop through that one too' leaves the feeling behind and looks for a different one."
+   },
+   {
+    "id": "core-transformation",
+    "relation": "distinct",
+    "text": "'What feeling lies underneath that sadness?' has the listener drop through feelings. 'Once you have that comfort, what do you want through having it?' follows what a part wants."
+   },
+   {
+    "id": "staircase-deepener",
+    "relation": "distinct",
+    "text": "What changes on the way down? 'Each step takes you deeper' measures depth of trance. 'Sink through the worry and name what's beneath it. Now sink through that' uses the fall to find a new feeling, and trance may not come up at all."
+   }
+  ],
+  "scope": "passage",
   "needs_audio": false
  },
  {
@@ -23498,6 +24507,11 @@
   ],
   "boundaries": [
    {
+    "id": "core-transformation",
+    "relation": "distinct",
+    "text": "Six-step reframing asks what a habit is for, then collects other ways to get it: 'Give me three ways to feel safe.' Core Transformation asks what the part wants through feeling safe, and brings the final state back to the habit."
+   },
+   {
     "id": "reframing",
     "relation": "distinct",
     "text": "Six-step reframing addresses a part, sets up a yes or no signal, asks its purpose, explores alternatives and checks for objections from other parts. Reframing offers a new meaning in a sentence or two."
@@ -23532,7 +24546,13 @@
    "[both required] Place two conflicting wants or parts in the two hands and ask what good each is trying to do",
    "[both required] Bring the hands together as the two merge into one, then take it into the body"
   ],
-  "boundaries": [],
+  "boundaries": [
+   {
+    "id": "core-transformation",
+    "relation": "distinct",
+    "text": "Parts integration puts two conflicting sides in two hands and merges them. Core Transformation follows one part's wishes to a deep state, then takes that state back through the same wishes. 'What would that give you?' can appear in both, so look for the joining hands or the trip back."
+   }
+  ],
   "scope": "passage",
   "needs_audio": false,
   "steps": [
@@ -23562,7 +24582,18 @@
    "[both required] Watch a feared scene as a movie from a distant seat or booth, often in black and white",
    "[both required] Enter the safe ending and run the scene backward at speed"
   ],
-  "boundaries": [],
+  "boundaries": [
+   {
+    "id": "imagery-rescripting",
+    "relation": "distinct",
+    "text": "Shrinking the wasp to a gray film and running it backward changes how the memory plays, and the events stay the same. Sending in a friend with a flyswatter changes what happens."
+   },
+   {
+    "id": "imaginary-screen",
+    "relation": "distinct",
+    "text": "An imaginary screen can stop once the picture has been moved, muted or resized. The fast phobia cure runs a feared scene to its safe ending, then has the listener step into it and rewind the whole thing."
+   }
+  ],
   "scope": "passage",
   "needs_audio": false,
   "steps": [

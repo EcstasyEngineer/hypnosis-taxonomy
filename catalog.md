@@ -128,24 +128,21 @@ Give the listener a first focus for hypnosis, such as a sound, a sensation or a 
   - Cues: [both required] Enter a place in imagination as the opening exercise; [both required] The sights, sounds or textures of the place displace the real surroundings. Stop when the scene takes over
   - Both when (`safe-place`): The listener enters trance by picturing a place that feels safe, belongs to them or offers a familiar refuge they can return to. Mark both if a refuge supplies the opening scene that carries attention into trance. Returning to a refuge later gives safe place alone. An opening scene without refuge or protection gives visualization induction alone.
   - Both when (`staircase-deepener`): Make a descent the way into trance. 'Picture the stairs to my room. Ten steps down, deeper with every step, in trance by the time you reach my door.' Only descent imagery when the descent-to-depth mapping is used after trance is already established, or with little scene; only visualization induction when the entry scene's features carry the settling with no 'each step, deeper' mapping.
-- `confusion-induction` (unit) [needs: the surrounding passage] **Confusion induction** - Open with a tangle of words, then change pace and give one clear instruction.
-  - Cues: [both required] Open with words switching meanings or reversing time or logic as the listener follows; [both required] Break off the puzzle with a simple direction into the exercise
-  - Tell apart (`overload-induction`): A confusion induction tangles the meaning of the words, perhaps mixing up left and right. An overload induction gives instructions that are clear on their own but hard to follow all at once.
-  - Tell apart (`rapid-induction`): A snap, a tug or an interrupted gesture can lead straight to 'sleep' in seconds. In a confusion induction the command follows a long stretch of puzzling language.
 - `overload-induction` (unit) [needs: the surrounding passage] **Overload induction** - Open by giving the listener more things to track than they can hold, then tell them to drop everything and follow your voice.
   - Cues: [both required] Stack simultaneous tasks as the way into trance; [both required] Drop the whole set in favor of one simple instruction
   - Tell apart (`betty-erickson-induction`): The Betty Erickson 5-4-3-2-1 takes one sense at a time and asks for fewer items each round. An overload induction piles up simultaneous tasks until the listener lets go of tracking them.
-  - See above: tell apart `confusion-induction`
+  - Tell apart (`confusion-technique`): The confusion technique tangles the meaning of the words, perhaps mixing up left and right. An overload induction gives instructions that are clear on their own but hard to follow all at once.
 - `rapid-induction` (unit) **Rapid induction** - Interrupt a familiar action and use the surprise to introduce a brief suggestion of trance.
   - Cues: Interrupt an opening count or gesture with an immediate 'sleep' or 'drop'; A sudden snap, pull or startle launches a one-beat command into trance
   - Both when (`pattern-interrupt`): An induction sets up a familiar action or count, cuts it off, and fires 'sleep!' or 'drop' in the gap. Only pattern interrupt when a count, refrain or stock phrase is broken off and an instruction put in the gap outside an induction, or with no sleep command; only rapid induction when the seconds-long drop uses a snap, pull or startle with no established sequence being broken.
   - Both when (`shock-surprise`): A rapid induction can use a sudden snap or word to startle just before inviting trance. Only rapid induction breaks an expected action without a sudden word or sound. Only surprise puts the jolt outside an induction.
+  - Tell apart (`confusion-technique`): A snap, a tug or an interrupted gesture can lead straight to 'sleep' in seconds. In the confusion technique the command follows a long stretch of puzzling language.
   - Tell apart (`elman-induction`): A rapid induction follows a jolt or interruption immediately with 'sleep.' Elman takes time for an eyelid test, repeated eye opening, a limp arm and a fading count.
   - Tell apart (`reinduction-trigger`): A re-induction trigger draws on a cue you already know. A rapid induction sets up a pattern on the spot and breaks it with a surprise or interruption just before the command.
   - Tell apart (`three-handshake-induction`): A rapid induction cuts an action short or startles, then drops in a command at that instant. The three-handshake method is brisk too, but it tells the listener what is coming and finishes every step.
-  - See above: tell apart `confusion-induction`
 - `handshake-induction` (variant, variant of `rapid-induction`) **Handshake induction** - Start a handshake, break it off partway, and suggest trance while the listener's hand hangs with no next step.
   - Cues: [both required] Break off a greeting before the hands finish shaking; [both required] Draw attention to the released hand or fading contact on the way into trance
+  - Both when (`kinesthetic-ambiguity`): Shake hands, then let go so unevenly, with thumb and little finger brushing by turns, that they can't tell when you left, and leave the hand in the air. The greeting is broken off, and the touches puzzle it into staying. 'As it waits there, let your eyes close and drift into trance.' Only kinesthetic ambiguity when changing touches leave a borrowed hand in the air and its stillness leads into trance, with no greeting broken off. Only a handshake induction when the handshake is broken off with a clean release or a look into the palm.
   - Tell apart (`arm-levitation`): Arm levitation starts with a resting hand that feels light and floats up. A handshake induction starts with a greeting and breaks off the handshake midway, leaving the hand suspended.
   - Tell apart (`hand-drop-induction`): In a hand drop you press down on the hypnotist's palm and the support suddenly disappears. A handshake induction interrupts a handshake and leaves your hand suspended.
   - Tell apart (`three-handshake-induction`): The three-handshake method says in advance what each shake will do, then completes all three. A handshake induction breaks off a single shake without warning and works with the hand left hanging.
@@ -189,6 +186,7 @@ Give the listener a first focus for hypnosis, such as a sound, a sensation or a 
   - Tell apart (`arm-lowering`): Which way does the hand travel on its way into trance? In arm levitation it starts at rest, grows light and floats up. In arm lowering it starts in the air, grows heavy and sinks. Resting a levitated hand in the lap at the end adds nothing new, but if the speaker says it sinks by itself and takes the listener deeper as it goes, the passage uses both.
   - Tell apart (`chiasson-induction`): Check where the hand starts. Arm levitation lifts a resting hand. In the Chiasson induction the hand is already up and moves toward the face as the fingers spread.
   - Tell apart (`heaviness-lightness`): Watch what floats. A hand rising off your knee by itself leads you into trance. Feeling weightless from head to toe gives you a way to tell how deep you're going.
+  - Tell apart (`kinesthetic-ambiguity`): In arm levitation a resting hand is told it's light and floats up. In kinesthetic ambiguity the hypnotist raises the hand, touches it in puzzling ways and lets go, and it stays where it is.
   - Tell apart (`magnetic-hands`): In arm levitation one hand feels light and rises, often toward the face. With magnetic hands two palms or fingers start apart and draw together.
   - See above: tell apart `handshake-induction`
 - `magnetic-hands` (variant, variant of `ideomotor-induction`) **Magnetic hands** - Suggest that the hands or fingers are pulled together as if by magnets, and tie trance to the moment they touch.
@@ -233,14 +231,28 @@ Give the listener a first focus for hypnosis, such as a sound, a sensation or a 
   - See above: tell apart `eye-fixation`
 - `nonverbal-induction` (unit) [needs: the surrounding passage] **Nonverbal induction** - Lead someone into hypnosis with gestures, gaze, breath and touch, without speaking.
   - Cues: Stage directions or narration in which gesture, gaze, breath or touch alone brings on trance, with no spoken suggestion; Demonstrate the wanted response, such as closing your own eyes, and wait for the listener to copy it in silence
+  - Both when (`kinesthetic-ambiguity`): Lift a hand without a word, touch it here and there, let go, and let its stillness bring on trance. The whole induction is silent, and the unreadable touches do the leading. Talking the listener down once the hand is hanging leaves only kinesthetic ambiguity. Silent gestures, gaze or breath without puzzling touches on a raised hand are only a nonverbal induction.
+  - Both when (`mesmeric-passes`): Silent passes that bring on trance do both jobs. The hands sweep down the body again and again, and no words are needed to lead the listener under. Speaking along with the sweeps leaves only mesmeric passes. Silent gestures, gaze or breath without repeated sweeps along the body are only a nonverbal induction.
 - `covert-induction` (unit) [needs: the surrounding passage] **Covert induction** - Present the agreed induction as another activity, such as a bedtime story or a sound check.
   - Cues: [both required] Present the opening as a preliminary check or different activity; [both required] Within that activity, quote the cover and the opening exercise through the first clear sign of induction, such as the lids closing or other sounds fading
   - Both when (`fiction-frame`): 'Let's pretend you're trying to hypnotize me.' The listener thinks they're playing a role while the instructions for the game quietly lead them into trance. Only covert induction when the cover is some other label or a denial ('a quick focus exercise', 'this isn't hypnosis'); only fiction frame when content is openly declared story or pretend and no induction is hidden behind it.
   - Both when (`my-friend-john`): A story about a friend's first trance disguises the induction, and the listener hears each suggestion as the friend receives it. Only My friend John passes them through a third person without disguising the induction. Only covert induction uses a cover such as a focus exercise and speaks directly to the listener.
   - Tell apart (`pre-agreement`): 'Promise you'll do whatever I ask next' hides the terms of a request. A covert induction hides the start of hypnosis, perhaps in what sounds like ordinary conversation.
+  - Tell apart (`sleep-transfer`): A covert induction gives an awake listener another activity to follow, such as a sound check. Here the listener is asleep, and the voice openly tells them to keep sleeping and respond.
 - `three-handshake-induction` (unit) [needs: the surrounding passage] **Three-handshake induction** - Announce three handshakes and what each will do to the listener's eyes, then shake three times and let it happen.
   - Cues: [both required] Tell the listener ahead of time what each of three handshakes will do, ending with the eyes closed; [both required] Give the handshakes in order, each one completed and tied to its promised effect
   - See above: tell apart `counting-induction`, `eye-closure`, `handshake-induction`, `rapid-induction`
+- `kinesthetic-ambiguity` (unit) [needs: the surrounding passage] **Kinesthetic ambiguity** - Hold the listener's hand up, touch it lightly here and there with no clear purpose, let go, and use the way it stays up to lead into trance.
+  - Cues: [both required] Hold or support the listener's hand and touch it lightly in changing places, so they can't tell what the touches are asking for; [both required] Let go so the hand stays up without having been told to, and use its stillness as the way into trance
+  - Tell apart (`arm-catalepsy`): 'Your arm is a steel bar' tells the arm to stiffen. In kinesthetic ambiguity nobody mentions stiffness beforehand. Light touches stop, and the hand is still in the air.
+  - See above: both when `handshake-induction`, `nonverbal-induction`; tell apart `arm-levitation`
+- `mesmeric-passes` (unit) [needs: the surrounding passage] **Mesmeric passes** - Sweep your hands slowly down the listener's body, touching lightly or just above it, over and over, to bring on or deepen trance.
+  - Cues: [both required] Hands, real or described, sweep slowly along the listener's body in repeated strokes, touching it or just above it; [both required] The repeated sweeps are used to bring on trance or take the listener deeper
+  - See above: both when `nonverbal-induction`
+- `sleep-transfer` (unit) [needs: the surrounding passage] **Sleep-to-trance induction** - By prior agreement, speak softly to a sleeping person and invite them to answer or follow you without waking.
+  - Cues: [both required] Tell someone who is already in natural sleep to go on sleeping; [both required] Invite the sleeper to hear, answer or follow the voice without waking
+  - Tell apart (`sleep-ending`): 'Stay asleep and lift one finger' speaks to someone already sleeping and asks for a response. 'Let my voice fade as you drift off' sends a listener in trance into sleep and asks for nothing more.
+  - See above: tell apart `covert-induction`
 
 ## Deepening (`deepening`)
 
@@ -266,6 +278,7 @@ Invite someone already in trance to become more absorbed.
   - Both when (`false-bottom`): A staircase or lift descent reaches its announced bottom and a door or further staircase leads deeper. Only descent imagery when the descent simply arrives at the bottom; only false bottom when the end of a plain countdown is redefined as a beginning, or as having no bottom, with no stairs, lift or sinking pictured.
   - Both when (`heaviness-lightness`): The listener feels their weight drawing them down through one imagined level after another, each a little deeper than the last. The descent can be counted in stages or explicitly tied to depth. Only heaviness and floating when weight is felt in the body and no downward travel is counted or mapped to depth ('your arms grow heavy', 'so heavy they sink into the bed'); only descent imagery when stairs, a lift or levels carry the listener down with no body-weight words.
   - Tell apart (`approach-deepener`): In an approach deepener you stay still as something draws near. In descent imagery you're the one moving, perhaps down a flight of stairs.
+  - Tell apart (`drop-down-through`): What changes on the way down? 'Each step takes you deeper' measures depth of trance. 'Sink through the worry and name what's beneath it. Now sink through that' uses the fall to find a new feeling, and trance may not come up at all.
   - See above: both when `countdown-deepener`, `visualization-induction`
 - `false-bottom` (unit) [needs: the surrounding passage] **False bottom** - When the listener reaches the announced bottom of a descent, declare that it is only the top of a deeper level, or that there is no bottom at all.
   - Cues: Reveal a further descent on reaching the supposed bottom; A promised final step gives way to an endless drop
@@ -388,6 +401,7 @@ Close the session by naming what ends here and guiding the listener back to the 
   - Both when (`dream-suggestion`): 'Sleep now, right through the night. Dream of my hands in your hair.' The recording ends in ordinary sleep with a suggestion for a dream. Only dream incubation when a topic is suggested for a later dream. Only drift into sleep when the ending invites sleep without a dream topic.
   - Tell apart (`loop-structure`): A loop rejoins the opening or says 'begin again'. Drift into sleep hands the listener over to ordinary sleep, often mentioning when to wake up.
   - Tell apart (`self-paced-emergence`): A self-paced wake invites you to wake up when you're ready. Drift into sleep invites ordinary sleep without a wake instruction for the end of the session.
+  - See above: tell apart `sleep-transfer`
 - `self-paced-emergence` (unit) **Self-paced wake** - Tell the listener to come back in their own time and open their eyes when they feel ready.
   - Cues: Let the listener choose when to open their eyes to finish; Come back to the room at one's own pace or whenever ready
   - Both when (`time-bind`): 'Take your time coming back. Open your eyes when you're ready, on this breath or the next.' The listener chooses between two suggested moments. Use self-paced wake alone when timing is open. A choice between times for another response is a time bind alone. During waking, look for an explicit invitation to return at the listener's pace as well as alternative times.
@@ -569,6 +583,7 @@ Use a question to invite an action, a moment of attention or a little agreement.
 - `tag-question` (unit) **Tag question** - Add a short question to the end of a statement to invite agreement and soften the claim.
   - Cues: A statement ends with a short confirming auxiliary and pronoun such as 'doesn't it?'; Append 'right?' or 'yes?' to a claim for confirmation
   - Both when (`agreement-harvest`): 'That feels lighter, doesn't it?' invites agreement, and a follow-up like 'say yes if it does' asks for it aloud. Only tag question when the short ', isn't it?' or ', don't you?' stands alone; only asking for a yes when the instruction to answer ('say yes', 'nod for me') comes with no tag.
+  - Both when (`no-set`): 'You're not in a hurry, are you? You don't trust me yet, do you? You're not going to sit still, are you? Then would you mind if I counted?' Each tag invites a friendly no, and together they lead to the request. Only tag question when a tag closes one statement with no run toward a request; only no set when the run uses full questions such as 'Is anyone timing us?'
   - Both when (`ratification`): A confirming tag closes a statement about a response that just happened ('that felt good, didn't it?', 'there you go, yes?'). Only ratification when the confirmation is a statement ('that's right', 'good'); only tag question when the tag is attached to a claim about a response not yet shown ('you're beginning to relax, aren't you?').
   - Both when (`yes-set`): 'You're here, aren't you? You hear me, don't you? You're comfortable, right? Let's begin, shall we?' The little questions keep agreement going right up to the invitation. Only tag question when a single statement carries a tag with no run of agreements; only yes set when the run of agreeable items uses plain statements or questions without tags.
   - Tell apart (`rhetorical-question`): A tag question adds a short ending like 'isn't it?' to a statement. A rhetorical question asks a full question and takes the answer for granted.
@@ -705,6 +720,7 @@ Leave open what happens, when, or whether the listener has to do anything.
 - `open-ended-suggestion` (unit) **Open-ended suggestion** - Predict a change and let the listener discover what it is.
   - Cues: Predict a change or discovery but leave what changes unnamed; Let the listener supply whatever outcome or benefit fits without listing options
   - Both when (`failure-reframing`): One sentence leaves the response unnamed and declares every outcome right ('whatever you notice, or don't notice, is just right'). Only failure reframing when it says there is no wrong way without suggesting any response; only open-ended suggestion when something is suggested 'in your own way' or 'something will change' with no statement that failure is impossible.
+  - Tell apart (`ambiguous-function-task`): 'You'll notice something new this week' promises a discovery and sets no job. 'Keep this peg in your pocket until Friday. I won't say why, and on Friday I'll ask what you made of it' names the job exactly and leaves its meaning open.
   - Tell apart (`covering-all-possibilities`): 'Something about your hands will change' leaves the change unnamed. 'Warm, cool, or just as they are' spells out the range and makes room for no change.
   - Tell apart (`double-bind`): A double bind offers specific alternatives joined by 'or.' An open-ended suggestion leaves the possibilities unnamed, as in 'something may change in your own way.'
   - See above: tell apart `indirect-suggestion`, `permissive-suggestion`
@@ -965,6 +981,7 @@ Start from what is already true for the listener: say it, accept it or put it to
   - Tell apart (`desire-attribution`): 'You told me you love being watched' draws on something the listener supplied. 'What you really want is an audience' supplies a desire for them.
   - Tell apart (`matching`): Matching uses directions to copy the listener's rhythm, breathing or tone without borrowing their words. Using the listener's own material puts their words, interests, work or concerns into the suggestion itself.
   - Tell apart (`resistance-utilization`): Listen for what's put to work. 'Use that urge to argue to spot the flaw' recruits playful resistance. 'You said you love puzzles, so try this one' draws on a personal interest.
+  - Tell apart (`symptom-prescription`): Giving a busy mind the job of counting breaths uses the listener's own material for something new. Asking that mind to chatter as hard as it can prescribes the chatter itself.
   - Tell apart (`values-linking`): 'Give her a turn because fairness matters to you' appeals to a value. 'You called it a balancing act. Find that balance now' borrows the listener's words.
 - `resistance-utilization` (variant, variant of `utilization`) **Using resistance** - Put the effort of resisting to work on the suggestion.
   - Cues: Give the part resisting a suggestion a specific job such as watching a fingertip; Turn refusal, doubt or vigilance into the exercise itself, as in writing down the reasons for refusing to write
@@ -1019,6 +1036,7 @@ Offer a choice that shapes what the listener does next.
 - `reverse-set-bind` (variant, variant of `double-bind`) [needs: the surrounding passage] **Reverse-set double bind** - Phrase the bind so that a listener who does the opposite of what is said ends up giving the wanted response.
   - Cues: [both required] Doubt or predict a delay in a named response; [both required] Show how both waiting and proving the speaker wrong lead to it
   - Both when (`reverse-psychology`): A contrary instruction ('don't close your eyes yet') comes with a line showing that obeying also leads there ('they can stay open and grow heavier, or close anyway'). Only reverse psychology when it is a flat contrary instruction ('don't relax yet') with no either-way outcome given; only reverse-set double bind when the response is doubted or predicted not to happen yet, as a statement and not an instruction ('you probably can't let your eyes close yet', 'you won't go all the way down until you're sure'), with waiting and defying both leading to it.
+  - Tell apart (`no-set`): 'I bet you can't smile before three' is a dare, and smiling proves the speaker wrong. At the end of a run of easy noes, 'Would you mind if I counted to three?' lets one more no give the go-ahead.
   - Tell apart (`permission-to-resist`): 'Go ahead and fight that grin' invites a playful struggle. 'Bet you can't grin yet' gives a contrary player a way to prove the speaker wrong by producing the very grin they want.
   - See above: both when `negative-suggestion`, `resistance-utilization`; tell apart `challenge-suggestion`, `resistance-deepens`
 - `false-dilemma` (unit) **False dilemma** - Present two options as the only ones, when others exist, so that rejecting one means taking the other.
@@ -1040,6 +1058,7 @@ Tangle, interrupt, overload or bore the listener's train of thought, so that som
 - `confusion-technique` (unit) **Confusion technique** - Say something grammatical but hard to work out, so that the next simple suggestion comes as a way out.
   - Cues: [both required] Repeat or reverse the same terms across clauses so they trade roles or refer back to one another; [both required] Include the plain suggestion that breaks off the puzzle
   - Tell apart (`cognitive-overload`): Cognitive overload asks you to track several clear tasks at once. The confusion technique gives you a single stream of sentences that sound grammatical but never quite make sense, then offers a short, clear instruction.
+  - See above: tell apart `overload-induction`, `rapid-induction`
 - `time-confusion` (variant, variant of `confusion-technique`) **Time confusion** - Tangle past, present and future references until the listener stops tracking when 'now' is.
   - Cues: Rename the same moment from shifting past and future viewpoints before returning to now; Stack relative dates like 'last week's next week' until the time reference doubles back
   - Tell apart (`time-distortion`): Time confusion mixes tenses and day words within a sentence, as in 'yesterday's tomorrow.' Time distortion describes time itself seeming to speed up, slow down or stop.
@@ -1083,6 +1102,7 @@ Tangle, interrupt, overload or bore the listener's train of thought, so that som
 - `paradox` (unit) **Paradox** - State something self-contradictory and move on without resolving it.
   - Cues: Following the order would itself violate it; The same assertion requires incompatible states or makes one its own opposite
   - Tell apart (`reverse-psychology`): Can you follow the instruction? 'Ignore this instruction' defeats itself. 'Stay awake' is perfectly possible, even if the hypnotist is hoping you'll drift off.
+  - Tell apart (`symptom-prescription`): 'Try not to try' can't be obeyed without breaking it. 'Stay awake one more minute' can be followed exactly. The surprise is only that someone would ask a poor sleeper to do it.
   - See above: tell apart `apposition-of-opposites`, `challenge-suggestion`, `double-bind`, `resistance-deepens`
 - `boredom-monotony` (unit) [needs: the surrounding passage] **Monotony** - Repeat nearly identical sentences about an ordinary subject in a flat, even voice.
   - Cues: Cycle nearly identical neutral sentences with only a number, object or similar detail changing. Quote the uninterrupted run; Repeat a flat alternating formula across successive counts or observations. Stop when the pattern breaks
@@ -1178,15 +1198,23 @@ Carry the suggestion in something the listener imagines: a scene, a picture, a c
   - Tell apart (`travelling-sensation`): A traveling sensation moves along a path of named body parts, like warmth spreading from wrist to elbow. Guided imagery moves you through a place outside your body.
 - `split-screen` (variant, variant of `guided-imagery`) [needs: the surrounding passage] **Split screen** - Put a difficulty on one side of an imaginary screen and a possible response on the other.
   - Cues: 'split the screen', 'on one side ... on the other', 'keep both in view'; a difficulty pictured alongside something that might help; look between the pictures while both remain visible
+  - Both when (`imaginary-screen`): 'On the left half, the bill you haven't opened. On the right, you at the table with a pen. Shrink the left side until you can look from one to the other.' Two pictures are compared, and the listener adjusts one. Only the imaginary screen when there is one picture to adjust. Only split screen when two pictures sit side by side and the listener isn't asked to change how either looks or sounds.
   - Tell apart (`rehearsal-imagery`): A split screen keeps the missed note and a possible fingering in view together. Mental rehearsal takes the player through the whole passage with the new fingering.
 - `safe-place` (variant, variant of `guided-imagery`) **Safe place** - Invite the listener to picture a place that feels safe to them and return to it for rest.
   - Cues: Have the listener picture and explore a place they choose for safety; Send them back to an established refuge in imagination
   - Both when (`comfort-safety`): Build a refuge and offer comfort inside it. 'Picture the bed under the eaves. Feel the quilt around you. You're safe here.' Only reassurance when the listener is reassured with no imagined place; only safe place for building the scene or returning to it ('picture the path back to your room') with no safety claim in the line.
   - Tell apart (`listening-safety`): 'Settle somewhere you can stop the player easily' describes the actual listening spot. 'Picture a room where you feel at home' invites an imagined refuge.
   - See above: both when `visualization-induction`
+- `imaginary-screen` (variant, variant of `guided-imagery`) [needs: the surrounding passage] **Imaginary screen** - Have the listener put a memory or image on an imagined screen, then change how near, big, loud or clear it is.
+  - Cues: [both required] Place a memory, worry or image on an imagined screen, such as a TV, a cinema or the sky; [both required] Have the listener change how that picture looks or sounds, such as its distance, size, volume or sharpness
+  - Both when (`watching-from-outside`): 'There you are on the TV across the room, tripping on the step. Make the set smaller.' The listener watches themselves from outside and controls the picture. Only the imaginary screen when the picture is adjusted but the listener doesn't see themselves in it. Only watching from outside when they see themselves from across the room or above and adjust nothing on a screen.
+  - Tell apart (`control-device-imagery`): 'Turn down the sound on that TV' changes a picture on the imaginary screen. 'Turn your worry down to three' uses dial imagery to set the feeling itself.
+  - Tell apart (`fast-phobia-cure`): An imaginary screen can stop once the picture has been moved, muted or resized. The fast phobia cure runs a feared scene to its safe ending, then has the listener step into it and rewind the whole thing.
+  - See above: both when `split-screen`
 - `metaphor` (unit) [needs: the surrounding passage] **Metaphor** - Tell a story or offer an image whose shape matches the change you want, and let the listener draw the parallel.
   - Cues: An image shows a change through a parallel action, like a river wearing away rock by going around it. The comparison stays unstated; A character changes course and gets a different result. Quote the problem through the turn that shows the parallel
   - Both when (`narrative-transportation`): A sustained story with characters and events also mirrors the change wanted for the listener (a character who stops struggling and settles). Only metaphor when a short image or plotless story (a river going around a rock) stands for the change; only immersive story when a plot-rich, detailed story holds attention with no implied parallel to the listener's goal.
+  - Tell apart (`ambiguous-function-task`): A metaphor is a story or image built to match the listener's situation. An ambiguous function task is something they go and do, like carrying a clothes peg, with no match planned.
   - Tell apart (`analogy`): An analogy says how a familiar experience is like yours. A metaphor leaves you to find the connection between, say, a gardener's story and your own life.
   - Tell apart (`modeling`): Modeling shows a person doing the very thing the listener might try or avoid. A metaphor offers a parallel, like a river finding a way around a rock.
   - Tell apart (`selectional-restriction-violation`): 'Your chair knows how to rest' gives furniture a human skill. A metaphor might follow a hammock settling under a weight and leave you to find the parallel.
@@ -1211,9 +1239,11 @@ Carry the suggestion in something the listener imagines: a scene, a picture, a c
   - Both when (`symbolic-ritual`): Closing, locking or sending off the container is declared to be the change itself ('as the lid closes, it is done'). Only container imagery when the item is stored without the act being declared the change; only imagined ritual when the declared act has no vessel (stepping through a door, signing a page, lighting a candle).
 - `control-device-imagery` (unit) **Dial imagery** - Have the listener imagine a dial, switch or control panel that sets a sensation, thought level or feeling.
   - Cues: Adjust an imagined instrument that sets the level of an internal state; Operate an imagined switch assigned to a particular feeling
+  - Both when (`sliding-anchor`): 'There's a volume slider built into your forearm, and my finger is on it. Up toward your elbow, and the thrill gets louder.' The listener pictures a control and feels a real touch moving along it. Only sliding anchor when a real touch moves and nobody imagines a control; only dial imagery when the slider or dial is imagined and no touch moves along the body.
   - Tell apart (`anchoring-number`): Numeric anchoring offers a reference number before asking you to estimate an amount. Dial imagery invites you to turn an imaginary dial or move a switch or slider to change a feeling.
   - Tell apart (`compulsion-blowout`): Dial imagery gives the listener a control for a feeling and moves it to a chosen setting. A compulsion blowout changes the craved picture or sound itself and keeps pushing until it breaks.
-  - See above: both when `depth-scale`
+  - Tell apart (`spinning-feelings`): 'Picture a dial from zero to ten and turn the worry down from six to five' works an imagined control. 'Which way is the worry rolling in your chest? Now roll it the other way' has no control in it. The feeling itself moves.
+  - See above: both when `depth-scale`; tell apart `imaginary-screen`
 - `mapping-across` (unit) [needs: the surrounding passage] **Mapping across** - Find how two inner pictures differ in size, distance, brightness or sound, then give one the qualities of the other.
   - Cues: [both required] Compare the look, place or sound of two imagined experiences; [both required] Give one of them the qualities found in the other while its content stays the same
   - Tell apart (`compulsion-blowout`): Mapping across copies the look or sound of one imagined thing onto another. A compulsion blowout works on one craved picture or sound and drives one of its own qualities to an absurd extreme.
@@ -1246,6 +1276,7 @@ Carry the suggestion in something the listener imagines: a scene, a picture, a c
   - Cues: [both required] Picture a gesture or ceremonial act; [both required] Its completion explicitly marks a commitment, change of status or break with the past
   - Both when (`externalization`): A worry becomes a weight the listener can put down, and setting it down stands for leaving the worry behind. Only externalization when the thing is placed outside or watched drift away with no before-and-after meaning stated; only imagined ritual when the act (stepping through a doorway, signing, lighting a candle) involves no inner thing turned into an object.
   - Both when (`public-commitment`): 'Say your promise aloud. Picture yourself signing it. As the ink dries, your training begins.' A spoken commitment gets a ceremony. A spoken or written promise alone needs no symbolic gesture. An imagined ritual alone can mark a change without asking the listener to make an actual pledge.
+  - Tell apart (`ambiguous-function-task`): In an imagined ritual the speaker says what the act stands for, as when closing a door means leaving a habit. With an ambiguous function task the listener really does the act, and nobody tells them what it means.
   - Tell apart (`borrowed-form`): Signing a vow in imagination can stand for a change. Borrowing the familiar wording of wedding vows can shape a whole passage, even without a ceremony.
   - Tell apart (`rehearsal-imagery`): Mental rehearsal walks you through a real future task step by step. An imagined ritual makes a single symbolic act, like crossing a threshold, stand for the change itself.
   - See above: both when `container-imagery`
@@ -1261,6 +1292,7 @@ Carry the suggestion in something the listener imagines: a scene, a picture, a c
 - `future-pacing` (unit) **Future pacing** - Walk the listener through a specific moment still to come, picturing it as the suggested response happens there.
   - Cues: [both required] Imagine encountering a particular event in everyday life ahead; [both required] Show the response that event brings back. A date alone is insufficient. Also mark rehearsal if a task is practiced in steps
   - Both when (`posthypnotic-suggestion`): 'When the phone rings tomorrow, your voice will be steady. Picture it ringing now. Hear yourself answer.' The listener rehearses the very response suggested for after waking. Only future pacing walks through an imagined future without giving a suggestion for after hypnosis. Only a posthypnotic suggestion asks for the later response without picturing the scene.
+  - Both when (`timeline-work`): 'Follow the ribbon to Thursday and drop in. The phone rings, and your voice comes out steady.' You travel a line to the day, then practice the response there. Only future pacing when the coming moment is pictured without a line. Only timeline work when the listener visits a day on the line and no cue brings back a response.
   - Tell apart (`stimulus-generalization`): Future pacing walks through an imagined occasion as it happens. Extending a trigger states that a cue can bring the same response in a new setting or form.
   - Tell apart (`time-progression`): Stand in tomorrow's shoes and look back on a change you've made for future progression. Future pacing lets you practice what you'll do tomorrow when the cue arrives.
   - Tell apart (`trigger-test`): 'Picture tomorrow's interview. Feel your shoulders settle as you touch your wrist' rehearses a future response. 'Touch your wrist now. What did you notice?' tests the cue.
@@ -1309,12 +1341,17 @@ Carry the suggestion in something the listener imagines: a scene, a picture, a c
   - See above: both when `guided-imagery`, `narrative-transportation`, `sensory-overlap`, `sensory-specific-language`; tell apart `cognitive-overload`
 - `compulsion-blowout` (unit) [needs: the surrounding passage] **Compulsion blowout** - Have the listener push one quality of a craved picture or sound, such as its size, further and faster until it turns absurd and the pull gives out.
   - Cues: [both required] Make one quality of a craved picture or sound grow quickly, well past what makes sense; [both required] Keep going until the image breaks, turns ridiculous or loses its pull
+  - Tell apart (`spinning-feelings`): A compulsion blowout swells a craved picture or sound until it turns absurd or breaks. Spinning feelings works on a feeling in the body and changes how it turns, with no need to push it to breaking point.
   - See above: tell apart `control-device-imagery`, `mapping-across`
 - `swish-pattern` (unit) [needs: the surrounding passage] **Swish pattern** - Have the listener picture what sets off a habit, then make a small picture of who they'd like to be rush up and cover it, again and again.
   - Cues: [both required] Swap a picture of what sets off a habit or reaction, in one quick move, for a picture of the listener as they'd like to be; [both required] Clear the view after the swap, then start again from the first picture
   - Tell apart (`new-behavior-generator`): In a new behavior generator you watch yourself do something, fix the scene and then step inside to rehearse it. In a swish you stay outside the picture of yourself, and it rushes in to cover whatever sets off the habit.
   - Tell apart (`thought-replacement`): Thought replacement suggests that a certain sentence in your head will stop or change whenever it turns up. A swish has you practice the swap now, with pictures, clearing the view between rounds.
   - See above: tell apart `mapping-across`
+- `spinning-feelings` (unit) [needs: the surrounding passage] **Spinning feelings** - Ask where a feeling sits in the body and which way it seems to turn, then have the listener spin it faster, slower or the other way.
+  - Cues: [both required] Ask the listener to notice which way a feeling in the body turns, rolls or circles; [both required] Have them change that motion by speeding it up, slowing it, stopping it or reversing it
+  - Tell apart (`sensation-relabeling`): 'That flutter is excitement' leaves the flutter alone and changes what it means. 'Which way does the flutter turn? Now send it the other way' leaves the meaning alone and changes how it moves.
+  - See above: tell apart `compulsion-blowout`, `control-device-imagery`
 
 ## Dissociation and parts (`dissociation`)
 
@@ -1324,9 +1361,11 @@ Separate the listener from part of their experience, or divide the self into par
   - Cues: [both required] Give the listener a viewpoint outside their body; [both required] Have them see themselves or their own experience from there
   - Both when (`body-dissociation`): The listener looks down at 'that body' from above or outside, so the body is both distant and watched. Only body detachment when the body feels far away or not yours with no seeing verb or outside vantage point; only watching from outside when a seeing verb and vantage point are given but the body is not called distant or not one's own (for example, watching your thoughts).
   - Both when (`externalization`): 'Picture your nerves as a knot of string. From up by the ceiling, watch yourself set it down.' The feeling gets a shape and you see yourself handling it. Only watching from outside when the listener's own viewpoint moves ('look down at that body', 'from above', 'see yourself'); only externalization when a worry or feeling is given a shape and set down, handed over or left behind with no change of vantage point.
+  - Both when (`imagery-rescripting`): 'Stand at the back of the gym as you are today and see yourself at ten, picked last. Now walk over and pick that kid first.' You see yourself from outside, then change the scene. Only watching from outside when you look on and nothing in the scene changes. Only imagery rescripting when the event goes differently and you stay inside your own eyes.
+  - Both when (`timeline-work`): 'Rise above the road of your life, drift back to that party and see yourself by the punch bowl.' You move along the line and watch yourself from above. Only watching from outside when the listener sees themselves from an outside viewpoint and no line of time is laid out. Only timeline work when the listener travels the line without seeing themselves from outside.
   - Tell apart (`observer-self`): A quiet part of you can watch your hand move from right where you sit. Seeing yourself in the chair from the ceiling changes the viewpoint itself.
   - Tell apart (`perceptual-positions`): 'From the balcony, see yourself arguing' gives one outside view. Perceptual positions also goes through the argument from your own eyes and from the other person's.
-  - See above: both when `rehearsal-imagery`; tell apart `heaviness-lightness`, `inward-focus`
+  - See above: both when `imaginary-screen`, `rehearsal-imagery`; tell apart `heaviness-lightness`, `inward-focus`
 - `observer-self` (unit) **Observer self** - Set up a calm part of the listener that only watches, while the rest of them responds.
   - Cues: Set aside a watching part while the rest participates; Have an inner observer quietly notice the listener's own response
   - Both when (`protected-core`): 'The part of you watching all this will catch any suggestion you don't want and turn it away.' The observer gets a second job as a filter. Only observer self when the part just watches. Only protected core when the speaker promises automatic protection without describing an observer.
@@ -1356,6 +1395,11 @@ Separate the listener from part of their experience, or divide the self into par
 - `positive-intention` (variant, variant of `parts-work`) **Positive intention** - Treat the part that objects or causes the problem as well-meaning, and ask or state what it is trying to do for the listener.
   - Cues: Ask what good a troublesome habit or part is trying to do; Identify the helpful aim behind a difficult behavior separately from its method
   - Both when (`resistance-reframing`): A speaker can describe holding back as a way of taking part by giving the cautious part of the listener a helpful aim, like looking out for trouble. Only positive intention when the well-meaning part is a habit, worry or symptom rather than resistance; only resistance as participation when resisting is redefined as taking part ('holding on is another way of paying attention') with no aim given to a part.
+- `core-transformation` (variant, variant of `positive-intention`) [needs: the surrounding passage] **Core Transformation** - Ask a part what it wants, then what it wants through having that, until it reaches a state like peace, and carry that state back through each answer to the problem.
+  - Cues: [both required] Ask a part what it wants, have it imagine having that, and ask what it wants through having it, for at least two rounds toward a deep state; [both required] Bring the state it reached back through the earlier answers to the habit or situation it started from
+  - Tell apart (`drop-down-through`): 'What feeling lies underneath that sadness?' has the listener drop through feelings. 'Once you have that comfort, what do you want through having it?' follows what a part wants.
+  - Tell apart (`parts-integration`): Parts integration puts two conflicting sides in two hands and merges them. Core Transformation follows one part's wishes to a deep state, then takes that state back through the same wishes. 'What would that give you?' can appear in both, so look for the joining hands or the trip back.
+  - Tell apart (`six-step-reframing`): Six-step reframing asks what a habit is for, then collects other ways to get it: 'Give me three ways to feel safe.' Core Transformation asks what the part wants through feeling safe, and brings the final state back to the habit.
 - `body-dissociation` (unit) **Body detachment** - Suggest that a limb or the whole body feels distant, absent or as if it belongs to someone else.
   - Cues: A body part feels far away, misplaced or as if it belongs to someone else; Separate the location of the resting body from that of the experiencing mind
   - Tell apart (`depersonalization-language`): Body detachment makes a limb or the whole body seem distant or unfamiliar while you remain a person. Object language calls you a thing, perhaps a doll or a machine.
@@ -1390,6 +1434,7 @@ Devices that use practice, cues or consequences to shape what the listener does 
   - Both when (`obedience-task`): Set a time for the homework. 'Practice your opening line in the mirror for three minutes every evening this week.' Only task assignment when the action is something other than relistening or practice (an errand, a written report); only repeat listening when frequency and duration are given about using the recording with no task framing ('three sessions a week is enough').
   - Tell apart (`overlearning`): A drill repeats a cue, response and reset within one session. Repeat listening sets a frequency or duration for replaying or practicing across days.
   - Tell apart (`series-structure`): 'Listen every night this week' sets a schedule. 'Welcome to lesson two' tells you where this recording fits in a series.
+  - Tell apart (`symptom-scheduling`): Both put something on the calendar. Repeat listening sets times for a recording or skill the listener wants more of. Symptom scheduling sets a time for a habit they'd like to see less of.
   - See above: tell apart `reinduction-seed`, `repetition-of-suggestion`
 - `habit-cue` (unit) **Implementation intention** - Invite the listener to make a plan that ties a small action to a familiar daily routine.
   - Cues: Ask the listener to choose or complete a plan linking a familiar moment to an act; Have them adopt a first-person 'when this happens, I'll do that' commitment
@@ -1398,6 +1443,7 @@ Devices that use practice, cues or consequences to shape what the listener does 
   - Both when (`posthypnotic-suggestion`): 'When you wake, you'll practice after breakfast. Put that in your own words as a plan for tomorrow.' The suggestion becomes a commitment the listener can rehearse. Only an implementation intention asks for a plan outside hypnosis. Only a posthypnotic suggestion asks for a response after hypnosis without inviting the listener to make a plan.
   - Both when (`trigger-installation`): The listener chooses a daily moment to say a word, and the speaker suggests that saying it will bring their focus back. Only an implementation intention asks for a deliberate plan without assigning a trigger. Only trigger installation states a cue rule without asking the listener to adopt a plan.
   - Tell apart (`internal-trigger`): 'After lunch I'll put my phone away' is a plan you make around a routine. 'Whenever you feel like scrolling, your hand sets the phone down' makes an urge the signal for a response.
+  - Tell apart (`ordeal`): An if-then plan links a moment to something the listener wants to do more often. An ordeal links a habit they want to lose to a job they'd rather skip.
   - See above: both when `contingent-suggestion`
 - `overlearning` (unit) [needs: the surrounding passage] **Drill** - Fire the cue, get the response, reset, and do it again many times in one session.
   - Cues: [both required] Repeat the same signal and response with a reset between attempts. Include consecutive attempts through the last response or reset; [both required] Look for practice wording, numbered rounds or a request to go faster. A cue accompanying a growing feeling without a reset gives no drill
@@ -1498,6 +1544,7 @@ Devices that pair a cue with an experience or change an association through prac
 - `covert-sensitization` (unit) [needs: the surrounding passage] **Covert sensitization** - Have the listener imagine starting a habit they want to drop and feel nausea, a foul taste or disgust right then, often with relief as they turn away.
   - Cues: [both required] Imagine beginning a habit the listener wants to stop, such as reaching, lifting or lighting; [both required] Bring nausea, a foul taste or smell, or disgust at that same moment. Include the relief on turning away when it is given
   - Both when (`negative-reinforcement`): 'The taste fills your mouth as you lift it. Put it down and the taste stops.' The disgust spoils the reaching, and its ending rewards putting the thing down. Covert sensitization needs an imagined habit and disgust as it begins, even if no relief follows. Negative reinforcement needs a wanted response that ends something unpleasant, whether or not any habit is pictured.
+  - Tell apart (`ordeal`): In covert sensitization the unpleasant part is imagined, like a foul taste as the hand goes up. In an ordeal the listener really gets up and does the job.
   - See above: both when `counterconditioning`; tell apart `evaluative-conditioning`
 
 ### Operant conditioning (`operant-conditioning`)
@@ -1554,6 +1601,7 @@ Devices that change how often the listener does something by controlling what fo
   - Cues: [both required] Establish an existing balance of rewards or a privilege already held; [both required] Deduct from it or take it away for a specified lapse
   - Tell apart (`deprivation`): Response cost takes back something earned, like a point for each missed title. Deprivation holds praise back for a while to make the next "good girl" sweeter.
   - Tell apart (`differential-reinforcement`): "A full title earns a point. A plain 'yes' earns nothing" rewards one answer over another. 'Forget my title and lose a point' takes back something already earned.
+  - Tell apart (`ordeal`): Response cost takes back a point or privilege the listener already has. An ordeal takes nothing away and adds a dull job.
   - Tell apart (`tease-and-denial`): 'That slip costs you a point' takes back something earned. 'Almost there. Back off. Closer now. No, back off again' keeps bringing a pleasure close and pulling it away.
   - Tell apart (`time-out`): Response cost takes back something the player already earned. Time-out briefly suspends the chance to earn rewards while leaving the player's total intact.
 - `time-out` (variant, variant of `punishment`) **Time-out** - Pause the chance to earn a reward for a short, stated time after a behavior the listener wants to reduce.
@@ -1561,6 +1609,10 @@ Devices that change how often the listener does something by controlling what fo
   - Tell apart (`deprivation`): A time-out pauses a reward for a stated period after a particular action. Deprivation holds a reward back in advance without requiring a lapse.
   - Tell apart (`tease-and-denial`): Teasing brings pleasure close and draws back repeatedly. A time-out follows a particular act and suspends the chance to earn a reward for a set interval.
   - See above: tell apart `response-cost`
+- `ordeal` (variant, variant of `punishment`) [needs: the surrounding passage] **Ordeal** - Agree on a dull, harmless job the listener will do every time a small unwanted habit shows up, so that keeping the habit becomes more trouble than dropping it.
+  - Cues: [both required] Set a dull, harmless job to be done each time a habit the listener wants to lose shows up; [both required] Present the job as something the listener has agreed to and can call off
+  - Tell apart (`obedience-task`): 'Sort the socks tonight' is a task, due whatever happens. 'As we agreed, pair up ten socks each time you chew a pen, and call it off whenever you like' is an ordeal. No chewing, no socks.
+  - See above: tell apart `covert-sensitization`, `habit-cue`, `response-cost`
 - `shaping` (unit) [needs: the surrounding passage] **Shaping** - Reward an easy version of a skill, then raise the standard in small steps as the listener improves.
   - Cues: Reward an easier version then require more of the same performance to earn the reward again; Praise successive approximations as the standard for the final behavior advances
   - Both when (`compliance-ladder`): 'Good, you held still for ten seconds. Let's try twenty.' The requests grow, and the same praise takes a little more stillness to earn. Look for praise between requests and a stated increase in what earns it, such as 'that was enough last time.' Only compliance ladder when requests escalate with acknowledgement but no stated rising bar for reward; only shaping when one repeated response is rewarded at a rising criterion with no series of different requests.
@@ -1627,6 +1679,10 @@ Link a cue to a response, call it up, limit its use, or leave a response for aft
 - `spatial-anchoring` (variant, variant of `anchoring`) [needs: the surrounding passage] **Spatial anchoring** - Keep one spot in the room for one feeling or kind of talk, then go back to it when you want that feeling again.
   - Cues: [both required] The speaker sets aside one spot or seat in the room, on stage or in a scene for one feeling, point of view or kind of talk; [both required] The speaker or listener goes back to it on purpose to bring the same thing up again
   - Tell apart (`environmental-trigger`): 'Every time you step through your front door, your shoulders drop' hands the cue to daily life. Spatial anchoring keeps a spot for one purpose and someone goes back to it on purpose, as when the hypnotist returns to the stool.
+- `sliding-anchor` (variant, variant of `anchoring`) [needs: the surrounding passage] **Sliding anchor** - Slide a touch along the arm as a feeling grows, so each spot stands for a strength, and the listener can try turning it up or down later.
+  - Cues: Move a touch along a line on the body while a feeling builds, so that each position goes with a strength; Raise or lower a feeling by sliding a touch one way or the other, with its position setting how strong the feeling is
+  - Both when (`physical-trigger`): 'Whenever I slide my finger along your arm, your confidence follows it. A little at the wrist, more halfway up, strongest at the elbow.' The touch has a stated rule, and its position sets the strength. Only sliding anchor when the touch simply moves along as the feeling builds and no rule is stated; only physical trigger when the touch has one set effect and moving it along the body doesn't change how strong that is.
+  - See above: both when `control-device-imagery`
 - `trigger-installation` (unit) **Trigger installation** - Tell the listener what response a particular cue is meant to bring each time it appears.
   - Cues: Give a specific signal a standing meaning by naming the response it will call up; Assign a response for later occurrences of a signal. 'Each time' alone adds no contingency. A familiar cue getting faster or stronger with use gives trigger strengthening
   - Both when (`posthypnotic-suggestion`): Give a cue in the next part of the day a job. 'After you wake, every time I wink at dinner, you'll blush.' Only trigger installation sets a cue for use entirely within the session. Only a posthypnotic suggestion asks for a response after hypnosis without establishing a recurring cue.
@@ -1648,7 +1704,7 @@ Link a cue to a response, call it up, limit its use, or leave a response for aft
   - See above: tell apart `clicker-training`, `trigger-word`
 - `physical-trigger` (variant, variant of `trigger-installation`) **Physical trigger** - Choose a touch, gesture, posture or worn object and tell the listener what will happen whenever they do it, feel it or put it on.
   - Cues: Give a specific touch or gesture a repeatable effect; Assign a response to taking a posture or putting on an object
-  - See above: both when `anchoring`
+  - See above: both when `anchoring`, `sliding-anchor`
 - `visual-trigger` (variant, variant of `trigger-installation`) **Visual trigger** - Choose a specific image, color, symbol or object and tell the listener what will happen whenever they see it.
   - Cues: Give seeing a particular image, color or shape a repeatable effect; Assign a response to each showing or sighting of a particular object
   - Both when (`environmental-trigger`): Put the spiral sticker inside the closet door. 'Every morning when you see that spiral, stand a little taller.' Daily life supplies the picture. Seeing a particular image or object as the signal gives visual trigger. A routine event alone gives everyday cue. Mark both when seeing that specific sight is itself a recurring everyday event.
@@ -1684,6 +1740,7 @@ Link a cue to a response, call it up, limit its use, or leave a response for aft
   - See above: both when `chaining`, `contingent-suggestion`; tell apart `higher-order-conditioning`, `trigger-stacking`
 - `collapsing-anchors` (unit) [needs: the surrounding passage] **Collapsing anchors** - Try the cues for a mild worry and a stronger welcome feeling together to see if the worry eases.
   - Cues: [both required] Identify two signals for competing feelings, such as worry and calm; [both required] Activate both at the same time
+  - Both when (`change-personal-history`): 'Squeezing your left fist brings back the calm, and your right brings back the interview jitters. Squeeze both at once now, and go back through that interview with the calm there too.' Two cues meet inside a remembered event. Only collapsing anchors when two cues are set off together and no past event is gone through again. Only change personal history when a quality is carried back into an event without setting off the unwanted feeling on purpose alongside it.
   - See above: both when `counterconditioning`
 - `trigger-reinforcement` (unit) **Trigger strengthening** - Suggest that the response to a cue may come faster or feel stronger with each use.
   - Cues: Promise a quicker or easier response with successive uses of the same cue; Say the same cue evokes a stronger feeling each time compared with the last
@@ -1745,6 +1802,10 @@ Use the order of your requests, what the listener has already said or done, or a
   - Tell apart (`commitment-consistency`): 'Seated? Comfortable? Hear me clearly? Ready to start?' builds a run of easy agreements. 'You said you'd go first, so let's begin' calls on a particular promise.
   - Tell apart (`pre-agreement`): How much does the yes cover? Advance agreement asks for everything at once. A yes set leads through easy agreements to a particular request.
   - See above: both when `tag-question`, `truism`
+- `no-set` (variant, variant of `yes-set`) [needs: the surrounding passage] **No set** - Ask a run of questions where 'no' is the easy, friendly answer, then make a request in the same rhythm.
+  - Cues: [both required] At least three questions in a row where 'no' is the expected answer and goes along with the speaker; [both required] Follow with a request or suggestion, either as one more question where 'no' means go ahead or as a plain invitation
+  - Tell apart (`permission-to-resist`): 'Go ahead, fight it' invites a struggle against a suggestion. 'Is anyone keeping score? Do you have to impress me? You won't make this easy, will you? Then would you mind if I tried?' lets the listener say no all the way and still go along.
+  - See above: both when `tag-question`; tell apart `reverse-set-bind`
 - `foot-in-the-door` (variant, variant of `compliance-ladder`) [needs: the surrounding passage] **Foot in the door** - Get a small request granted first, then make the larger related request you wanted all along.
   - Cues: [both required] Ask for one small act and acknowledge or check its completion; [both required] Only then make a larger related request
   - Tell apart (`door-in-the-face`): Has the listener said no to a big favor or already done a small one? Door in the face follows the refusal. Foot in the door follows the favor.
@@ -1797,13 +1858,17 @@ Use the order of your requests, what the listener has already said or done, or a
 - `obedience-task` (unit) **Task assignment** - Give the listener a specific action to carry out, during the session or afterward.
   - Cues: Name an assignment or order and specify the act that completes it, even if due immediately. Add time bind for a choice of when to do it; Set a job with a deadline, completion standard or final arrangement. Quote the order through the required act or condition. Leave out a following wait unless it sets that condition
   - Tell apart (`body-control`): In puppeteering the speaker claims to move the listener's body while the listener watches. Task assignment gives the listener a deliberate action to carry out, like writing something down each evening.
-  - See above: both when `habit-cue`, `posthypnotic-suggestion`, `practice-schedule`; tell apart `micro-compliance`, `public-commitment`
+  - Tell apart (`symptom-scheduling`): Look at what is being assigned. 'Polish the buckle by noon' is task assignment, a job worth finishing. 'Grumble about the commute at six, for five minutes' is symptom scheduling, because the grumbling is what the listener wants less of.
+  - See above: both when `habit-cue`, `posthypnotic-suggestion`, `practice-schedule`; tell apart `micro-compliance`, `ordeal`, `public-commitment`
 - `financial-ask` (variant, variant of `obedience-task`) **Money ask** - Ask for a tip, payment or tribute as part of the script.
   - Cues: Ask for a tip, transfer, paid contribution or tribute in money. Include linked payment details; Direct the listener to hand over money even in an imagined scene. Add reciprocity for a return explicitly requested for a gift
   - Both when (`reciprocity`): "I gave you the whole series for free. How about a five-dollar tip in return?" The speaker names a gift and asks for money in exchange. Mark both for a payment requested in return for a gift or favor. A money request alone invokes no return. Reciprocity alone can ask for a nonfinancial favor.
 - `recruitment-ask` (variant, variant of `obedience-task`) **Recruiting others** - Ask the listener to share a recording, recommend the speaker or invite someone else.
   - Cues: Ask the listener to invite or bring another person to the activity; Direct the listener to recommend or share specific material with a prospective participant
   - See above: tell apart `shared-trigger`
+- `ambiguous-function-task` (variant, variant of `obedience-task`) [needs: the surrounding passage] **Ambiguous function task** - Give the listener a harmless, slightly odd task without saying what it's for, then ask what they made of it.
+  - Cues: [both required] Set a specific, slightly odd task while openly giving no reason for it, as in 'I won't tell you why'; [both required] Ask what the listener made of it, or say that you will, and leave the meaning to them
+  - See above: tell apart `metaphor`, `open-ended-suggestion`, `symbolic-ritual`
 - `permission-seeking` (unit) **Asking permission** - Have the listener ask for the thing they want before they are given it.
   - Cues: Require the listener to ask for a named benefit and leave room for the request before granting it; Have the listener say 'may I', 'please' or a plea for the desired experience to the speaker
   - Both when (`gated-pleasure`): Make the request itself the condition. 'You can't come until you ask me if you may.' Only asking permission when the asking is for something other than a withheld release, such as going deeper or resting; only pleasure gated on compliance when the release is gated on depth, obedience or the speaker's say-so with no request required.
@@ -1838,6 +1903,7 @@ Use the order of your requests, what the listener has already said or done, or a
   - See above: both when `public-commitment`, `tag-question`, `yes-set`; tell apart `conversational-postulate`, `forced-choice`, `permission-seeking`, `repeat-after-me`
 - `self-persuasion` (unit) **Self-persuasion** - Ask the listener to make their own case for a change.
   - Cues: Start at the request for the listener's own reasons or benefits. Include the invitation to put them in their words. Add loaded question when the question assumes they already care; Ask what makes an option worth pursuing or why a personal rating isn't lower, leaving the listener to supply the case
+  - Both when (`devils-advocate`): 'Why sign up? You'd miss your Tuesday nap. What am I missing?' argues for staying put and also asks for the listener's own reasons. Only self-persuasion when the speaker asks for reasons without arguing against the change ('what makes this worth trying?'); only playing devil's advocate when the speaker argues for staying put and leaves room with just a pause.
   - Tell apart (`cartesian-questions`): Self-persuasion asks for reasons in favor. Cartesian questions give both sides equal room, so the answers may argue against the change.
   - Tell apart (`confession`): Confession asks the listener to admit something private or embarrassing. Self-persuasion invites the listener to come up with reasons of their own for wanting a change.
   - Tell apart (`desire-attribution`): 'It's what you want' states the listener's wish as a fact. Self-persuasion asks for the listener's own reasons and leaves a pause without supplying an answer.
@@ -1974,6 +2040,7 @@ Shape what the listener expects to happen and what they take it to mean.
   - Both when (`response-coaching`): 'Your arm may feel light in a moment. When it does, don't help it and don't hold it down.' The first sentence says what may come, and the second says what to do about it. Only expectation setting when the line predicts a feeling and leaves the listener no job ('you may feel a tingle first'); only teaching how to respond when it says how to handle a suggestion without predicting what it will feel like ('picture it, and let your hand do what it likes').
   - Both when (`warning-as-lure`): A teasing warning predicts a tempting effect ("don't play this unless you're ready to blush"). Only expectation setting gives a plain forecast. Only warning as lure teases without naming a feeling ("you've been warned").
   - Tell apart (`meta-commentary`): Expectation setting predicts what you'll feel. Naming the technique explains what the speaker is doing, perhaps by pointing out a word they keep repeating on purpose.
+  - Tell apart (`prescribing-relapse`): Expectation setting previews what an exercise may feel like, as in 'your hands may tingle first.' Prescribing a relapse forecasts or assigns a step backward after some progress and says where it fits.
   - Tell apart (`seeding`): Expectation setting openly predicts what will happen. Seeding makes no prediction or request. An image or word slips into an aside and returns later in a suggestion.
   - Tell apart (`suggestibility-test`): 'Your fingers might move toward each other later' previews a feeling. 'Before we start, picture magnets between your fingers and see what happens' gives you a test to try now.
   - Tell apart (`title-and-description-priming`): 'Floating Hands' on the cover sets up the experience before playback. 'Your hands may soon feel light' makes the prediction in the spoken session.
@@ -1998,6 +2065,7 @@ Shape what the listener expects to happen and what they take it to mean.
   - Cues: Reinterpret an apparent difficulty as an advantage or opportunity without changing the facts; Move an unwanted trait into a context where it becomes useful
   - Both when (`redefinition`): 'Giving yourself a break today is what real strength means' defines strength in a way that casts the listener's rest in a new light. Only persuasive definition when a word is defined in general terms and then reused, with no experience of the listener's named ('true strength means letting go'); only reframing when an experience or behavior is given a new meaning or useful setting and no word is being defined ('that nervousness is just excitement').
   - Tell apart (`loss-gain-framing`): Gain-loss framing describes what you stand to keep or miss by acting. Reframing gives an experience a different meaning, as when a pause becomes a chance to listen.
+  - Tell apart (`prescribing-relapse`): 'That bitten nail showed you what sets you off' is reframing: a new meaning for a slip that already happened. Prescribing a relapse names the slip in advance and plans for it.
   - Tell apart (`six-step-reframing`): Six-step reframing addresses a part, sets up a yes or no signal, asks its purpose, explores alternatives and checks for objections from other parts. Reframing offers a new meaning in a sentence or two.
   - Tell apart (`values-linking`): Reframing offers a different meaning for a trait or experience. Linking to values gives a reason to try something based on what matters to you, like time with family.
   - See above: both when `complex-equivalence`, `utilization`; tell apart `disrupt-then-reframe`, `evaluative-conditioning`
@@ -2005,10 +2073,12 @@ Shape what the listener expects to happen and what they take it to mean.
   - Cues: Give a sensation already present a different emotional meaning; Identify a felt stimulus as something else in the imagined experience
   - Both when (`state-labeling`): The speaker gives a familiar sensation a new meaning and names a state ('that warmth in your cheeks has a name. Call it pride'). Relabeling alone changes what a sensation means, as when the weight of a blanket becomes a lover's arm. Naming alone identifies a current state without reinterpreting a sensation.
   - Both when (`suggested-sensation`): 'Feel that heat rising in your cheeks. That's pride.' First comes a suggestion of warmth, then a way to understand it. Only relabeling sensation offers another meaning for a feeling already there. Only suggested sensation invites a feeling without explaining it.
-  - See above: both when `complex-equivalence`, `ratifying-trance-signs`; tell apart `convincer`, `pleasure-pairing`
+  - Tell apart (`sensation-substitution`): 'That sting is proof you were brave' leaves the sting alone and changes what it means. 'That sting is turning into warmth' asks for a different feeling in the same spot.
+  - See above: both when `complex-equivalence`, `ratifying-trance-signs`; tell apart `convincer`, `pleasure-pairing`, `spinning-feelings`
 - `failure-reframing` (variant, variant of `reframing`) **Failure reframing** - Declare in advance or after the fact that whatever the listener experiences, including apparent failure, counts as success.
   - Cues: Count a miss or incomplete response as success or useful progress; Explicitly treat even opposite outcomes as good attempts
   - Both when (`doubt-reframing`): The speaker welcomes every outcome, then singles out doubt itself as a sign the exercise is working. Only doubt as a sign when doubt alone is singled out and called a good sign ('that wondering is a very good sign'); only failure reframing when every outcome is declared right with no doubt mentioned ('if you hear every word, that is fine; if you drift, that is fine too').
+  - Both when (`prescribing-relapse`): 'You'll miss one practice this week, and that miss is how you'll learn to start again' schedules a particular slip and counts it as progress. Only prescribing a relapse when a particular slip is predicted or assigned without being called a success. Only failure reframing when a miss counts as a success but nobody forecast it or asked for it.
   - Tell apart (`blame-reversal`): Blame reversal answers a complaint or setback by faulting the listener, as in 'you're holding back.' Failure reframing treats the same outcome as a success or says there's no wrong way to respond.
   - Tell apart (`comfort-safety`): Failure reframing reassures you about the outcome, as in 'there's no wrong way to respond.' Reassurance speaks to your surroundings or how others will treat you.
   - Tell apart (`myth-correction`): Myth correction challenges a belief about hypnosis in general ('hypnosis and sleep are different'). Failure reframing welcomes a particular outcome in this exercise ('hearing every word is fine').
@@ -2113,6 +2183,7 @@ Shape what the listener expects to happen and what they take it to mean.
   - See above: both when `analogy`, `myth-correction`, `revivification-induction`
 - `cartesian-questions` (unit) [needs: the surrounding passage] **Cartesian questions** - Ask what would happen if the listener did something, what would happen if they didn't, and what wouldn't happen in each case.
   - Cues: [both required] Ask about the results of doing one particular thing and of not doing it; [both required] For each side, ask what would happen and also what wouldn't, in those words or plain ones. 'What would happen if you did?' alone falls short
+  - Tell apart (`devils-advocate`): Cartesian questions ask what would happen with and without the change and take no side. A devil's advocate openly takes the side of staying put.
   - See above: tell apart `as-if-frame`, `self-persuasion`
 - `response-coaching` (unit) [needs: the surrounding passage] **Teaching how to respond** - Before giving a suggestion, tell the listener what to do with it when it comes, such as picturing it and letting the response arrive.
   - Cues: Tell the listener how to carry out a suggestion that hasn't been given yet: what to picture, what to do or what to leave alone; Word the advice as a plan for what comes next, as in 'when I say your hand is light, don't lift it and don't hold it down'
@@ -2145,7 +2216,7 @@ Suggest that a movement starts by itself or that a familiar movement feels out o
   - Cues: Make an arm rigid along its length as one solid piece; Remove the elbow's ability to bend or describe the joint locking straight
   - Tell apart (`freeze`): 'Straight as steel' keeps an elbow from bending. 'Freeze right there' can catch the whole body in a pose, even with the elbow bent.
   - Tell apart (`stuck-convincer`): A rigid arm has a joint that won't bend. A stuck suggestion fastens two surfaces together, such as a palm and a tabletop.
-  - See above: tell apart `arm-levitation`, `physical-deepener`
+  - See above: tell apart `arm-levitation`, `kinesthetic-ambiguity`, `physical-deepener`
 - `stuck-convincer` (unit) **Stuck suggestion** - Suggest that a hand, foot or other body part feels fixed to something it touches.
   - Cues: A body part is stuck to a surface it touches, with or without imagery of glue, magnets or fasteners; Join two touching parts so they cannot be pulled apart
   - Both when (`suggestibility-test`): 'Before we start, imagine your fingertips are stuck together. Can you separate them?' uses a stuck suggestion as a waking test of imagination. Only stuck suggestion when the hands are held together without the exercise being presented as a test of imagination. Only suggestibility test when the game uses a different response.
@@ -2180,15 +2251,20 @@ Suggest that a movement starts by itself or that a familiar movement feels out o
   - See above: tell apart `body-dissociation`
 - `suggested-analgesia` (variant, variant of `suggested-sensation`) **Suggested pain relief** - Suggest that a sensation that would ordinarily hurt feels less painful.
   - Cues: Suggest a named ache, sting or soreness easing, fading or losing its sharp edge; Reduce how much a particular spot hurts while contact or pressure remains perceptible
+  - Both when (`sensation-substitution`): 'The ache in your knee fades, and a slow warmth fills the place where it was.' The pain eases and another feeling moves in. Only suggested pain relief when the pain gets weaker or duller and nothing replaces it. Only sensation substitution when a new feeling takes over with no words about hurting less, or when the first feeling was an itch or a scratch and not a pain.
   - See above: both when `suggested-anesthesia`
 - `sensation-transfer` (variant, variant of `suggested-sensation`) **Sensation transfer** - Take a sensation the listener already has in one place and tell them it passes into another, usually by touch.
   - Cues: Move an existing sensation between distinct sites by contact, leaving it at the destination; Have an established feeling jump a gap and settle in another body part
+  - Tell apart (`sensation-substitution`): Sensation transfer keeps the feeling and changes its place, as when warmth passes from palm to cheek. Sensation substitution keeps the place and changes the feeling, as when an itch turns cool.
   - Tell apart (`travelling-sensation`): Sensation transfer moves an existing feeling to one new spot, often by touch. A traveling sensation follows a path through at least three named body regions in order.
   - See above: tell apart `suggested-anesthesia`
 - `travelling-sensation` (variant, variant of `suggested-sensation`) **Traveling sensation** - Send one suggested sensation through the body from region to region, and say what it does as it arrives.
   - Cues: Trace one sensation along a continuous path through at least three named body regions in order; Follow a single wave from its starting point through a named intermediate region to its destination. A jump straight between two sites gives transfer
   - Both when (`progressive-transformation`): One moving sensation or substance is what converts each part as it arrives ('the warmth rises through your legs, and everything it touches is smooth plastic now'). Only traveling sensation when the moving feeling changes how each region feels (warm, heavy, tingling) and no part is said to become something else; only piece-by-piece transformation when parts, traits or habits are declared changed one after another with no moving sensation as the subject ('first your posture, then your voice... that part is done').
   - See above: both when `embodied-metaphor`, `kinesthetic-induction`, `progressive-relaxation`, `sensory-specific-language`; tell apart `body-scan`, `guided-imagery`, `sensation-transfer`
+- `sensation-substitution` (variant, variant of `suggested-sensation`) **Sensation substitution** - Take a sensation that is already there and suggest a different, easier one in its place.
+  - Cues: [both required] Point to a sensation the listener already has, such as an itch, a sting, an ache or a scratchy collar; [both required] Suggest a different kind of sensation taking its place, such as coolness, warmth, pressure or a hum
+  - See above: both when `suggested-analgesia`; tell apart `sensation-relabeling`, `sensation-transfer`
 - `positive-hallucination` (unit) **Positive hallucination** - Tell the listener that they can see, hear, smell or taste something that is not there.
   - Cues: Introduce a sight, sound or smell as present in the actual surroundings despite an absent source; Give the listener a taste in the mouth without the corresponding food or drink
   - Tell apart (`negative-hallucination`): Negative hallucination suggests you no longer perceive something present, like the ticking of a clock. Positive hallucination suggests you perceive something absent, like the smell of coffee in an empty room.
@@ -2252,25 +2328,34 @@ Suggest a change in what the listener remembers or dreams, what age or date feel
 - `age-regression` (unit) **Age regression** - Invite the listener to experience a scene as their younger self.
   - Cues: an earlier age made present, as in 'you're seven now' or 'you're a kindergartner again'; Make an earlier age the listener's present and experience a scene at that age; Put the listener back at a chosen younger age through changes in size or viewpoint
   - Both when (`affect-bridge`): "Follow that excitement back to another time you felt it. Now be the age you were then." The feeling finds the scene and the second invitation makes the listener younger. A feeling can lead to yesterday without a change of age. Naming an age to return to needs no feeling cue.
+  - Both when (`change-personal-history`): 'You're nine again, at the spelling bee, and you have all the steadiness you've grown since.' The listener is nine and has something nine-year-old them lacked. Only age regression when the listener becomes younger and brings nothing new. Only change personal history when they go back to an event with a missing quality and no younger age is suggested.
+  - Both when (`imagery-rescripting`): 'You're seven again, alone at the lunch table. This time a big kid sits down and shares his fries.' You're younger, and the day turns out better. Only age regression when the listener feels younger and no remembered event is changed. Only imagery rescripting when they change the scene at their present age.
   - Both when (`revivification`): Relive your first school concert as the seven-year-old on stage and you do both. The concert is happening again and you're seven again. Age regression alone gives the listener a younger age, even in an invented scene. Revivification alone puts the listener back inside a particular memory without suggesting a younger age. Vivid recall by itself is neither.
   - Both when (`suggested-memory`): 'You're twenty again. Remember the night I taught you to beg?' The speaker takes you back in age and supplies a night to remember. An age change alone can leave the scene open. An invented memory alone leaves the listener at their current age. Look for a supplied event presented as remembered, beyond the setting of a younger scene.
+  - Both when (`timeline-work`): 'Walk back along the path to the summer you were nine. Step in. You're nine, and the grass is up to your knees.' The path takes you there, and stepping in invites you to feel nine again. Only age regression when the listener experiences being younger without traveling a line. Only timeline work when they visit an earlier time at their present age.
 - `revivification` (unit) **Revivification** - Invite the listener to relive a moment from their own past as though it's happening now.
   - Cues: 'be there again', 'it's happening all over again', 'you're back at that moment'; a particular event from the listener's past shifts into the present tense; an invitation to see, hear or act from inside the remembered event as it unfolds; [both required] Return to a particular experience from the listener's own past; [both required] Use its remembered sensations to bring the same feeling back now
+  - Both when (`change-personal-history`): 'You're back at the podium, the lights are hot, and this time you have the calm from your morning swim.' The old moment happens again, and the calm is new to it. Only revivification when the listener relives a moment as it was. Only change personal history when they go over the event with the missing quality added, without being put back inside it as if it were happening now.
   - Both when (`hypermnesia`): The listener revisits a past experience through sights and sounds described as happening now and hears that the details will come back especially clearly. Only memory enhancement when the speaker promises clearer recall without reliving. Only revivification when the listener reenters a remembered event without a promise of better recall.
+  - Both when (`imagery-rescripting`): 'You're back at the school dance, the music's playing, everyone's staring. Now your best friend bursts in and pulls you onto the floor.' You relive the moment, and then it goes another way. Only revivification when the moment is relived as it happened. Only imagery rescripting when the event is recalled and changed without being made to feel present again.
   - Tell apart (`affect-bridge`): Which comes first? "Follow that delight back to another time" starts with a feeling to find a scene. "Hear the crowd cheer again and feel that delight" uses the scene to bring back the feeling.
   - Tell apart (`suggested-memory`): Revivification invites you to relive a moment of your own. Suggested memory supplies the event and presents it as your recollection.
   - See above: both when `age-regression`, `guided-imagery`; tell apart `analogy`
 - `affect-bridge` (unit) [needs: the surrounding passage] **Affect bridge** - Invite the listener to follow a present feeling to an earlier moment when they felt much the same way.
   - Cues: [both required] Name a feeling present now; [both required] Ask when else the listener felt it or invite them to follow it back. Include any prompt for a remembered detail. No answer need be written
+  - Tell apart (`drop-down-through`): Where does the feeling lead? 'Follow that sulk back to another time you felt it' keeps the feeling and looks for a scene. 'Drop down through the sulk. What's under it? Now drop through that one too' leaves the feeling behind and looks for a different one.
   - See above: both when `age-regression`; tell apart `revivification`
 - `time-progression` (unit) **Future progression** - Place the listener at a future date where the change has already happened, and have them look back on how it went.
   - Cues: [both required] Treat a future date or milestone as the present; [both required] Look back from there at how a change already happened
+  - Both when (`timeline-work`): 'Float along the line to next June and step down. It's June now, and the exam's behind you. What got you through?' The line carries you there, and then you look back on the change. Only timeline work when the listener travels a line and looks at a later date without looking back on a finished change. Only future progression when the listener is at a later date, looking back on a finished change, with no line to travel.
   - Tell apart (`retroactive-framing`): From today, 'You've always had that confidence' stretches a trait back into the past. Future progression moves you to a later date to look back on a change from there.
   - See above: both when `as-if-frame`, `rehearsal-imagery`; tell apart `future-pacing`, `presupposed-completion`
 - `suggested-memory` (unit) **Suggested memory** - Suggest that the listener remembers a specific event that did not happen.
   - Cues: [both required] Supply an invented event with specific details; [both required] Ask for or assert personal recollection of that event as part of the listener's past
   - Both when (`gaslighting`): 'You imagined that. Trust me. Remember how you asked for the collar?' The speaker rejects your account and supplies a particular event to remember instead. Mark both when repeated attacks on the listener's ability to remember also supply an invented event as their memory. The attacks alone need no substitute event. An invented recollection alone needs no attack on reliability.
+  - Tell apart (`change-personal-history`): 'Go back to your real audition, and bring your courage' starts from something that happened and adds a strength. 'For our game, you'll remember winning an audition in Paris, though you've never been there' supplies an event that never took place.
   - Tell apart (`hypermnesia`): 'Remember our first session in vivid detail' asks for sharper recall. 'Remember the night I hypnotized you on the train' can supply a whole invented event.
+  - Tell apart (`imagery-rescripting`): 'You know how it went. Now pretend she hugged you' changes a real event and says so. 'Remember how she hugged you that night?' offers the invented part as something that happened.
   - Tell apart (`retroactive-framing`): 'It was always so' describes a trait as present all along without naming an event. Suggested memory supplies a specific event or scene as something the listener remembers.
   - Tell apart (`screen-memory`): In a screen memory the spy forgets the interrogation and remembers flirting for that same hour. A suggested memory can supply the flirtation without a gap to fill.
   - See above: both when `age-regression`; tell apart `revivification`
@@ -2291,6 +2376,17 @@ Suggest a change in what the listener remembers or dreams, what age or date feel
 - `time-in-trance` (variant, variant of `time-distortion`) **Trance time expansion** - Give a short stretch of clock time and suggest it will feel much longer, to be used for rest, deepening or practice.
   - Cues: [both required] Specify a short interval in clock time; [both required] Give the listener a much longer subjective interval to use within it
   - See above: both when `silence-deepener`
+- `change-personal-history` (unit) [needs: the surrounding passage] **Change personal history** - Take the listener back to a memory where they lacked something, such as calm or nerve, and have them live it again with that quality in hand.
+  - Cues: [both required] Return to an event from the listener's own past where a helpful feeling or skill was missing; [both required] Have them go through that event again with that feeling or skill now their own
+  - Both when (`imagery-rescripting`): 'Go back to the party with the courage you had on opening night. This time your friend comes over and introduces you to the band.' You bring courage into the memory, and the friend's arrival changes what happens there. Only change personal history when the event stays as it was and the listener brings a feeling or skill to it. Only imagery rescripting when somebody arrives, something new happens or the ending changes, and no borrowed feeling is brought in.
+  - See above: both when `age-regression`, `collapsing-anchors`, `revivification`; tell apart `suggested-memory`
+- `imagery-rescripting` (unit) [needs: the surrounding passage] **Imagery rescripting** - Take the listener back into a painful or embarrassing memory of their own, then have them imagine it going differently, with help, comfort or a better ending.
+  - Cues: [both required] Bring back a painful or embarrassing event from the listener's own past; [both required] Have them imagine it going differently, with help, comfort, protection or an ending that didn't happen
+  - Tell apart (`fast-phobia-cure`): Shrinking the wasp to a gray film and running it backward changes how the memory plays, and the events stay the same. Sending in a friend with a flyswatter changes what happens.
+  - See above: both when `age-regression`, `change-personal-history`, `revivification`, `watching-from-outside`; tell apart `suggested-memory`
+- `timeline-work` (unit) [needs: the surrounding passage] **Timeline work** - Lay out the listener's past, future or both as a line in space, then have them float over it or walk along it to visit a moment.
+  - Cues: [both required] Set out past, future or both as a line, path or row in space, with times at different places along it; [both required] Have the listener move along or above that line to a particular time, to look at it, enter it or change it
+  - See above: both when `age-regression`, `future-pacing`, `time-progression`, `watching-from-outside`
 
 ## Identity and belief (`identity-belief`)
 
@@ -2371,10 +2467,15 @@ Meet a doubt or an urge to hold out: answer it, turn it into play, give it a pla
 - `reverse-psychology` (unit) [needs: the surrounding passage] **Reverse psychology** - Tell the listener to do the opposite of what you want, so that pushing back gives you the response.
   - Cues: Forbid a response raised in the exercise, as in 'no smiling' or 'don't go under yet'. Mere permission to wait falls short; Order the listener to hold the opposite state, like staying awake through a drop count or keeping a straight face for as long as possible
   - Both when (`permission-to-resist`): In a game about drifting off, 'go ahead and resist, see how long you can stay awake' welcomes a struggle and asks for the opposite outcome. Only permission to resist when the script says resist, fight or hold on with no opposite act named ('go ahead and resist', 'fight it if you want'); only reverse psychology when it tells the listener not to do the wanted thing ('don't relax yet', 'try not to go under') with no leave to resist.
+  - Tell apart (`devils-advocate`): 'Don't you dare sign up' is an order to defy. 'Why sign up? You'd miss your Tuesday nap' is a reason to answer. Reverse psychology hopes for the act, and a devil's advocate hopes for an argument.
+  - Tell apart (`prescribing-relapse`): Reverse psychology asks for the opposite of what the speaker wants right now, as in 'no smiling.' Prescribing a relapse makes room for one small slip later on, and having that slip still follows the plan.
+  - Tell apart (`symptom-prescription`): Is it something the listener already struggles with? Telling a poor sleeper to practice staying awake is symptom prescription. 'No smiling' in a game is reverse psychology, which hopes they'll break the rule.
+  - Tell apart (`symptom-scheduling`): 'Don't you dare sulk' is reverse psychology, which forbids the very thing it hopes to get. 'Sulk at nine, for three minutes' is symptom scheduling. It asks for the sulk openly and gives it limits.
   - See above: both when `negative-suggestion`, `resistance-utilization`, `reverse-set-bind`; tell apart `challenge-suggestion`, `double-negative-confusion`, `paradox`, `satiation`, `warning-as-lure`
 - `permission-to-resist` (unit) **Permission to resist** - Invite the listener to resist, so that resisting becomes something you asked for.
   - Cues: Explicitly invite fighting a particular suggestion as part of play; Give permission to hold out against a named effect or see how long resistance lasts
-  - See above: both when `reverse-psychology`; tell apart `but-you-are-free`, `challenge-suggestion`, `negative-suggestion`, `permission-giving`, `resistance-utilization`, `reverse-set-bind`
+  - Tell apart (`symptom-prescription`): 'Fight the drop as long as you like' gives permission to resist a suggestion. 'You always try to hold back the giggles when I count, so this time giggle on purpose' prescribes a habit the listener has been trying to stop.
+  - See above: both when `reverse-psychology`; tell apart `but-you-are-free`, `challenge-suggestion`, `negative-suggestion`, `no-set`, `permission-giving`, `resistance-utilization`, `reverse-set-bind`
 - `resistance-container` (unit) **Setting doubt aside** - Give a doubt a place to wait and invite the listener to pick it up again later.
   - Cues: [both required] Give a specific doubt or objection a temporary resting place; [both required] Make it available to revisit after the exercise
   - Tell apart (`thought-terminating-cliche`): Setting doubt aside gives doubts a place to wait and promises they'll be there later. A thought-terminating cliché cuts a question short with a stock phrase and offers no return to it.
@@ -2395,8 +2496,22 @@ Meet a doubt or an urge to hold out: answer it, turn it into play, give it a pla
 - `objection-preemption` (unit) **Preempting objections** - Name the listener's likely objection before they raise it, and answer it.
   - Cues: Voice a possible concern before the listener raises it and answer it. Give each concern and answer its own span; Answer an anticipated objection phrased as a question. Add hypophora for the self-answer and mind reading only if the thought is claimed as known
   - Both when (`hypophora`): Give the beginner's objection both parts of the conversation. 'Will I miss something if I drift? I'll say every instruction twice.' Only hypophora when the self-answered question is not a doubt or objection ('Where does that tension go? Down through your arms'); only preempting objections when the doubt is named as a statement ('you might be thinking...') and answered, with no question.
+  - Tell apart (`devils-advocate`): Look at who answers. 'You may think you're too busy, but this takes four minutes' settles the objection. A devil's advocate says 'You're far too busy' and leaves the reply to the listener.
   - Tell apart (`thought-terminating-cliche`): 'You might wonder about the noise' raises a concern early. Listen for what follows. An explanation answers it, while 'that's just how it goes' closes the subject.
   - See above: both when `doubt-reframing`, `mind-reading`, `myth-correction`
+- `devils-advocate` (unit) [needs: the surrounding passage] **Playing devil's advocate** - Argue for keeping things as they are, and leave room for the listener to argue back with reasons of their own.
+  - Cues: [both required] Give at least one reason for staying the same, or against a change the listener has been considering; [both required] Leave room for the listener to argue back, with a pause, a question like 'what am I missing?' or an invitation to make their case
+  - See above: both when `self-persuasion`; tell apart `cartesian-questions`, `objection-preemption`, `reverse-psychology`
+- `prescribing-relapse` (unit) [needs: the surrounding passage] **Prescribing a relapse** - Predict or ask for a small setback in advance, so that when it comes it counts as part of the plan.
+  - Cues: [both required] Predict or ask for a particular small setback, such as a lapse or a return of an old habit, before it happens; [both required] Give that slip a place in the plan, such as a day, a purpose or a step that follows it
+  - Tell apart (`symptom-prescription`): Symptom prescription asks for the trouble itself, tonight, to take the fight out of it. Prescribing a relapse waits until things are going well and gives one future slip a place in the plan.
+  - See above: both when `failure-reframing`; tell apart `expectation-setting`, `reframing`, `reverse-psychology`
+- `symptom-prescription` (unit) [needs: the surrounding passage] **Symptom prescription** - Ask someone to do the very thing they've been fighting, on purpose, so the fight can ease.
+  - Cues: [both required] Name or point to something the listener has been trying to stop, prevent or get rid of; [both required] Ask them to do that same thing on purpose, as in 'stay awake one more minute' or 'try to blush'
+  - See above: tell apart `paradox`, `permission-to-resist`, `prescribing-relapse`, `reverse-psychology`, `symptom-utilization`
+- `symptom-scheduling` (variant, variant of `symptom-prescription`) [needs: the surrounding passage] **Symptom scheduling** - Ask the listener to do an unwanted habit on purpose, at a set time, for a set length or in a set place.
+  - Cues: [both required] Ask the listener to do, on purpose, something they already do and want to do less; [both required] Give it limits: a set time, a set length or a set place
+  - See above: tell apart `obedience-task`, `practice-schedule`, `reverse-psychology`
 
 ## Motivation and emotion (`motivation-emotion`)
 
@@ -2439,6 +2554,9 @@ Work with what the listener wants or feels, such as desire, anticipation, embarr
   - Cues: Tie discomfort to losing sight, sound or contact with a specific cue; Locate a pang or sense of emptiness in the gap left by a missing object or sound
   - Both when (`phobia-of-leaving`): A threat of discomfort whenever a voice is absent can also be a warning against leaving. Only suggested discomfort in the cue's absence concerns a missing cue without threatening anyone for leaving. Only fear of leaving threatens a different consequence for quitting.
   - See above: both when `craving-framing`, `pleasure-pairing`; tell apart `deprivation`, `negative-reinforcement`, `punishment`
+- `drop-down-through` (unit) [needs: the surrounding passage] **Drop down through** - Have the listener name a feeling, drop through it to whatever feeling lies beneath, and repeat, hoping to come out somewhere pleasant.
+  - Cues: [both required] Invite the listener to drop, sink or pass through a feeling they have now and find the feeling on the other side of it; [both required] Repeat the move with the newly found feeling at least once, or offer to. No answer need be written
+  - See above: tell apart `affect-bridge`, `core-transformation`, `staircase-deepener`
 
 ## Rhetoric, rhythm and sound (`rhetoric-sound`)
 
@@ -2853,11 +2971,13 @@ the window, in order where the steps are joined by >. Listed so a labeller knows
   - See above: tell apart `swish-pattern`
 - `six-step-reframing` (recipe, under `dissociation`) [needs: the surrounding passage] **Six-step reframing** - Use a signal to explore what a habit offers, find other ways to meet that need, rehearse one and check for objections.
   - Steps: `parts-work` > `ideomotor-signal` > `positive-intention` > `parts-work` > `future-pacing` > `ideomotor-signal` (within 150 lines)
-  - See above: tell apart `reframing`
+  - See above: tell apart `core-transformation`, `reframing`
 - `parts-integration` (recipe, under `dissociation`) [needs: the surrounding passage] **Parts integration** - Give each side of an inner conflict a hand, find what both want, and bring the hands together as the two become one.
   - Steps: `parts-work` > `positive-intention` > `future-pacing` (within 80 lines)
+  - See above: tell apart `core-transformation`
 - `fast-phobia-cure` (recipe, under `dissociation`) [needs: the surrounding passage] **Fast phobia cure** - Have the listener watch a frightening memory as a distant black-and-white movie, then step into the safe ending and run it backward fast.
   - Steps: `watching-from-outside` > `future-pacing` (within 80 lines)
+  - See above: tell apart `imagery-rescripting`, `imaginary-screen`
 - `pleasant-blankness` (recipe, under `classical-conditioning`) [needs: the surrounding passage] **Pleasant blankness** - Suggest a brief gap in recall and describe the gap itself as pleasurable.
   - Steps: `amnesia-suggestion` > `cognitive-quieting` > `pleasure-pairing` (within 12 lines)
 - `systematic-desensitization` (recipe, under `classical-conditioning`) [needs: the surrounding passage] **Systematic desensitization** - Relax the listener deeply, then have them picture a feared thing in graded steps, moving up only while the calm holds.

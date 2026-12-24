@@ -65,8 +65,6 @@ Give the listener a first focus for hypnosis, such as a sound, a sensation or a 
   - Cues: Count toward a number identified as entry into trance. Include the announcement and the count through that beat; Count breaths or beats into hypnosis, even if entry is stated only on the last one
 - `visualization-induction` (unit) [needs: the surrounding passage] **Visualization induction** - Lead the listener into an imagined scene and let absorption in the scene serve as the trance.
   - Cues: [both required] Enter a place in imagination as the opening exercise; [both required] The sights, sounds or textures of the place displace the real surroundings. Stop when the scene takes over
-- `confusion-induction` (unit) [needs: the surrounding passage] **Confusion induction** - Open with a tangle of words, then change pace and give one clear instruction.
-  - Cues: [both required] Open with words switching meanings or reversing time or logic as the listener follows; [both required] Break off the puzzle with a simple direction into the exercise
 - `overload-induction` (unit) [needs: the surrounding passage] **Overload induction** - Open by giving the listener more things to track than they can hold, then tell them to drop everything and follow your voice.
   - Cues: [both required] Stack simultaneous tasks as the way into trance; [both required] Drop the whole set in favor of one simple instruction
 - `rapid-induction` (unit) **Rapid induction** - Interrupt a familiar action and use the surprise to introduce a brief suggestion of trance.
@@ -107,6 +105,12 @@ Give the listener a first focus for hypnosis, such as a sound, a sensation or a 
   - Cues: [both required] Present the opening as a preliminary check or different activity; [both required] Within that activity, quote the cover and the opening exercise through the first clear sign of induction, such as the lids closing or other sounds fading
 - `three-handshake-induction` (unit) [needs: the surrounding passage] **Three-handshake induction** - Announce three handshakes and what each will do to the listener's eyes, then shake three times and let it happen.
   - Cues: [both required] Tell the listener ahead of time what each of three handshakes will do, ending with the eyes closed; [both required] Give the handshakes in order, each one completed and tied to its promised effect
+- `kinesthetic-ambiguity` (unit) [needs: the surrounding passage] **Kinesthetic ambiguity** - Hold the listener's hand up, touch it lightly here and there with no clear purpose, let go, and use the way it stays up to lead into trance.
+  - Cues: [both required] Hold or support the listener's hand and touch it lightly in changing places, so they can't tell what the touches are asking for; [both required] Let go so the hand stays up without having been told to, and use its stillness as the way into trance
+- `mesmeric-passes` (unit) [needs: the surrounding passage] **Mesmeric passes** - Sweep your hands slowly down the listener's body, touching lightly or just above it, over and over, to bring on or deepen trance.
+  - Cues: [both required] Hands, real or described, sweep slowly along the listener's body in repeated strokes, touching it or just above it; [both required] The repeated sweeps are used to bring on trance or take the listener deeper
+- `sleep-transfer` (unit) [needs: the surrounding passage] **Sleep-to-trance induction** - By prior agreement, speak softly to a sleeping person and invite them to answer or follow you without waking.
+  - Cues: [both required] Tell someone who is already in natural sleep to go on sleeping; [both required] Invite the sleeper to hear, answer or follow the voice without waking
 
 ## Deepening (`deepening`)
 
@@ -445,6 +449,8 @@ Carry the suggestion in something the listener imagines: a scene, a picture, a c
   - Cues: 'split the screen', 'on one side ... on the other', 'keep both in view'; a difficulty pictured alongside something that might help; look between the pictures while both remain visible
 - `safe-place` (variant, variant of `guided-imagery`) **Safe place** - Invite the listener to picture a place that feels safe to them and return to it for rest.
   - Cues: Have the listener picture and explore a place they choose for safety; Send them back to an established refuge in imagination
+- `imaginary-screen` (variant, variant of `guided-imagery`) [needs: the surrounding passage] **Imaginary screen** - Have the listener put a memory or image on an imagined screen, then change how near, big, loud or clear it is.
+  - Cues: [both required] Place a memory, worry or image on an imagined screen, such as a TV, a cinema or the sky; [both required] Have the listener change how that picture looks or sounds, such as its distance, size, volume or sharpness
 - `metaphor` (unit) [needs: the surrounding passage] **Metaphor** - Tell a story or offer an image whose shape matches the change you want, and let the listener draw the parallel.
   - Cues: An image shows a change through a parallel action, like a river wearing away rock by going around it. The comparison stays unstated; A character changes course and gets a different result. Quote the problem through the turn that shows the parallel
 - `extended-metaphor` (variant, variant of `metaphor`) [needs: the surrounding passage] **Extended metaphor** - Introduce one image early and return to it at every stage, giving each new suggestion as the next part of that image.
@@ -491,6 +497,8 @@ Carry the suggestion in something the listener imagines: a scene, a picture, a c
   - Cues: [both required] Make one quality of a craved picture or sound grow quickly, well past what makes sense; [both required] Keep going until the image breaks, turns ridiculous or loses its pull
 - `swish-pattern` (unit) [needs: the surrounding passage] **Swish pattern** - Have the listener picture what sets off a habit, then make a small picture of who they'd like to be rush up and cover it, again and again.
   - Cues: [both required] Swap a picture of what sets off a habit or reaction, in one quick move, for a picture of the listener as they'd like to be; [both required] Clear the view after the swap, then start again from the first picture
+- `spinning-feelings` (unit) [needs: the surrounding passage] **Spinning feelings** - Ask where a feeling sits in the body and which way it seems to turn, then have the listener spin it faster, slower or the other way.
+  - Cues: [both required] Ask the listener to notice which way a feeling in the body turns, rolls or circles; [both required] Have them change that motion by speeding it up, slowing it, stopping it or reversing it
 
 ## Dissociation and parts (`dissociation`)
 
@@ -508,6 +516,8 @@ Separate the listener from part of their experience, or divide the self into par
   - Cues: Address a part identified by what it does or wants; Invite a functionally defined part forward, thank it or give it a job
 - `positive-intention` (variant, variant of `parts-work`) **Positive intention** - Treat the part that objects or causes the problem as well-meaning, and ask or state what it is trying to do for the listener.
   - Cues: Ask what good a troublesome habit or part is trying to do; Identify the helpful aim behind a difficult behavior separately from its method
+- `core-transformation` (variant, variant of `positive-intention`) [needs: the surrounding passage] **Core Transformation** - Ask a part what it wants, then what it wants through having that, until it reaches a state like peace, and carry that state back through each answer to the problem.
+  - Cues: [both required] Ask a part what it wants, have it imagine having that, and ask what it wants through having it, for at least two rounds toward a deep state; [both required] Bring the state it reached back through the earlier answers to the habit or situation it started from
 - `body-dissociation` (unit) **Body detachment** - Suggest that a limb or the whole body feels distant, absent or as if it belongs to someone else.
   - Cues: A body part feels far away, misplaced or as if it belongs to someone else; Separate the location of the resting body from that of the experiencing mind
 - `alter-persona` (unit) **Persona** - Give the listener a named character with traits of their own who steps forward while the everyday self steps back.
@@ -575,6 +585,8 @@ Devices that change how often the listener does something by controlling what fo
   - Cues: [both required] Establish an existing balance of rewards or a privilege already held; [both required] Deduct from it or take it away for a specified lapse
 - `time-out` (variant, variant of `punishment`) **Time-out** - Pause the chance to earn a reward for a short, stated time after a behavior the listener wants to reduce.
   - Cues: [both required] A named lapse blocks chances to earn a reward; [both required] Specify the interval or missed round after which eligibility returns
+- `ordeal` (variant, variant of `punishment`) [needs: the surrounding passage] **Ordeal** - Agree on a dull, harmless job the listener will do every time a small unwanted habit shows up, so that keeping the habit becomes more trouble than dropping it.
+  - Cues: [both required] Set a dull, harmless job to be done each time a habit the listener wants to lose shows up; [both required] Present the job as something the listener has agreed to and can call off
 - `shaping` (unit) [needs: the surrounding passage] **Shaping** - Reward an easy version of a skill, then raise the standard in small steps as the listener improves.
   - Cues: Reward an easier version then require more of the same performance to earn the reward again; Praise successive approximations as the standard for the final behavior advances
 - `intermittent-reinforcement` (unit) [needs: the surrounding passage] **Intermittent reinforcement** - Reward some responses and leave others unrewarded, on a predictable or variable schedule.
@@ -604,6 +616,8 @@ Link a cue to a response, call it up, limit its use, or leave a response for aft
   - Cues: Build or recall a feeling and introduce a distinct signal at its strongest point; Pair a gesture or word with the return of a particularly clear feeling so the two go together
 - `spatial-anchoring` (variant, variant of `anchoring`) [needs: the surrounding passage] **Spatial anchoring** - Keep one spot in the room for one feeling or kind of talk, then go back to it when you want that feeling again.
   - Cues: [both required] The speaker sets aside one spot or seat in the room, on stage or in a scene for one feeling, point of view or kind of talk; [both required] The speaker or listener goes back to it on purpose to bring the same thing up again
+- `sliding-anchor` (variant, variant of `anchoring`) [needs: the surrounding passage] **Sliding anchor** - Slide a touch along the arm as a feeling grows, so each spot stands for a strength, and the listener can try turning it up or down later.
+  - Cues: Move a touch along a line on the body while a feeling builds, so that each position goes with a strength; Raise or lower a feeling by sliding a touch one way or the other, with its position setting how strong the feeling is
 - `trigger-installation` (unit) **Trigger installation** - Tell the listener what response a particular cue is meant to bring each time it appears.
   - Cues: Give a specific signal a standing meaning by naming the response it will call up; Assign a response for later occurrences of a signal. 'Each time' alone adds no contingency. A familiar cue getting faster or stronger with use gives trigger strengthening
 - `trigger-word` (variant, variant of `trigger-installation`) **Trigger word** - Choose a word or short phrase and tell the listener what will happen whenever they hear, read or say it.
@@ -655,6 +669,8 @@ Use the order of your requests, what the listener has already said or done, or a
   - Cues: In one passage, make at least three requests in sequence, each adding something to the last, such as more notes, a longer hold or a more personal request. End at the last increase; Or, across sessions or sections, cite the earlier level and ask for a specific increase. One such increase is enough
 - `yes-set` (variant, variant of `compliance-ladder`) [needs: the surrounding passage] **Yes set** - Invite a run of easy yeses, then ask the main question in the same rhythm.
   - Cues: [both required] At least three consecutive statements or questions the listener can confirm from present facts, common knowledge or what they just did; [both required] Follow in the same rhythm with a request or a claim those facts don't establish. Quote from the first check through that claim or request
+- `no-set` (variant, variant of `yes-set`) [needs: the surrounding passage] **No set** - Ask a run of questions where 'no' is the easy, friendly answer, then make a request in the same rhythm.
+  - Cues: [both required] At least three questions in a row where 'no' is the expected answer and goes along with the speaker; [both required] Follow with a request or suggestion, either as one more question where 'no' means go ahead or as a plain invitation
 - `foot-in-the-door` (variant, variant of `compliance-ladder`) [needs: the surrounding passage] **Foot in the door** - Get a small request granted first, then make the larger related request you wanted all along.
   - Cues: [both required] Ask for one small act and acknowledge or check its completion; [both required] Only then make a larger related request
 - `micro-compliance` (variant, variant of `compliance-ladder`) [needs: the surrounding passage] **Small physical tasks** - Give a few easy movement instructions to get the listener used to following the voice.
@@ -677,6 +693,8 @@ Use the order of your requests, what the listener has already said or done, or a
   - Cues: Ask for a tip, transfer, paid contribution or tribute in money. Include linked payment details; Direct the listener to hand over money even in an imagined scene. Add reciprocity for a return explicitly requested for a gift
 - `recruitment-ask` (variant, variant of `obedience-task`) **Recruiting others** - Ask the listener to share a recording, recommend the speaker or invite someone else.
   - Cues: Ask the listener to invite or bring another person to the activity; Direct the listener to recommend or share specific material with a prospective participant
+- `ambiguous-function-task` (variant, variant of `obedience-task`) [needs: the surrounding passage] **Ambiguous function task** - Give the listener a harmless, slightly odd task without saying what it's for, then ask what they made of it.
+  - Cues: [both required] Set a specific, slightly odd task while openly giving no reason for it, as in 'I won't tell you why'; [both required] Ask what the listener made of it, or say that you will, and leave the meaning to them
 - `permission-seeking` (unit) **Asking permission** - Have the listener ask for the thing they want before they are given it.
   - Cues: Require the listener to ask for a named benefit and leave room for the request before granting it; Have the listener say 'may I', 'please' or a plea for the desired experience to the speaker
 - `but-you-are-free` (unit) **But you are free** - Make the request and say plainly that the listener is free to refuse.
@@ -843,6 +861,8 @@ Suggest that a movement starts by itself or that a familiar movement feels out o
   - Cues: Move an existing sensation between distinct sites by contact, leaving it at the destination; Have an established feeling jump a gap and settle in another body part
 - `travelling-sensation` (variant, variant of `suggested-sensation`) **Traveling sensation** - Send one suggested sensation through the body from region to region, and say what it does as it arrives.
   - Cues: Trace one sensation along a continuous path through at least three named body regions in order; Follow a single wave from its starting point through a named intermediate region to its destination. A jump straight between two sites gives transfer
+- `sensation-substitution` (variant, variant of `suggested-sensation`) **Sensation substitution** - Take a sensation that is already there and suggest a different, easier one in its place.
+  - Cues: [both required] Point to a sensation the listener already has, such as an itch, a sting, an ache or a scratchy collar; [both required] Suggest a different kind of sensation taking its place, such as coolness, warmth, pressure or a hum
 - `positive-hallucination` (unit) **Positive hallucination** - Tell the listener that they can see, hear, smell or taste something that is not there.
   - Cues: Introduce a sight, sound or smell as present in the actual surroundings despite an absent source; Give the listener a taste in the mouth without the corresponding food or drink
 - `negative-hallucination` (unit) **Negative hallucination** - Tell the listener that they cannot see, hear or smell something that is really there.
@@ -894,6 +914,12 @@ Suggest a change in what the listener remembers or dreams, what age or date feel
   - Cues: Suggest time speeding up, stretching or standing still in experience; Lose track of duration or become unable to tell short from long
 - `time-in-trance` (variant, variant of `time-distortion`) **Trance time expansion** - Give a short stretch of clock time and suggest it will feel much longer, to be used for rest, deepening or practice.
   - Cues: [both required] Specify a short interval in clock time; [both required] Give the listener a much longer subjective interval to use within it
+- `change-personal-history` (unit) [needs: the surrounding passage] **Change personal history** - Take the listener back to a memory where they lacked something, such as calm or nerve, and have them live it again with that quality in hand.
+  - Cues: [both required] Return to an event from the listener's own past where a helpful feeling or skill was missing; [both required] Have them go through that event again with that feeling or skill now their own
+- `imagery-rescripting` (unit) [needs: the surrounding passage] **Imagery rescripting** - Take the listener back into a painful or embarrassing memory of their own, then have them imagine it going differently, with help, comfort or a better ending.
+  - Cues: [both required] Bring back a painful or embarrassing event from the listener's own past; [both required] Have them imagine it going differently, with help, comfort, protection or an ending that didn't happen
+- `timeline-work` (unit) [needs: the surrounding passage] **Timeline work** - Lay out the listener's past, future or both as a line in space, then have them float over it or walk along it to visit a moment.
+  - Cues: [both required] Set out past, future or both as a line, path or row in space, with times at different places along it; [both required] Have the listener move along or above that line to a particular time, to look at it, enter it or change it
 
 ## Identity and belief (`identity-belief`)
 
@@ -950,6 +976,14 @@ Meet a doubt or an urge to hold out: answer it, turn it into play, give it a pla
   - Cues: An inner part automatically screens incoming suggestions against the listener's limits; Imagine a filter that lets only acceptable words through and rejects the rest
 - `objection-preemption` (unit) **Preempting objections** - Name the listener's likely objection before they raise it, and answer it.
   - Cues: Voice a possible concern before the listener raises it and answer it. Give each concern and answer its own span; Answer an anticipated objection phrased as a question. Add hypophora for the self-answer and mind reading only if the thought is claimed as known
+- `devils-advocate` (unit) [needs: the surrounding passage] **Playing devil's advocate** - Argue for keeping things as they are, and leave room for the listener to argue back with reasons of their own.
+  - Cues: [both required] Give at least one reason for staying the same, or against a change the listener has been considering; [both required] Leave room for the listener to argue back, with a pause, a question like 'what am I missing?' or an invitation to make their case
+- `prescribing-relapse` (unit) [needs: the surrounding passage] **Prescribing a relapse** - Predict or ask for a small setback in advance, so that when it comes it counts as part of the plan.
+  - Cues: [both required] Predict or ask for a particular small setback, such as a lapse or a return of an old habit, before it happens; [both required] Give that slip a place in the plan, such as a day, a purpose or a step that follows it
+- `symptom-prescription` (unit) [needs: the surrounding passage] **Symptom prescription** - Ask someone to do the very thing they've been fighting, on purpose, so the fight can ease.
+  - Cues: [both required] Name or point to something the listener has been trying to stop, prevent or get rid of; [both required] Ask them to do that same thing on purpose, as in 'stay awake one more minute' or 'try to blush'
+- `symptom-scheduling` (variant, variant of `symptom-prescription`) [needs: the surrounding passage] **Symptom scheduling** - Ask the listener to do an unwanted habit on purpose, at a set time, for a set length or in a set place.
+  - Cues: [both required] Ask the listener to do, on purpose, something they already do and want to do less; [both required] Give it limits: a set time, a set length or a set place
 
 ## Motivation and emotion (`motivation-emotion`)
 
@@ -973,6 +1007,8 @@ Work with what the listener wants or feels, such as desire, anticipation, embarr
   - Cues: [both required] Announce a particular pleasure in advance; [both required] Prolong the wait with a count, reminder or description of its approach
 - `absence-ache` (unit) **Suggested discomfort in the cue's absence** - Suggest a pang of discomfort when a particular sight, sound or object is missing.
   - Cues: Tie discomfort to losing sight, sound or contact with a specific cue; Locate a pang or sense of emptiness in the gap left by a missing object or sound
+- `drop-down-through` (unit) [needs: the surrounding passage] **Drop down through** - Have the listener name a feeling, drop through it to whatever feeling lies beneath, and repeat, hoping to come out somewhere pleasant.
+  - Cues: [both required] Invite the listener to drop, sink or pass through a feeling they have now and find the feeling on the other side of it; [both required] Repeat the move with the newly found feeling at least once, or offer to. No answer need be written
 
 ## Rhetoric, rhythm and sound (`rhetoric-sound`)
 
