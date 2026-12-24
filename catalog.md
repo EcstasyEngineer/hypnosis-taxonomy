@@ -5,6 +5,7 @@ Under a device, its boundaries with the devices a labeller confuses it with. A p
 comes first in this file; "See above" under the other names where to look.
 - Both when (`other`): the condition in the words under which BOTH labels apply; label both. The rest of the line says when only one does.
 - Tell apart (`other`): two different devices that look alike; the line says which words decide which one a passage is.
+- One label (`other`): two devices that repeat words. A repeated passage takes one of them; the line says which.
 A boundary with a family (a heading, never a label) means a device from that family.
 A variant label also counts as its parent; use the most specific id that fits.
 [needs: the surrounding passage] means read around the line before deciding.
@@ -341,9 +342,9 @@ Invite someone already in trance to become more absorbed.
 - `deepening-by-repetition` (unit) [needs: the surrounding passage] **Deeper and deeper** - Repeat plain depth words, such as deeper, down, further and sinking, all through a passage.
   - Cues: Repeat a depth word across changing nearby phrases about sinking further; A cluster of 'down', 'sink' or 'deeper' keeps urging further descent
   - Both when (`comparative-deletion`): 'Deeper and deeper, deeper still' repeats the invitation to sink while leaving you to decide what you're going deeper than. Look for a dense run of depth comparisons with no stated standard. Only comparative deletion for an isolated comparative with no standard ('more relaxed', 'better'); only deeper and deeper when the repeated depth words are not comparatives ('down, down', 'sinking', 'drop').
-  - Both when (`diacope`): In a stretch of suggestions about sinking, 'deeper, so much deeper' brings the same word back after a brief gap. Only deeper and deeper when the depth words are restated across separate sentences without that close gapped repeat; only diacope when the gapped repeat is of some other word ('relax, just relax') or sits outside a depth passage.
-  - Both when (`epizeuxis`): In the middle of a descent, 'down, down, down' gives one of the recurring words of depth a beat of its own. Only deeper and deeper when depth words are spread across separate sentences with other words between; only epizeuxis when the back-to-back word is not a depth word ('sleep, sleep', 'good, good').
   - Tell apart (`boredom-monotony`): Deeper and deeper repeats words of descent like 'down' or 'sinking.' Monotony relies on a long stretch of neutral sentences that sound much alike without any need to mention depth.
+  - One label (`diacope`): In a stretch of suggestions about sinking, 'deeper, so much deeper' brings the same word back after a brief gap. Diacope for the repeat one to five words later in the same sentence. Deeper and deeper when the depth words are restated across separate sentences.
+  - One label (`epizeuxis`): In the middle of a descent, 'down, down, down' gives one of the recurring words of depth a beat of its own. Epizeuxis for the back-to-back run itself. Deeper and deeper when depth words are spread across separate sentences with other words between.
   - See above: tell apart `repetition-induction`
 - `partial-emergence` (unit) **Partial wake** - Invite the listener to open their eyes, move or speak while staying in trance.
   - Cues: Open the eyes while explicitly staying under; Resume speaking, moving or another waking activity with trance said to continue
@@ -629,7 +630,7 @@ Tie the suggestion to something else: a fact, a breath, a reason or another chan
   - Tell apart (`paradox`): Apposition of opposites lets different parts of you follow opposite suggestions at once, like one hand rising while the other sinks. A paradox contradicts itself in a single instruction like 'try not to try.'
   - See above: both when `the-more-the-more`; tell apart `tension-release`
 - `reason-giving` (unit) **Giving a reason** - Give the listener a reason to follow the suggestion, using words like "because" or "since".
-  - Cues: 'Because' or 'since' supplies grounds for a request or invitation; Attach a purpose with 'so that' to explain why to do the named thing
+  - Cues: 'Because' or 'since' supplies grounds for a request or invitation; Attach a purpose with 'so that' to explain why to do the named thing. Skip a bare 'to', as in 'press the button to release the lid'
   - Both when (`borrowed-authority`): A speaker who suggests a practice 'because my teacher recommends it' draws on someone else's standing to give a reason for trying it. Only borrowed authority when a source backs a claim with no 'because', 'since' or 'so that' clause attached to an instruction ('doctors have long known the mind does this'); only giving a reason when the causal clause names no source ('close your eyes, because it is easier that way').
   - Both when (`cause-effect-claim`): In 'rest your hands because warmth helps your fingers loosen,' the reason for the request includes a claim about what causes the change. 'Since' can also introduce the reason for an offer or instruction. Only cause-effect link when the causal word links a present fact to a response that just happens, with no instruction, request or offer ('because you are sitting still, calm comes easily'); only giving a reason when 'because/since' gives grounds for doing what an instruction or offer asks ('close your eyes, because there's nothing to see').
   - Both when (`enthymeme`): 'Take a break because you've finished the drill.' The reason is right there. The listener supplies the rule that finishing earns a rest. Giving a reason alone states grounds for an instruction without an inferential gap. Mark an unstated premise too when the listener supplies a missing rule connecting reason and request. An incomplete argument without a request gives the latter alone.
@@ -732,15 +733,15 @@ Follow a suggestion up: mark a response as it happens, ask the listener to test 
   - See above: tell apart `ratification`
 - `repetition-of-suggestion` (unit) [needs: the surrounding passage] **Suggestion repetition** - Give the same suggestion several times, word for word or in fresh words.
   - Cues: One full suggestion returns verbatim beyond a closing recap. Mark separated occurrences individually, leaving out what comes between; Restate the same specific response in fresh words. Keep adjacent restatements together
-  - Both when (`anaphora`): Each line starts with 'Let' and asks for the same change. 'Let your shoulders soften. Let that tension go from your shoulders.' Only anaphora when the shared opening leads to different content each time ('You can let your shoulders rest. You can let your jaw go loose.'); only suggestion repetition when the suggestion returns without a shared opening, or spaced apart across the script.
-  - Both when (`diacope`): In 'let go, just let go,' the whole suggestion comes back after a gap of one word within the same line. Only diacope when the gapped repeat is a depth word or other single word that is not a full suggestion ('deeper, so much deeper', 'down, all the way down'); only suggestion repetition when the same suggestion comes back in separate sentences or later in the script, word for word or reworded.
-  - Both when (`epizeuxis`): In 'rest, rest, rest,' a single word carries the whole suggestion, so each repeat gives the instruction again. Only epizeuxis when the doubled word is a depth or state word ('deeper, deeper', 'down, down'); only suggestion repetition when the same suggestion returns in separate sentences or later in the script, verbatim or reworded.
-  - Both when (`mantra`): Give the chant a job. 'Let your hands grow heavy' repeated over and over carries the same suggestion on every pass. Mark both for a sustained chant repeating a complete suggestion. A chant without a suggestion gives mantra alone. A response repeated at intervals or in changed words gives suggestion repetition alone.
-  - Both when (`recap-structure`): A suggestion returns at separate points in the body and is then listed again in the closing block before the count-up. Only recap when the closing block restates suggestions that were each given once, and the block itself never earns suggestion repetition; only suggestion repetition when one suggestion comes back mid-script and there is no closing summary block; when both apply, mark suggestion repetition on the returns in the body and recap on the closing block.
-  - Both when (`refrain`): At each turn in the story the same sentence returns, inviting the listener to feel calm again in exactly the same words. Only refrain when the returning line is a non-suggestion line (a cue, a scene line, a greeting); only suggestion repetition when the suggestion comes back reworded or in a close run rather than as the same full line spread across the script.
+  - One label (`anaphora`): Each line starts with 'Let' and asks for the same change. 'Let your shoulders soften. Let that tension go from your shoulders.' Anaphora when consecutive lines share their opening words, whatever they ask for. Suggestion repetition when the suggestion returns without a shared opening, or spaced apart across the script.
+  - One label (`diacope`): In 'let go, just let go,' the whole suggestion comes back after a gap of one word within the same line. Diacope when the words come back one to five words later in the same sentence. Suggestion repetition when the same suggestion comes back in separate sentences or later in the script, word for word or reworded.
+  - One label (`epizeuxis`): In 'rest, rest, rest,' a single word carries the whole suggestion, so each repeat gives the instruction again. Epizeuxis for the back-to-back run, even when the word is an instruction. Suggestion repetition when the suggestion returns in separate sentences or later in the script, verbatim or reworded.
   - Tell apart (`loop-structure`): 'Rest your hands' can come back in fresh words each time. A loop takes the whole passage back to its opening so the recording can run straight through again.
+  - One label (`mantra`): Give the chant a job. 'Let your hands grow heavy' repeated over and over carries the same suggestion on every pass. Mantra when the fixed line comes five or more times as a block, suggestion or not. Suggestion repetition for two to four times, or changed words.
   - Tell apart (`overlearning`): Listen for a fresh start. A drill goes through the cue, the response and a reset. A suggestion can come back several times without anyone resetting for another try.
   - Tell apart (`practice-schedule`): 'Let the words come easily' returning several times in one session repeats a suggestion. 'Practice that line every morning this week' sets a schedule even if you hear the instruction only once.
+  - One label (`recap-structure`): A suggestion returns at separate points in the body and is then listed again in the closing block before the count-up. Recap for the closing block that lists earlier suggestions. Suggestion repetition for the returns in the body, never on the closing block itself.
+  - One label (`refrain`): At each turn in the story the same sentence returns, inviting the listener to feel calm again in exactly the same words. Refrain when the same full line comes back three or more times with other text between, suggestion or not. Suggestion repetition when it comes back reworded, in a close run, or only once more.
   - Tell apart (`stimulus-pairing`): 'Your hands feel warm' repeated several times renews the suggestion. Sounding the same chime each time warmth arrives gives the feeling a cue.
   - Tell apart (`suggestion-compounding`): Suggestion repetition brings the same idea back in identical or different words. Compounding says outright that each accepted suggestion strengthens the others.
   - See above: both when `direct-suggestion`
@@ -764,14 +765,14 @@ Follow a suggestion up: mark a response as it happens, ask the listener to test 
   - Tell apart (`time-distortion`): After-the-fact proof invites a check after waking and offers the result as evidence of trance. Time distortion suggests a change in the apparent pace or length of time.
   - Tell apart (`trigger-test`): 'Now you're awake, compare the two drawings' looks back for evidence of a response. Giving the cue again and asking 'What happened just then?' checks for a fresh one.
 - `universal-quantifier` (unit) **Universal quantifier** - Use all, every, always, never or nothing so the statement covers every case without exception.
-  - Cues: 'All', 'each', 'every', 'nothing' or similar covers a whole set without exceptions, even a pair like 'each hand'; 'Always', 'never', 'whenever' or equivalent covers every occasion or rules all out
+  - Cues: 'All', 'each', 'every', 'nothing' or similar covers a whole set without exceptions, even a pair like 'each hand'. Skip a plain total of named things, such as 'when all these parts are dry' or 'both of us'; 'Always', 'never', 'whenever' or equivalent covers every occasion or rules all out
   - Both when (`hyperbole`): A word that allows no exceptions carries an overstated claim ('every cell of your body melting into the floor'). Only hyperbole when the exaggeration uses magnitude or impossible comparison without all/every/never ('a thousand times deeper'); only universal quantifier when all, every, always or never is used at ordinary, literal scale ('every breath', 'nothing needs doing').
   - Both when (`inevitability-framing`): 'Whatever you do, sooner or later you'll blush.' The prediction sounds certain because it covers every possible response. Other sweeping terms include 'all,' 'every' and 'never.' Only universal quantifier when all/every just widens a suggestion with no claim it happens whatever the listener does ('every part of you'); only inevitability when certainty comes without a quantifier ('sooner or later').
   - Both when (`stimulus-generalization`): 'In every room' extends a familiar cue beyond its original setting without leaving any room out. Only extending a trigger names particular new forms without a sweeping word. Only a universal quantifier covers all of something without widening an existing cue.
   - Both when (`truism`): A plainly true general statement is built on a word such as 'all', 'every', 'always' or 'everyone' ('everyone has drifted off to sleep at some point'). Only truism when the undeniable statement has no quantifier word ('you already know what it's like to feel warmth in your hands'); only universal quantifier when 'all', 'every', 'always' or 'never' generalizes a suggestion that is not a self-evident fact ('every breath takes you deeper').
   - See above: both when `contingent-suggestion`
 - `modal-operator` (unit) **Modal operator** - Choose can, may, will, must or can't to set whether the response is possible, permitted, certain or required.
-  - Cues: 'Can', 'may', 'might' or 'will' states a possible or definite act or feeling of the listener. Exclude polite requests and amounts like 'your share could be five dollars'; 'Must', 'have to', 'can't' or equivalent requires or rules out the response
+  - Cues: 'Can', 'may', 'might' or 'will' states a possible or definite act or feeling of the listener. Exclude polite requests and amounts like 'your share could be five dollars'; 'Must', 'have to', 'can't' or equivalent requires or rules out the listener's response. Skip rules about objects, such as 'the lid must stay on'
   - Both when (`inevitability-framing`): 'You will smile sooner or later' uses 'will' to present the smile as certain. Only modal operator when a bare can/may/will/must sets the force with no claim that it happens whatever the listener does; only inevitability when certainty is carried without a modal ('sooner or later', 'inevitably', 'it's only a matter of time').
   - See above: both when `challenge-suggestion`, `permissive-suggestion`; tell apart `conversational-postulate`
 
@@ -1354,16 +1355,16 @@ Devices that use practice, cues or consequences to shape what the listener does 
   - See above: both when `fractionation`; tell apart `practice-schedule`, `repetition-of-suggestion`
 - `mantra` (unit) [needs: the surrounding passage] **Mantra** - Repeat one short phrase, or a few short lines, many times over without changing a word.
   - Cues: Repeat one phrase or short set of lines as a sustained chant, typically five or more times. Mark just the unbroken run; Direct a voice or the listener to keep cycling the same words rhythmically, even silently
-  - Both when (`epizeuxis`): One word or short phrase is said back to back so many times that it becomes a long chant ('sleep, sleep, sleep, sleep, sleep...'). A brief uninterrupted run can be epizeuxis alone. A mantra alone can repeat a longer block with other words between returns of the key phrase. Use both for a sustained chant of immediate repeats.
   - Both when (`repeat-after-me`): The listener is told to say a supplied line themselves and keep saying it over and over ('say it with me... again'). Only mantra when the voice alone chants the phrase; only repeat after me when the listener says the supplied words once or a few times, not in a sustained block.
   - Both when (`trigger-word`): A phrase installed as a cue ('when you hear these words...') is also chanted many times in a block. Mark the word rule alone when a phrase is assigned a response without sustained chanting. Chanting alone assigns no response. Mere later use of a signal does not establish a rule.
   - Tell apart (`anaphora`): With a mantra you can join in for the whole chant. Anaphora brings back just the opening words of each line.
   - Tell apart (`epistrophe`): In epistrophe consecutive clauses start differently and end alike. A mantra repeats the entire phrase word for word, usually five or more times in a row.
+  - One label (`epizeuxis`): One word or short phrase is said back to back so many times that it becomes a long chant ('sleep, sleep, sleep, sleep, sleep...'). Epizeuxis for one word or short phrase back to back, however long the run. Mantra when a full line, or a fixed set of lines, comes five or more times as a block.
   - Tell apart (`parallelism`): 'I listen, I wait, I obey' keeps the shape and changes the verb. A mantra might repeat the whole line over and over.
   - Tell apart (`refrain`): A mantra repeats a phrase many times in a row. A refrain returns word for word after other material, often between sections.
   - Tell apart (`rhyme`): Rhyme matches the endings of different words like 'deep' and 'sleep,' even in lines you hear once. A mantra repeats the same words many times whether they rhyme or not.
   - Tell apart (`thought-terminating-cliche`): A thought-terminating cliché cuts off a question or doubt just after it comes up. A mantra repeats in a sustained block without answering a particular doubt.
-  - See above: both when `autogenic-phrases`, `repetition-induction`, `repetition-of-suggestion`; tell apart `overlearning`, `semantic-satiation`
+  - See above: both when `autogenic-phrases`, `repetition-induction`; tell apart `overlearning`, `semantic-satiation`; one label `repetition-of-suggestion`
 - `repeat-after-me` (unit) **Repeat after me** - Tell the listener to say the suggestion themselves, aloud or silently, in words the writer supplies.
   - Cues: Ask the listener to echo the exact words supplied aloud; Give specific words to repeat silently in the listener's own voice
   - Both when (`call-and-response-structure`): At regular points the speaker gives the listener a line to repeat, building a back-and-forth rhythm across the session. Only repeat after me when the instruction to say given words occurs once or a few times; only call and response when the regular replies are yeses, counts or answers rather than supplied lines.
@@ -2363,21 +2364,21 @@ Say the same word or line again in a chosen place, so that it stands out.
 
 - `anaphora` (unit) **Anaphora** - Start several successive clauses or sentences with the same word or phrase.
   - Cues: Take the longest run of at least two adjacent clauses opening with the same content word or phrase and continuing differently. Match from the literal start. 'Now let' and 'Let' differ; A shared article or pronoun alone falls short. 'Would you' qualifies. Alternatives in a list need actual clause openings
-  - Both when (`diacope`): 'Let go slowly, let go softly, let go completely' repeats the opening of each short clause with just one word between repeats. Mark both for a repeated qualifying opening with only a few intervening words within one sentence. Opening repetition alone can cross sentences or longer gaps. A close repeat away from clause openings gives diacope alone.
-  - Both when (`epistrophe`): Anaphora repeats the opening of each clause or sentence and varies the ending. Epistrophe varies the opening and repeats the ending. Mark anaphora for matching qualifying openings and epistrophe for matching endings. Mark both when the middles differ and both ends match. Repeating a whole clause unchanged gives neither by itself.
   - Both when (`parallelism`): 'You know my voice. You know my rules. You know my price.' Listen for the same opening and the same sentence pattern. Mark anaphora alone when a content word or phrase opens adjacent clauses that take different shapes. Mark parallelism alone when shapes match but openings differ or share only an article or pronoun. Mark both when the qualifying opening and the shape repeat.
+  - One label (`diacope`): 'Let go slowly, let go softly, let go completely' repeats the opening of each short clause with just one word between repeats. Anaphora when the words open three or more clauses in a row. Diacope when they come back once within a sentence, one to five words later.
+  - One label (`epistrophe`): Anaphora repeats the opening of each clause or sentence and varies the ending. Epistrophe varies the opening and repeats the ending. Anaphora when the openings match, even if the endings match too. Epistrophe when only the endings match. Repeating a whole clause unchanged gives neither.
   - Tell apart (`epizeuxis`): Listen for what comes between repeats. 'Down, down, down' has nothing in the gaps. 'Down into the bed, down into the dream' gives each opening a different ending.
-  - See above: both when `repetition-of-suggestion`; tell apart `mantra`
+  - See above: tell apart `mantra`; one label `repetition-of-suggestion`
 - `epistrophe` (unit) **Epistrophe** - End several successive clauses or sentences with the same word or phrase.
   - Cues: Adjacent clauses with different wording before the close end in the same word or phrase; Take the full run of matching endings. Different middles suffice even if openings match. Repeating a whole clause unchanged gives neither anaphora nor epistrophe by itself
   - Tell apart (`refrain`): Epistrophe repeats the closing words of consecutive clauses. A refrain repeats a whole line word for word with other material between appearances.
-  - See above: both when `anaphora`; tell apart `mantra`
+  - See above: tell apart `mantra`; one label `anaphora`
 - `epizeuxis` (unit) **Epizeuxis** - Say the same word two or more times in a row with nothing between.
   - Cues: Repeat the same word immediately with no intervening words; Repeat a short phrase back to back. Quote the uninterrupted run, even with pauses between copies
   - Both when (`sentence-shortening`): The sentences get shorter until the voice repeats a single word, 'down, down, down.' Only epizeuxis when a back-to-back repeat appears without a trend of shrinking lines; only shortening sentences when lines shrink to fragments and single words using different words.
   - Tell apart (`diacope`): Epizeuxis repeats a word back to back, as in 'deeper, deeper.' Diacope leaves one to five words in between, as in 'deeper, so much deeper.'
   - Tell apart (`echo-reverb`): An echo direction tells the mixer to repeat a sound already recorded. In epizeuxis the speaker says the word several times in a row.
-  - See above: both when `deepening-by-repetition`, `mantra`, `repetition-of-suggestion`; tell apart `anaphora`, `semantic-satiation`
+  - See above: tell apart `anaphora`, `semantic-satiation`; one label `deepening-by-repetition`, `mantra`, `repetition-of-suggestion`
 - `gradatio` (unit) **Anadiplosis** - Begin a clause with the word or phrase that ended the one before, usually several times in a chain.
   - Cues: Repeat the last content word of one clause at the start of the next; Carry a closing phrase forward as the next subject, allowing a change of article
   - Both when (`parallelism`): A chain carries a word from clause to clause and every link has the same shape ('comfort brings stillness, stillness brings quiet, quiet brings sleep'). A closing word or phrase carried to the next opening gives anadiplosis alone if the shapes change. Repeating only the grammar gives parallelism. Mark both if the next clause repeats the shape as well.
@@ -2388,10 +2389,10 @@ Say the same word or line again in a chosen place, so that it stands out.
   - Tell apart (`diacope`): Diacope brings a word or short phrase back after a few words within one sentence. A refrain brings back a whole line word for word at intervals across a passage.
   - Tell apart (`loop-structure`): A loop sends a whole passage back to its beginning. A refrain brings a line back between passages that keep changing.
   - Tell apart (`recap-structure`): A recap gathers earlier suggestions into one passage near the end. A refrain brings back the same line word for word at intervals.
-  - See above: both when `repetition-of-suggestion`; tell apart `epistrophe`, `mantra`, `repetition-induction`
+  - See above: tell apart `epistrophe`, `mantra`, `repetition-induction`; one label `repetition-of-suggestion`
 - `diacope` (unit) **Diacope** - Repeat a word or phrase with one or a few words between.
-  - Cues: Repeat a word or phrase within one sentence with one to five words between copies. Count even articles, pronouns and conjunctions in the gap; 'Maybe later, or maybe' and 'the more we teach, the more' both qualify
-  - See above: both when `anaphora`, `deepening-by-repetition`, `repetition-of-suggestion`; tell apart `epizeuxis`, `refrain`
+  - Cues: Repeat a word or phrase within one sentence with one to five words between copies. Count even articles, pronouns and conjunctions in the gap. Skip units and joining words that a list or the grammar brings back, as in '2 lbs. of flour, 1 lb. of butter'; 'Maybe later, or maybe' and 'the more we teach, the more' both qualify
+  - See above: tell apart `epizeuxis`, `refrain`; one label `anaphora`, `deepening-by-repetition`, `repetition-of-suggestion`
 
 ### Clause shapes (`clause-shapes`)
 
@@ -2405,7 +2406,7 @@ Arrange clauses so that they balance, build or run on.
   - Tell apart (`chiasmus`): Parallelism keeps the same order ('your hand rests, your breath slows'). Chiasmus reverses a pattern ('gently you breathe, your fingers settle softly').
   - See above: both when `anaphora`, `boredom-monotony`, `gradatio`; tell apart `mantra`
 - `tricolon` (unit) **Tricolon** - Group items, clauses or phrases in threes so the set feels complete.
-  - Cues: Exactly three distinct words or phrases make up one balanced list. One word repeated three times gives immediate repetition alone; Three distinct balanced clauses or short sentences close a thought together
+  - Cues: Exactly three distinct words or phrases make up one balanced list. One word repeated three times gives immediate repetition alone. Skip a plain inventory of three things, such as tools or ingredients; Three distinct balanced clauses or short sentences close a thought together
   - Both when (`asyndeton`): In 'calm, still, quiet,' three matching words fall into a rhythm without an 'and' before the last one. Only asyndeton when a conjunction-free list has some other number of items; only tricolon when three items close with 'and' or come as three same-shaped sentences.
   - Both when (`polysyndeton`): 'Warm and heavy and still' gives a trio of sensations a beat by putting 'and' at both joins. Only polysyndeton when the run of 'and' joins four or more items, or items that are not parallel; only tricolon when the three are joined by commas, with at most one final 'and', or stand as three sentences of the same shape.
 - `polysyndeton` (unit) **Polysyndeton** - Join a string of words or clauses with a repeated conjunction such as 'and'.
@@ -2424,7 +2425,7 @@ Arrange clauses so that they balance, build or run on.
   - Cues: The same two terms recur in reverse order in adjacent clauses; Repeat the wording with the actor and recipient trading places, as in 'you shape the day, the day shapes you'
   - See above: tell apart `gradatio`
 - `asyndeton` (unit) **Asyndeton** - Leave out the conjunctions between items or clauses, so they land one after another.
-  - Cues: List three or more items in one sentence with no joining word even before the last; Join three or more coordinated clauses by commas alone
+  - Cues: List three or more items in one sentence with no joining word even before the last. Skip a parts list or a list of quantities; Join three or more coordinated clauses by commas alone
   - Both when (`sentence-shortening`): Let the sentences shrink until even the 'and' disappears. 'You can feel yourself getting heavier. Your head dips. Heavy, loose, limp.' Only asyndeton when one list drops its conjunctions while the sentences around it stay full length; only shortening sentences when sentences shrink to fragments across lines without forming a conjunction-free list.
   - See above: both when `parallelism`, `tricolon`; tell apart `polysyndeton`
 
@@ -2444,7 +2445,7 @@ Build sound and pace into the words themselves, with rhyme, sentence length, wri
   - Cues: At least three nearby stressed words share an initial consonant sound, as in 'tap the table twice'; Count the same opening sound across different spellings when it recurs on at least three nearby beats
   - Both when (`sibilance`): In 'soft steps on sand' the hiss comes at the start of several stressed words. Only alliteration when the repeated opening is a different sound, as in 'keep the candle close'. Only sibilance when the hisses fall elsewhere, as in 'leaves brush past'.
 - `sibilance` (unit) **Sibilance** - Cluster hissing sounds such as s, z and sh across a phrase.
-  - Cues: several s, z or sh sounds close together, including inside words and at their ends; a cluster of hissing sounds heard across a short phrase, even with spellings like ice or breeze
+  - Cues: most of the stressed words in one short phrase, and at least three, carry an s, z or sh sound of their own. Skip plural endings and sounds scattered through plain information; a cluster of hissing sounds heard across a short phrase, even with spellings like ice or breeze
   - See above: both when `alliteration`
 - `assonance` (unit) **Assonance** - Repeat a vowel sound across nearby stressed syllables.
   - Cues: Repeat one vowel in several nearby stressed syllables with different endings; Match the stressed vowel across different spellings and final consonants, beyond a shared rhyme
@@ -2622,7 +2623,7 @@ Choose how the parts of a session fit together and how the listener moves from o
   - See above: both when `overlearning`
 - `recap-structure` (unit) [needs: the surrounding passage] **Recap** - Before waking, repeat the main suggestions briefly in their original order.
   - Cues: Gather earlier instructions into a short review near the close. Start at the review announcement or first restated step; Follow one last run through familiar steps to the last restatement. Leave out the original exercises and any waking count
-  - See above: both when `repetition-of-suggestion`; tell apart `refrain`, `suggestion-sealing`
+  - See above: tell apart `refrain`, `suggestion-sealing`; one label `repetition-of-suggestion`
 - `choose-your-own-structure` (unit) **Branching** - Let the listener choose what comes next by offering distinct paths through the session.
   - Cues: Quote the choice and the destination for each option through the last branch instruction; Different choices lead to different tracks or passages, even if the paths later rejoin. Leave the passages themselves out
   - See above: both when `forced-choice`; tell apart `double-bind`, `series-structure`

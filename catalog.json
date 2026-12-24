@@ -51,7 +51,8 @@
     "text": "Waking hypnosis keeps the eyes open and the listener alert for suggestions. In eye fixation, staring at a spot leads toward tired eyes and a long blink."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "pendulum-fixation",
@@ -90,7 +91,8 @@
     "text": "Following a swinging weight with tired eyes can lead into trance. Holding the pendulum yourself and imagining it swinging tests a waking response."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "spiral-fixation",
@@ -127,7 +129,8 @@
     "text": "Spiral fixation asks you to look into the center of a turning pattern now. A visual trigger sets a rule for later by naming the image and the response it's meant to bring."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "candle-fixation",
@@ -149,7 +152,8 @@
    "Watch a flame or small light as the eyes tire or close. Include any immediate check for the glow"
   ],
   "boundaries": [],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "eye-roll-induction",
@@ -186,7 +190,8 @@
     "text": "'Look up' can start either exercise. Holding a spot in view until the lids tire uses the spot. Closing the lids over a comfortable upward glance and relaxing the eyes uses the movement."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "peripheral-vision-induction",
@@ -218,7 +223,8 @@
     "text": "Peripheral vision keeps your gaze on one point while you take in the edges of your view. Narrowing attention lets everything except one thing fade away."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "eye-closure",
@@ -267,7 +273,8 @@
     "text": "'Let that long blink take you into trance' uses the first closing. 'Open, close and go deeper each time' brings the listener up and back down repeatedly."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "progressive-relaxation",
@@ -329,7 +336,8 @@
     "text": "Listen for a deliberate squeeze. Progressive muscle relaxation uses 'Make a fist, hold, let go.' Progressive relaxation by suggestion can start with 'Let your hands soften.'"
    }
   ],
-  "detectable_from": "passage"
+  "scope": "passage",
+  "needs_audio": false
  },
  {
   "id": "tension-release",
@@ -378,7 +386,8 @@
     "text": "Listen for a deliberate squeeze. Progressive muscle relaxation uses 'Make a fist, hold, let go.' Progressive relaxation by suggestion can start with 'Let your hands soften.'"
    }
   ],
-  "detectable_from": "passage"
+  "scope": "passage",
+  "needs_audio": false
  },
  {
   "id": "autogenic-phrases",
@@ -425,7 +434,8 @@
     "text": "In autogenic phrases you repeat 'my arms are warm' to yourself. With progressive relaxation by suggestion, the hypnotist guides you from 'relax your feet' to 'relax your calves.'"
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "body-scan",
@@ -481,7 +491,8 @@
     "text": "In 'notice your ankles, then your knees,' attention moves and checks what's there. In 'a ripple of warmth climbs from your ankles to your knees,' the warmth itself travels."
    }
   ],
-  "detectable_from": "passage"
+  "scope": "passage",
+  "needs_audio": false
  },
  {
   "id": "breath-induction",
@@ -517,7 +528,8 @@
     "text": "A breath-focus induction talks you into trance by drawing attention to breathing. Breath-synced pacing uses directions such as 'one phrase per breath' to time the delivery, whatever the words say."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "counting-induction",
@@ -569,7 +581,8 @@
     "text": "A counting induction uses the speaker's count to mark arrival in trance at a particular number. In losing the numbers you count backward from about a hundred until the numbers fade."
    }
   ],
-  "detectable_from": "passage"
+  "scope": "passage",
+  "needs_audio": false
  },
  {
   "id": "visualization-induction",
@@ -601,7 +614,8 @@
     "text": "Make a descent the way into trance. 'Picture the stairs to my room. Ten steps down, deeper with every step, in trance by the time you reach my door.' Only descent imagery when the descent-to-depth mapping is used after trance is already established, or with little scene; only visualization induction when the entry scene's features carry the settling with no 'each step, deeper' mapping."
    }
   ],
-  "detectable_from": "passage"
+  "scope": "passage",
+  "needs_audio": false
  },
  {
   "id": "confusion-induction",
@@ -632,7 +646,8 @@
     "text": "A snap, a tug or an interrupted gesture can lead straight to 'sleep' in seconds. In a confusion induction the command follows a long stretch of puzzling language."
    }
   ],
-  "detectable_from": "passage"
+  "scope": "passage",
+  "needs_audio": false
  },
  {
   "id": "overload-induction",
@@ -664,7 +679,8 @@
     "text": "A confusion induction tangles the meaning of the words, perhaps mixing up left and right. An overload induction gives instructions that are clear on their own but hard to follow all at once."
    }
   ],
-  "detectable_from": "passage"
+  "scope": "passage",
+  "needs_audio": false
  },
  {
   "id": "rapid-induction",
@@ -712,7 +728,8 @@
     "text": "A re-induction trigger draws on a cue you already know. A rapid induction sets up a pattern on the spot and breaks it with a surprise or interruption just before the command."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "handshake-induction",
@@ -744,7 +761,8 @@
     "text": "In a hand drop you press down on the hypnotist's palm and the support suddenly disappears. A handshake induction interrupts a handshake and leaves your hand suspended."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "hand-drop-induction",
@@ -781,7 +799,8 @@
     "text": "Check what the arm is doing before it drops. Pressing on the hypnotist's palm sets up an induction. A limp arm lifted during trance can fall into a deeper drop."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "arm-pull-induction",
@@ -812,7 +831,8 @@
     "text": "A sudden tug and 'sleep' start the arm pull induction. The arm in a physical drop deepener falls limp during trance and takes you deeper when it lands."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "revivification-induction",
@@ -846,7 +866,8 @@
     "text": "A re-induction trigger gives a familiar signal and goes straight into suggestions of depth. A revivification induction takes you back inside a remembered trance as it begins again."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "pretend-induction",
@@ -884,7 +905,8 @@
     "text": "A pretend induction asks you to act hypnotized or play out a response like stuck eyelids. A fiction frame presents the whole scene as play without asking you to act out trance."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "repetition-induction",
@@ -930,7 +952,8 @@
     "text": "'Down you go' returning between scenes is a refrain. Repeat it steadily at the start to draw the listener into trance and it's a repetition induction."
    }
   ],
-  "detectable_from": "passage"
+  "scope": "passage",
+  "needs_audio": false
  },
  {
   "id": "ideomotor-induction",
@@ -976,7 +999,8 @@
     "text": "A suggestibility test invites a brief waking exercise before trance to explore how imagination affects you. An ideomotor induction makes the movement itself the way into trance."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "arm-levitation",
@@ -1033,7 +1057,8 @@
     "text": "In arm levitation one hand feels light and rises, often toward the face. With magnetic hands two palms or fingers start apart and draw together."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "magnetic-hands",
@@ -1080,7 +1105,8 @@
     "text": "Magnetic hands draws two hands together and ties their meeting to trance. A stuck suggestion holds surfaces together once they touch."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "kinesthetic-induction",
@@ -1127,7 +1153,8 @@
     "text": "A sensation-focus induction stays with one feeling in one spot as it grows and spreads. Progressive relaxation by suggestion follows the body in order and invites each area to relax in turn."
    }
   ],
-  "detectable_from": "passage"
+  "scope": "passage",
+  "needs_audio": false
  },
  {
   "id": "arousal-induction",
@@ -1154,7 +1181,8 @@
     "text": "'Follow that heat between your legs into trance. The better it feels, the deeper you go.' Arousal starts the trance and pleasure deepens it. For arousal-focus induction alone, arousal leads into trance without a further link between pleasure and depth. Pleasure as deepener alone ties pleasure to depth once trance has begun."
    }
   ],
-  "detectable_from": "passage"
+  "scope": "passage",
+  "needs_audio": false
  },
  {
   "id": "reinduction-trigger",
@@ -1222,7 +1250,8 @@
     "text": "Trigger installation explains what a cue will mean from now on. A re-induction trigger gives a familiar signal on its own to invite a return to trance now."
    }
   ],
-  "detectable_from": "passage"
+  "scope": "passage",
+  "needs_audio": false
  },
  {
   "id": "induction-by-reading",
@@ -1249,7 +1278,8 @@
     "text": "Text induction describes reading as you do it, perhaps following your eyes along the line. Inner-voice suggestion says the speaker's words become your own thoughts."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "waking-hypnosis",
@@ -1294,7 +1324,8 @@
     "text": "Waking hypnosis keeps the eyes open and the listener alert for suggestions. In eye fixation, staring at a spot leads toward tired eyes and a long blink."
    }
   ],
-  "detectable_from": "passage"
+  "scope": "passage",
+  "needs_audio": false
  },
  {
   "id": "nonverbal-induction",
@@ -1316,7 +1347,8 @@
    "Demonstrate the wanted response, such as closing your own eyes, and wait for the listener to copy it in silence"
   ],
   "boundaries": [],
-  "detectable_from": "passage"
+  "scope": "passage",
+  "needs_audio": false
  },
  {
   "id": "covert-induction",
@@ -1353,7 +1385,8 @@
     "text": "'Promise you'll do whatever I ask next' hides the terms of a request. A covert induction hides the start of hypnosis, perhaps in what sounds like ordinary conversation."
    }
   ],
-  "detectable_from": "passage"
+  "scope": "passage",
+  "needs_audio": false
  },
  {
   "id": "countdown-deepener",
@@ -1430,7 +1463,8 @@
     "text": "In a countdown deepener the speaker counts aloud. In losing the numbers you count backward yourself, usually from a hundred, with the suggestion that the numbers will fade away."
    }
   ],
-  "detectable_from": "passage"
+  "scope": "passage",
+  "needs_audio": false
  },
  {
   "id": "staircase-deepener",
@@ -1481,7 +1515,8 @@
     "text": "In an approach deepener you stay still as something draws near. In descent imagery you're the one moving, perhaps down a flight of stairs."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "false-bottom",
@@ -1519,7 +1554,8 @@
     "text": "At the foot of the stairs, finding another staircase gives you a false bottom. Finding a hypnotist who puts you under again gives you a trance within trance."
    }
   ],
-  "detectable_from": "passage"
+  "scope": "passage",
+  "needs_audio": false
  },
  {
   "id": "fractionation",
@@ -1581,7 +1617,8 @@
     "text": "Fractionation brings you up and drops you deeper several times. In a partial wake you can open your eyes and speak while the same trance continues."
    }
   ],
-  "detectable_from": "passage"
+  "scope": "passage",
+  "needs_audio": false
  },
  {
   "id": "breath-deepener",
@@ -1623,7 +1660,8 @@
     "text": "Breath-linked deepening connects breathing out to going deeper. Breathe in, breathe out gives both halves of the breath a job, like taking in calm and letting go of tension."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "deepening-by-linkage",
@@ -1661,7 +1699,8 @@
     "text": "'Follow my voice' gives the listener a focus, and the speaker suggests that each word they follow can take them deeper. Only everything deepens when the voice, words or other stimuli are said to cause depth with no instruction to attend ('every word I say takes you deeper'); only voice focus when the line just tells the listener to listen to or follow the voice with no depth result attached."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "silence-deepener",
@@ -1694,7 +1733,8 @@
     "text": "The speaker invites the listener to sink deeper during a minute of silence that might feel as long as an hour. Only silence deepener when the announced quiet is just time to go deeper with no clock-versus-felt duration; only trance time expansion when the stretched interval is given while the voice keeps talking or without an announced silence."
    }
   ],
-  "detectable_from": "passage"
+  "scope": "passage",
+  "needs_audio": false
  },
  {
   "id": "losing-numbers",
@@ -1747,7 +1787,8 @@
     "text": "Losing the numbers lets a whole count fade away. Suggested forgetting of a familiar item leaves a particular gap, such as one missing number in a count that goes on."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "depth-scale",
@@ -1791,7 +1832,8 @@
     "text": "'You're at four now' gives depth a position on a scale. 'Twice as deep with each click' specifies the size of each change, even without a scale."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "cognitive-quieting",
@@ -1851,7 +1893,8 @@
     "text": "Thought replacement singles out a thought to stop or swap whenever it comes up. Mind-blanking suggests thoughts in general slow or fade now."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "heaviness-lightness",
@@ -1930,7 +1973,8 @@
     "text": "'I feel as light as air' changes the sense of weight. 'I can see myself in the chair below' moves the point of view."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "physical-deepener",
@@ -1968,7 +2012,8 @@
     "text": "Check what the arm is doing before it drops. Pressing on the hypnotist's palm sets up an induction. A limp arm lifted during trance can fall into a deeper drop."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "pleasure-deepener",
@@ -2016,7 +2061,8 @@
     "text": "'The better it feels, the deeper you go' gives pleasure and depth a shared rhythm as one grows with the other. Only pleasure as deepener when pleasure and depth are linked without that correlative form ('it feels so good to sink'); only the more... the more when the two yoked terms are not pleasure and depth ('the more you listen, the heavier your arm')."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "vicarious-deepening",
@@ -2074,7 +2120,8 @@
     "text": "In trance within trance, 'you' go under again in an imagined scene. In vicarious deepening you watch someone else enter trance."
    }
   ],
-  "detectable_from": "passage"
+  "scope": "passage",
+  "needs_audio": false
  },
  {
   "id": "nested-trance",
@@ -2118,7 +2165,8 @@
     "text": "In trance within trance, 'you' go under again in an imagined scene. In vicarious deepening you watch someone else enter trance."
    }
   ],
-  "detectable_from": "passage"
+  "scope": "passage",
+  "needs_audio": false
  },
  {
   "id": "approach-deepener",
@@ -2151,7 +2199,8 @@
     "text": "In an approach deepener you stay still as something draws near. In descent imagery you're the one moving, perhaps down a flight of stairs."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "deepening-by-repetition",
@@ -2177,19 +2226,19 @@
     "text": "'Deeper and deeper, deeper still' repeats the invitation to sink while leaving you to decide what you're going deeper than. Look for a dense run of depth comparisons with no stated standard. Only comparative deletion for an isolated comparative with no standard ('more relaxed', 'better'); only deeper and deeper when the repeated depth words are not comparatives ('down, down', 'sinking', 'drop')."
    },
    {
-    "id": "diacope",
-    "relation": "both",
-    "text": "In a stretch of suggestions about sinking, 'deeper, so much deeper' brings the same word back after a brief gap. Only deeper and deeper when the depth words are restated across separate sentences without that close gapped repeat; only diacope when the gapped repeat is of some other word ('relax, just relax') or sits outside a depth passage."
-   },
-   {
-    "id": "epizeuxis",
-    "relation": "both",
-    "text": "In the middle of a descent, 'down, down, down' gives one of the recurring words of depth a beat of its own. Only deeper and deeper when depth words are spread across separate sentences with other words between; only epizeuxis when the back-to-back word is not a depth word ('sleep, sleep', 'good, good')."
-   },
-   {
     "id": "boredom-monotony",
     "relation": "distinct",
     "text": "Deeper and deeper repeats words of descent like 'down' or 'sinking.' Monotony relies on a long stretch of neutral sentences that sound much alike without any need to mention depth."
+   },
+   {
+    "id": "diacope",
+    "relation": "one",
+    "text": "In a stretch of suggestions about sinking, 'deeper, so much deeper' brings the same word back after a brief gap. Diacope for the repeat one to five words later in the same sentence. Deeper and deeper when the depth words are restated across separate sentences."
+   },
+   {
+    "id": "epizeuxis",
+    "relation": "one",
+    "text": "In the middle of a descent, 'down, down, down' gives one of the recurring words of depth a beat of its own. Epizeuxis for the back-to-back run itself. Deeper and deeper when depth words are spread across separate sentences with other words between."
    },
    {
     "id": "repetition-induction",
@@ -2197,7 +2246,8 @@
     "text": "In a repetition induction one phrase returns word for word through the opening. 'Deeper and deeper' can scatter words of descent through sentences that change every time."
    }
   ],
-  "detectable_from": "passage"
+  "scope": "passage",
+  "needs_audio": false
  },
  {
   "id": "partial-emergence",
@@ -2248,7 +2298,8 @@
     "text": "'Open your eyes and stay just as deep' keeps the trance going. 'Would you like to use our phrase to go back in?' offers another entry after coming out."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "count-up-emergence",
@@ -2312,7 +2363,8 @@
     "text": "In a counted wake the last number tells you to wake. A self-paced wake leaves that moment open, even if you've heard numbers along the way."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "sleep-ending",
@@ -2351,7 +2403,8 @@
     "text": "A self-paced wake invites you to wake up when you're ready. Drift into sleep invites ordinary sleep without a wake instruction for the end of the session."
    }
   ],
-  "detectable_from": "passage"
+  "scope": "passage",
+  "needs_audio": false
  },
  {
   "id": "self-paced-emergence",
@@ -2394,7 +2447,8 @@
     "text": "A self-paced wake invites you to wake up when you're ready. Drift into sleep invites ordinary sleep without a wake instruction for the end of the session."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "gentle-reorientation",
@@ -2441,7 +2495,8 @@
     "text": "'That chime is just a sound again. Feel your feet on the rug.' The speaker retires a cue and brings attention back to the room. Only reorientation helps the listener find their bearings without retiring a cue. Only trigger removal withdraws the rule without pointing out the surroundings."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "conditional-wake",
@@ -2490,7 +2545,8 @@
     "text": "Who picks the moment? 'When I finish counting' ties waking to the count. 'Whenever you're ready' leaves the timing to you."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "suggestion-sealing",
@@ -2560,7 +2616,8 @@
     "text": "'Carry all these lessons into tomorrow's practice' extends their effects beyond waking. 'Each time I snap, you drop faster' predicts a change with repeated use."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "positive-closing-suggestions",
@@ -2603,7 +2660,8 @@
     "text": "'Sleep well tonight' offers a particular benefit. 'Take everything we practiced into the week ahead' promises that the session's suggestions will last."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "reinduction-seed",
@@ -2657,7 +2715,8 @@
     "text": "'Take today's rehearsal into tomorrow's concert' carries earlier suggestions forward. 'Next time we practice, you'll drift deeper' predicts how a later trance will feel."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "phonological-ambiguity",
@@ -2691,7 +2750,8 @@
     "text": "'Here' and 'hear' can sound alike in a perfectly clear line. Circular wordplay runs through the sounds at least five times in quick succession until meaning blurs."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "syntactic-ambiguity",
@@ -2726,7 +2786,8 @@
     "text": "Scope ambiguity leaves you wondering how far a description or hedge reaches across 'and,' as in 'heavy arms and legs.' Syntactic ambiguity leaves the grammatical roles open, as in 'relaxing muscles.'"
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "scope-ambiguity",
@@ -2756,7 +2817,8 @@
     "text": "Scope ambiguity leaves you wondering how far a description or hedge reaches across 'and,' as in 'heavy arms and legs.' Syntactic ambiguity leaves the grammatical roles open, as in 'relaxing muscles.'"
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "punctuation-ambiguity",
@@ -2794,7 +2856,8 @@
     "text": "Punctuation ambiguity runs two sentences together on a shared word. Syntactic ambiguity gives one phrase two possible grammatical readings, as in 'relaxing voices,' which could describe soothing voices or the act of relaxing them."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "double-meaning",
@@ -2848,7 +2911,8 @@
     "text": "Two meanings can sit comfortably in a clear line. Circular wordplay keeps switching senses or sounds at least five times in quick succession until the meaning blurs."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "direct-suggestion",
@@ -2937,7 +3001,8 @@
     "text": "A direct suggestion can be one complete command or statement naming the response. Shortening sentences takes a whole passage from full sentences down to fragments of one to three words."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "indirect-suggestion",
@@ -2982,7 +3047,8 @@
     "text": "Both lines can use 'might.' In 'You might feel warm,' the offer is yours. In 'Some people might feel warm,' you decide if the hint applies to you."
    }
   ],
-  "detectable_from": "passage"
+  "scope": "passage",
+  "needs_audio": false
  },
  {
   "id": "embedded-command",
@@ -3029,7 +3095,8 @@
     "text": "A direct suggestion stands on its own as a command or definite statement. An embedded command tucks the same instruction inside a report or question, as in 'I wonder if you'll rest your hands.'"
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "interspersal",
@@ -3086,7 +3153,8 @@
     "text": "Interspersal scatters suggestion words every sentence or two through unrelated talk. Seeding mentions something once in passing early on and picks it up in a separate suggestion later."
    }
   ],
-  "detectable_from": "passage"
+  "scope": "passage",
+  "needs_audio": false
  },
  {
   "id": "negative-suggestion",
@@ -3139,7 +3207,8 @@
     "text": "'Don't smile yet' names the very response the speaker hopes for. 'Go ahead and fight that smile' invites the listener to make a game of resisting it."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "quoted-suggestion",
@@ -3177,7 +3246,8 @@
     "text": "Extended quotes pass along someone else's suggestion in words you can follow yourself, like 'let your eyes close.' A testimonial tells you in the past tense what happened to one earlier listener."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "my-friend-john",
@@ -3239,7 +3309,8 @@
     "text": "Listen for who's addressed. 'Her shoulders drop, her eyes close' lets you watch someone drift. 'Mira, relax your shoulders. Now close your eyes' lets you overhear her instructions."
    }
   ],
-  "detectable_from": "passage"
+  "scope": "passage",
+  "needs_audio": false
  },
  {
   "id": "first-person-scripting",
@@ -3295,7 +3366,8 @@
     "text": "'I want to practice because I love the sound' supplies the listener's thought word for word. 'I want to practice because ... finish that your way' leaves the reason for the listener to find."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "affirmation",
@@ -3338,7 +3410,8 @@
     "text": "'I did well' rewards a particular act when the listener says it after each success. Affirmations repeat an 'I' statement in a block or on a schedule, regardless of what the listener just did."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "embedded-question",
@@ -3395,7 +3468,8 @@
     "text": "An embedded question comes as a statement of curiosity, like 'I wonder which hand feels warmer.' A question as suggestion asks you directly, 'Which hand feels warmer?'"
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "conversational-postulate",
@@ -3448,7 +3522,8 @@
     "text": "A request like 'Would you sit back?' starts with the question. A tag comes after a statement, as in 'You're comfortable there, aren't you?'"
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "tag-question",
@@ -3501,7 +3576,8 @@
     "text": "'Where do you feel the warmth?' invites a search for the sensation. 'You feel it in your palms, don't you?' supplies the answer and invites agreement."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "suggestion-by-question",
@@ -3559,7 +3635,8 @@
     "text": "'Where do you feel the warmth?' invites a search for the sensation. 'You feel it in your palms, don't you?' supplies the answer and invites agreement."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "contingent-suggestion",
@@ -3663,7 +3740,8 @@
     "text": "Timing or degree? 'As you exhale, your hand settles' says when. 'The longer the exhale, the heavier the hand' says how much."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "stepwise-doubling",
@@ -3727,7 +3805,8 @@
     "text": "Stepwise doubling specifies how much each breath, count or repetition adds, as in 'twice as deep.' 'The more... the more' pairs two comparisons without putting a number on the change."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "compound-suggestion",
@@ -3770,7 +3849,8 @@
     "text": "'Your feet touch the floor and you feel steady' links two statements. Compounding adds a claim about suggestions themselves, that each one you take in strengthens the others."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "the-more-the-more",
@@ -3839,7 +3919,8 @@
     "text": "Stepwise doubling specifies how much each breath, count or repetition adds, as in 'twice as deep.' 'The more... the more' pairs two comparisons without putting a number on the change."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "compounding-loop",
@@ -3891,7 +3972,8 @@
     "text": "'Every snap drops you faster' needs another snap. 'Pleasure takes you deeper and depth feels even better' can keep going all by itself."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "resistance-deepens",
@@ -3956,7 +4038,8 @@
     "text": "'Fight the grin and it grows' makes effort strengthen the smile. 'Prove me wrong and grin now, or wait until the joke makes you grin' offers two paths to the same ending."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "apposition-of-opposites",
@@ -4014,7 +4097,8 @@
     "text": "Progressive muscle relaxation asks you to tighten a muscle and then release it. Apposition of opposites suggests contrasting feelings in different places at once without asking you to tighten anything."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "reason-giving",
@@ -4034,7 +4118,7 @@
   "summary": "Give the listener a reason to follow the suggestion, using words like \"because\" or \"since\".",
   "cues": [
    "'Because' or 'since' supplies grounds for a request or invitation",
-   "Attach a purpose with 'so that' to explain why to do the named thing"
+   "Attach a purpose with 'so that' to explain why to do the named thing. Skip a bare 'to', as in 'press the button to release the lid'"
   ],
   "boundaries": [
    {
@@ -4063,7 +4147,8 @@
     "text": "In 'try again because the ending is worth hearing,' the speaker supplies the reason. In 'what would make another try worthwhile?' the speaker pauses for the listener to find one."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "breathe-in-breathe-out",
@@ -4106,7 +4191,8 @@
     "text": "Breathe in, breathe out pairs a gain with the inhale and a release with the exhale in the spoken words. Breath-synced pacing uses timing marks like 'on the exhale' even over unrelated words."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "cause-effect-claim",
@@ -4154,7 +4240,8 @@
     "text": "Sometimes the speaker spells out the cause. 'Praise makes you blush.' Other times you have to supply the link. 'I said one nice thing. Look at your cheeks.'"
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "complex-equivalence",
@@ -4216,7 +4303,8 @@
     "text": "'That long exhale means you're settled' spells out how to read a sign. 'Settled people breathe out slowly. That was a long exhale' leaves you to draw the conclusion."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "permissive-suggestion",
@@ -4278,7 +4366,8 @@
     "text": "'Something will change' leaves the response unnamed. 'Your hands might warm up' names the response and leaves open whether it happens."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "not-doing-not-knowing",
@@ -4342,7 +4431,8 @@
     "text": "A choice sounds like 'You can let your jaw soften if you like.' To take the work out of it, try 'You needn't figure out how your jaw softens.'"
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "open-ended-suggestion",
@@ -4389,7 +4479,8 @@
     "text": "'Something will change' leaves the response unnamed. 'Your hands might warm up' names the response and leaves open whether it happens."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "covering-all-possibilities",
@@ -4431,7 +4522,8 @@
     "text": "Before a response, 'your fingers might lift, settle or stay still' welcomes the whole range. After a tap, 'let that tap set the tempo' puts the movement that actually happened to work."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "challenge-suggestion",
@@ -4510,7 +4602,8 @@
     "text": "'You can't open those eyes. Try' sets a test. 'Bet you won't drop till three' lets you take the dare and drop early or wait for three."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "ratification",
@@ -4594,7 +4687,8 @@
     "text": "Ratification acknowledges a response just after it happens with a few words like 'there it is.' Naming the state tells you what to call the experience, as in 'this is trance.'"
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "ratifying-trance-signs",
@@ -4667,7 +4761,8 @@
     "text": "'Those loose shoulders could be a sign of trance' interprets a physical change. 'You asked for another round. You like taking orders' reads desire into a choice."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "repetition-of-suggestion",
@@ -4689,44 +4784,34 @@
   ],
   "boundaries": [
    {
-    "id": "anaphora",
-    "relation": "both",
-    "text": "Each line starts with 'Let' and asks for the same change. 'Let your shoulders soften. Let that tension go from your shoulders.' Only anaphora when the shared opening leads to different content each time ('You can let your shoulders rest. You can let your jaw go loose.'); only suggestion repetition when the suggestion returns without a shared opening, or spaced apart across the script."
-   },
-   {
-    "id": "diacope",
-    "relation": "both",
-    "text": "In 'let go, just let go,' the whole suggestion comes back after a gap of one word within the same line. Only diacope when the gapped repeat is a depth word or other single word that is not a full suggestion ('deeper, so much deeper', 'down, all the way down'); only suggestion repetition when the same suggestion comes back in separate sentences or later in the script, word for word or reworded."
-   },
-   {
     "id": "direct-suggestion",
     "relation": "both",
     "text": "'Hold still' comes back as 'Stay just like that' and later 'Don't move a muscle.' The wording changes but each instruction asks directly for stillness. Only direct suggestion when it occurs once. Only suggestion repetition when the repeated line is an offer ('you might rest') or a hint ('some people drift off')."
    },
    {
+    "id": "anaphora",
+    "relation": "one",
+    "text": "Each line starts with 'Let' and asks for the same change. 'Let your shoulders soften. Let that tension go from your shoulders.' Anaphora when consecutive lines share their opening words, whatever they ask for. Suggestion repetition when the suggestion returns without a shared opening, or spaced apart across the script."
+   },
+   {
+    "id": "diacope",
+    "relation": "one",
+    "text": "In 'let go, just let go,' the whole suggestion comes back after a gap of one word within the same line. Diacope when the words come back one to five words later in the same sentence. Suggestion repetition when the same suggestion comes back in separate sentences or later in the script, word for word or reworded."
+   },
+   {
     "id": "epizeuxis",
-    "relation": "both",
-    "text": "In 'rest, rest, rest,' a single word carries the whole suggestion, so each repeat gives the instruction again. Only epizeuxis when the doubled word is a depth or state word ('deeper, deeper', 'down, down'); only suggestion repetition when the same suggestion returns in separate sentences or later in the script, verbatim or reworded."
-   },
-   {
-    "id": "mantra",
-    "relation": "both",
-    "text": "Give the chant a job. 'Let your hands grow heavy' repeated over and over carries the same suggestion on every pass. Mark both for a sustained chant repeating a complete suggestion. A chant without a suggestion gives mantra alone. A response repeated at intervals or in changed words gives suggestion repetition alone."
-   },
-   {
-    "id": "recap-structure",
-    "relation": "both",
-    "text": "A suggestion returns at separate points in the body and is then listed again in the closing block before the count-up. Only recap when the closing block restates suggestions that were each given once, and the block itself never earns suggestion repetition; only suggestion repetition when one suggestion comes back mid-script and there is no closing summary block; when both apply, mark suggestion repetition on the returns in the body and recap on the closing block."
-   },
-   {
-    "id": "refrain",
-    "relation": "both",
-    "text": "At each turn in the story the same sentence returns, inviting the listener to feel calm again in exactly the same words. Only refrain when the returning line is a non-suggestion line (a cue, a scene line, a greeting); only suggestion repetition when the suggestion comes back reworded or in a close run rather than as the same full line spread across the script."
+    "relation": "one",
+    "text": "In 'rest, rest, rest,' a single word carries the whole suggestion, so each repeat gives the instruction again. Epizeuxis for the back-to-back run, even when the word is an instruction. Suggestion repetition when the suggestion returns in separate sentences or later in the script, verbatim or reworded."
    },
    {
     "id": "loop-structure",
     "relation": "distinct",
     "text": "'Rest your hands' can come back in fresh words each time. A loop takes the whole passage back to its opening so the recording can run straight through again."
+   },
+   {
+    "id": "mantra",
+    "relation": "one",
+    "text": "Give the chant a job. 'Let your hands grow heavy' repeated over and over carries the same suggestion on every pass. Mantra when the fixed line comes five or more times as a block, suggestion or not. Suggestion repetition for two to four times, or changed words."
    },
    {
     "id": "overlearning",
@@ -4739,6 +4824,16 @@
     "text": "'Let the words come easily' returning several times in one session repeats a suggestion. 'Practice that line every morning this week' sets a schedule even if you hear the instruction only once."
    },
    {
+    "id": "recap-structure",
+    "relation": "one",
+    "text": "A suggestion returns at separate points in the body and is then listed again in the closing block before the count-up. Recap for the closing block that lists earlier suggestions. Suggestion repetition for the returns in the body, never on the closing block itself."
+   },
+   {
+    "id": "refrain",
+    "relation": "one",
+    "text": "At each turn in the story the same sentence returns, inviting the listener to feel calm again in exactly the same words. Refrain when the same full line comes back three or more times with other text between, suggestion or not. Suggestion repetition when it comes back reworded, in a close run, or only once more."
+   },
+   {
     "id": "stimulus-pairing",
     "relation": "distinct",
     "text": "'Your hands feel warm' repeated several times renews the suggestion. Sounding the same chime each time warmth arrives gives the feeling a cue."
@@ -4749,7 +4844,8 @@
     "text": "Suggestion repetition brings the same idea back in identical or different words. Compounding says outright that each accepted suggestion strengthens the others."
    }
   ],
-  "detectable_from": "passage"
+  "scope": "passage",
+  "needs_audio": false
  },
  {
   "id": "suggestion-compounding",
@@ -4802,7 +4898,8 @@
     "text": "'Each success strengthens the next suggestion' links responses to one another. 'Take everything we practiced into tomorrow's lesson' carries the session's work beyond waking."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "convincer",
@@ -4863,7 +4960,8 @@
     "text": "'Your hands moved closer. See the pull working?' points to a response here and now. 'You spotted that tiny shift. You're an observant person' takes one success as evidence of a lasting trait."
    }
   ],
-  "detectable_from": "passage"
+  "scope": "passage",
+  "needs_audio": false
  },
  {
   "id": "post-session-proof",
@@ -4912,7 +5010,8 @@
     "text": "'Now you're awake, compare the two drawings' looks back for evidence of a response. Giving the cue again and asking 'What happened just then?' checks for a fresh one."
    }
   ],
-  "detectable_from": "passage"
+  "scope": "passage",
+  "needs_audio": false
  },
  {
   "id": "universal-quantifier",
@@ -4930,7 +5029,7 @@
   ],
   "summary": "Use all, every, always, never or nothing so the statement covers every case without exception.",
   "cues": [
-   "'All', 'each', 'every', 'nothing' or similar covers a whole set without exceptions, even a pair like 'each hand'",
+   "'All', 'each', 'every', 'nothing' or similar covers a whole set without exceptions, even a pair like 'each hand'. Skip a plain total of named things, such as 'when all these parts are dry' or 'both of us'",
    "'Always', 'never', 'whenever' or equivalent covers every occasion or rules all out"
   ],
   "boundaries": [
@@ -4960,7 +5059,8 @@
     "text": "A plainly true general statement is built on a word such as 'all', 'every', 'always' or 'everyone' ('everyone has drifted off to sleep at some point'). Only truism when the undeniable statement has no quantifier word ('you already know what it's like to feel warmth in your hands'); only universal quantifier when 'all', 'every', 'always' or 'never' generalizes a suggestion that is not a self-evident fact ('every breath takes you deeper')."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "modal-operator",
@@ -4981,7 +5081,7 @@
   "summary": "Choose can, may, will, must or can't to set whether the response is possible, permitted, certain or required.",
   "cues": [
    "'Can', 'may', 'might' or 'will' states a possible or definite act or feeling of the listener. Exclude polite requests and amounts like 'your share could be five dollars'",
-   "'Must', 'have to', 'can't' or equivalent requires or rules out the response"
+   "'Must', 'have to', 'can't' or equivalent requires or rules out the listener's response. Skip rules about objects, such as 'the lid must stay on'"
   ],
   "boundaries": [
    {
@@ -5005,7 +5105,8 @@
     "text": "Listen to where 'can' lands. 'Can you sit back?' asks for an action. 'You can sit back' describes what's possible or allowed."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "presupposition-unit",
@@ -5068,7 +5169,8 @@
     "text": "'Every hand has weight' states an ordinary truth. 'Enjoy the growing heaviness in your hands' takes a change in how they feel for granted."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "temporal-presupposition",
@@ -5115,7 +5217,8 @@
     "text": "You can take settling for granted with a simple 'after you settle.' To scramble the order of events, try 'Was it tomorrow you settled in for yesterday's session?'"
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "ordinal-presupposition",
@@ -5148,7 +5251,8 @@
     "text": "Ordinal presupposition hints at a sequence or repetition with words like 'next' or 'again.' Adverb presupposition slips an assumption into a description of manner, timing or attitude, as in 'how easily,' 'already' or 'fortunately.'"
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "awareness-presupposition",
@@ -5206,7 +5310,8 @@
     "text": "'Notice how warm your palm is' assumes warmth before the listener answers. 'There it is, just as you described' confirms warmth the listener has reported."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "adverb-presupposition",
@@ -5255,7 +5360,8 @@
     "text": "Ordinal presupposition hints at a sequence or repetition with words like 'next' or 'again.' Adverb presupposition slips an assumption into a description of manner, timing or attitude, as in 'how easily,' 'already' or 'fortunately.'"
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "change-of-state-presupposition",
@@ -5303,7 +5409,8 @@
     "text": "In 'still humming', the adverb 'still' assumes the humming began earlier. In 'keep humming', it's the verb 'keep' that asks you to continue something already underway."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "presupposed-completion",
@@ -5387,7 +5494,8 @@
     "text": "Future progression moves you to a later date and asks you to look back from there. Already-happened framing reports the change as complete without moving you forward in time."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "loaded-question",
@@ -5430,7 +5538,8 @@
     "text": "A loaded question asks for a detail whose answer would concede a wish or motive. A rhetorical question has one obvious answer and the speaker moves on without waiting for it."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "implication",
@@ -5483,7 +5592,8 @@
     "text": "Is the person missing or the response? 'Somebody might drift' leaves out who. 'Keep your eyes open for now' hints at closing them later."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "if-then-implication",
@@ -5530,7 +5640,8 @@
     "text": "Look at the timing. 'If you kneel, you might feel proud' offers a possible consequence. 'You knelt, so you must like serving' interprets something you've already done."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "enthymeme",
@@ -5589,7 +5700,8 @@
     "text": "An unfinished sentence breaks off before the grammar is complete and the next line starts fresh. With an unstated premise the sentences are complete but the listener supplies a missing step in the argument."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "assumed-common-ground",
@@ -5654,7 +5766,8 @@
     "text": "With 'as we both know,' the speaker assumes you agree. 'Most listeners close their eyes' points to what other people do."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "nominalization",
@@ -5701,7 +5814,8 @@
     "text": "Nominalization puts a process into a noun like 'a change.' An unspecified verb leaves the method open, as in 'things begin to change.'"
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "unspecified-verb",
@@ -5737,7 +5851,8 @@
     "text": "Nominalization puts a process into a noun like 'a change.' An unspecified verb leaves the method open, as in 'things begin to change.'"
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "unspecified-referent",
@@ -5791,7 +5906,8 @@
     "text": "Deletion leaves the object missing, so 'you're ready' leaves you asking 'for what?' An unspecified referent gives you a noun phrase like 'that feeling' without telling you which feeling."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "comparative-deletion",
@@ -5843,7 +5959,8 @@
     "text": "'The more... the more' links two changing quantities, sometimes with 'as.' Comparative deletion leaves a single comparison hanging, as in 'more and more relaxed,' without saying compared with what."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "lost-performative",
@@ -5885,7 +6002,8 @@
     "text": "A general statement anyone would accept also carries a judgment with no one named ('it's natural for a tired body to rest'). Only lost performative when it judges a response the script wants ('it's good to let go'); only truism when it states a checkable fact about bodies, time or experience ('everyone has felt tired')."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "simple-deletion",
@@ -5927,7 +6045,8 @@
     "text": "Deletion leaves the object missing, so 'you're ready' leaves you asking 'for what?' An unspecified referent gives you a noun phrase like 'that feeling' without telling you which feeling."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "incomplete-sentence",
@@ -5990,7 +6109,8 @@
     "text": "Structured amnesia resumes a sentence or topic interrupted just before trance as soon as the listener wakes. An unfinished sentence leaves the break open without picking it up across trance."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "pacing",
@@ -6058,7 +6178,8 @@
     "text": "Feel the difference between an observation and a suggestion. 'Your wrist rests on the cushion' names real contact. 'A cool trickle runs under your wrist' adds a sensation."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "utilization",
@@ -6096,7 +6217,8 @@
     "text": "Before a response, 'your fingers might lift, settle or stay still' welcomes the whole range. After a tap, 'let that tap set the tempo' puts the movement that actually happened to work."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "incorporation",
@@ -6133,7 +6255,8 @@
     "text": "The speaker welcomes ordinary background sounds and asks the listener to come back to the room for an alarm. Mark incorporation alone for ordinary sounds given a role in the scene. Mark emergency wake alone for returning to alertness if needed without weaving sounds into a scene."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "symptom-utilization",
@@ -6182,7 +6305,8 @@
     "text": "'Give her a turn because fairness matters to you' appeals to a value. 'You called it a balancing act. Find that balance now' borrows the listener's words."
    }
   ],
-  "detectable_from": "passage"
+  "scope": "passage",
+  "needs_audio": false
  },
  {
   "id": "resistance-utilization",
@@ -6233,7 +6357,8 @@
     "text": "Listen for what's put to work. 'Use that urge to argue to spot the flaw' recruits playful resistance. 'You said you love puzzles, so try this one' draws on a personal interest."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "permission-giving",
@@ -6302,7 +6427,8 @@
     "text": "Permission to resist invites holding on or pushing back. Permission lets you express something you've held back, like a laugh, a movement or a sigh of relief."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "truism",
@@ -6375,7 +6501,8 @@
     "text": "'Every hand has weight' states an ordinary truth. 'Enjoy the growing heaviness in your hands' takes a change in how they feel for granted."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "clean-language",
@@ -6396,7 +6523,8 @@
    "Keep the question free of new images, explanations and advice. Asking 'How heavy is the stone?' after they said only 'tight' adds one"
   ],
   "boundaries": [],
-  "detectable_from": "passage"
+  "scope": "passage",
+  "needs_audio": false
  },
  {
   "id": "double-bind",
@@ -6469,7 +6597,8 @@
     "text": "A double bind offers two or more workable options joined by 'or.' A paradox leaves a contradiction unresolved, as in 'don't follow this instruction,' where obeying would mean disobeying."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "conscious-unconscious-bind",
@@ -6511,7 +6640,8 @@
     "text": "Let the conscious mind choose while the unconscious gets the same task either way. An implied directive predicts a visible sign when an inner job is done."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "time-bind",
@@ -6548,7 +6678,8 @@
     "text": "'Would you like to stretch before you settle or after you settle?' offers a choice of timing while taking the settling for granted. Only time-clause presupposition when a single 'before', 'after', 'when' or 'as' clause assumes the response with no alternatives offered; only time bind when alternative times are joined by 'or' without a time clause ('now or in a moment')."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "non-sequitur-bind",
@@ -6574,7 +6705,8 @@
     "text": "'Will you close your eyes or does Tuesday have an elbow?' The word 'or' offers a choice, and the second half breaks away from the subject. Look for alternatives joined by 'or' with a break in logic inside the choice. Only non sequitur when a stray unrelated sentence stands alone with no choice grammar ('a door only has two sides'); only non-sequitur double bind when the two halves just swap the same terms ('settle before you relax, or relax while you settle')."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "reverse-set-bind",
@@ -6627,7 +6759,8 @@
     "text": "'Fight the grin and it grows' makes effort strengthen the smile. 'Prove me wrong and grin now, or wait until the joke makes you grin' offers two paths to the same ending."
    }
   ],
-  "detectable_from": "passage"
+  "scope": "passage",
+  "needs_audio": false
  },
  {
   "id": "false-dilemma",
@@ -6665,7 +6798,8 @@
     "text": "Both answers in a double bind lead to the same response. A false dilemma rules out other options, often making one of two different outcomes sound terrible."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "forced-choice",
@@ -6713,7 +6847,8 @@
     "text": "A forced choice offers options and waits for a decision. 'You chose this' looks back and treats the decision as evidence of desire."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "confusion-technique",
@@ -6740,7 +6875,8 @@
     "text": "Cognitive overload asks you to track several clear tasks at once. The confusion technique gives you a single stream of sentences that sound grammatical but never quite make sense, then offers a short, clear instruction."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "time-confusion",
@@ -6772,7 +6908,8 @@
     "text": "Time confusion mixes tenses and day words within a sentence, as in 'yesterday's tomorrow.' Time distortion describes time itself seeming to speed up, slow down or stop."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "spatial-confusion",
@@ -6810,7 +6947,8 @@
     "text": "Left-right confusion tangles directions or words like 'here' and 'there' several times in one sentence. Panning puts voices in different places through production directions or separate columns for the two channels."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "double-negative-confusion",
@@ -6843,7 +6981,8 @@
     "text": "In stacked negation two or more negatives cancel out to suggest the desired response. Reverse psychology gives one clear instruction to do the opposite, like 'stay awake' when the aim is trance."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "non-sequitur",
@@ -6880,7 +7019,8 @@
     "text": "Punctuation ambiguity runs two sentences together on a shared word, as in 'relax now is the time.' A non sequitur makes grammatical sense on its own but has no connection to the surrounding ideas."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "wordplay-confusion",
@@ -6928,7 +7068,8 @@
     "text": "Semantic satiation repeats a word in one sense without a break until it's described as just a sound. Circular wordplay weaves different senses and sound-alikes of a word through a sentence."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "pattern-interrupt",
@@ -6976,7 +7117,8 @@
     "text": "A pattern interrupt replaces the next expected word in a count, refrain or familiar phrase with a command. An unfinished sentence leaves a gap where the word should be and starts a new thought."
    }
   ],
-  "detectable_from": "passage"
+  "scope": "passage",
+  "needs_audio": false
  },
  {
   "id": "cognitive-overload",
@@ -7018,7 +7160,8 @@
     "text": "Long sentences can make you wait for the end of a thought. Overload gives you several jobs to keep up with at once."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "shock-surprise",
@@ -7067,7 +7210,8 @@
     "text": "Surprise follows a sudden jolt like a snap immediately with a suggestion. Fear then relief raises a worry and reassures you before making a request."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "paradox",
@@ -7114,7 +7258,8 @@
     "text": "Can you follow the instruction? 'Ignore this instruction' defeats itself. 'Stay awake' is perfectly possible, even if the hypnotist is hoping you'll drift off."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "boredom-monotony",
@@ -7167,7 +7312,8 @@
     "text": "Semantic satiation repeats one word at least ten times without a break, sometimes until it sounds meaningless. Monotony repeats the shape of whole sentences about ordinary things."
    }
   ],
-  "detectable_from": "passage"
+  "scope": "passage",
+  "needs_audio": false
  },
  {
   "id": "distraction-of-conscious-mind",
@@ -7225,7 +7371,8 @@
     "text": "Counting the sounds in the room gives the conscious mind a job. The observing part in 'Watch yourself count without joining in' gets to stay out of it."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "dual-task",
@@ -7263,7 +7410,8 @@
     "text": "Losing the numbers starts at a hundred and adds relaxation after each backward step until the numbers fade. A concurrent task keeps a checkable activity like counting by sevens going while the suggestions continue."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "semantic-satiation",
@@ -7316,7 +7464,8 @@
     "text": "Semantic satiation repeats a word in one sense without a break until it's described as just a sound. Circular wordplay weaves different senses and sound-alikes of a word through a sentence."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "voice-focus",
@@ -7365,7 +7514,8 @@
     "text": "Voice focus asks you to keep following the speaker's voice. Novelty orienting uses a brief change like a chime or 'listen' just before a key line without giving you an ongoing focus."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "narrowing-attention",
@@ -7429,7 +7579,8 @@
     "text": "Peripheral vision keeps your gaze on one point while you take in the edges of your view. Narrowing attention lets everything except one thing fade away."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "inward-focus",
@@ -7473,7 +7624,8 @@
     "text": "Looking down at yourself from the ceiling moves your viewpoint outside your body. Following your breath from the nostrils into the chest turns attention inward."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "curiosity-hook",
@@ -7512,7 +7664,8 @@
     "text": "A curiosity hook openly promises a later reveal. Seeding slips in a word or image without a promise, question or prediction. Its purpose becomes clear when it returns in a suggestion."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "direct-address",
@@ -7545,7 +7698,8 @@
     "text": "'You're waiting outside my bedroom. Yes, you, listening to this in bed.' The storyteller reaches out of the scene to point at the person playing the lead. Only direct address when the listener is singled out with no story going on; only second-person narration when 'you' is the character doing things in a fictional setting ('you walk', 'the door opens') and the speaker never steps out of the story to single the listener out."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "name-use",
@@ -7593,7 +7747,8 @@
     "text": "'Kitten, look here' uses a name to get your attention. \"Whenever I say 'Kitten,' your chin lifts\" gives it a repeatable effect."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "eye-contact-imagery",
@@ -7622,7 +7777,8 @@
     "text": "As the listener keeps looking into the speaker's eyes, the speaker describes the first signs of tired eyes, like blinking or blurred vision. The gaze can be in person or on screen. Only hypnotic gaze when the speaker's eyes hold or draw the attention with no staring fatigue described, including eyes imagined or felt while the listener's eyes are closed; only eye fixation when the point stared at is a spot or object, not someone's eyes."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "novelty-orienting",
@@ -7675,7 +7831,8 @@
     "text": "Voice focus asks you to keep following the speaker's voice. Novelty orienting uses a brief change like a chime or 'listen' just before a key line without giving you an ongoing focus."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "guided-imagery",
@@ -7758,7 +7915,8 @@
     "text": "A traveling sensation moves along a path of named body parts, like warmth spreading from wrist to elbow. Guided imagery moves you through a place outside your body."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "split-screen",
@@ -7785,7 +7943,8 @@
     "text": "A split screen keeps the missed note and a possible fingering in view together. Mental rehearsal takes the player through the whole passage with the new fingering."
    }
   ],
-  "detectable_from": "passage"
+  "scope": "passage",
+  "needs_audio": false
  },
  {
   "id": "safe-place",
@@ -7825,7 +7984,8 @@
     "text": "'Settle somewhere you can stop the player easily' describes the actual listening spot. 'Picture a room where you feel at home' invites an imagined refuge."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "metaphor",
@@ -7894,7 +8054,8 @@
     "text": "'Your chair knows how to rest' gives furniture a human skill. A metaphor might follow a hammock settling under a weight and leave you to find the parallel."
    }
   ],
-  "detectable_from": "passage"
+  "scope": "passage",
+  "needs_audio": false
  },
  {
   "id": "extended-metaphor",
@@ -7928,7 +8089,8 @@
     "text": "A story frame makes entering trance and waking events in the plot. An extended metaphor can keep returning to one image without ever making you a character."
    }
   ],
-  "detectable_from": "passage"
+  "scope": "passage",
+  "needs_audio": false
  },
  {
   "id": "embodied-metaphor",
@@ -7994,7 +8156,8 @@
     "text": "'Relaxation' turns relaxing into a noun. 'Feel relaxation pouring through you like warm honey' gives it weight, temperature and motion."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "container-imagery",
@@ -8035,7 +8198,8 @@
     "text": "Closing, locking or sending off the container is declared to be the change itself ('as the lid closes, it is done'). Only container imagery when the item is stored without the act being declared the change; only imagined ritual when the declared act has no vessel (stepping through a door, signing a page, lighting a candle)."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "control-device-imagery",
@@ -8072,7 +8236,8 @@
     "text": "Numeric anchoring offers a reference number before asking you to estimate an amount. Dial imagery invites you to turn an imaginary dial or move a switch or slider to change a feeling."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "mapping-across",
@@ -8093,7 +8258,8 @@
    "[both required] Give one of them the qualities found in the other while its content stays the same"
   ],
   "boundaries": [],
-  "detectable_from": "passage"
+  "scope": "passage",
+  "needs_audio": false
  },
  {
   "id": "narrative-transportation",
@@ -8141,7 +8307,8 @@
     "text": "Keep the listener wondering which volunteer will outwit the hypnotist. Take them under as the contest begins and wake them as the winner takes a bow. Only immersive story when a story fills one section of an otherwise ordinary session; only story frame when induction and wake are story events but the narration is thin (a few scene lines between ordinary suggestions)."
    }
   ],
-  "detectable_from": "passage"
+  "scope": "passage",
+  "needs_audio": false
  },
  {
   "id": "character-identification",
@@ -8194,7 +8361,8 @@
     "text": "Character identification invites you to see through a story character's eyes or feel what they feel. Role assignment names your role and spells out how to act in it without telling a story."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "second-person-narrative",
@@ -8246,7 +8414,8 @@
     "text": "'You're halfway through your first induction when someone knocks on the door. Your volunteer opens one eye. Now what?' You're the one who has to find out. An immersive story can follow a third person through a plot without making 'you' the protagonist. Second-person narration alone can describe a brief action with little plot or suspense."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "symbolic-ritual",
@@ -8296,7 +8465,8 @@
     "text": "Mental rehearsal walks you through a real future task step by step. An imagined ritual makes a single symbolic act, like crossing a threshold, stand for the change itself."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "rehearsal-imagery",
@@ -8365,7 +8535,8 @@
     "text": "Mental rehearsal walks you through a real future task step by step. An imagined ritual makes a single symbolic act, like crossing a threshold, stand for the change itself."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "future-pacing",
@@ -8412,7 +8583,8 @@
     "text": "'Picture tomorrow's interview. Feel your shoulders settle as you touch your wrist' rehearses a future response. 'Touch your wrist now. What did you notice?' tests the cue."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "analogy",
@@ -8461,7 +8633,8 @@
     "text": "'Like the warmth of a campfire' offers a comparison. 'You're back beside that fire. Listen to the logs crackle' puts you inside an evening you remember."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "personification",
@@ -8513,7 +8686,8 @@
     "text": "'Patience whispers to you' gives a quality a voice of its own. 'Hear my words turning into your own quiet thought' changes whose voice you take the speaker's words to be."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "imagined-substance",
@@ -8549,7 +8723,8 @@
     "text": "'Feel that imaginary oil soaking into your palm. That's what's making your fingertips tingle.' The speaker names a sensation and credits the oil for it. Only imagined substance when the agent's effect is described with no felt body sensation; only suggested sensation when warmth, tingling or pressure in a named body part is suggested with no agent credited as the cause."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "sensory-overlap",
@@ -8587,7 +8762,8 @@
     "text": "Follow a note from hearing to touch. 'Hear that low hum? Feel its rough edge brush your cheek.' The sound itself has a texture. Only sense crossing when a single phrase mixes senses ('a warm voice', 'feel my words') with no step-by-step lead; only sensory overlap when the crossing uses a feature both senses genuinely share (movement seen then felt) with no mixed-sense phrase."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "imagining-to-doing",
@@ -8632,7 +8808,8 @@
     "text": "Listen for 'imagine' giving way to 'you're doing it now.' Already-happened framing can simply announce 'You've already started' without asking you to picture anything."
    }
   ],
-  "detectable_from": "passage"
+  "scope": "passage",
+  "needs_audio": false
  },
  {
   "id": "guide-in-character",
@@ -8667,7 +8844,8 @@
     "text": "A guide in character can appear briefly to take your hand. A story frame keeps you inside the scene from induction to waking."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "sensory-specific-language",
@@ -8731,7 +8909,8 @@
     "text": "A nominalization leaves you to fill in an abstract noun like 'comfort.' Sensory language tells you what you might feel, like a slow warmth across your shoulders."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "sensory-detail-immersion",
@@ -8783,7 +8962,8 @@
     "text": "In 'Leather creaks against your bare skin. Smell the polish,' several senses share a scene. In 'His voice feels like leather,' touch describes the sound itself."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "watching-from-outside",
@@ -8838,7 +9018,8 @@
     "text": "A quiet part of you can watch your hand move from right where you sit. Seeing yourself in the chair from the ceiling changes the viewpoint itself."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "observer-self",
@@ -8885,7 +9066,8 @@
     "text": "A quiet part of you can watch your hand move from right where you sit. Seeing yourself in the chair from the ceiling changes the viewpoint itself."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "automaticity-framing",
@@ -8948,7 +9130,8 @@
     "text": "'Your shoulders have already dropped' puts the change in the past. 'Your shoulders drop all by themselves' suggests it takes no deliberate effort. A change you made deliberately can still be described as complete."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "conscious-unconscious-split",
@@ -9007,7 +9190,8 @@
     "text": "The observer self watches from a distance without taking part. A conscious-unconscious split addresses 'your unconscious' or gives it credit for hearing, knowing or acting."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "parts-work",
@@ -9065,7 +9249,8 @@
     "text": "Where does the part sit? A watcher can stay in the audience. 'Ask the part that keeps interrupting what it wants' gives that part a speaking role."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "positive-intention",
@@ -9093,7 +9278,8 @@
     "text": "A speaker can describe holding back as a way of taking part by giving the cautious part of the listener a helpful aim, like looking out for trouble. Only positive intention when the well-meaning part is a habit, worry or symptom rather than resistance; only resistance as participation when resisting is redefined as taking part ('holding on is another way of paying attention') with no aim given to a part."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "body-dissociation",
@@ -9146,7 +9332,8 @@
     "text": "'Your sleeve barely brushes your skin now' dulls touch. 'That arm feels miles away' changes your sense of where the arm is or how much it feels like yours."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "alter-persona",
@@ -9188,7 +9375,8 @@
     "text": "'Step back and let Max take over' brings forward a persona. 'You're my assistant. Greet the volunteers' gives you a role and tells you how to play it."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "externalization",
@@ -9236,7 +9424,8 @@
     "text": "'The worry' gives worrying a name. 'Set that worry on the table beside you' gives it a place outside you."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "pronoun-shift",
@@ -9279,7 +9468,8 @@
     "text": "Category drift transfers traits from a group described as 'they' to 'you.' A pronoun shift changes how the speaker refers to the same listener, perhaps from 'you' to 'we,' without introducing a group."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "practice-schedule",
@@ -9333,7 +9523,8 @@
     "text": "'Listen every night this week' sets a schedule. 'Welcome to lesson two' tells you where this recording fits in a series."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "habit-cue",
@@ -9387,7 +9578,8 @@
     "text": "'After lunch I'll put my phone away' is a plan you make around a routine. 'Whenever you feel like scrolling, your hand sets the phone down' makes an urge the signal for a response."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "overlearning",
@@ -9460,7 +9652,8 @@
     "text": "'Every snap will drop you faster' promises improvement with use. A drill actually gives the snaps and brings you back up between drops."
    }
   ],
-  "detectable_from": "passage"
+  "scope": "passage",
+  "needs_audio": false
  },
  {
   "id": "mantra",
@@ -9488,11 +9681,6 @@
     "text": "Five or more repetitions of 'my right arm is heavy' turn one line of the body exercise into a mantra. Only autogenic phrases when the formulae move from body part to body part with a few repetitions each rather than one phrase looped; only mantra when the repeated fixed phrase is anything other than a first-person body-state formula (heavy, warm, calm heartbeat, easy breathing, cool forehead)."
    },
    {
-    "id": "epizeuxis",
-    "relation": "both",
-    "text": "One word or short phrase is said back to back so many times that it becomes a long chant ('sleep, sleep, sleep, sleep, sleep...'). A brief uninterrupted run can be epizeuxis alone. A mantra alone can repeat a longer block with other words between returns of the key phrase. Use both for a sustained chant of immediate repeats."
-   },
-   {
     "id": "repeat-after-me",
     "relation": "both",
     "text": "The listener is told to say a supplied line themselves and keep saying it over and over ('say it with me... again'). Only mantra when the voice alone chants the phrase; only repeat after me when the listener says the supplied words once or a few times, not in a sustained block."
@@ -9501,11 +9689,6 @@
     "id": "repetition-induction",
     "relation": "both",
     "text": "Begin the induction with 'soft and slow' and keep repeating those words until following the chant becomes the way into trance. Mark mantra for sustained chanting of a phrase or fixed set of lines. Add repetition induction when that chant is the way in. An opening built from a few cycles short of a chant gives repetition induction alone."
-   },
-   {
-    "id": "repetition-of-suggestion",
-    "relation": "both",
-    "text": "Give the chant a job. 'Let your hands grow heavy' repeated over and over carries the same suggestion on every pass. Mark both for a sustained chant repeating a complete suggestion. A chant without a suggestion gives mantra alone. A response repeated at intervals or in changed words gives suggestion repetition alone."
    },
    {
     "id": "trigger-word",
@@ -9523,6 +9706,11 @@
     "text": "In epistrophe consecutive clauses start differently and end alike. A mantra repeats the entire phrase word for word, usually five or more times in a row."
    },
    {
+    "id": "epizeuxis",
+    "relation": "one",
+    "text": "One word or short phrase is said back to back so many times that it becomes a long chant ('sleep, sleep, sleep, sleep, sleep...'). Epizeuxis for one word or short phrase back to back, however long the run. Mantra when a full line, or a fixed set of lines, comes five or more times as a block."
+   },
+   {
     "id": "overlearning",
     "relation": "distinct",
     "text": "What starts again? A mantra repeats the words. A drill repeats the cue, the response and the reset."
@@ -9536,6 +9724,11 @@
     "id": "refrain",
     "relation": "distinct",
     "text": "A mantra repeats a phrase many times in a row. A refrain returns word for word after other material, often between sections."
+   },
+   {
+    "id": "repetition-of-suggestion",
+    "relation": "one",
+    "text": "Give the chant a job. 'Let your hands grow heavy' repeated over and over carries the same suggestion on every pass. Mantra when the fixed line comes five or more times as a block, suggestion or not. Suggestion repetition for two to four times, or changed words."
    },
    {
     "id": "rhyme",
@@ -9553,7 +9746,8 @@
     "text": "A thought-terminating cliché cuts off a question or doubt just after it comes up. A mantra repeats in a sustained block without answering a particular doubt."
    }
   ],
-  "detectable_from": "passage"
+  "scope": "passage",
+  "needs_audio": false
  },
  {
   "id": "repeat-after-me",
@@ -9630,7 +9824,8 @@
     "text": "Repeat after me gives you the exact words to say. Self-persuasion asks an open question and leaves a pause for you to supply your own reasons."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "stimulus-pairing",
@@ -9694,7 +9889,8 @@
     "text": "'Your hands feel warm' repeated several times renews the suggestion. Sounding the same chime each time warmth arrives gives the feeling a cue."
    }
   ],
-  "detectable_from": "passage"
+  "scope": "passage",
+  "needs_audio": false
  },
  {
   "id": "pleasure-pairing",
@@ -9752,7 +9948,8 @@
     "text": "'That familiar flutter could be excitement' offers a new reading of a feeling. Repeating 'flutter' during several pleasant moments pairs the word with pleasure."
    }
   ],
-  "detectable_from": "passage"
+  "scope": "passage",
+  "needs_audio": false
  },
  {
   "id": "evaluative-conditioning",
@@ -9805,7 +10002,8 @@
     "text": "Reframing explains what something means or where it helps. Evaluative conditioning leaves the meaning unstated and repeatedly puts the same thing beside words or images you like or dislike."
    }
   ],
-  "detectable_from": "passage"
+  "scope": "passage",
+  "needs_audio": false
  },
  {
   "id": "higher-order-conditioning",
@@ -9853,7 +10051,8 @@
     "text": "Second-order conditioning pairs a new signal with an old one to give both the same response. Stacking anchors keeps one signal and adds more responses to it."
    }
   ],
-  "detectable_from": "passage"
+  "scope": "passage",
+  "needs_audio": false
  },
  {
   "id": "counterconditioning",
@@ -9909,7 +10108,8 @@
     "text": "Hearing 'I'll stumble' while feeling steady pairs a thought with a different feeling. Changing 'I'll stumble' to 'I know my opening line' swaps the words themselves."
    }
   ],
-  "detectable_from": "passage"
+  "scope": "passage",
+  "needs_audio": false
  },
  {
   "id": "stimulus-discrimination",
@@ -9958,7 +10158,8 @@
     "text": "Discrimination gives a near miss and the chosen cue different outcomes in practice. Extending a trigger says the familiar response can come with a new form or in a new place."
    }
   ],
-  "detectable_from": "passage"
+  "scope": "passage",
+  "needs_audio": false
  },
  {
   "id": "extinction",
@@ -10019,7 +10220,8 @@
     "text": "Trigger removal calls off an earlier instruction in words. Extinction involves repeated encounters with the cue without what used to follow it. A single check after cancellation leaves out that repetition."
    }
   ],
-  "detectable_from": "passage"
+  "scope": "passage",
+  "needs_audio": false
  },
  {
   "id": "positive-reinforcement",
@@ -10076,7 +10278,8 @@
     "text": "A kiss after each bow rewards the bow. 'Every tap brings you to your knees a little faster' promises improvement with use of a cue."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "praise",
@@ -10130,7 +10333,8 @@
     "text": "In 'listen closely, good boy,' the last words call someone by a pet name. A delighted 'good boy' just after a successful move rewards the effort."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "pleasure-reward",
@@ -10178,7 +10382,8 @@
     "text": "Pleasure as reward follows an action you take. A two-sided anchor links pleasure to a cue's presence and an ache to its absence, regardless of what you do."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "clicker-training",
@@ -10222,7 +10427,8 @@
     "text": "A marker signal comes just after the response and means 'that was right.' A sound trigger comes first, with a rule like 'when the bell rings, your thoughts grow quiet.'"
    }
   ],
-  "detectable_from": "passage"
+  "scope": "passage",
+  "needs_audio": false
  },
  {
   "id": "negative-reinforcement",
@@ -10285,7 +10491,8 @@
     "text": "Squeezing a fist and letting go works the muscle itself. When a nagging sound stops as soon as you make a fist, the relief rewards the squeeze."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "punishment",
@@ -10340,7 +10547,8 @@
     "text": "Who pays for the mistake? A penalty on your own turn is punishment. Watching another volunteer lose a turn gives you an example to avoid."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "response-cost",
@@ -10382,7 +10590,8 @@
     "text": "Response cost takes back something the player already earned. Time-out briefly suspends the chance to earn rewards while leaving the player's total intact."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "time-out",
@@ -10420,7 +10629,8 @@
     "text": "Teasing brings pleasure close and draws back repeatedly. A time-out follows a particular act and suspends the chance to earn a reward for a set interval."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "shaping",
@@ -10468,7 +10678,8 @@
     "text": "Shaping praises each improvement and sets a slightly higher goal. A demand for purity sets an absolute standard like 'never doubting' and keeps pointing out how far short you fall."
    }
   ],
-  "detectable_from": "passage"
+  "scope": "passage",
+  "needs_audio": false
  },
  {
   "id": "intermittent-reinforcement",
@@ -10508,7 +10719,8 @@
     "text": "Does a finished task sometimes go unrewarded? Or does the hypnotist keep bringing you to the edge and backing off? Tease and denial needs no task at all."
    }
   ],
-  "detectable_from": "passage"
+  "scope": "passage",
+  "needs_audio": false
  },
  {
   "id": "differential-reinforcement",
@@ -10562,7 +10774,8 @@
     "text": "Differential reinforcement rewards one response and lets another pass. Discrimination presents two similar cues, pairing the response with one and leaving the look-alike unanswered."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "chaining",
@@ -10607,7 +10820,8 @@
     "text": "Does each bow cue a different action, or does a deeper bow earn the same praise? Look for a sequence in chaining and improvements in shaping."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "premack-principle",
@@ -10656,7 +10870,8 @@
     "text": "'Finish the drill, then you can play with the toys' makes one activity earn another. 'So close. Back off. Let's try again' draws out the wanting through repeated retreats."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "token-economy",
@@ -10676,7 +10891,8 @@
    "[both required] State what an accumulated total buys"
   ],
   "boundaries": [],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "deprivation",
@@ -10738,7 +10954,8 @@
     "text": "A time-out pauses a reward for a stated period after a particular action. Deprivation holds a reward back in advance without requiring a lapse."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "satiation",
@@ -10782,7 +10999,8 @@
     "text": "Semantic satiation repeats one word until it seems to lose meaning. Satiation offers so much of a reward or activity that wanting it is supposed to fade, even if the reward includes repeated praise."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "self-reinforcement",
@@ -10820,7 +11038,8 @@
     "text": "Self-administered reinforcement invites you to reward yourself for a particular action. Self-policing asks you to watch for lapses and report or correct them."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "group-contingency",
@@ -10848,7 +11067,8 @@
     "text": "'Everyone else has tried a round' offers an example to follow. 'Every round counts toward the team's prize' makes the outcome depend on what the group does."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "anchoring",
@@ -10904,7 +11124,8 @@
     "text": "Anchoring introduces the signal at the height of a feeling. Trigger use gives a familiar signal to bring the feeling back."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "trigger-installation",
@@ -10970,7 +11191,8 @@
     "text": "'Every snap brings your eyes to mine' sets the rule. 'With each snap your eyes find mine faster' adds a prediction about practice."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "trigger-word",
@@ -11038,7 +11260,8 @@
     "text": "A trigger word ties a response to fixed wording, spoken, heard or read, even on a screen. A visual trigger ties it to the sight of an image, color, symbol or object."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "sound-trigger",
@@ -11078,7 +11301,8 @@
     "text": "A sound trigger assigns a response to a wordless sound like a click. A trigger word assigns it to a particular word or phrase, often marked with quotes or capitals and repeated exactly."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "physical-trigger",
@@ -11107,7 +11331,8 @@
     "text": "The listener presses thumb and finger together at the height of a feeling and hears that the same touch will call it back. Only anchoring when the cue is applied at the felt peak and no 'whenever you...' rule is stated, or when the cue is a word or sound rather than a touch; only physical trigger when the body cue is given as a when-then rule with no state being felt at that moment."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "visual-trigger",
@@ -11150,7 +11375,8 @@
     "text": "A trigger word ties a response to fixed wording, spoken, heard or read, even on a screen. A visual trigger ties it to the sight of an image, color, symbol or object."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "environmental-trigger",
@@ -11189,7 +11415,8 @@
     "text": "Put the spiral sticker inside the closet door. 'Every morning when you see that spiral, stand a little taller.' Daily life supplies the picture. Seeing a particular image or object as the signal gives visual trigger. A routine event alone gives everyday cue. Mark both when seeing that specific sight is itself a recurring everyday event."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "internal-trigger",
@@ -11233,7 +11460,8 @@
     "text": "An internal-event trigger starts with a thought, feeling or urge that signals a response. Self-administered reinforcement starts with something you've done and invites you to reward yourself for it."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "thought-replacement",
@@ -11273,7 +11501,8 @@
     "text": "Thought replacement makes a particular thought the signal to stop it or swap it for another. Inner-voice suggestion describes the speaker's words becoming your inner speech without naming a thought as a cue."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "trigger-use",
@@ -11322,7 +11551,8 @@
     "text": "A posthypnotic suggestion asks during hypnosis for a response after hypnosis ends. Trigger use gives a known signal now. The signal may come during hypnosis or after it."
    }
   ],
-  "detectable_from": "passage"
+  "scope": "passage",
+  "needs_audio": false
  },
  {
   "id": "trigger-test",
@@ -11368,7 +11598,8 @@
     "text": "'Now you're awake, compare the two drawings' looks back for evidence of a response. Giving the cue again and asking 'What happened just then?' checks for a fresh one."
    }
   ],
-  "detectable_from": "passage"
+  "scope": "passage",
+  "needs_audio": false
  },
  {
   "id": "trigger-stacking",
@@ -11412,7 +11643,8 @@
     "text": "Trigger strengthening says the same cue will bring the same response more quickly, easily or strongly each time. Stacking anchors adds a different response to the cue."
    }
   ],
-  "detectable_from": "passage"
+  "scope": "passage",
+  "needs_audio": false
  },
  {
   "id": "trigger-chaining",
@@ -11456,7 +11688,8 @@
     "text": "Chaining anchors turns each response into the signal for the next one. Stacking anchors gives the same signal another response to bring along with the first."
    }
   ],
-  "detectable_from": "passage"
+  "scope": "passage",
+  "needs_audio": false
  },
  {
   "id": "collapsing-anchors",
@@ -11483,7 +11716,8 @@
     "text": "'Picture the podium. Press the finger that brings back the nerves and the thumb that brings back calm. Hold both.' The listener meets the feared scene with both cues active. Collapsing anchors alone brings two previously paired cues together without rehearsing a feared situation. Counterconditioning alone pairs the feared stimulus with a competing response without activating two anchors."
    }
   ],
-  "detectable_from": "passage"
+  "scope": "passage",
+  "needs_audio": false
  },
  {
   "id": "trigger-reinforcement",
@@ -11556,7 +11790,8 @@
     "text": "Trigger strengthening says the same cue will bring the same response more quickly, easily or strongly each time. Stacking anchors adds a different response to the cue."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "trigger-scope",
@@ -11605,7 +11840,8 @@
     "text": "'Use the snap only here in bed' keeps the cue active in one setting. 'My snap no longer makes you kneel' retires it altogether."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "shared-trigger",
@@ -11637,7 +11873,8 @@
     "text": "Recruiting others asks the listener to bring someone else into the activity. A shareable trigger names someone the listener may invite to give a particular cue."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "trigger-removal",
@@ -11695,7 +11932,8 @@
     "text": "'Use the snap only here in bed' keeps the cue active in one setting. 'My snap no longer makes you kneel' retires it altogether."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "trigger-expiry",
@@ -11747,7 +11985,8 @@
     "text": "An expiry clause sets the end point when the rule is first given. Trigger removal withdraws a rule that was already in place."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "stimulus-generalization",
@@ -11798,7 +12037,8 @@
     "text": "Discrimination gives a near miss and the chosen cue different outcomes in practice. Extending a trigger says the familiar response can come with a new form or in a new place."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "posthypnotic-suggestion",
@@ -11860,7 +12100,8 @@
     "text": "A posthypnotic suggestion asks during hypnosis for a response after hypnosis ends. Trigger use gives a known signal now. The signal may come during hypnosis or after it."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "compliance-ladder",
@@ -11913,7 +12154,8 @@
     "text": "'Today you'll hold the pose twice as long' raises the demand. 'First your posture changes, then your voice, then your walk' traces a transformation."
    }
   ],
-  "detectable_from": "passage"
+  "scope": "passage",
+  "needs_audio": false
  },
  {
   "id": "yes-set",
@@ -11960,7 +12202,8 @@
     "text": "How much does the yes cover? Advance agreement asks for everything at once. A yes set leads through easy agreements to a particular request."
    }
   ],
-  "detectable_from": "passage"
+  "scope": "passage",
+  "needs_audio": false
  },
  {
   "id": "foot-in-the-door",
@@ -12002,7 +12245,8 @@
     "text": "A trial period offers the full activity for a set time before the listener decides about continuing. Foot in the door follows a small completed task with a larger request."
    }
   ],
-  "detectable_from": "passage"
+  "scope": "passage",
+  "needs_audio": false
  },
  {
   "id": "micro-compliance",
@@ -12047,7 +12291,8 @@
     "text": "Progressive muscle relaxation asks you to tighten, hold and release a muscle group. Small physical tasks involve different simple movements like a nod or a swallow without a cycle of tension and release."
    }
   ],
-  "detectable_from": "passage"
+  "scope": "passage",
+  "needs_audio": false
  },
  {
   "id": "door-in-the-face",
@@ -12089,7 +12334,8 @@
     "text": "Wait for a refusal before asking for less and it's door in the face. Sweeten the deal before the listener can answer and it's 'that's not all.'"
    }
   ],
-  "detectable_from": "passage"
+  "scope": "passage",
+  "needs_audio": false
  },
  {
   "id": "low-ball",
@@ -12122,7 +12368,8 @@
     "text": "Foot in the door acknowledges that you completed a small request and makes a larger one. Low-ball points to your earlier yes and adds a cost or condition to the same request."
    }
   ],
-  "detectable_from": "passage"
+  "scope": "passage",
+  "needs_audio": false
  },
  {
   "id": "thats-not-all",
@@ -12155,7 +12402,8 @@
     "text": "Wait for a refusal before asking for less and it's door in the face. Sweeten the deal before the listener can answer and it's 'that's not all.'"
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "commitment-consistency",
@@ -12213,7 +12461,8 @@
     "text": "'Seated? Comfortable? Hear me clearly? Ready to start?' builds a run of easy agreements. 'You said you'd go first, so let's begin' calls on a particular promise."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "public-commitment",
@@ -12272,7 +12521,8 @@
     "text": "Advance agreement asks for a blanket yes before the listener hears what's proposed. Stated commitment asks for a specific promise ('say it out loud, I will practice tomorrow')."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "labeling",
@@ -12340,7 +12590,8 @@
     "text": "Labeling gives you an individual trait and follows it with a request. Unity puts you and the speaker in a shared 'we' or a named group."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "obedience-task",
@@ -12394,7 +12645,8 @@
     "text": "'Practice your drop after breakfast' assigns work. 'Say out loud that you'll practice after breakfast' asks for your word before you've done it."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "financial-ask",
@@ -12423,7 +12675,8 @@
     "text": "\"I gave you the whole series for free. How about a five-dollar tip in return?\" The speaker names a gift and asks for money in exchange. Mark both for a payment requested in return for a gift or favor. A money request alone invokes no return. Reciprocity alone can ask for a nonfinancial favor."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "recruitment-ask",
@@ -12451,7 +12704,8 @@
     "text": "Recruiting others asks the listener to bring someone else into the activity. A shareable trigger names someone the listener may invite to give a particular cue."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "permission-seeking",
@@ -12500,7 +12754,8 @@
     "text": "Permission comes from the speaker without a request. Asking permission gives the listener the first move, often with words like 'May I?' to say before the speaker grants it."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "but-you-are-free",
@@ -12553,7 +12808,8 @@
     "text": "A trial period offers a taste of the full activity and sets a time to decide about more. But you are free invites a decision now."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "disrupt-then-reframe",
@@ -12584,7 +12840,8 @@
     "text": "Disrupt then reframe follows an oddly worded request, perhaps in unusual units, immediately with a comment like 'that's hardly anything.' Reframing gives an experience or trait a new meaning without an odd request first."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "sunk-cost",
@@ -12628,7 +12885,8 @@
     "text": "'Your actions prove it' draws a conclusion about what you want from something you did. A sunk-cost appeal uses the effort you've already spent as a reason to keep going."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "agreement-harvest",
@@ -12710,7 +12968,8 @@
     "text": "Self-persuasion leaves room after a question like 'What makes this worth trying?' for reasons of your own. Asking for a yes seeks a word or nod of agreement with a closed question."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "self-persuasion",
@@ -12774,7 +13033,8 @@
     "text": "Who supplied the idea? Self-persuasion leaves a pause for you to find your own reason. Source amnesia suggests you'll keep an idea and forget where you got it."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "trial-period",
@@ -12818,7 +13078,8 @@
     "text": "A trial period invites a decision after a short try. An expiry clause gives the instruction an end point when the cue is introduced, such as 'for the next three turns.'"
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "pre-agreement",
@@ -12871,7 +13132,8 @@
     "text": "How much does the yes cover? Advance agreement asks for everything at once. A yes set leads through easy agreements to a particular request."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "fear-then-relief",
@@ -12923,7 +13185,8 @@
     "text": "Surprise follows a sudden jolt like a snap immediately with a suggestion. Fear then relief raises a worry and reassures you before making a request."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "self-perception-proof",
@@ -13001,7 +13264,8 @@
     "text": "'Your actions prove it' draws a conclusion about what you want from something you did. A sunk-cost appeal uses the effort you've already spent as a reason to keep going."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "choice-as-ownership",
@@ -13063,7 +13327,8 @@
     "text": "After 'You picked the blindfold,' listen for the conclusion. 'You wanted a surprise' names a desire. 'You're adventurous' gives you a lasting trait."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "trait-generalization",
@@ -13105,7 +13370,8 @@
     "text": "'Your hands moved closer. See the pull working?' points to a response here and now. 'You spotted that tiny shift. You're an observant person' takes one success as evidence of a lasting trait."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "social-proof",
@@ -13173,7 +13439,8 @@
     "text": "Social proof describes what many people do. Vicarious punishment shows someone doing a particular thing and paying a price for it."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "testimonial",
@@ -13220,7 +13487,8 @@
     "text": "Extended quotes pass along someone else's suggestion in words you can follow yourself, like 'let your eyes close.' A testimonial tells you in the past tense what happened to one earlier listener."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "manufactured-consensus",
@@ -13252,7 +13520,8 @@
     "text": "'Look at the other volunteers. Every head dips. Every body slumps. Feel yourself sinking with them.' The whole group sets an example of going under together. Only manufactured consensus when the crowd agrees or complies (a chorus saying yes, the whole room obeying) without trance signs walked through; only vicarious deepening when one third person goes under step by step with no group agreeing."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "authority",
@@ -13290,7 +13559,8 @@
     "text": "'I've done this for years' appeals to the speaker's authority. 'This recording works in minutes' makes a potency claim about the recording or technique."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "borrowed-authority",
@@ -13334,7 +13604,8 @@
     "text": "A testimonial recounts what happened to one earlier listener. Borrowed authority puts the weight of an expert, institution, tradition or study behind a claim."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "liking",
@@ -13381,7 +13652,8 @@
     "text": "'I love your voice. Read me another line?' warms up a request with a compliment. 'I read to you. Will you read to me?' asks for a favor in return."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "parasocial-intimacy",
@@ -13434,7 +13706,8 @@
     "text": "Mind reading claims to know what's on your mind right now. Parasocial intimacy suggests a private relationship, as in 'I missed you.'"
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "self-disclosure",
@@ -13472,7 +13745,8 @@
     "text": "Naming the technique explains a method the speaker is using. Self-disclosure shares a feeling, flaw or personal history in the speaker's own voice without naming a method."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "reciprocity",
@@ -13515,7 +13789,8 @@
     "text": "'I love your voice. Read me another line?' warms up a request with a compliment. 'I read to you. Will you read to me?' asks for a favor in return."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "scarcity",
@@ -13543,7 +13818,8 @@
     "text": "Scarcity puts a limit on time, amount or availability. Gain-loss framing describes what you gain or lose by acting or holding back. 'You'll miss it' needs a limit like 'today only' to suggest scarcity."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "exclusivity",
@@ -13592,7 +13868,8 @@
     "text": "Exclusivity sets you apart as one of a few and leaves others out. Unity includes you and the speaker in a shared 'we' or 'us' without saying the group is rare."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "unity",
@@ -13645,7 +13922,8 @@
     "text": "Social proof reports what other people do or feel, as in 'most listeners start here.' Unity includes you in the group with words like 'we' or 'one of us.'"
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "in-group-language",
@@ -13683,7 +13961,8 @@
     "text": "A trigger word gets a response assigned to it and later appears alone to invite that response. In-group language uses a coined term as shared vocabulary without giving it that job."
    }
   ],
-  "detectable_from": "passage"
+  "scope": "passage",
+  "needs_audio": false
  },
  {
   "id": "modeling",
@@ -13736,7 +14015,8 @@
     "text": "'Watch how she supports her wrist' teaches a technique to copy. 'Her wrist settles, her eyelids lower, she drifts' invites the listener to follow someone into trance."
    }
   ],
-  "detectable_from": "passage"
+  "scope": "passage",
+  "needs_audio": false
  },
  {
   "id": "vicarious-punishment",
@@ -13771,7 +14051,8 @@
     "text": "Social proof describes what many people do. Vicarious punishment shows someone doing a particular thing and paying a price for it."
    }
   ],
-  "detectable_from": "passage"
+  "scope": "passage",
+  "needs_audio": false
  },
  {
   "id": "contrast-principle",
@@ -13823,7 +14104,8 @@
     "text": "'That's not all' improves an offer with a bonus or lower cost before you answer. Contrast simply sets the request beside something more extreme to make it look small."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "expectation-setting",
@@ -13891,7 +14173,8 @@
     "text": "'Floating Hands' on the cover sets up the experience before playback. 'Your hands may soon feel light' makes the prediction in the spoken session."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "prestige-framing",
@@ -13939,7 +14222,8 @@
     "text": "'I've done this for years' appeals to the speaker's authority. 'This recording works in minutes' makes a potency claim about the recording or technique."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "warning-as-lure",
@@ -13986,7 +14270,8 @@
     "text": "A warning as lure makes listening sound tempting by warning you away from the recording, usually before it starts. Reverse psychology asks you to avoid a particular response during the session."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "seeding",
@@ -14029,7 +14314,8 @@
     "text": "Interspersal scatters suggestion words every sentence or two through unrelated talk. Seeding mentions something once in passing early on and picks it up in a separate suggestion later."
    }
   ],
-  "detectable_from": "passage"
+  "scope": "passage",
+  "needs_audio": false
  },
  {
   "id": "reframing",
@@ -14094,7 +14380,8 @@
     "text": "Reframing offers a different meaning for a trait or experience. Linking to values gives a reason to try something based on what matters to you, like time with family."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "sensation-relabeling",
@@ -14147,7 +14434,8 @@
     "text": "'That familiar flutter could be excitement' offers a new reading of a feeling. Repeating 'flutter' during several pleasant moments pairs the word with pleasure."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "failure-reframing",
@@ -14214,7 +14502,8 @@
     "text": "'It's fine to drift' gives permission. 'Even if you missed a line, you practiced letting go' treats an apparent mistake as a success."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "surrender-as-freedom",
@@ -14256,7 +14545,8 @@
     "text": "Surrender as freedom puts the relief in giving up control or following directions. Reassurance settles a worry without saying anything about who decides."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "resistance-reframing",
@@ -14298,7 +14588,8 @@
     "text": "'Fight it and you'll sink further' predicts a stronger response. Resistance as participation calls the struggle a way of playing along."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "doubt-reframing",
@@ -14365,7 +14656,8 @@
     "text": "What happens to the question? The hypnotist may offer a reading of your uncertainty or cut off the discussion with a stock answer like 'It is what it is.'"
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "fiction-frame",
@@ -14418,7 +14710,8 @@
     "text": "A pretend induction asks you to act hypnotized or play out a response like stuck eyelids. A fiction frame presents the whole scene as play without asking you to act out trance."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "meta-commentary",
@@ -14451,7 +14744,8 @@
     "text": "Naming the technique explains a method the speaker is using. Self-disclosure shares a feeling, flaw or personal history in the speaker's own voice without naming a method."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "myth-correction",
@@ -14499,7 +14793,8 @@
     "text": "Myth correction challenges a belief about hypnosis in general ('hypnosis and sleep are different'). Failure reframing welcomes a particular outcome in this exercise ('hearing every word is fine')."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "state-labeling",
@@ -14557,7 +14852,8 @@
     "text": "Ratification acknowledges a response just after it happens with a few words like 'there it is.' Naming the state tells you what to call the experience, as in 'this is trance.'"
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "loss-gain-framing",
@@ -14589,7 +14885,8 @@
     "text": "Scarcity puts a limit on time, amount or availability. Gain-loss framing describes what you gain or lose by acting or holding back. 'You'll miss it' needs a limit like 'today only' to suggest scarcity."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "anchoring-number",
@@ -14642,7 +14939,8 @@
     "text": "'Twice as heavy with each breath' gives the size of each change. 'Would you say twice as heavy? How heavy does it feel?' offers a number before asking for your estimate."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "redefinition",
@@ -14689,7 +14987,8 @@
     "text": "A persuasive definition declares what a word means, as in 'real strength is letting go.' A euphemism quietly substitutes a softer expression without defining it."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "inevitability-framing",
@@ -14757,7 +15056,8 @@
     "text": "'You've put in a week, so why quit?' appeals to past effort. 'Sooner or later you'll finish' treats the outcome as settled regardless of effort."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "as-if-frame",
@@ -14815,7 +15115,8 @@
     "text": "A trial asks you to do something for a set time and decide afterward whether to continue. An as-if frame lets you explore an outcome entirely in imagination."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "title-and-description-priming",
@@ -14853,7 +15154,8 @@
     "text": "'Floating Hands' on the cover sets up the experience before playback. 'Your hands may soon feel light' makes the prediction in the spoken session."
    }
   ],
-  "detectable_from": "passage"
+  "scope": "passage",
+  "needs_audio": false
  },
  {
   "id": "fiction-into-life",
@@ -14898,7 +15200,8 @@
     "text": "A fiction frame calls the scene pretend. Fiction into life leaves the story open, calling it as real as the room or carrying a role or object from the scene into waking life."
    }
   ],
-  "detectable_from": "passage"
+  "scope": "passage",
+  "needs_audio": false
  },
  {
   "id": "hidden-change-claim",
@@ -14923,7 +15226,8 @@
     "text": "A conscious-unconscious split gives 'your unconscious' or 'subconscious' a job like listening or acting. 'No one will notice' predicts an inner change that leaves outward behavior looking the same."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "credit-the-listener",
@@ -14972,7 +15276,8 @@
     "text": "When attributing the idea to the listener, the speaker supplies a detail and credits the listener with inventing it. Using the listener's own material starts with something the listener actually supplied."
    }
   ],
-  "detectable_from": "passage"
+  "scope": "passage",
+  "needs_audio": false
  },
  {
   "id": "mind-reading",
@@ -15033,7 +15338,8 @@
     "text": "Compare 'people sometimes wonder what comes next' with 'you're wondering what comes next.' The first is easy to agree with. The second claims to know a private thought."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "barnum-statement",
@@ -15054,7 +15360,8 @@
    "Leave the detail for the listener to fill in, as with 'you know the one' or a pair of opposite traits"
   ],
   "boundaries": [],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "normalizing",
@@ -15122,7 +15429,8 @@
     "text": "'It's common to hear every word' says others share the experience. 'Hearing every word means you followed perfectly' counts what seemed like a failure as a success."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "trance-as-everyday",
@@ -15160,7 +15468,8 @@
     "text": "The speaker compares trance to getting lost in a book, then puts the listener back in a favorite chair, turning the pages of a story that once kept them up all night. Look for sensory details of the remembered experience. Only everyday trance when trance is simply likened to those states with no reliving; only revivification induction when a specific past trance or absorbed moment is relived with no 'it's just like everyday' comparison."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "suggested-movement",
@@ -15193,7 +15502,8 @@
     "text": "A finger is said to move by itself and the movement has an assigned meaning, such as a yes or no answer. Mark both when an answering movement is suggested to start by itself. Movement alone conveys no answer. A signal alone can assign the unconscious an answering gesture without describing its onset."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "body-control",
@@ -15240,7 +15550,8 @@
     "text": "In puppeteering the speaker claims to move the listener's body while the listener watches. Task assignment gives the listener a deliberate action to carry out, like writing something down each evening."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "automatic-writing",
@@ -15265,7 +15576,8 @@
     "text": "In automatic writing the hand forms letters or marks on its own. An ideomotor signal gives a movement a meaning in advance, like a finger lifting for yes."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "eye-catalepsy",
@@ -15308,7 +15620,8 @@
     "text": "An eye roll asks the listener to look up as the lids close. Eyelid lock says the lids won't open again."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "arm-catalepsy",
@@ -15352,7 +15665,8 @@
     "text": "A rigid arm has a joint that won't bend. A stuck suggestion fastens two surfaces together, such as a palm and a tabletop."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "stuck-convincer",
@@ -15395,7 +15709,8 @@
     "text": "Magnetic hands draws two hands together and ties their meeting to trance. A stuck suggestion holds surfaces together once they touch."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "speech-inhibition",
@@ -15434,7 +15749,8 @@
     "text": "With a speech lock, the listener knows the word and can't say it. A capacity suggestion changes how easy a task feels, like finding a rhyme."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "freeze",
@@ -15473,7 +15789,8 @@
     "text": "A freeze fixes a pose. A speech lock holds back words the listener still knows."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "ideomotor-signal",
@@ -15553,7 +15870,8 @@
     "text": "'Picture a magnet pulling your finger up and see if it moves' tests a response before hypnosis. 'Let it lift by itself for yes' gives the movement a meaning."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "mirroring-hands",
@@ -15587,7 +15905,8 @@
     "text": "Watch what the gap is for. In magnetic hands the palms draw together and contact cues trance. In mirroring hands each palm holds an idea and the gap can even widen."
    }
   ],
-  "detectable_from": "passage"
+  "scope": "passage",
+  "needs_audio": false
  },
  {
   "id": "suggested-sensation",
@@ -15658,7 +15977,8 @@
     "text": "A positive hallucination suggests an absent sight, sound, smell or taste, like the smell of coffee. A suggested sensation puts a feeling like warmth, pressure or tingling in a particular part of the body."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "suggested-anesthesia",
@@ -15698,7 +16018,8 @@
     "text": "Suggested numbness makes touch fade in one area. Sensation transfer asks a feeling already present in one place to pass to another."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "suggested-analgesia",
@@ -15725,7 +16046,8 @@
     "text": "The words soften both ordinary touch and pain, as in 'the fabric feels faint and the ache eases'. Only suggested numbness when touch fades. Only suggested pain relief when the words address how much something hurts."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "sensation-transfer",
@@ -15758,7 +16080,8 @@
     "text": "Sensation transfer moves an existing feeling to one new spot, often by touch. A traveling sensation follows a path through at least three named body regions in order."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "travelling-sensation",
@@ -15823,7 +16146,8 @@
     "text": "Sensation transfer moves an existing feeling to one new spot, often by touch. A traveling sensation follows a path through at least three named body regions in order."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "positive-hallucination",
@@ -15862,7 +16186,8 @@
     "text": "A positive hallucination suggests an absent sight, sound, smell or taste, like the smell of coffee. A suggested sensation puts a feeling like warmth, pressure or tingling in a particular part of the body."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "negative-hallucination",
@@ -15896,7 +16221,8 @@
     "text": "Negative hallucination suggests you no longer perceive something present, like the ticking of a clock. Positive hallucination suggests you perceive something absent, like the smell of coffee in an empty room."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "hands-free-response",
@@ -15942,7 +16268,8 @@
     "text": "'Just my voice. So close. Back off. Closer still. Back off again. This time, come without touching yourself.' Repeated retreats end in a hands-free climax. A straight build to orgasm without touch is hands-free orgasm alone. Repeated approaches and retreats are tease and denial alone unless the speaker also suggests a climax without touch."
    }
   ],
-  "detectable_from": "passage"
+  "scope": "passage",
+  "needs_audio": false
  },
  {
   "id": "suggestibility-test",
@@ -16009,7 +16336,8 @@
     "text": "Following a swinging weight with tired eyes can lead into trance. Holding the pendulum yourself and imagining it swinging tests a waking response."
    }
   ],
-  "detectable_from": "passage"
+  "scope": "passage",
+  "needs_audio": false
  },
  {
   "id": "heavy-light-arms",
@@ -16042,7 +16370,8 @@
     "text": "Book and balloon gives the arms opposite weights and ends with a look at the gap between the hands. Heaviness and floating gives the whole body one sense of weight without comparing arms."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "skill-capacity-suggestion",
@@ -16081,7 +16410,8 @@
     "text": "With a speech lock, the listener knows the word and can't say it. A capacity suggestion changes how easy a task feels, like finding a rhyme."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "hypnotic-dream",
@@ -16112,7 +16442,8 @@
     "text": "Guided imagery supplies details of a scene to imagine. A hypnotic dream invites a dream to unfold during hypnosis and gives the listener time to discover what happens."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "amnesia-suggestion",
@@ -16160,7 +16491,8 @@
     "text": "An amnesia suggestion mentions forgetting, even gently, as in 'no need to remember.' Structured amnesia leaves forgetting unspoken and resumes a sentence or topic interrupted just before trance as soon as the listener wakes."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "amnesia-on-waking",
@@ -16203,7 +16535,8 @@
     "text": "Amnesia on waking suggests forgetting as the listener wakes. Structured amnesia leaves forgetting unspoken and immediately picks up a topic or sentence interrupted before trance."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "name-amnesia",
@@ -16244,7 +16577,8 @@
     "text": "Suggested forgetting of a familiar item puts the word itself out of reach. With a speech lock the listener knows the word and can't get it out."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "structured-amnesia",
@@ -16286,7 +16620,8 @@
     "text": "Structured amnesia resumes a sentence or topic interrupted just before trance as soon as the listener wakes. An unfinished sentence leaves the break open without picking it up across trance."
    }
   ],
-  "detectable_from": "passage"
+  "scope": "passage",
+  "needs_audio": false
  },
  {
   "id": "source-amnesia",
@@ -16347,7 +16682,8 @@
     "text": "Who supplied the idea? Self-persuasion leaves a pause for you to find your own reason. Source amnesia suggests you'll keep an idea and forget where you got it."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "amnesia-by-distraction",
@@ -16383,7 +16719,8 @@
     "text": "Right after waking or a key passage, structured amnesia picks up a sentence or topic left hanging before trance. Distraction amnesia jumps to something new and unrelated. Neither mentions forgetting."
    }
   ],
-  "detectable_from": "passage"
+  "scope": "passage",
+  "needs_audio": false
  },
  {
   "id": "age-regression",
@@ -16420,7 +16757,8 @@
     "text": "'You're twenty again. Remember the night I taught you to beg?' The speaker takes you back in age and supplies a night to remember. An age change alone can leave the scene open. An invented memory alone leaves the listener at their current age. Look for a supplied event presented as remembered, beyond the setting of a younger scene."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "revivification",
@@ -16475,7 +16813,8 @@
     "text": "Revivification invites you to relive a moment of your own. Suggested memory supplies the event and presents it as your recollection."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "affect-bridge",
@@ -16505,7 +16844,8 @@
     "text": "Which comes first? \"Follow that delight back to another time\" starts with a feeling to find a scene. \"Hear the crowd cheer again and feel that delight\" uses the scene to bring back the feeling."
    }
   ],
-  "detectable_from": "passage"
+  "scope": "passage",
+  "needs_audio": false
  },
  {
   "id": "time-progression",
@@ -16553,7 +16893,8 @@
     "text": "From today, 'You've always had that confidence' stretches a trait back into the past. Future progression moves you to a later date to look back on a change from there."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "suggested-memory",
@@ -16606,7 +16947,8 @@
     "text": "In a screen memory the spy forgets the interrogation and remembers flirting for that same hour. A suggested memory can supply the flirtation without a gap to fill."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "dream-suggestion",
@@ -16643,7 +16985,8 @@
     "text": "Dream incubation places a theme in a later sleeping dream. A hypnotic dream unfolds during the session, often in a pause before attention returns to the speaker."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "dream-recall",
@@ -16673,7 +17016,8 @@
     "text": "A dream recall suggestion singles out a dream coming to mind on waking from sleep. Memory enhancement suggests unusually clear recall of material such as a lesson or an earlier event."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "hypermnesia",
@@ -16720,7 +17064,8 @@
     "text": "Memory enhancement suggests recalling something clearly, like a line from a poem. Suggestion sealing says that suggestions will keep working after waking without mentioning recall."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "time-distortion",
@@ -16754,7 +17099,8 @@
     "text": "Time confusion mixes tenses and day words within a sentence, as in 'yesterday's tomorrow.' Time distortion describes time itself seeming to speed up, slow down or stop."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "time-in-trance",
@@ -16782,7 +17128,8 @@
     "text": "The speaker invites the listener to sink deeper during a minute of silence that might feel as long as an hour. Only silence deepener when the announced quiet is just time to go deeper with no clock-versus-felt duration; only trance time expansion when the stretched interval is given while the voice keeps talking or without an announced silence."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "identity-statement",
@@ -16840,7 +17187,8 @@
     "text": "An identity statement tells you what kind of person you are. Naming the state gives a name to what you're feeling right now, as in 'this is what trance feels like.'"
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "renaming",
@@ -16883,7 +17231,8 @@
     "text": "Renaming gives the listener a name. Third-person self-reference appears when the listener gets words to say using the name or 'this one' in place of 'I,' or when the speaker corrects an 'I.'"
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "role-assignment",
@@ -16949,7 +17298,8 @@
     "text": "Role assignment gives the listener a job and explains how to do it. A term of address uses the title to get their attention, as in \"Eyes front, pet.\""
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "old-self-new-self",
@@ -16982,7 +17332,8 @@
     "text": "Old self and new self contrasts who you were with who you are now. 'It was always so' describes a trait as present all along, even if you're just noticing it."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "inner-voice",
@@ -17045,7 +17396,8 @@
     "text": "Voice focus asks you to keep listening to the speaker's voice. Inner-voice suggestion describes that voice blending into your thoughts or sounding like your own."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "values-linking",
@@ -17092,7 +17444,8 @@
     "text": "'Give her a turn because fairness matters to you' appeals to a value. 'You called it a balancing act. Find that balance now' borrows the listener's words."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "desire-attribution",
@@ -17164,7 +17517,8 @@
     "text": "'You told me you love being watched' draws on something the listener supplied. 'What you really want is an audience' supplies a desire for them."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "ownership-language",
@@ -17202,7 +17556,8 @@
     "text": "'You're my pet. You belong to me. Come when I call.' The speaker claims the listener and gives the role a duty. Possession alone needs words such as 'mine' or 'you belong to me' without duties. A role alone specifies conduct without a claim of ownership. 'My assistant' can name a relationship without claiming possession."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "depersonalization-language",
@@ -17257,7 +17612,8 @@
     "text": "Object language calls the listener a thing, perhaps a doll or a machine. State-as-substance gives the feeling a material form, like a fog of calm, while the listener remains a person."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "belief-installation",
@@ -17311,7 +17667,8 @@
     "text": "A thought-terminating cliché cuts off a doubt or question as soon as it comes up, perhaps with 'it is what it is.' A belief statement offers a rule to adopt without answering a doubt."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "numbered-rules",
@@ -17333,7 +17690,8 @@
    "Include an immediate reference that identifies a numbered instruction as a rule. Later reminders stand apart"
   ],
   "boundaries": [],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "permanence-claim",
@@ -17391,7 +17749,8 @@
     "text": "'Stronger with every snap' predicts a change with use. 'You'll always obey that snap' claims the effect will last even through years of silence."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "progressive-transformation",
@@ -17429,7 +17788,8 @@
     "text": "Progressive relaxation by suggestion invites each body region to loosen in turn. Piece-by-piece transformation takes one part, trait or habit at a time and describes what each has become."
    }
   ],
-  "detectable_from": "passage"
+  "scope": "passage",
+  "needs_audio": false
  },
  {
   "id": "category-drift",
@@ -17474,7 +17834,8 @@
     "text": "Category drift transfers traits from a group described as 'they' to 'you.' A pronoun shift changes how the speaker refers to the same listener, perhaps from 'you' to 'we,' without introducing a group."
    }
   ],
-  "detectable_from": "passage"
+  "scope": "passage",
+  "needs_audio": false
  },
  {
   "id": "third-person-self-reference",
@@ -17501,7 +17862,8 @@
     "text": "Renaming gives the listener a name. Third-person self-reference appears when the listener gets words to say using the name or 'this one' in place of 'I,' or when the speaker corrects an 'I.'"
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "retroactive-framing",
@@ -17569,7 +17931,8 @@
     "text": "From today, 'You've always had that confidence' stretches a trait back into the past. Future progression moves you to a later date to look back on a change from there."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "reverse-psychology",
@@ -17635,7 +17998,8 @@
     "text": "A warning as lure makes listening sound tempting by warning you away from the recording, usually before it starts. Reverse psychology asks you to avoid a particular response during the session."
    }
   ],
-  "detectable_from": "passage"
+  "scope": "passage",
+  "needs_audio": false
  },
  {
   "id": "permission-to-resist",
@@ -17692,7 +18056,8 @@
     "text": "'Go ahead and fight that grin' invites a playful struggle. 'Bet you can't grin yet' gives a contrary player a way to prove the speaker wrong by producing the very grin they want."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "resistance-container",
@@ -17735,7 +18100,8 @@
     "text": "Setting doubt aside gives doubts a place to wait and promises they'll be there later. A thought-terminating cliché cuts a question short with a stock phrase and offers no return to it."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "critical-faculty-bypass",
@@ -17784,7 +18150,8 @@
     "text": "An invitation to let the judging mind rest still leaves room for questions. Watch for a stock answer like 'thinking spoils the magic' whenever someone raises a concern."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "exhausting-resistance",
@@ -17827,7 +18194,8 @@
     "text": "'The harder you resist' makes the effort itself deepen trance. Wearing down draws out the struggle and mentions time or fatigue without saying resistance takes you deeper."
    }
   ],
-  "detectable_from": "passage"
+  "scope": "passage",
+  "needs_audio": false
  },
  {
   "id": "protected-core",
@@ -17885,7 +18253,8 @@
     "text": "In 'Give yourself a turn because you value fairness,' a value supports the suggestion. In 'Your sense of fairness will block any unfair suggestion,' it becomes an imaginary filter."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "objection-preemption",
@@ -17933,7 +18302,8 @@
     "text": "'You might wonder about the noise' raises a concern early. Listen for what follows. An explanation answers it, while 'that's just how it goes' closes the subject."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "tease-and-denial",
@@ -18000,7 +18370,8 @@
     "text": "Teasing brings pleasure close and draws back repeatedly. A time-out follows a particular act and suspends the chance to earn a reward for a set interval."
    }
   ],
-  "detectable_from": "passage"
+  "scope": "passage",
+  "needs_audio": false
  },
  {
   "id": "gated-pleasure",
@@ -18058,7 +18429,8 @@
     "text": "Listen for a rule or a repeated retreat. 'Say please and you can come' sets a condition. 'Almost. Back off. Closer now. Back off again' keeps interrupting the climb."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "craving-framing",
@@ -18106,7 +18478,8 @@
     "text": "'Every night at ten' sets a time to listen again, and 'you'll crave that hour' calls the pull to return a need. Only repeat listening gives a schedule without naming a need. Only craving frame calls coming back a need without setting a schedule."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "comfort-safety",
@@ -18168,7 +18541,8 @@
     "text": "Surrender as freedom puts the relief in giving up control or following directions. Reassurance settles a worry without saying anything about who decides."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "emotional-peak-timing",
@@ -18210,7 +18584,8 @@
     "text": "Save a line for the strongest surge each time. 'Right there, at the top. Obedience is pleasure.' The same idea keeps meeting the same feeling. Only timing to the peak when a short suggestion with no pleasure equation lands at a marked climax ('at the very top: this is who you are'); only pleasure pairing when the target sits beside pleasure words through an ongoing pleasant state with no marked peak."
    }
   ],
-  "detectable_from": "passage"
+  "scope": "passage",
+  "needs_audio": false
  },
  {
   "id": "humiliation",
@@ -18251,7 +18626,8 @@
     "text": "'You got on your knees before I asked. You must love begging. How embarrassing.' The speaker turns a gesture into proof of desire and teases you for it. Only humiliation when the speaker evokes embarrassment without claiming the act proves anything. Only your actions prove it when the claim carries no shame."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "gratitude-induction",
@@ -18289,7 +18665,8 @@
     "text": "Thanking asks for a response, as in 'Thank me for your collar.' 'Your actions prove it' treats a response as evidence of desire, as in 'You thanked me, so you must have wanted it.'"
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "anticipation-building",
@@ -18331,7 +18708,8 @@
     "text": "'Almost there. Back off. Try again. No, wait. This time you get to come on three.' Repeated near misses lead into a promised release. Anticipation builds toward a promised moment without repeated retreats. Tease and denial alone repeatedly approaches and backs off without promising a particular payoff to wait for."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "absence-ache",
@@ -18381,7 +18759,8 @@
     "text": "Punishment ties a consequence to an action the listener took. Suggested discomfort in the cue's absence ties the feeling to something missing, regardless of what the listener did."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "anaphora",
@@ -18402,24 +18781,19 @@
   ],
   "boundaries": [
    {
-    "id": "diacope",
-    "relation": "both",
-    "text": "'Let go slowly, let go softly, let go completely' repeats the opening of each short clause with just one word between repeats. Mark both for a repeated qualifying opening with only a few intervening words within one sentence. Opening repetition alone can cross sentences or longer gaps. A close repeat away from clause openings gives diacope alone."
-   },
-   {
-    "id": "epistrophe",
-    "relation": "both",
-    "text": "Anaphora repeats the opening of each clause or sentence and varies the ending. Epistrophe varies the opening and repeats the ending. Mark anaphora for matching qualifying openings and epistrophe for matching endings. Mark both when the middles differ and both ends match. Repeating a whole clause unchanged gives neither by itself."
-   },
-   {
     "id": "parallelism",
     "relation": "both",
     "text": "'You know my voice. You know my rules. You know my price.' Listen for the same opening and the same sentence pattern. Mark anaphora alone when a content word or phrase opens adjacent clauses that take different shapes. Mark parallelism alone when shapes match but openings differ or share only an article or pronoun. Mark both when the qualifying opening and the shape repeat."
    },
    {
-    "id": "repetition-of-suggestion",
-    "relation": "both",
-    "text": "Each line starts with 'Let' and asks for the same change. 'Let your shoulders soften. Let that tension go from your shoulders.' Only anaphora when the shared opening leads to different content each time ('You can let your shoulders rest. You can let your jaw go loose.'); only suggestion repetition when the suggestion returns without a shared opening, or spaced apart across the script."
+    "id": "diacope",
+    "relation": "one",
+    "text": "'Let go slowly, let go softly, let go completely' repeats the opening of each short clause with just one word between repeats. Anaphora when the words open three or more clauses in a row. Diacope when they come back once within a sentence, one to five words later."
+   },
+   {
+    "id": "epistrophe",
+    "relation": "one",
+    "text": "Anaphora repeats the opening of each clause or sentence and varies the ending. Epistrophe varies the opening and repeats the ending. Anaphora when the openings match, even if the endings match too. Epistrophe when only the endings match. Repeating a whole clause unchanged gives neither."
    },
    {
     "id": "epizeuxis",
@@ -18430,9 +18804,15 @@
     "id": "mantra",
     "relation": "distinct",
     "text": "With a mantra you can join in for the whole chant. Anaphora brings back just the opening words of each line."
+   },
+   {
+    "id": "repetition-of-suggestion",
+    "relation": "one",
+    "text": "Each line starts with 'Let' and asks for the same change. 'Let your shoulders soften. Let that tension go from your shoulders.' Anaphora when consecutive lines share their opening words, whatever they ask for. Suggestion repetition when the suggestion returns without a shared opening, or spaced apart across the script."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "epistrophe",
@@ -18454,8 +18834,8 @@
   "boundaries": [
    {
     "id": "anaphora",
-    "relation": "both",
-    "text": "Anaphora repeats the opening of each clause or sentence and varies the ending. Epistrophe varies the opening and repeats the ending. Mark anaphora for matching qualifying openings and epistrophe for matching endings. Mark both when the middles differ and both ends match. Repeating a whole clause unchanged gives neither by itself."
+    "relation": "one",
+    "text": "Anaphora repeats the opening of each clause or sentence and varies the ending. Epistrophe varies the opening and repeats the ending. Anaphora when the openings match, even if the endings match too. Epistrophe when only the endings match. Repeating a whole clause unchanged gives neither."
    },
    {
     "id": "mantra",
@@ -18468,7 +18848,8 @@
     "text": "Epistrophe repeats the closing words of consecutive clauses. A refrain repeats a whole line word for word with other material between appearances."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "epizeuxis",
@@ -18490,21 +18871,6 @@
   ],
   "boundaries": [
    {
-    "id": "deepening-by-repetition",
-    "relation": "both",
-    "text": "In the middle of a descent, 'down, down, down' gives one of the recurring words of depth a beat of its own. Only deeper and deeper when depth words are spread across separate sentences with other words between; only epizeuxis when the back-to-back word is not a depth word ('sleep, sleep', 'good, good')."
-   },
-   {
-    "id": "mantra",
-    "relation": "both",
-    "text": "One word or short phrase is said back to back so many times that it becomes a long chant ('sleep, sleep, sleep, sleep, sleep...'). A brief uninterrupted run can be epizeuxis alone. A mantra alone can repeat a longer block with other words between returns of the key phrase. Use both for a sustained chant of immediate repeats."
-   },
-   {
-    "id": "repetition-of-suggestion",
-    "relation": "both",
-    "text": "In 'rest, rest, rest,' a single word carries the whole suggestion, so each repeat gives the instruction again. Only epizeuxis when the doubled word is a depth or state word ('deeper, deeper', 'down, down'); only suggestion repetition when the same suggestion returns in separate sentences or later in the script, verbatim or reworded."
-   },
-   {
     "id": "sentence-shortening",
     "relation": "both",
     "text": "The sentences get shorter until the voice repeats a single word, 'down, down, down.' Only epizeuxis when a back-to-back repeat appears without a trend of shrinking lines; only shortening sentences when lines shrink to fragments and single words using different words."
@@ -18513,6 +18879,11 @@
     "id": "anaphora",
     "relation": "distinct",
     "text": "Listen for what comes between repeats. 'Down, down, down' has nothing in the gaps. 'Down into the bed, down into the dream' gives each opening a different ending."
+   },
+   {
+    "id": "deepening-by-repetition",
+    "relation": "one",
+    "text": "In the middle of a descent, 'down, down, down' gives one of the recurring words of depth a beat of its own. Epizeuxis for the back-to-back run itself. Deeper and deeper when depth words are spread across separate sentences with other words between."
    },
    {
     "id": "diacope",
@@ -18525,12 +18896,23 @@
     "text": "An echo direction tells the mixer to repeat a sound already recorded. In epizeuxis the speaker says the word several times in a row."
    },
    {
+    "id": "mantra",
+    "relation": "one",
+    "text": "One word or short phrase is said back to back so many times that it becomes a long chant ('sleep, sleep, sleep, sleep, sleep...'). Epizeuxis for one word or short phrase back to back, however long the run. Mantra when a full line, or a fixed set of lines, comes five or more times as a block."
+   },
+   {
+    "id": "repetition-of-suggestion",
+    "relation": "one",
+    "text": "In 'rest, rest, rest,' a single word carries the whole suggestion, so each repeat gives the instruction again. Epizeuxis for the back-to-back run, even when the word is an instruction. Suggestion repetition when the suggestion returns in separate sentences or later in the script, verbatim or reworded."
+   },
+   {
     "id": "semantic-satiation",
     "relation": "distinct",
     "text": "'Soft, soft, soft' gives a word emphasis. Listen for a much longer run and an invitation to notice when the word starts to sound like noise."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "gradatio",
@@ -18566,7 +18948,8 @@
     "text": "Antimetabole brings both terms back in reverse order ('breath guides movement, movement guides breath'). In anadiplosis each ending starts the next link ('breath brings ease, ease brings sleep')."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "refrain",
@@ -18587,11 +18970,6 @@
    "[both required] Different material separates the occurrences. Mark each appearance separately"
   ],
   "boundaries": [
-   {
-    "id": "repetition-of-suggestion",
-    "relation": "both",
-    "text": "At each turn in the story the same sentence returns, inviting the listener to feel calm again in exactly the same words. Only refrain when the returning line is a non-suggestion line (a cue, a scene line, a greeting); only suggestion repetition when the suggestion comes back reworded or in a close run rather than as the same full line spread across the script."
-   },
    {
     "id": "diacope",
     "relation": "distinct",
@@ -18621,9 +18999,15 @@
     "id": "repetition-induction",
     "relation": "distinct",
     "text": "'Down you go' returning between scenes is a refrain. Repeat it steadily at the start to draw the listener into trance and it's a repetition induction."
+   },
+   {
+    "id": "repetition-of-suggestion",
+    "relation": "one",
+    "text": "At each turn in the story the same sentence returns, inviting the listener to feel calm again in exactly the same words. Refrain when the same full line comes back three or more times with other text between, suggestion or not. Suggestion repetition when it comes back reworded, in a close run, or only once more."
    }
   ],
-  "detectable_from": "passage"
+  "scope": "passage",
+  "needs_audio": false
  },
  {
   "id": "diacope",
@@ -18638,24 +19022,19 @@
   ],
   "summary": "Repeat a word or phrase with one or a few words between.",
   "cues": [
-   "Repeat a word or phrase within one sentence with one to five words between copies. Count even articles, pronouns and conjunctions in the gap",
+   "Repeat a word or phrase within one sentence with one to five words between copies. Count even articles, pronouns and conjunctions in the gap. Skip units and joining words that a list or the grammar brings back, as in '2 lbs. of flour, 1 lb. of butter'",
    "'Maybe later, or maybe' and 'the more we teach, the more' both qualify"
   ],
   "boundaries": [
    {
     "id": "anaphora",
-    "relation": "both",
-    "text": "'Let go slowly, let go softly, let go completely' repeats the opening of each short clause with just one word between repeats. Mark both for a repeated qualifying opening with only a few intervening words within one sentence. Opening repetition alone can cross sentences or longer gaps. A close repeat away from clause openings gives diacope alone."
+    "relation": "one",
+    "text": "'Let go slowly, let go softly, let go completely' repeats the opening of each short clause with just one word between repeats. Anaphora when the words open three or more clauses in a row. Diacope when they come back once within a sentence, one to five words later."
    },
    {
     "id": "deepening-by-repetition",
-    "relation": "both",
-    "text": "In a stretch of suggestions about sinking, 'deeper, so much deeper' brings the same word back after a brief gap. Only deeper and deeper when the depth words are restated across separate sentences without that close gapped repeat; only diacope when the gapped repeat is of some other word ('relax, just relax') or sits outside a depth passage."
-   },
-   {
-    "id": "repetition-of-suggestion",
-    "relation": "both",
-    "text": "In 'let go, just let go,' the whole suggestion comes back after a gap of one word within the same line. Only diacope when the gapped repeat is a depth word or other single word that is not a full suggestion ('deeper, so much deeper', 'down, all the way down'); only suggestion repetition when the same suggestion comes back in separate sentences or later in the script, word for word or reworded."
+    "relation": "one",
+    "text": "In a stretch of suggestions about sinking, 'deeper, so much deeper' brings the same word back after a brief gap. Diacope for the repeat one to five words later in the same sentence. Deeper and deeper when the depth words are restated across separate sentences."
    },
    {
     "id": "epizeuxis",
@@ -18666,9 +19045,15 @@
     "id": "refrain",
     "relation": "distinct",
     "text": "Diacope brings a word or short phrase back after a few words within one sentence. A refrain brings back a whole line word for word at intervals across a passage."
+   },
+   {
+    "id": "repetition-of-suggestion",
+    "relation": "one",
+    "text": "In 'let go, just let go,' the whole suggestion comes back after a gap of one word within the same line. Diacope when the words come back one to five words later in the same sentence. Suggestion repetition when the same suggestion comes back in separate sentences or later in the script, word for word or reworded."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "parallelism",
@@ -18728,7 +19113,8 @@
     "text": "'I listen, I wait, I obey' keeps the shape and changes the verb. A mantra might repeat the whole line over and over."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "tricolon",
@@ -18745,7 +19131,7 @@
   ],
   "summary": "Group items, clauses or phrases in threes so the set feels complete.",
   "cues": [
-   "Exactly three distinct words or phrases make up one balanced list. One word repeated three times gives immediate repetition alone",
+   "Exactly three distinct words or phrases make up one balanced list. One word repeated three times gives immediate repetition alone. Skip a plain inventory of three things, such as tools or ingredients",
    "Three distinct balanced clauses or short sentences close a thought together"
   ],
   "boundaries": [
@@ -18760,7 +19146,8 @@
     "text": "'Warm and heavy and still' gives a trio of sensations a beat by putting 'and' at both joins. Only polysyndeton when the run of 'and' joins four or more items, or items that are not parallel; only tricolon when the three are joined by commas, with at most one final 'and', or stand as three sentences of the same shape."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "polysyndeton",
@@ -18802,7 +19189,8 @@
     "text": "One 'and' can carry you from a fact to a suggestion. Listen for the extra ones in 'And you rest and you drift and you dream.'"
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "antithesis",
@@ -18853,7 +19241,8 @@
     "text": "Antithesis puts opposites in matching clauses. 'The more... the more' links two changes, so one grows or shrinks along with the other, as in 'the slower your breath, the quieter your thoughts.'"
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "chiasmus",
@@ -18893,7 +19282,8 @@
     "text": "Parallelism keeps the same order ('your hand rests, your breath slows'). Chiasmus reverses a pattern ('gently you breathe, your fingers settle softly')."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "antimetabole",
@@ -18919,7 +19309,8 @@
     "text": "Antimetabole brings both terms back in reverse order ('breath guides movement, movement guides breath'). In anadiplosis each ending starts the next link ('breath brings ease, ease brings sleep')."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "asyndeton",
@@ -18935,7 +19326,7 @@
   ],
   "summary": "Leave out the conjunctions between items or clauses, so they land one after another.",
   "cues": [
-   "List three or more items in one sentence with no joining word even before the last",
+   "List three or more items in one sentence with no joining word even before the last. Skip a parts list or a list of quantities",
    "Join three or more coordinated clauses by commas alone"
   ],
   "boundaries": [
@@ -18960,7 +19351,8 @@
     "text": "Listen between the actions. 'Turn, reach, catch' leaves out every conjunction. 'Turn and reach and catch' repeats 'and' where a comma would do."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "rhyme",
@@ -18992,7 +19384,8 @@
     "text": "Rhyme matches the endings of different words like 'deep' and 'sleep,' even in lines you hear once. A mantra repeats the same words many times whether they rhyme or not."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "meter",
@@ -19024,7 +19417,8 @@
     "text": "Try reading the line without the recording. In 'rocking gently, drifting slowly', stressed syllables supply a beat. A metronome supplies a separate tick you can hear between words."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "alliteration",
@@ -19049,7 +19443,8 @@
     "text": "In 'soft steps on sand' the hiss comes at the start of several stressed words. Only alliteration when the repeated opening is a different sound, as in 'keep the candle close'. Only sibilance when the hisses fall elsewhere, as in 'leaves brush past'."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "sibilance",
@@ -19062,7 +19457,7 @@
   "aliases": [],
   "summary": "Cluster hissing sounds such as s, z and sh across a phrase.",
   "cues": [
-   "several s, z or sh sounds close together, including inside words and at their ends",
+   "most of the stressed words in one short phrase, and at least three, carry an s, z or sh sound of their own. Skip plural endings and sounds scattered through plain information",
    "a cluster of hissing sounds heard across a short phrase, even with spellings like ice or breeze"
   ],
   "boundaries": [
@@ -19072,7 +19467,8 @@
     "text": "In 'soft steps on sand' the hiss comes at the start of several stressed words. Only alliteration when the repeated opening is a different sound, as in 'keep the candle close'. Only sibilance when the hisses fall elsewhere, as in 'leaves brush past'."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "assonance",
@@ -19097,7 +19493,8 @@
     "text": "Assonance can match just the stressed vowel ('deep green field'). Rhyme matches everything from that vowel to the end ('deep sleep')."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "ellipsis-pause",
@@ -19140,7 +19537,8 @@
     "text": "Give the pause a job. 'While I'm quiet you'll drift deeper ... [pause] ... and deeper still.' Only written pause when the mark carries no depth framing; only silence deepener when the framing is there but no mark is written at the gap, such as an announcement followed straight by 'that's right, deeper than before I stopped speaking'."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "sentence-lengthening",
@@ -19177,7 +19575,8 @@
     "text": "Long sentences can make you wait for the end of a thought. Overload gives you several jobs to keep up with at once."
    }
   ],
-  "detectable_from": "passage"
+  "scope": "passage",
+  "needs_audio": false
  },
  {
   "id": "sentence-shortening",
@@ -19224,7 +19623,8 @@
     "text": "Rapid delivery uses speed directions, urging like 'keep up' or a rush of clauses joined by commas. Shortening sentences gradually cuts lines down to single words without signaling any change of pace."
    }
   ],
-  "detectable_from": "passage"
+  "scope": "passage",
+  "needs_audio": false
  },
  {
   "id": "countdown-structure",
@@ -19266,7 +19666,8 @@
     "text": "In a counted passage the speaker fills the spaces between numbers with words. In losing the numbers you do the counting and hear that the numbers will fade."
    }
   ],
-  "detectable_from": "passage"
+  "scope": "passage",
+  "needs_audio": false
  },
  {
   "id": "countdown-finale",
@@ -19309,7 +19710,8 @@
     "text": "A counted wake ends on a number that signals alertness or opening the eyes. A countdown finale saves the session's payoff for the last number and follows it with time to settle."
    }
   ],
-  "detectable_from": "passage"
+  "scope": "passage",
+  "needs_audio": false
  },
  {
   "id": "rhetorical-question",
@@ -19350,7 +19752,8 @@
     "text": "A tag question adds a short ending like 'isn't it?' to a statement. A rhetorical question asks a full question and takes the answer for granted."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "hypophora",
@@ -19387,7 +19790,8 @@
     "text": "'Which hand feels warmer?' leaves you to check. With hypophora, the speaker answers the question before you get a turn."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "euphemism",
@@ -19429,7 +19833,8 @@
     "text": "A persuasive definition declares what a word means, as in 'real strength is letting go.' A euphemism quietly substitutes a softer expression without defining it."
    }
   ],
-  "detectable_from": "passage"
+  "scope": "passage",
+  "needs_audio": false
  },
  {
   "id": "hyperbole",
@@ -19475,7 +19880,8 @@
     "text": "A word that allows no exceptions carries an overstated claim ('every cell of your body melting into the floor'). Only hyperbole when the exaggeration uses magnitude or impossible comparison without all/every/never ('a thousand times deeper'); only universal quantifier when all, every, always or never is used at ordinary, literal scale ('every breath', 'nothing needs doing')."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "synesthesia",
@@ -19518,7 +19924,8 @@
     "text": "In 'Leather creaks against your bare skin. Smell the polish,' several senses share a scene. In 'His voice feels like leather,' touch describes the sound itself."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "selectional-restriction-violation",
@@ -19556,7 +19963,8 @@
     "text": "A selectional restriction violation gives a feeling to an object, as in 'the chair can relax.' An unspecified referent leaves the subject vague, like 'a person' or 'it.'"
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "present-tense",
@@ -19599,7 +20007,8 @@
     "text": "'You're breathing in' describes something you can check. 'You're sinking, softening, letting go' describes the suggested change as if it's already happening."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "borrowed-form",
@@ -19634,7 +20043,8 @@
     "text": "Signing a vow in imagination can stand for a change. Borrowing the familiar wording of wedding vows can shape a whole passage, even without a ceremony."
    }
   ],
-  "detectable_from": "passage"
+  "scope": "passage",
+  "needs_audio": false
  },
  {
   "id": "love-bombing",
@@ -19681,7 +20091,8 @@
     "text": "Hot and cold switches from affection to withdrawal within the same passage. Love bombing keeps the affection and lavish praise coming without a break."
    }
   ],
-  "detectable_from": "passage"
+  "scope": "passage",
+  "needs_audio": false
  },
  {
   "id": "gaslighting",
@@ -19728,7 +20139,8 @@
     "text": "Gaslighting denies something you think, felt or remember. 'It was always so' describes a new trait as something you've had all along without contradicting your account."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "isolation",
@@ -19776,7 +20188,8 @@
     "text": "Listen for what happens to outsiders. 'You're one of us' offers belonging. 'Your friends will never understand you the way I do' uses a claim of closeness to undermine other relationships."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "loaded-language",
@@ -19818,7 +20231,8 @@
     "text": "Where does the judgment come from? A collar pictured over and over beside a lover's smile borrows its appeal. Calling obedience 'purity' puts approval into the word itself."
    }
   ],
-  "detectable_from": "passage"
+  "scope": "passage",
+  "needs_audio": false
  },
  {
   "id": "thought-terminating-cliche",
@@ -19870,7 +20284,8 @@
     "text": "Setting doubt aside gives doubts a place to wait and promises they'll be there later. A thought-terminating cliché cuts a question short with a stock phrase and offers no return to it."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "confession",
@@ -19923,7 +20338,8 @@
     "text": "Confession asks the listener to admit something private or embarrassing. Self-persuasion invites the listener to come up with reasons of their own for wanting a change."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "dependency-building",
@@ -19961,7 +20377,8 @@
     "text": "A sole-source claim says only this speaker can provide a feeling or relief. A next-time-deeper suggestion predicts faster or deeper trance in future sessions without claiming the listener needs this speaker."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "phobia-of-leaving",
@@ -20024,7 +20441,8 @@
     "text": "Fear of leaving threatens a loss for quitting or staying away. 'Miss my title and you owe me another bow' sets a penalty for a particular act during play."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "blame-reversal",
@@ -20056,7 +20474,8 @@
     "text": "Blame reversal answers a complaint or setback by faulting the listener, as in 'you're holding back.' Failure reframing treats the same outcome as a success or says there's no wrong way to respond."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "hot-and-cold",
@@ -20097,7 +20516,8 @@
     "text": "Hot and cold switches from affection to withdrawal within the same passage. Love bombing keeps the affection and lavish praise coming without a break."
    }
   ],
-  "detectable_from": "passage"
+  "scope": "passage",
+  "needs_audio": false
  },
  {
   "id": "milieu-control",
@@ -20135,7 +20555,8 @@
     "text": "'Follow just my voice for this minute' directs attention during an exercise. 'Trust only my voice when your friends disagree' tries to govern whose advice you take afterward."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "purity-demand",
@@ -20168,7 +20589,8 @@
     "text": "Shaping praises each improvement and sets a slightly higher goal. A demand for purity sets an absolute standard like 'never doubting' and keeps pointing out how far short you fall."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "self-surveillance",
@@ -20206,7 +20628,8 @@
     "text": "Self-administered reinforcement invites you to reward yourself for a particular action. Self-policing asks you to watch for lapses and report or correct them."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "scope-limits",
@@ -20263,7 +20686,8 @@
     "text": "'Only in bed' can cover the whole scene. 'Only when I snap with my left hand in bed' sets terms for a particular signal."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "safety-override",
@@ -20310,7 +20734,8 @@
     "text": "'If the alarm sounds, come back to the room' gives an interruption priority. A private cue like thinking 'clear' lets you choose when to end an effect."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "consent-check",
@@ -20363,7 +20788,8 @@
     "text": "'Ask me if you can come' gives the listener a request to make. 'Want to play with orgasm control tonight?' asks for a decision and a pause to hear it."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "content-warning",
@@ -20411,7 +20837,8 @@
     "text": "A content note describes themes, triggers and lasting effects plainly to help you decide. A warning as lure makes the effect sound tempting and turns the caution into a dare."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "aftercare",
@@ -20448,7 +20875,8 @@
     "text": "Aftercare responds to the scene that just ended, perhaps with water or reassurance after something intense. Ego strengthening looks ahead to feeling better in everyday life, whether or not the scene was intense."
    }
   ],
-  "detectable_from": "passage"
+  "scope": "passage",
+  "needs_audio": false
  },
  {
   "id": "safeword",
@@ -20495,7 +20923,8 @@
     "text": "Who responds to the word? A safeword tells the partner to stop. A trigger word calls up a response in the listener."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "nonverbal-stop-signal",
@@ -20532,7 +20961,8 @@
     "text": "A nonverbal stop signal asks someone else to stop when they see or hear it. A self-cancellation cue such as touching two fingers is meant to end an effect even when nobody sees it."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "self-cancellation-cue",
@@ -20584,7 +21014,8 @@
     "text": "A self-cancellation cue gives the listener a way to end an effect themselves. Trigger removal withdraws the instruction to respond to a cue in the future."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "suggestion-cancellation",
@@ -20628,7 +21059,8 @@
     "text": "'Only here in the bedroom' limits where a suggestion applies. 'You can move again now' calls off the freeze that's in effect."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "fantasy-reality-boundary",
@@ -20671,7 +21103,8 @@
     "text": "At the end of a scene, 'Leave the collar here' closes the role. 'Feel that imaginary collar under your shirt at dinner' carries it into waking life."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "listening-safety",
@@ -20718,7 +21151,8 @@
     "text": "Listening conditions give practical guidance like choosing a quiet place to sit. A warning as lure makes the effect sound appealing or turns a caution into a dare."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "loop-structure",
@@ -20763,7 +21197,8 @@
     "text": "A loop rejoins the opening or says 'begin again'. Drift into sleep hands the listener over to ordinary sleep, often mentioning when to wake up."
    }
   ],
-  "detectable_from": "passage"
+  "scope": "passage",
+  "needs_audio": false
  },
  {
   "id": "series-structure",
@@ -20801,7 +21236,8 @@
     "text": "'Listen every night this week' sets a schedule. 'Welcome to lesson two' tells you where this recording fits in a series."
    }
   ],
-  "detectable_from": "passage"
+  "scope": "passage",
+  "needs_audio": false
  },
  {
   "id": "story-frame-structure",
@@ -20859,7 +21295,8 @@
     "text": "A guide in character can appear briefly to take your hand. A story frame keeps you inside the scene from induction to waking."
    }
   ],
-  "detectable_from": "passage"
+  "scope": "passage",
+  "needs_audio": false
  },
  {
   "id": "call-and-response-structure",
@@ -20892,7 +21329,8 @@
     "text": "At regular points the speaker gives the listener a line to repeat, building a back-and-forth rhythm across the session. Only repeat after me when the instruction to say given words occurs once or a few times; only call and response when the regular replies are yeses, counts or answers rather than supplied lines."
    }
   ],
-  "detectable_from": "passage"
+  "scope": "passage",
+  "needs_audio": false
  },
  {
   "id": "instructional-structure",
@@ -20920,7 +21358,8 @@
     "text": "A lesson gives the listener several chances to practice the same cue and response, with a fresh start and feedback between rounds. Mark both for a lesson that includes repeated rounds of the same cue, response and reset. A lesson with explanation and feedback alone needs no such rounds. A drill alone needs no surrounding lesson."
    }
   ],
-  "detectable_from": "passage"
+  "scope": "passage",
+  "needs_audio": false
  },
  {
   "id": "recap-structure",
@@ -20943,14 +21382,14 @@
   ],
   "boundaries": [
    {
-    "id": "repetition-of-suggestion",
-    "relation": "both",
-    "text": "A suggestion returns at separate points in the body and is then listed again in the closing block before the count-up. Only recap when the closing block restates suggestions that were each given once, and the block itself never earns suggestion repetition; only suggestion repetition when one suggestion comes back mid-script and there is no closing summary block; when both apply, mark suggestion repetition on the returns in the body and recap on the closing block."
-   },
-   {
     "id": "refrain",
     "relation": "distinct",
     "text": "A recap gathers earlier suggestions into one passage near the end. A refrain brings back the same line word for word at intervals."
+   },
+   {
+    "id": "repetition-of-suggestion",
+    "relation": "one",
+    "text": "A suggestion returns at separate points in the body and is then listed again in the closing block before the count-up. Recap for the closing block that lists earlier suggestions. Suggestion repetition for the returns in the body, never on the closing block itself."
    },
    {
     "id": "suggestion-sealing",
@@ -20958,7 +21397,8 @@
     "text": "A recap repeats the key words of earlier suggestions. Suggestion sealing refers to them as a group, like 'everything we practiced,' and says they'll stay with you."
    }
   ],
-  "detectable_from": "passage"
+  "scope": "passage",
+  "needs_audio": false
  },
  {
   "id": "choose-your-own-structure",
@@ -20996,7 +21436,8 @@
     "text": "Branching lets you pick which track or passage comes next. A series takes you through numbered parts in a fixed order."
    }
   ],
-  "detectable_from": "wording"
+  "scope": "wording",
+  "needs_audio": false
  },
  {
   "id": "binaural-beats",
@@ -21026,7 +21467,8 @@
     "text": "Binaural beats send one steady tone to each ear. Monaural beats put both tones in the same channel, so the level rises and falls even through one speaker."
    }
   ],
-  "detectable_from": "audio"
+  "scope": null,
+  "needs_audio": true
  },
  {
   "id": "monaural-beats",
@@ -21056,7 +21498,8 @@
     "text": "Monaural beats mix two pitches to make the level rise and fall. Isochronic tones switch one pitch on and off at regular intervals."
    }
   ],
-  "detectable_from": "audio"
+  "scope": null,
+  "needs_audio": true
  },
  {
   "id": "isochronic-tones",
@@ -21091,7 +21534,8 @@
     "text": "Monaural beats mix two pitches to make the level rise and fall. Isochronic tones switch one pitch on and off at regular intervals."
    }
   ],
-  "detectable_from": "audio"
+  "scope": null,
+  "needs_audio": true
  },
  {
   "id": "analog-marking",
@@ -21149,7 +21593,8 @@
     "text": "A lower pitch can pick out 'rest here' inside a longer sentence. Listen for a separate rule like 'each time you hear those words' to tell whether the phrase is also a cue."
    }
   ],
-  "detectable_from": "audio"
+  "scope": null,
+  "needs_audio": true
  },
  {
   "id": "matching",
@@ -21188,7 +21633,8 @@
     "text": "Matching uses directions to copy the listener's rhythm, breathing or tone without borrowing their words. Using the listener's own material puts their words, interests, work or concerns into the suggestion itself."
    }
   ],
-  "detectable_from": "audio"
+  "scope": null,
+  "needs_audio": true
  },
  {
   "id": "fast-speech",
@@ -21221,7 +21667,8 @@
     "text": "Rapid delivery uses speed directions, urging like 'keep up' or a rush of clauses joined by commas. Shortening sentences gradually cuts lines down to single words without signaling any change of pace."
    }
   ],
-  "detectable_from": "audio"
+  "scope": null,
+  "needs_audio": true
  },
  {
   "id": "slow-pacing",
@@ -21269,7 +21716,8 @@
     "text": "Silence marks a single gap without speech, often with a duration. Slowing pace stretches speech across several lines with directions to slow down or longer and longer pauses between words."
    }
   ],
-  "detectable_from": "audio"
+  "scope": null,
+  "needs_audio": true
  },
  {
   "id": "tone-shift",
@@ -21307,7 +21755,8 @@
     "text": "One delivery direction changes both speed and register ('[lower, slower]', 'slower and softer from here'). A direction to slow down or lengthen pauses alone gives slowing pace. A change in vocal register alone gives tone shift. Mark both for a sustained change in register with a progressive reduction in speed."
    }
   ],
-  "detectable_from": "audio"
+  "scope": null,
+  "needs_audio": true
  },
  {
   "id": "whisper",
@@ -21334,7 +21783,8 @@
     "text": "One of several overlapping tracks is marked as whispered ('background whispers under the main voice'). An audible whisper or very soft close-mic voice alone needs no overlapping track. Mark layering alone for overlapping audible voices without that delivery. Mark both when one layer is whispered."
    }
   ],
-  "detectable_from": "audio"
+  "scope": null,
+  "needs_audio": true
  },
  {
   "id": "layered-voices",
@@ -21377,7 +21827,8 @@
     "text": "Directions for a subliminal track call for hidden or masked speech mixed far below the main voice. Layered voices have extra tracks meant to be heard together, like audible whispers behind a narrator."
    }
   ],
-  "detectable_from": "audio"
+  "scope": null,
+  "needs_audio": true
  },
  {
   "id": "subliminal-track",
@@ -21410,7 +21861,8 @@
     "text": "Directions for a subliminal track mark audio as hidden, masked or mixed very low. Directions for visuals specify what appears on screen, like a caption or a flash in a video frame."
    }
   ],
-  "detectable_from": "audio"
+  "scope": null,
+  "needs_audio": true
  },
  {
   "id": "stereo-panning",
@@ -21441,7 +21893,8 @@
     "text": "Left-right confusion tangles directions or words like 'here' and 'there' several times in one sentence. Panning puts voices in different places through production directions or separate columns for the two channels."
    }
   ],
-  "detectable_from": "audio"
+  "scope": null,
+  "needs_audio": true
  },
  {
   "id": "metronome",
@@ -21479,7 +21932,8 @@
     "text": "A metronome marks time with an audible tick or beat. Pendulum fixation asks your eyes to follow a swinging object."
    }
   ],
-  "detectable_from": "audio"
+  "scope": null,
+  "needs_audio": true
  },
  {
   "id": "background-music",
@@ -21503,7 +21957,8 @@
    "Include a direction for continuing ambient sound under narration. A stop alone only locates the end"
   ],
   "boundaries": [],
-  "detectable_from": "audio"
+  "scope": null,
+  "needs_audio": true
  },
  {
   "id": "sound-effects",
@@ -21539,7 +21994,8 @@
     "text": "'Each time you hear that click, lift your chin. [click]' The recording plays the very sound the hypnotist has just given a job. Only sound effects marks a sound without assigning a response. Only sound trigger names the cue without playing it."
    }
   ],
-  "detectable_from": "audio"
+  "scope": null,
+  "needs_audio": true
  },
  {
   "id": "echo-reverb",
@@ -21575,7 +22031,8 @@
     "text": "Can you hear the whole word a second time? That's an echo. Reverberation leaves a blended ring that suggests a room around the voice."
    }
   ],
-  "detectable_from": "audio"
+  "scope": null,
+  "needs_audio": true
  },
  {
   "id": "reverb",
@@ -21600,7 +22057,8 @@
     "text": "Can you hear the whole word a second time? That's an echo. Reverberation leaves a blended ring that suggests a room around the voice."
    }
   ],
-  "detectable_from": "audio"
+  "scope": null,
+  "needs_audio": true
  },
  {
   "id": "breath-synced-delivery",
@@ -21637,7 +22095,8 @@
     "text": "Breathe in, breathe out pairs a gain with the inhale and a release with the exhale in the spoken words. Breath-synced pacing uses timing marks like 'on the exhale' even over unrelated words."
    }
   ],
-  "detectable_from": "audio"
+  "scope": null,
+  "needs_audio": true
  },
  {
   "id": "visual-accompaniment",
@@ -21675,7 +22134,8 @@
     "text": "Directions for a subliminal track mark audio as hidden, masked or mixed very low. Directions for visuals specify what appears on screen, like a caption or a flash in a video frame."
    }
   ],
-  "detectable_from": "audio"
+  "scope": null,
+  "needs_audio": true
  },
  {
   "id": "silence",
@@ -21707,7 +22167,8 @@
     "text": "Silence marks a single gap without speech, often with a duration. Slowing pace stretches speech across several lines with directions to slow down or longer and longer pauses between words."
    }
   ],
-  "detectable_from": "audio"
+  "scope": null,
+  "needs_audio": true
  },
  {
   "id": "conversational-induction",
@@ -21736,7 +22197,8 @@
     "text": "Waking hypnosis tells the listener to stay alert with eyes open and gives plain instructions. A conversational induction starts in ordinary talk and hints at settling through a story."
    }
   ],
-  "detectable_from": "passage",
+  "scope": "passage",
+  "needs_audio": false,
   "steps": [
    "pacing",
    "metaphor",
@@ -21774,7 +22236,8 @@
     "text": "A rapid induction follows a jolt or interruption immediately with 'sleep.' Elman takes time for an eyelid test, repeated eye opening, a limp arm and a fading count."
    }
   ],
-  "detectable_from": "passage",
+  "scope": "passage",
+  "needs_audio": false,
   "steps": [
    "eye-closure",
    "eye-catalepsy",
@@ -21817,7 +22280,8 @@
     "text": "The Betty Erickson 5-4-3-2-1 takes one sense at a time and asks for fewer items each round. An overload induction piles up simultaneous tasks until the listener lets go of tracking them."
    }
   ],
-  "detectable_from": "passage",
+  "scope": "passage",
+  "needs_audio": false,
   "steps": [
    "pacing",
    "countdown-structure",
@@ -21845,7 +22309,8 @@
    "[both required] The voices converge on the same final word or instruction"
   ],
   "boundaries": [],
-  "detectable_from": "passage",
+  "scope": "passage",
+  "needs_audio": false,
   "steps": [
    "expectation-setting",
    "layered-voices",
@@ -21874,7 +22339,8 @@
    "[both required] Count body regions into rest through ten, ending with the body asleep and the mind awake"
   ],
   "boundaries": [],
-  "detectable_from": "passage",
+  "scope": "passage",
+  "needs_audio": false,
   "steps": [
    "binaural-beats",
    "container-imagery",
@@ -21909,7 +22375,8 @@
     "text": "Watch the eyes between numbers. Flowers opens and closes them on every count. Elman uses a few rounds, then moves on to a limp arm and fading numbers."
    }
   ],
-  "detectable_from": "passage",
+  "scope": "passage",
+  "needs_audio": false,
   "steps": [
    "eye-fixation",
    "expectation-setting",
@@ -21948,7 +22415,8 @@
     "text": "In Chiasson's method one hand drifts toward the listener's own face as the fingers spread. In magnetic hands two palms draw together. Watch where the hand is going."
    }
   ],
-  "detectable_from": "passage",
+  "scope": "passage",
+  "needs_audio": false,
   "steps": [
    "eye-fixation",
    "ideomotor-induction",
@@ -21991,7 +22459,8 @@
     "text": "'You can leave your eyes open for now' hints they'll close later. 'When you've picked a color, a finger may lift' quietly assigns a task and offers a movement to mark its end."
    }
   ],
-  "detectable_from": "wording",
+  "scope": "wording",
+  "needs_audio": false,
   "steps": [
    "temporal-presupposition",
    "ideomotor-signal"
@@ -22024,7 +22493,8 @@
     "text": "'You're here, you hear me, and you can settle' moves from facts to a suggestion at any speed. Longer gaps and slower speech change the pace of delivery."
    }
   ],
-  "detectable_from": "wording",
+  "scope": "wording",
+  "needs_audio": false,
   "steps": [
    "pacing",
    "direct-suggestion"
@@ -22056,7 +22526,8 @@
     "text": "In nested loops the speaker interrupts several stories and closes them in reverse order around the suggestions. In trance within trance your imagined self goes through another induction inside a scene."
    }
   ],
-  "detectable_from": "passage",
+  "scope": "passage",
+  "needs_audio": false,
   "steps": [
    "metaphor",
    "metaphor",
@@ -22083,7 +22554,8 @@
    "[both required] Discard or destroy that object in a gesture that releases what it represents"
   ],
   "boundaries": [],
-  "detectable_from": "passage",
+  "scope": "passage",
+  "needs_audio": false,
   "steps": [
    "externalization",
    "symbolic-ritual"
@@ -22106,7 +22578,8 @@
    "[both required] Practice the revised act from inside the scene and picture using it at the next real opportunity"
   ],
   "boundaries": [],
-  "detectable_from": "passage",
+  "scope": "passage",
+  "needs_audio": false,
   "steps": [
    "watching-from-outside",
    "rehearsal-imagery",
@@ -22138,7 +22611,8 @@
     "text": "Six-step reframing addresses a part, sets up a yes or no signal, asks its purpose, explores alternatives and checks for objections from other parts. Reframing offers a new meaning in a sentence or two."
    }
   ],
-  "detectable_from": "passage",
+  "scope": "passage",
+  "needs_audio": false,
   "steps": [
    "parts-work",
    "ideomotor-signal",
@@ -22167,7 +22641,8 @@
    "[both required] Bring the hands together as the two merge into one, then take it into the body"
   ],
   "boundaries": [],
-  "detectable_from": "passage",
+  "scope": "passage",
+  "needs_audio": false,
   "steps": [
    "parts-work",
    "positive-intention",
@@ -22196,7 +22671,8 @@
    "[both required] Enter the safe ending and run the scene backward at speed"
   ],
   "boundaries": [],
-  "detectable_from": "passage",
+  "scope": "passage",
+  "needs_audio": false,
   "steps": [
    "watching-from-outside",
    "future-pacing"
@@ -22219,7 +22695,8 @@
    "[both required] Locate pleasure in the gap it leaves"
   ],
   "boundaries": [],
-  "detectable_from": "passage",
+  "scope": "passage",
+  "needs_audio": false,
   "steps": [
    "amnesia-suggestion",
    "cognitive-quieting",
@@ -22243,7 +22720,8 @@
    "[both required] Advance to a slightly harder version once the earlier view feels easy"
   ],
   "boundaries": [],
-  "detectable_from": "passage",
+  "scope": "passage",
+  "needs_audio": false,
   "steps": [
    "progressive-relaxation",
    "counterconditioning",
@@ -22278,7 +22756,8 @@
     "text": "Punishment gives the listener's action a cost. A two-sided anchor ties pleasure and discomfort to the presence and absence of a cue, whatever the listener does."
    }
   ],
-  "detectable_from": "passage",
+  "scope": "passage",
+  "needs_audio": false,
   "steps": [
    "pleasure-pairing",
    "absence-ache"
@@ -22307,7 +22786,8 @@
     "text": "Stacking anchors gives one cue several feelings. A circle of excellence can use one feeling throughout. The listener steps out and comes back to try the spot on its own."
    }
   ],
-  "detectable_from": "passage",
+  "scope": "passage",
+  "needs_audio": false,
   "steps": [
    "revivification",
    "anchoring",
@@ -22342,7 +22822,8 @@
     "text": "What fills the gap? Forget all but one leaves a single detail in reach. A screen memory gives you a different account of the same stretch of time."
    }
   ],
-  "detectable_from": "passage",
+  "scope": "passage",
+  "needs_audio": false,
   "steps": [
    "amnesia-suggestion",
    "suggestion-sealing"
@@ -22371,7 +22852,8 @@
     "text": "Forget all but one keeps a single detail working as the rest fades. A forgotten command leaves you ready to act after waking with no memory of the instruction."
    }
   ],
-  "detectable_from": "passage",
+  "scope": "passage",
+  "needs_audio": false,
   "steps": [
    "posthypnotic-suggestion",
    "source-amnesia"
@@ -22406,7 +22888,8 @@
     "text": "In a screen memory the spy forgets the interrogation and remembers flirting for that same hour. A suggested memory can supply the flirtation without a gap to fill."
    }
   ],
-  "detectable_from": "passage",
+  "scope": "passage",
+  "needs_audio": false,
   "steps": [
    "amnesia-suggestion",
    "suggested-memory"
@@ -22435,7 +22918,8 @@
     "text": "'Let your mind go quiet, then hear my words as your own' begins with a general hush. Replacing 'too late' with 'start here' each time it comes up waits for one particular thought."
    }
   ],
-  "detectable_from": "passage",
+  "scope": "passage",
+  "needs_audio": false,
   "steps": [
    "cognitive-quieting",
    "inner-voice"
@@ -22466,7 +22950,8 @@
     "text": "Fear then relief settles a brief worry before making a request. In 'You've always felt empty. Only I can help,' the speaker claims to have the cure for a long-standing lack."
    }
   ],
-  "detectable_from": "wording",
+  "scope": "wording",
+  "needs_audio": false,
   "steps": [
    "mind-reading",
    "dependency-building"

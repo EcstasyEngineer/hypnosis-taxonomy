@@ -22,7 +22,8 @@ research says about both. It is for people who want to try hypnosis, people who 
 
 - **To read offline:** choose Code, then Download ZIP. Unpack it and open `index.html`. Search needs the website; the index
   on that page links to everything.
-- [`catalog.md`](catalog.md): the compact version to give an AI model with a script you want marked up.
+- [`catalog-index.md`](catalog-index.md): the list of devices to give an AI model with a script you want marked up.
+- [`catalog.md`](catalog.md): the long version, for checking its draft. It says how to tell look-alike devices apart.
 - [`devices.json`](devices.json): all the data behind the site. (`outline.json` is a short extract that opens the site quickly.)
 
 ## Consent

@@ -12,14 +12,15 @@
 <article>
 <h1>Find the devices in a script</h1>
 <p class="lead">The catalog is built so a person or an AI model can mark up a script device by device.</p>
-<p>Give the model <a href="./catalog.md">catalog.md</a> and the script. For each passage, ask for the line range, the exact quote, the device id, how sure it is, and the cue it matched. Passages may overlap: one line can be a presupposition inside a yes set.</p>
+<p>Give the model <a href="./catalog-index.md">catalog-index.md</a> and the script. It lists every device with its cues, short enough to read whole. For each passage, ask for the line range, the exact quote, the device id, how sure it is, and the cue it matched. Passages may overlap: one line can be a presupposition inside a yes set.</p>
+<p>Then have it look up the devices it used in <a href="./catalog.md">catalog.md</a>, the long version, which says how to tell each one from its look-alikes and when both apply, and correct its draft.</p>
 <h2>Rules that keep it honest</h2>
 <ul><li>Mark only what is in the wording. Mark a <a href="./e/delivery.html">voice or sound device</a> only where the script's own stage directions call for it. Themes and plot are not devices.</li>
 <li>Use the most specific id that fits. When unsure, use the device it is a form of.</li>
 <li>Quote exactly the words that show the device, and give the first and last line they touch. A run of one device doing one job is one label; a new target or a new exercise starts another.</li>
 <li>If nothing fits, say so. Do not stretch a device to cover a line.</li></ul>
 <h2>Files</h2>
-<p><a href="./catalog.md">catalog.md</a>, or <a href="./catalog.json">catalog.json</a> for a program. A worked example on an invented script: <a href="./example_script.txt">example_script.txt</a> and <a href="./example_script.labels.json">example_script.labels.json</a>.</p>
+<p><a href="./catalog-index.md">catalog-index.md</a> to read, <a href="./catalog.md">catalog.md</a> to look things up in, or <a href="./catalog.json">catalog.json</a> for a program. A worked example on an invented script: <a href="./example_script.txt">example_script.txt</a> and <a href="./example_script.labels.json">example_script.labels.json</a>.</p>
 </article>
 </main>
 <script>if(location.protocol!="file:")for(const a of document.querySelectorAll("[data-app]")){a.href="./index.html"+a.dataset.app;a.hidden=false}</script>
