@@ -577,7 +577,6 @@ https://ecstasyengineer.github.io/hypnosis-taxonomy/t/t-hypnotizability.html
 https://ecstasyengineer.github.io/hypnosis-taxonomy/t/t-agency-in-hypnosis.html
 https://ecstasyengineer.github.io/hypnosis-taxonomy/t/t-responding-to-hypnosis.html
 https://ecstasyengineer.github.io/hypnosis-taxonomy/t/t-absorption-trait.html
-https://ecstasyengineer.github.io/hypnosis-taxonomy/t/t-direct-verbal-suggestion.html
 https://ecstasyengineer.github.io/hypnosis-taxonomy/t/t-hypnotic-analgesia.html
 https://ecstasyengineer.github.io/hypnosis-taxonomy/t/t-posthypnotic-suggestion.html
 https://ecstasyengineer.github.io/hypnosis-taxonomy/t/t-hypnotic-amnesia.html
