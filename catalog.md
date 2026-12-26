@@ -935,7 +935,7 @@ Leave out or blur the specifics of a sentence so the listener supplies them from
   - Both when (`normalizing`): 'It's natural to pause here' presents the response as ordinary without saying whose judgment that is. Only lost performative when the judgment is of worth or rightness ('it's good to', 'it's important to', 'the best way'); only normalizing when the verdict is that a response is normal or common ('perfectly normal', 'minds wander, that's ordinary').
   - Both when (`permission-giving`): You hear permission in 'It's all right to laugh,' though nobody says who gets to decide what's all right. Only lost performative when the judgment is of worth ('it's good to', 'it's best to') rather than an allowance; only permission when the allowance comes from someone ('you're allowed to', 'I give you permission', 'give yourself permission').
   - Both when (`truism`): A general statement anyone would accept also carries a judgment with no one named ('it's natural for a tired body to rest'). Only lost performative when it judges a response the script wants ('it's good to let go'); only truism when it states a checkable fact about bodies, time or experience ('everyone has felt tired').
-- `simple-deletion` (unit) **Deletion** - Leave out the object or topic of the sentence: ready for what, aware of what, curious about what.
+- `simple-deletion` (unit) **Simple deletion** - Leave out the object or topic of the sentence: ready for what, aware of what, curious about what.
   - Cues: 'Ready', 'aware' or similar leaves 'for what?' or 'of what?' unanswered even in context; A complete sentence uses 'know', 'notice' or similar without supplying what is known or noticed
   - Tell apart (`incomplete-sentence`): An unfinished sentence breaks off in midair, as in 'deeper and...' Deletion leaves you with a complete sentence like 'you're ready' and no answer to 'ready for what?'
   - See above: both when `unspecified-verb`; tell apart `comparative-deletion`, `unspecified-referent`
@@ -1651,10 +1651,10 @@ Devices that change how often the listener does something by controlling what fo
   - Cues: Give a reward in abundance and ask what another would be worth; Repeat an enjoyable experience until interest drops or the listener turns away
   - Tell apart (`reverse-psychology`): Reverse psychology might ask you to hold back the smile the hypnotist wants. Satiation offers you all the praise you want until you lose interest in earning more.
   - See above: tell apart `boredom-monotony`, `extinction`, `semantic-satiation`
-- `self-reinforcement` (unit) **Self-administered reinforcement** - Teach the listener to reward themselves each time they do the wanted behavior, so it continues without the speaker.
+- `self-reinforcement` (unit) **Self-reinforcement** - Teach the listener to reward themselves each time they do the wanted behavior, so it continues without the speaker.
   - Cues: Have listeners praise themselves for completing a specific action; Ask them to give themselves a pleasant feeling as a reward for responding
-  - Tell apart (`internal-trigger`): An internal-event trigger starts with a thought, feeling or urge that signals a response. Self-administered reinforcement starts with something you've done and invites you to reward yourself for it.
-  - Tell apart (`self-surveillance`): Self-administered reinforcement invites you to reward yourself for a particular action. Self-policing asks you to watch for lapses and report or correct them.
+  - Tell apart (`internal-trigger`): An internal trigger starts with a thought, feeling or urge that signals a response. Self-reinforcement starts with something you've done and invites you to reward yourself for it.
+  - Tell apart (`self-surveillance`): Self-reinforcement invites you to reward yourself for a particular action. Self-policing asks you to watch for lapses and report or correct them.
   - See above: tell apart `affirmation`
 - `group-contingency` (unit) **Group contingency** - Make a shared reward or penalty depend on what members of the group do.
   - Cues: Tie a shared reward to a combined total or everyone's performance; Make one person's outcome depend explicitly on another participant's behavior
@@ -1712,7 +1712,7 @@ Link a cue to a response, call it up, limit its use, or leave a response for aft
   - Cues: Assign a recurring response to an ordinary event in daily surroundings; Make a familiar routine already performed the signal for a suggested change, beyond planning a deliberate act
   - Both when (`stimulus-generalization`): 'You know how my double tap settles your shoulders? Now the same two taps on your front door will do it too.' A familiar response gets an everyday cue. Only an everyday-cue trigger introduces an ordinary event as a signal with no earlier link. Only extending a trigger widens an existing link without naming an everyday event.
   - See above: both when `habit-cue`, `visual-trigger`; tell apart `spatial-anchoring`
-- `internal-trigger` (variant, variant of `trigger-installation`) **Internal-event trigger** - Choose one of the listener's own thoughts, feelings or urges and tell them what will happen whenever it appears.
+- `internal-trigger` (variant, variant of `trigger-installation`) **Internal trigger** - Choose one of the listener's own thoughts, feelings or urges and tell them what will happen whenever it appears.
   - Cues: Give the onset of a particular thought, urge or feeling a response rule; Make noticing an inner event a signal for a specific action. Add contingency only if an ongoing or certain event times it
   - See above: both when `contingent-suggestion`; tell apart `counterconditioning`, `habit-cue`, `self-reinforcement`
 - `thought-replacement` (variant, variant of `trigger-installation`) **Thought replacement** - Name one unwanted thought and suggest that whenever it appears it stops, or turns into a chosen one.
@@ -2619,7 +2619,7 @@ Arrange clauses so that they balance, build or run on.
   - Both when (`meter`): Lines repeat one sentence frame and also keep a beat you can tap ('The chair holds your body. The quiet holds your thoughts.'). Only meter when the beat is regular but the grammar changes from line to line ('Down and down and deeper still, resting, resting, as you will'); only parallelism when the frame repeats with changing words but line lengths and stresses are uneven.
   - Tell apart (`chiasmus`): Parallelism keeps the same order ('your hand rests, your breath slows'). Chiasmus reverses a pattern ('gently you breathe, your fingers settle softly').
   - See above: both when `anaphora`, `boredom-monotony`, `gradatio`; tell apart `mantra`
-- `tricolon` (unit) **Tricolon** - Group items, clauses or phrases in threes so the set feels complete.
+- `tricolon` (unit) **Rule of three** - Group items, clauses or phrases in threes so the set feels complete.
   - Cues: Exactly three distinct words or phrases make up one balanced list. One word repeated three times gives immediate repetition alone. Skip a plain inventory of three things, such as tools or ingredients; Three distinct balanced clauses or short sentences close a thought together
   - Both when (`asyndeton`): In 'calm, still, quiet,' three matching words fall into a rhythm without an 'and' before the last one. Only asyndeton when a conjunction-free list has some other number of items; only tricolon when three items close with 'and' or come as three same-shaped sentences.
   - Both when (`polysyndeton`): 'Warm and heavy and still' gives a trio of sensations a beat by putting 'and' at both joins. Only polysyndeton when the run of 'and' joins four or more items, or items that are not parallel; only tricolon when the three are joined by commas, with at most one final 'and', or stand as three sentences of the same shape.
@@ -2651,7 +2651,7 @@ Build sound and pace into the words themselves, with rhyme, sentence length, wri
   - Cues: Distinct phrase endings share the stressed vowel and all sounds after it; Nearby words inside a line match from the last stressed vowel through the end
   - Tell apart (`assonance`): Assonance can match just the stressed vowel ('deep green field'). Rhyme matches everything from that vowel to the end ('deep sleep').
   - See above: tell apart `mantra`
-- `meter` (unit) **Rhythm and meter** - Write lines with a regular, repeating pattern of stressed and unstressed syllables.
+- `meter` (unit) **Meter** - Write lines with a regular, repeating pattern of stressed and unstressed syllables.
   - Cues: Repeat a regular sequence of strong and weak beats across phrases; Successive lines follow the same audible stress pattern even as the words change
   - Tell apart (`metronome`): Try reading the line without the recording. In 'rocking gently, drifting slowly', stressed syllables supply a beat. A metronome supplies a separate tick you can hear between words.
   - See above: both when `parallelism`
@@ -2708,7 +2708,7 @@ Ask questions for effect, or use words beyond their plain sense, to change how a
 - `selectional-restriction-violation` (unit) **Selectional restriction violation** - Say that an object feels or does something only a person can, so the listener takes the statement as about themselves.
   - Cues: Give a nearby inanimate object a human feeling or attitude, like shoes looking forward to tomorrow; Describe the surroundings as knowing, wanting or letting go. A physical change like a light fading alone falls short
   - See above: both when `interspersal`; tell apart `metaphor`, `unspecified-referent`
-- `present-tense` (unit) **Present tense and progressive** - Write suggestions in the present tense, often with -ing forms, so they describe what is happening now.
+- `present-tense` (unit) **Present-tense suggestion** - Write suggestions in the present tense, often with -ing forms, so they describe what is happening now.
   - Cues: A present description of a suggested response with 'now' qualifies even once. A single plain unhedged assertion without a time marker or tense change gives direct suggestion alone; Two or more progressive verbs or stacked -ing forms describe suggested events unfolding. Mark the run once; Switch from future or modal wording to present for the same response
   - See above: both when `change-of-state-presupposition`, `direct-suggestion`, `presupposed-completion`; tell apart `pacing`
 - `borrowed-form` (unit) [needs: the surrounding passage] **Borrowed form** - Fit a new suggestion into a familiar form, such as a pledge or a weather forecast.

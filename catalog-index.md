@@ -338,7 +338,7 @@ Leave out or blur the specifics of a sentence so the listener supplies them from
   - Cues: A single comparative like 'easier' or 'more relaxed' leaves the standard unstated, even in a possible outcome. 'Lighter now' supplies a time only. Exclude paired changes such as 'the longer ... the calmer'; A superlative like 'the best way' leaves its comparison group unnamed. Quote each comparison separately, even on successive numbered beats
 - `lost-performative` (unit) **Lost performative** - State a value judgment as plain fact, without saying whose judgment it is.
   - Cues: Impersonal 'it's good', 'wise' or 'important' judges an act without naming a judge; Call an action the right or best thing to do as though that verdict were a fact
-- `simple-deletion` (unit) **Deletion** - Leave out the object or topic of the sentence: ready for what, aware of what, curious about what.
+- `simple-deletion` (unit) **Simple deletion** - Leave out the object or topic of the sentence: ready for what, aware of what, curious about what.
   - Cues: 'Ready', 'aware' or similar leaves 'for what?' or 'of what?' unanswered even in context; A complete sentence uses 'know', 'notice' or similar without supplying what is known or noticed
 - `incomplete-sentence` (unit) **Unfinished sentence** - Break a sentence off before its end so the listener finishes it themselves or is left waiting.
   - Cues: Break off before a grammatically required word and never resume the sentence; Leave the predictable last words of a phrase hanging without replacing them
@@ -601,7 +601,7 @@ Devices that change how often the listener does something by controlling what fo
   - Cues: Before any lapse, withhold a familiar reward for a stated stretch and name the next chance to earn it; Set a time away from something enjoyed and predict or ask about wanting it when it returns
 - `satiation` (unit) [needs: the surrounding passage] **Satiation** - Offer a reward freely for a while to see whether the listener loses interest in earning it.
   - Cues: Give a reward in abundance and ask what another would be worth; Repeat an enjoyable experience until interest drops or the listener turns away
-- `self-reinforcement` (unit) **Self-administered reinforcement** - Teach the listener to reward themselves each time they do the wanted behavior, so it continues without the speaker.
+- `self-reinforcement` (unit) **Self-reinforcement** - Teach the listener to reward themselves each time they do the wanted behavior, so it continues without the speaker.
   - Cues: Have listeners praise themselves for completing a specific action; Ask them to give themselves a pleasant feeling as a reward for responding
 - `group-contingency` (unit) **Group contingency** - Make a shared reward or penalty depend on what members of the group do.
   - Cues: Tie a shared reward to a combined total or everyone's performance; Make one person's outcome depend explicitly on another participant's behavior
@@ -628,7 +628,7 @@ Link a cue to a response, call it up, limit its use, or leave a response for aft
   - Cues: Give seeing a particular image, color or shape a repeatable effect; Assign a response to each showing or sighting of a particular object
 - `environmental-trigger` (variant, variant of `trigger-installation`) **Everyday-cue trigger** - Use an ordinary event that happens without prompting as a cue for a response in daily life.
   - Cues: Assign a recurring response to an ordinary event in daily surroundings; Make a familiar routine already performed the signal for a suggested change, beyond planning a deliberate act
-- `internal-trigger` (variant, variant of `trigger-installation`) **Internal-event trigger** - Choose one of the listener's own thoughts, feelings or urges and tell them what will happen whenever it appears.
+- `internal-trigger` (variant, variant of `trigger-installation`) **Internal trigger** - Choose one of the listener's own thoughts, feelings or urges and tell them what will happen whenever it appears.
   - Cues: Give the onset of a particular thought, urge or feeling a response rule; Make noticing an inner event a signal for a specific action. Add contingency only if an ongoing or certain event times it
 - `thought-replacement` (variant, variant of `trigger-installation`) **Thought replacement** - Name one unwanted thought and suggest that whenever it appears it stops, or turns into a chosen one.
   - Cues: Specify the thought that cuts off as soon as it starts; At the onset of a particular thought substitute different words in its place
@@ -1040,7 +1040,7 @@ Arrange clauses so that they balance, build or run on.
 
 - `parallelism` (unit) **Parallelism** - Write successive clauses or sentences in the same grammatical shape so they read as a set.
   - Cues: Take the run of adjacent clauses with verbs and the same grammatical roles in order. Commands can share an implied subject. Numbered fragments alone fall short; Stop where the pattern changes, as from 'item costs price' to 'your share could be'. Add anaphora only for a repeated opening content word or phrase
-- `tricolon` (unit) **Tricolon** - Group items, clauses or phrases in threes so the set feels complete.
+- `tricolon` (unit) **Rule of three** - Group items, clauses or phrases in threes so the set feels complete.
   - Cues: Exactly three distinct words or phrases make up one balanced list. One word repeated three times gives immediate repetition alone. Skip a plain inventory of three things, such as tools or ingredients; Three distinct balanced clauses or short sentences close a thought together
 - `polysyndeton` (unit) **Polysyndeton** - Join a string of words or clauses with a repeated conjunction such as 'and'.
   - Cues: Join three or more items with a conjunction at every break; Repeat the same conjunction before each successive clause in a single run
@@ -1059,7 +1059,7 @@ Build sound and pace into the words themselves, with rhyme, sentence length, wri
 
 - `rhyme` (unit) **Rhyme** - Repeat end-sounds across lines or phrases so the suggestion sounds like a chant or saying.
   - Cues: Distinct phrase endings share the stressed vowel and all sounds after it; Nearby words inside a line match from the last stressed vowel through the end
-- `meter` (unit) **Rhythm and meter** - Write lines with a regular, repeating pattern of stressed and unstressed syllables.
+- `meter` (unit) **Meter** - Write lines with a regular, repeating pattern of stressed and unstressed syllables.
   - Cues: Repeat a regular sequence of strong and weak beats across phrases; Successive lines follow the same audible stress pattern even as the words change
 - `alliteration` (unit) **Alliteration** - Repeat the same initial consonant sound in nearby stressed words.
   - Cues: At least three nearby stressed words share an initial consonant sound, as in 'tap the table twice'; Count the same opening sound across different spellings when it recurs on at least three nearby beats
@@ -1094,7 +1094,7 @@ Ask questions for effect, or use words beyond their plain sense, to change how a
   - Cues: Describe a sensation with a quality belonging to a different sense; Invite tasting a sound or feeling words as touch within one image
 - `selectional-restriction-violation` (unit) **Selectional restriction violation** - Say that an object feels or does something only a person can, so the listener takes the statement as about themselves.
   - Cues: Give a nearby inanimate object a human feeling or attitude, like shoes looking forward to tomorrow; Describe the surroundings as knowing, wanting or letting go. A physical change like a light fading alone falls short
-- `present-tense` (unit) **Present tense and progressive** - Write suggestions in the present tense, often with -ing forms, so they describe what is happening now.
+- `present-tense` (unit) **Present-tense suggestion** - Write suggestions in the present tense, often with -ing forms, so they describe what is happening now.
   - Cues: A present description of a suggested response with 'now' qualifies even once. A single plain unhedged assertion without a time marker or tense change gives direct suggestion alone; Two or more progressive verbs or stacked -ing forms describe suggested events unfolding. Mark the run once; Switch from future or modal wording to present for the same response
 - `borrowed-form` (unit) [needs: the surrounding passage] **Borrowed form** - Fit a new suggestion into a familiar form, such as a pledge or a weather forecast.
   - Cues: Quote only the continuous passage where a familiar formula carries a suggestion in its usual place, as in 'Tonight's forecast calls for heavy eyelids'; Follow a pledge, bedtime litany or story opening through its adapted wording. Scattered greetings, host remarks and a sign-off leave the intervening script out

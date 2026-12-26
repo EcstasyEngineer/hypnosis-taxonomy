@@ -6320,9 +6320,9 @@
   "labelable": true,
   "parent": "vague-language",
   "label_parent": null,
-  "name": "Deletion",
+  "name": "Simple deletion",
   "aliases": [
-   "simple deletion",
+   "deletion",
    "missing object",
    "unspecified object"
   ],
@@ -11829,8 +11829,9 @@
   "labelable": true,
   "parent": "operant-conditioning",
   "label_parent": null,
-  "name": "Self-administered reinforcement",
+  "name": "Self-reinforcement",
   "aliases": [
+   "self-administered reinforcement",
    "self-reward",
    "self-management",
    "self-praise",
@@ -11850,12 +11851,12 @@
    {
     "id": "internal-trigger",
     "relation": "distinct",
-    "text": "An internal-event trigger starts with a thought, feeling or urge that signals a response. Self-administered reinforcement starts with something you've done and invites you to reward yourself for it."
+    "text": "An internal trigger starts with a thought, feeling or urge that signals a response. Self-reinforcement starts with something you've done and invites you to reward yourself for it."
    },
    {
     "id": "self-surveillance",
     "relation": "distinct",
-    "text": "Self-administered reinforcement invites you to reward yourself for a particular action. Self-policing asks you to watch for lapses and report or correct them."
+    "text": "Self-reinforcement invites you to reward yourself for a particular action. Self-policing asks you to watch for lapses and report or correct them."
    }
   ],
   "scope": "wording",
@@ -12310,8 +12311,9 @@
   "labelable": true,
   "parent": "trigger-installation",
   "label_parent": "trigger-installation",
-  "name": "Internal-event trigger",
+  "name": "Internal trigger",
   "aliases": [
+   "internal-event trigger",
    "thought trigger",
    "feeling trigger",
    "whenever you feel",
@@ -12342,7 +12344,7 @@
    {
     "id": "self-reinforcement",
     "relation": "distinct",
-    "text": "An internal-event trigger starts with a thought, feeling or urge that signals a response. Self-administered reinforcement starts with something you've done and invites you to reward yourself for it."
+    "text": "An internal trigger starts with a thought, feeling or urge that signals a response. Self-reinforcement starts with something you've done and invites you to reward yourself for it."
    }
   ],
   "scope": "wording",
@@ -20926,11 +20928,11 @@
   "labelable": true,
   "parent": "clause-shapes",
   "label_parent": null,
-  "name": "Tricolon",
+  "name": "Rule of three",
   "aliases": [
+   "tricolon",
    "triad",
-   "three-part list",
-   "rule of three"
+   "three-part list"
   ],
   "summary": "Group items, clauses or phrases in threes so the set feels complete.",
   "cues": [
@@ -21197,12 +21199,12 @@
   "labelable": true,
   "parent": "sound-and-pace",
   "label_parent": null,
-  "name": "Rhythm and meter",
+  "name": "Meter",
   "aliases": [
+   "rhythm and meter",
    "cadence",
    "metrical pacing",
-   "rhythmic language",
-   "meter"
+   "rhythmic language"
   ],
   "summary": "Write lines with a regular, repeating pattern of stressed and unstressed syllables.",
   "cues": [
@@ -21777,8 +21779,9 @@
   "labelable": true,
   "parent": "rhetoric-sound",
   "label_parent": null,
-  "name": "Present tense and progressive",
+  "name": "Present-tense suggestion",
   "aliases": [
+   "present tense and progressive",
    "ing-forms",
    "happening now",
    "present progressive"
@@ -22454,7 +22457,7 @@
    {
     "id": "self-reinforcement",
     "relation": "distinct",
-    "text": "Self-administered reinforcement invites you to reward yourself for a particular action. Self-policing asks you to watch for lapses and report or correct them."
+    "text": "Self-reinforcement invites you to reward yourself for a particular action. Self-policing asks you to watch for lapses and report or correct them."
    }
   ],
   "scope": "wording",
