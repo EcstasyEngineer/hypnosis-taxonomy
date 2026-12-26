@@ -67,6 +67,7 @@ a:has(>.grade){text-decoration:none!important}.grade{font:400 12.5px var(--font)
 .contents{columns:220px;margin:1.2em 0;padding:12px 18px;border:1px solid var(--line);border-radius:10px;background:var(--panel);font-size:15px}.contents>a{display:block;padding:4px 0;break-inside:avoid}
 .contents.deep{columns:auto}.contents p{margin:0 0 .5em;line-height:1.9}.contents b{font-weight:600}
 .letters .pill{--c:var(--family);min-width:34px;text-align:center}
+@media (max-width:820px),(max-height:500px) and (pointer:coarse){.letters{position:sticky;top:0;z-index:3;flex-wrap:nowrap;overflow-x:auto;margin-inline:-16px;padding:6px 16px;background:var(--bg);border-bottom:1px solid var(--line)}.letters .pill{flex:none}.letters~h2[id],.letters~.terms .term{scroll-margin-top:112px!important}}   /* a phone keeps the letters in reach */
 .terms{margin:0}.term{padding:10px 0;border-bottom:1px solid var(--line);scroll-margin-top:60px}.term:last-child{border:0}.term:target,.term:focus{outline:none;background:var(--quote);box-shadow:0 0 0 10px var(--quote);border-radius:2px}
 .term dt{font:600 17px/1.35 var(--serif)}.term dt .aka{font:14px var(--font);margin-left:4px}.term dd{margin:.25em 0 0}
 h2[id]{scroll-margin-top:60px}

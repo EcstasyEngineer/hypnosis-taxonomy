@@ -1,7 +1,7 @@
 // Search, shared by index.html and tree.html: what is found and in what order. The pages only draw it.
 "use strict";
 const Search = (() => {
-  const norm = s => String(s || "").toLowerCase().replace(/['’]/g, "").replace(/[^a-z0-9]+/g, " ").trim();
+  const norm = s => String(s || "").toLowerCase().replace(/['’]/g, "").replace(/hypnotis(?=[ei])/g, "hypnotiz").replace(/[^a-z0-9]+/g, " ").trim();   // British spelling is the same word; "hypnotist" and "hypnotism" are left alone
   const stem = w => w.length < 4 ? w : w.replace(/(sses|shes|ches)$/, m => m.slice(0, -2)).replace(/(..)ies$/, "$1y").replace(/([^siu])s$/, "$1");
   const toks = s => norm(s).split(" ").filter(Boolean).map(stem);
   const STOP = new Set("a an and the of to in on for is are am was be do does did how what why when which who can could would should will if i im ive you me us them someone my your with make want listener something it its that this there have has had get got mean actually even just really u ur we our their they please also any very somebody being she he her him his".split(" ").map(stem));

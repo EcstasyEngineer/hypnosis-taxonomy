@@ -16,7 +16,7 @@ function elsewhere() {
 if (elsewhere()) location.replace(elsewhere());
 </script>
 <link rel="icon" href="icon.svg">
-<link rel="stylesheet" href="page.css?v=9dce72d4">
+<link rel="stylesheet" href="page.css?v=da3fa5e4">
 <style>
 *{box-sizing:border-box}
 html,body{margin:0;height:100%;overflow:hidden}
@@ -107,7 +107,7 @@ canvas.drag{cursor:grabbing}canvas.hit{cursor:pointer}
     <div id="msg">Loading.</div>
   </div>
 </main>
-<script src="search.js?v=9dce72d4"></script>
+<script src="search.js?v=da3fa5e4"></script>
 <script>
 "use strict";
 /* The map: where a device sits in the whole subject, and what it goes with or is mistaken for. One canvas, no libraries, nothing but
@@ -236,7 +236,7 @@ function resize() {
   aboutState(); if (framed && selected) frame(selected); else if (atFit) fit(); else { fitSize(); kick(); }
 }
 const PAD = () => W < 700 ? [44, 52] : [14, 24 + $("#legend").offsetHeight + 14];     // room the cards take at the top and the bottom
-function fitSize() { const [t, b] = PAD(); fitK = Math.max(.02, Math.min(W - 16, Hh - t - b) / (2 * extent)); return [W / 2, t + (Hh - t - b) / 2]; }
+function fitSize() { const [t, b] = PAD(); fitK = Math.max(.02, Math.min(W - 16, Hh - t - b) / (2 * extent)); const a = $("#about"), r = extent * fitK, from = W < 700 || a.classList.contains("shut") ? 0 : a.offsetLeft + a.offsetWidth + 8; return [Math.max(W / 2, Math.min(from + r, W - r - 8)), t + (Hh - t - b) / 2]; }   // beside the open help card where there is room
 function fit(now) { const [x, y] = fitSize(); Tt.k = fitK; Tt.x = x; Tt.y = y; atFit = true; framed = false; if (now) Object.assign(T, Tt); kick(); }
 function frame(key) {     // the chosen device and everything named with it, as large as the room and its names allow
   fit();
@@ -525,7 +525,7 @@ function wire() {
     else if (ev.target === cv && ev.key.startsWith("Arrow")) { ev.preventDefault(); atFit = framed = false; const s = 80; Tt.x += ev.key === "ArrowLeft" ? s : ev.key === "ArrowRight" ? -s : 0; Tt.y += ev.key === "ArrowUp" ? s : ev.key === "ArrowDown" ? -s : 0; hold(); kick(); }
   });
   $("#paneClose").onclick = leave;
-  $("#about").addEventListener("click", ev => { if (!ev.target.closest(".tog")) return; const shut = !$("#about").classList.contains("shut"); try { localStorage.setItem("tree-about", shut ? "shut" : "open"); } catch (e) {} $("#about").classList.toggle("shut", shut); });
+  $("#about").addEventListener("click", ev => { if (!ev.target.closest(".tog")) return; const shut = !$("#about").classList.contains("shut"); try { localStorage.setItem("tree-about", shut ? "shut" : "open"); } catch (e) {} $("#about").classList.toggle("shut", shut); if (atFit) fit(); });
   // search
   const q = $("#q"), hits = $("#hits"), box = $(".bar .search"), idx = Search.build(D).filter(r => r.dim === "devices");     // the map holds entries only
   const shut = () => { hits.classList.remove("open"); hits.innerHTML = $("#found").textContent = ""; };
