@@ -6,7 +6,7 @@ Before a draft is final, look up each device it uses in catalog.md (search for t
 Headings are families; a family id is never a label.
 A variant label also counts as its parent; use the most specific id that fits.
 [needs: the surrounding passage] means read around the line before deciding.
-[needs: a stage direction or the audio] means the device is heard, not read: label it only where the script's own stage directions call for it.
+[needs: a stage direction or the recording] means the device is heard, seen or done, not read: label it only where the script's own stage directions call for it.
 
 How much one label covers. Lines are the script's own, numbered from 1, blank ones too. Quote the exact text that shows the device; the range is the first and last line the quote touches.
 - A run of the same device doing one job is one label. Start another at a new target, a new exercise, an interruption or a fresh use of a signal.
@@ -126,7 +126,7 @@ Invite someone already in trance to become more absorbed.
   - Cues: Each exhale carries the listener further into trance; Successive breaths out each stand for another step down
 - `deepening-by-linkage` (unit) **Everything deepens** - Turn every passing thought, background sound or small sensation into a cue to go deeper.
   - Cues: Tie every occurrence of a background sound, word, thought or distraction to going deeper. Quote event and result together. Include the preceding line only to resolve a pronoun or unnamed event; Extend a list of distractions to 'everything' or 'whatever you notice' and give the whole set a depth effect
-- `silence-deepener` (unit) [needs: the surrounding passage] **Silence deepener** - Announce a stretch of silence, say that depth grows during it, then stop talking.
+- `silence-deepener` (unit) **Silence deepener** - Announce a stretch of silence, say that depth grows during it, then stop talking.
   - Cues: Keep sinking while the speaker stops talking; Give a stretch of silence between signals the job of deepening trance
 - `losing-numbers` (unit) **Losing the numbers** - Ask the listener to count backward from a hundred, relaxing after each number, and suggest the next numbers fade away.
   - Cues: [both required] Have the listener count backward; [both required] Suggest losing the next number or letting the remaining numbers disappear
@@ -198,7 +198,7 @@ How openly a suggestion is made: said outright, hinted at, tucked inside another
 
 - `direct-suggestion` (unit) **Direct suggestion** - Tell the listener what to do or state outright what they feel or will feel.
   - Cues: Group unsoftened directions for one action on one target. Start again at a new action, target, numbered beat or test. Holding a gaze and noticing a blur are separate; Count a response stated outright, even a promised sensation earned by an act or a fragment like 'Five, a little deeper.' Skip bare numbers and announcements like 'Time to come back'; Count the instruction to imagine or operate a control. Skip events merely narrated in the story, headings and printed button labels
-- `indirect-suggestion` (unit) [needs: the surrounding passage] **Indirect suggestion** - Describe a response in a way that leaves listeners to infer it could happen to them.
+- `indirect-suggestion` (unit) **Indirect suggestion** - Describe a response in a way that leaves listeners to infer it could happen to them.
   - Cues: Describe a response in other people without telling the listener to do it or predicting it for them; Give a feeling or change to the speaker or surroundings, as in a room growing quiet, with no matching instruction to the listener
 - `embedded-command` (unit) **Embedded command** - Place a command inside a longer sentence that is on its face about something else.
   - Cues: [both required] A longer remark, report or question makes no overt demand; [both required] An intact verb phrase reads as an order on its own, such as 'speak up with confidence' inside 'people who speak up with confidence'
@@ -387,7 +387,7 @@ Offer a choice that shapes what the listener does next.
 
 Tangle, interrupt, overload or bore the listener's train of thought, so that something simple is welcome.
 
-- `confusion-technique` (unit) **Confusion technique** - Say something grammatical but hard to work out, so that the next simple suggestion comes as a way out.
+- `confusion-technique` (unit) [needs: the surrounding passage] **Confusion technique** - Say something grammatical but hard to work out, so that the next simple suggestion comes as a way out.
   - Cues: [both required] Repeat or reverse the same terms across clauses so they trade roles or refer back to one another; [both required] Include the plain suggestion that breaks off the puzzle
 - `time-confusion` (variant, variant of `confusion-technique`) **Time confusion** - Tangle past, present and future references until the listener stops tracking when 'now' is.
   - Cues: Rename the same moment from shifting past and future viewpoints before returning to now; Stack relative dates like 'last week's next week' until the time reference doubles back
@@ -411,7 +411,7 @@ Tangle, interrupt, overload or bore the listener's train of thought, so that som
   - Cues: Cycle nearly identical neutral sentences with only a number, object or similar detail changing. Quote the uninterrupted run; Repeat a flat alternating formula across successive counts or observations. Stop when the pattern breaks
 - `distraction-of-conscious-mind` (unit) **Occupying the conscious mind** - Hand the listener's analytical attention a harmless job and say that the rest of them can go on responding.
   - Cues: [both required] Assign a task to the thinking or analyzing mind; [both required] Give the rest of the listener a response during that task. Quote the assignment and the simultaneous response
-- `dual-task` (unit) **Concurrent task** - Set a specific ongoing task, such as counting backward, and keep delivering suggestions while the listener does it.
+- `dual-task` (unit) [needs: the surrounding passage] **Concurrent task** - Set a specific ongoing task, such as counting backward, and keep delivering suggestions while the listener does it.
   - Cues: Start with a specific ongoing count, spelling or tally and include suggestions explicitly timed to it; Track a signal and repeat an act as a scene unfolds. Stop at the last linked instruction or the stated endpoint of the task
 - `semantic-satiation` (unit) **Semantic satiation** - Repeat a familiar word until it sounds strange or takes a little longer to understand.
   - Cues: Repeat one word at least ten times without a break until it sounds strange or empty; Explicitly direct continued repetition of a single word until it loses its meaning
@@ -441,7 +441,7 @@ Give the listener's attention one place to rest, or call it back, with a voice, 
 
 Carry the suggestion in something the listener imagines: a scene, a picture, a comparison or a story.
 
-- `guided-imagery` (unit) **Guided imagery** - Lead the listener through an imagined scene step by step, telling them what to see, hear and feel there.
+- `guided-imagery` (unit) [needs: the surrounding passage] **Guided imagery** - Lead the listener through an imagined scene step by step, telling them what to see, hear and feel there.
   - Cues: Start where the listener enters an imagined place or is invited to picture it. Follow the exploration through the last detail of that setting; Practicing a task or opening and filling a container alone gives no tour. Add guided imagery when the listener also explores the surroundings
 - `split-screen` (variant, variant of `guided-imagery`) [needs: the surrounding passage] **Split screen** - Put a difficulty on one side of an imaginary screen and a possible response on the other.
   - Cues: 'split the screen', 'on one side ... on the other', 'keep both in view'; a difficulty pictured alongside something that might help; look between the pictures while both remain visible
@@ -467,11 +467,11 @@ Carry the suggestion in something the listener imagines: a scene, a picture, a c
   - Cues: Invite the listener into a story character's place to experience their motives or sensations; Switch from observing a character to sharing their perceptions or actions as 'you'
 - `deep-trance-identification` (variant, variant of `character-identification`) [needs: the surrounding passage] **Deep trance identification** - In trance, have the listener become a real person who is good at something, see through their eyes and try the skill as they would.
   - Cues: [both required] Have the listener take the inside view of a particular real person known for a skill, whether or not they are told to forget who they are; [both required] Have the listener try the skill as that person, in the room or in imagination
-- `second-person-narrative` (unit) **Second-person narration** - Tell the story with 'you' as the protagonist, narrating the listener's actions, perceptions and feelings as they happen.
+- `second-person-narrative` (unit) [needs: the surrounding passage] **Second-person narration** - Tell the story with 'you' as the protagonist, narrating the listener's actions, perceptions and feelings as they happen.
   - Cues: Start with the first event involving 'you' in an unfolding story, even someone looking your way. Skip a preceding invitation to imagine; Follow the action through the last connected event. Picturing a detail inside the scene keeps the same story going
 - `symbolic-ritual` (unit) **Imagined ritual** - Have the listener perform, in imagination, one symbolic act that stands for the change and marks it as done.
   - Cues: [both required] Picture a gesture or ceremonial act; [both required] Its completion explicitly marks a commitment, change of status or break with the past
-- `rehearsal-imagery` (unit) **Mental rehearsal** - Have the listener imagine carrying out the wanted behavior, step by step and in detail, as practice for doing it.
+- `rehearsal-imagery` (unit) [needs: the surrounding passage] **Mental rehearsal** - Have the listener imagine carrying out the wanted behavior, step by step and in detail, as practice for doing it.
   - Cues: Mentally practice a real task in ordered steps. Quote the setup through the last practiced act or its immediate result; Run through a difficult moment and its handling in imagination. Also mark future pacing when a recognizable cue starts the practiced response
 - `future-pacing` (unit) **Future pacing** - Walk the listener through a specific moment still to come, picturing it as the suggested response happens there.
   - Cues: [both required] Imagine encountering a particular event in everyday life ahead; [both required] Show the response that event brings back. A date alone is insufficient. Also mark rehearsal if a task is practiced in steps
@@ -599,7 +599,7 @@ Devices that change how often the listener does something by controlling what fo
   - Cues: [both required] Earn a countable token for each response; [both required] State what an accumulated total buys
 - `deprivation` (unit) **Deprivation** - Hold back something the listener wants for a while, so it is worth more when you offer it as a reward.
   - Cues: Before any lapse, withhold a familiar reward for a stated stretch and name the next chance to earn it; Set a time away from something enjoyed and predict or ask about wanting it when it returns
-- `satiation` (unit) **Satiation** - Offer a reward freely for a while to see whether the listener loses interest in earning it.
+- `satiation` (unit) [needs: the surrounding passage] **Satiation** - Offer a reward freely for a while to see whether the listener loses interest in earning it.
   - Cues: Give a reward in abundance and ask what another would be worth; Repeat an enjoyable experience until interest drops or the listener turns away
 - `self-reinforcement` (unit) **Self-administered reinforcement** - Teach the listener to reward themselves each time they do the wanted behavior, so it continues without the speaker.
   - Cues: Have listeners praise themselves for completing a specific action; Ask them to give themselves a pleasant feeling as a reward for responding
@@ -610,7 +610,7 @@ Devices that change how often the listener does something by controlling what fo
 
 Link a cue to a response, call it up, limit its use, or leave a response for after the session.
 
-- `anchoring` (unit) **Anchoring** - Build or recall a state, and at its strongest moment attach a distinct cue so the cue can bring the state back.
+- `anchoring` (unit) [needs: the surrounding passage] **Anchoring** - Build or recall a state, and at its strongest moment attach a distinct cue so the cue can bring the state back.
   - Cues: Build or recall a feeling and introduce a distinct signal at its strongest point; Pair a gesture or word with the return of a particularly clear feeling so the two go together
 - `spatial-anchoring` (variant, variant of `anchoring`) [needs: the surrounding passage] **Spatial anchoring** - Keep one spot in the room for one feeling or kind of talk, then go back to it when you want that feeling again.
   - Cues: [both required] The speaker sets aside one spot or seat in the room, on stage or in a scene for one feeling, point of view or kind of talk; [both required] The speaker or listener goes back to it on purpose to bring the same thing up again
@@ -671,7 +671,7 @@ Use the order of your requests, what the listener has already said or done, or a
   - Cues: [both required] At least three questions in a row where 'no' is the expected answer and goes along with the speaker; [both required] Follow with a request or suggestion, either as one more question where 'no' means go ahead or as a plain invitation
 - `foot-in-the-door` (variant, variant of `compliance-ladder`) [needs: the surrounding passage] **Foot in the door** - Get a small request granted first, then make the larger related request you wanted all along.
   - Cues: [both required] Ask for one small act and acknowledge or check its completion; [both required] Only then make a larger related request
-- `micro-compliance` (variant, variant of `compliance-ladder`) [needs: the surrounding passage] **Small physical tasks** - Give a few easy movement instructions to get the listener used to following the voice.
+- `micro-compliance` (variant, variant of `compliance-ladder`) **Small physical tasks** - Give a few easy movement instructions to get the listener used to following the voice.
   - Cues: Ask for two or more separate small physical acts in a row, like planting the feet and resting the hands on a table. Tighten, hold and release are phases of one exercise; Follow one easy bodily act with another and point out the ease of following
 - `door-in-the-face` (unit) [needs: the surrounding passage] **Door in the face** - Ask for more than you expect to get, let the listener refuse, and come back at once with the smaller request you wanted.
   - Cues: [both required] Actually make a large request and encounter refusal or reluctance; [both required] Retreat immediately to a smaller related request
@@ -746,7 +746,7 @@ Make a suggestion more appealing through what other people do, who the speaker i
   - Cues: Reserve a benefit for a select group and show why the listener qualifies; Contrast the usual treatment of others with special access the listener has earned
 - `unity` (unit) **Unity** - Tell the listener that they and the speaker belong to the same group, so the suggestion comes from one of their own.
   - Cues: Place the listener in a group shared with the speaker; Use 'we' to state a group identity or norm beyond a task done together
-- `in-group-language` (variant, variant of `unity`) [needs: the surrounding passage] **In-group language** - Use special words that members of the group know, so that understanding and using them marks the listener as one of them.
+- `in-group-language` (variant, variant of `unity`) **In-group language** - Use special words that members of the group know, so that understanding and using them marks the listener as one of them.
   - Cues: Attribute a special word or meaning to regulars or members of a group; Contrast what outsiders say with the expression 'we' use
 - `modeling` (unit) [needs: the surrounding passage] **Modeling** - Show or describe another person's actions so the listener can learn by observing them.
   - Cues: Show another person's movements, timing or exact words, as in 'listen to how she pauses'; Show a specific behavior and what happened to the person who tried it. End with that result or the immediate invitation to take a turn
@@ -797,13 +797,13 @@ Shape what the listener expects to happen and what they take it to mean.
   - Cues: Treat timing as the only uncertainty about a predicted response; Say that even resisting or doing something else cannot prevent the result
 - `as-if-frame` (unit) **As-if frame** - Ask the listener to suppose the outcome is already true and explore what that is like.
   - Cues: [both required] Suppose a specific outcome already holds; [both required] Explore a detail of what the listener would notice or do from there
-- `title-and-description-priming` (unit) [needs: the surrounding passage] **Title and description priming** - Use the title, tags, cover text and description to set the listener's expectations before the audio starts.
+- `title-and-description-priming` (unit) **Title and description priming** - Use the title, tags, cover text and description to set the listener's expectations before the audio starts.
   - Cues: A title or blurb outside the spoken script previews an effect, style or role; Tags or an effects list set expectations before playback. Metadata alone gives no delivery label
 - `fiction-into-life` (unit) [needs: the surrounding passage] **Fiction into life** - Carry a role, object or other detail of a story into the listener's waking surroundings.
   - Cues: Keep a fictional character, object or role present as the listener wakes; Explicitly extend the scene into the real room or waking life. An omitted ending alone falls short
 - `hidden-change-claim` (unit) **No one will notice** - Say that the listener will seem the same to everyone, while the change stays underneath where nobody can see it.
   - Cues: Pair an outwardly ordinary appearance or activity with a changed private experience; Say others cannot detect a specific inner change the listener feels
-- `credit-the-listener` (unit) [needs: the surrounding passage] **Attributing the idea to the listener** - Give the listener an idea and credit them with thinking of it now or later.
+- `credit-the-listener` (unit) **Attributing the idea to the listener** - Give the listener an idea and credit them with thinking of it now or later.
   - Cues: Supply a distinct detail then credit the listener with creating or choosing it; Predict later personal authorship of an idea or instruction just supplied by the speaker
 - `mind-reading` (unit) **Mind reading** - State what the listener is thinking or feeling as though you know it.
   - Cues: Claim to know or detect a particular private thought, wish, feeling or expectation; State the listener's thoughts as fact. 'You might be thinking' and 'maybe you're wondering' float possibilities. Answering a possible objection gives preempting objections alone
@@ -817,11 +817,11 @@ Shape what the listener expects to happen and what they take it to mean.
   - Cues: Call a response normal, common or expected, including a range declared ordinary; Reassure by saying the same difficulty happens to plenty of people
 - `trance-as-everyday` (variant, variant of `normalizing`) **Everyday trance** - Liken trance to familiar moments of absorption, like being lost in a book.
   - Cues: Compare trance explicitly with a familiar experience of absorption; Identify a specific ordinary state like being lost in a book as a form of hypnosis
-- `cartesian-questions` (unit) [needs: the surrounding passage] **Cartesian questions** - Ask what would happen if the listener did something, what would happen if they didn't, and what wouldn't happen in each case.
+- `cartesian-questions` (unit) **Cartesian questions** - Ask what would happen if the listener did something, what would happen if they didn't, and what wouldn't happen in each case.
   - Cues: [both required] Ask about the results of doing one particular thing and of not doing it; [both required] For each side, ask what would happen and also what wouldn't, in those words or plain ones. 'What would happen if you did?' alone falls short
-- `response-coaching` (unit) [needs: the surrounding passage] **Teaching how to respond** - Before giving a suggestion, tell the listener what to do with it when it comes, such as picturing it and letting the response arrive.
+- `response-coaching` (unit) **Teaching how to respond** - Before giving a suggestion, tell the listener what to do with it when it comes, such as picturing it and letting the response arrive.
   - Cues: Tell the listener how to carry out a suggestion that hasn't been given yet: what to picture, what to do or what to leave alone; Word the advice as a plan for what comes next, as in 'when I say your hand is light, don't lift it and don't hold it down'
-- `miracle-question` (unit) [needs: the surrounding passage] **Miracle question** - Ask the listener to suppose their problem vanished overnight while they slept, then ask what they would first notice that showed it was gone.
+- `miracle-question` (unit) **Miracle question** - Ask the listener to suppose their problem vanished overnight while they slept, then ask what they would first notice that showed it was gone.
   - Cues: [both required] Suppose a problem has gone away overnight while the listener slept; [both required] Ask what the listener, or someone who knows them, would notice afterward that shows it has gone
 
 ## Suggested phenomena (`suggested-phenomena`)
@@ -900,7 +900,7 @@ Suggest a change in what the listener remembers or dreams, what age or date feel
   - Cues: an earlier age made present, as in 'you're seven now' or 'you're a kindergartner again'; Make an earlier age the listener's present and experience a scene at that age; Put the listener back at a chosen younger age through changes in size or viewpoint
 - `revivification` (unit) **Revivification** - Invite the listener to relive a moment from their own past as though it's happening now.
   - Cues: 'be there again', 'it's happening all over again', 'you're back at that moment'; a particular event from the listener's past shifts into the present tense; an invitation to see, hear or act from inside the remembered event as it unfolds; [both required] Return to a particular experience from the listener's own past; [both required] Use its remembered sensations to bring the same feeling back now
-- `affect-bridge` (unit) [needs: the surrounding passage] **Affect bridge** - Invite the listener to follow a present feeling to an earlier moment when they felt much the same way.
+- `affect-bridge` (unit) **Affect bridge** - Invite the listener to follow a present feeling to an earlier moment when they felt much the same way.
   - Cues: [both required] Name a feeling present now; [both required] Ask when else the listener felt it or invite them to follow it back. Include any prompt for a remembered detail. No answer need be written
 - `time-progression` (unit) **Future progression** - Place the listener at a future date where the change has already happened, and have them look back on how it went.
   - Cues: [both required] Treat a future date or milestone as the present; [both required] Look back from there at how a change already happened
@@ -962,7 +962,7 @@ Suggest a way for the listener to describe themselves, take on a role or see the
 
 Meet a doubt or an urge to hold out: answer it, turn it into play, give it a place to wait or ask the listener to let their guard down.
 
-- `reverse-psychology` (unit) [needs: the surrounding passage] **Reverse psychology** - Tell the listener to do the opposite of what you want, so that pushing back gives you the response.
+- `reverse-psychology` (unit) **Reverse psychology** - Tell the listener to do the opposite of what you want, so that pushing back gives you the response.
   - Cues: Forbid a response raised in the exercise, as in 'no smiling' or 'don't go under yet'. Mere permission to wait falls short; Order the listener to hold the opposite state, like staying awake through a drop count or keeping a straight face for as long as possible
 - `permission-to-resist` (unit) **Permission to resist** - Invite the listener to resist, so that resisting becomes something you asked for.
   - Cues: Explicitly invite fighting a particular suggestion as part of play; Give permission to hold out against a named effect or see how long resistance lasts
@@ -978,11 +978,11 @@ Meet a doubt or an urge to hold out: answer it, turn it into play, give it a pla
   - Cues: Voice a possible concern before the listener raises it and answer it. Give each concern and answer its own span; Answer an anticipated objection phrased as a question. Add hypophora for the self-answer and mind reading only if the thought is claimed as known
 - `devils-advocate` (unit) [needs: the surrounding passage] **Playing devil's advocate** - Argue for keeping things as they are, and leave room for the listener to argue back with reasons of their own.
   - Cues: [both required] Give at least one reason for staying the same, or against a change the listener has been considering; [both required] Leave room for the listener to argue back, with a pause, a question like 'what am I missing?' or an invitation to make their case
-- `prescribing-relapse` (unit) [needs: the surrounding passage] **Prescribing a relapse** - Predict or ask for a small setback in advance, so that when it comes it counts as part of the plan.
+- `prescribing-relapse` (unit) **Prescribing a relapse** - Predict or ask for a small setback in advance, so that when it comes it counts as part of the plan.
   - Cues: [both required] Predict or ask for a particular small setback, such as a lapse or a return of an old habit, before it happens; [both required] Give that slip a place in the plan, such as a day, a purpose or a step that follows it
 - `symptom-prescription` (unit) [needs: the surrounding passage] **Symptom prescription** - Ask someone to do the very thing they've been fighting, on purpose, so the fight can ease.
   - Cues: [both required] Name or point to something the listener has been trying to stop, prevent or get rid of; [both required] Ask them to do that same thing on purpose, as in 'stay awake one more minute' or 'try to blush'
-- `symptom-scheduling` (variant, variant of `symptom-prescription`) [needs: the surrounding passage] **Symptom scheduling** - Ask the listener to do an unwanted habit on purpose, at a set time, for a set length or in a set place.
+- `symptom-scheduling` (variant, variant of `symptom-prescription`) **Symptom scheduling** - Ask the listener to do an unwanted habit on purpose, at a set time, for a set length or in a set place.
   - Cues: [both required] Ask the listener to do, on purpose, something they already do and want to do less; [both required] Give it limits: a set time, a set length or a set place
 - `agreement-frame` (unit) **Agreement frame** - Answer an objection by agreeing with, respecting or appreciating something in it, then add your own point with 'and' instead of 'but'.
   - Cues: [both required] Agree with, respect or appreciate something in a doubt, objection or differing view the listener has expressed; [both required] Add the speaker's own point or invitation with 'and', with no 'but' or 'however' taking the agreement back
@@ -1086,7 +1086,7 @@ Ask questions for effect, or use words beyond their plain sense, to change how a
   - Cues: Ask a question with one obvious implied answer and move on without answering it; Use a question to dismiss an alternative without soliciting a reply or inviting an inward check
 - `hypophora` (unit) **Hypophora** - Pose a question the listener might have, then answer it yourself at once.
   - Cues: Ask a question and immediately supply its answer in the same voice; Answer one's own short question about a possible concern. Also mark preemption for an anticipated objection
-- `euphemism` (unit) [needs: the surrounding passage] **Euphemism** - Use a mild or pleasant word in place of a blunt one for the same thing.
+- `euphemism` (unit) **Euphemism** - Use a mild or pleasant word in place of a blunt one for the same thing.
   - Cues: a mild expression in place of a blunter referent recoverable from the script's context; the same act or effect named plainly in one place and softly in another; an indirect phrase for bodily, sexual or control content whose direct referent is clear in context
 - `hyperbole` (unit) **Hyperbole** - Overstate a sensation, depth or effect beyond literal truth for emphasis.
   - Cues: Use an impossible magnitude or comparison to exaggerate a response; Describe an obviously outsize consequence of a feeling for emphasis
@@ -1109,7 +1109,7 @@ These patterns put pressure on whom you trust, what you believe about yourself a
   - Cues: Report or show repeated attacks on someone's memory or perception and a demand to accept someone else's account. 'He keeps telling me' can establish repetition; A reply checking written recollections needs the preceding attacks on reliability. Checking alone is no evidence
 - `isolation` (unit) **Isolation** - The speaker runs down other people in your life and presents themselves as the one person who understands you.
   - Cues: Portray friends or other support as hostile or unable to understand, especially alongside 'only I understand' or a reported break in contact; An attempt to reconnect needs the preceding account of others being discredited. Contact alone gives no label
-- `loaded-language` (unit) [needs: the surrounding passage] **Loaded language** - A speaker's special vocabulary builds a judgment into the words you use.
+- `loaded-language` (unit) **Loaded language** - A speaker's special vocabulary builds a judgment into the words you use.
   - Cues: Show a group's term for a thought or act carrying praise or blame. One explicit substitution such as 'they call asking questions backsliding' suffices; A reply reclaiming ordinary wording needs the group's prior evaluative substitution. Mark that substitution
 - `thought-terminating-cliche` (unit) **Thought-terminating cliché** - A stock phrase closes a question without answering it.
   - Cues: Meet a specific question or doubt with a stock saying that closes discussion without answering; A renewed request for an answer needs the earlier slogan used to dismiss it. Mark the dismissal
@@ -1165,7 +1165,7 @@ Choose how the parts of a session fit together and how the listener moves from o
 
 - `loop-structure` (unit) [needs: the surrounding passage] **Loop** - Write a recording, or a block inside one, so that its end runs straight into its beginning and it can repeat without a seam.
   - Cues: The last words lead back into the first. Mark the two halves of the join separately if other material intervenes; Mark a replay direction such as '[play twice]' or '[repeat from the top]' on its own. Include wording at the ends only where it shows the join
-- `series-structure` (unit) [needs: the surrounding passage] **Series** - Spread the work over several recordings meant to be heard in order, each building on the ones before.
+- `series-structure` (unit) **Series** - Spread the work over several recordings meant to be heard in order, each building on the ones before.
   - Cues: Refer to a skill or cue from an earlier installment and pick it up again. Quote the reference through the handoff to the current exercise; Connect today's lesson to the next recording. End at the preview and mark later links separately
 - `story-frame-structure` (unit) [needs: the surrounding passage] **Story frame** - Set the whole session inside one fictional scene, so induction, suggestions and wake all happen as events in the story.
   - Cues: [both required] The same fictional situation carries entry, the exercise and the return. A shared theme or host alone falls short; [both required] Entry and waking happen as plot events. Quote from the event leading in through the event bringing the listener back. Mark separated story passages individually if ordinary instructions interrupt the plot
@@ -1189,47 +1189,47 @@ Choose how the lines are spoken, and what the listener hears or sees around them
 
 Put a regular pulse under the voice using one tone or a pair of tones.
 
-- `binaural-beats` (unit) [needs: a stage direction or the audio] **Binaural beats** - Send a different steady tone to each ear so their frequency difference may be heard as a beat.
+- `binaural-beats` (unit) [needs: a stage direction or the recording] **Binaural beats** - Send a different steady tone to each ear so their frequency difference may be heard as a beat.
   - Cues: A production direction assigns two steady, slightly different pitches separately to opposite ears; Channel evidence shows one steady tone per ear with a small frequency difference and no pulse on either side alone
-- `monaural-beats` (unit) [needs: a stage direction or the audio] **Monaural beats** - Mix two nearby pitches together so the sound itself swells and fades at a steady rate.
+- `monaural-beats` (unit) [needs: a stage direction or the recording] **Monaural beats** - Mix two nearby pitches together so the sound itself swells and fades at a steady rate.
   - Cues: Direct two nearby steady pitches to be mixed in the same channel; Send the same blend of close frequencies to both ears so either channel alone pulses
-- `isochronic-tones` (unit) [needs: a stage direction or the audio] **Isochronic tones** - Switch a tone on and off at regular intervals to make an even pulse.
+- `isochronic-tones` (unit) [needs: a stage direction or the recording] **Isochronic tones** - Switch a tone on and off at regular intervals to make an even pulse.
   - Cues: A direction gates a single tone on and off at a fixed rate; Specify regular bursts and gaps at one pitch, by interval or pulses per second
-- `analog-marking` (unit) [needs: a stage direction or the audio] **Analog marking** - Set chosen words apart by a change of tone, pace, volume or a pause, so they stand out as a second message.
+- `analog-marking` (unit) [needs: a stage direction or the recording] **Analog marking** - Set chosen words apart by a change of tone, pace, volume or a pause, so they stand out as a second message.
   - Cues: Direction or audible emphasis isolates a few words that form a suggestion before the voice returns to normal; The same emphasis picks out separated words that read together as a suggestion. Mark only the emphasized stretches with their delivery changes
-- `matching` (unit) [needs: a stage direction or the audio] **Matching** - Follow the listener's pace, posture or manner of speaking to help them feel at ease with you.
+- `matching` (unit) [needs: a stage direction or the recording] **Matching** - Follow the listener's pace, posture or manner of speaking to help them feel at ease with you.
   - Cues: Live direction to adopt the listener's observed posture, expression or speech pattern; Adjust voice timing or pace to follow the listener's actual breathing or speech as it changes
-- `fast-speech` (unit) [needs: a stage direction or the audio] **Rapid delivery** - Run short phrases together at speed to give the listener little time to weigh each one.
+- `fast-speech` (unit) [needs: a stage direction or the recording] **Rapid delivery** - Run short phrases together at speed to give the listener little time to weigh each one.
   - Cues: A direction calls for a passage delivered fast or in a rush; A directed or audible burst of quick phrases with almost no gaps. Short clauses alone give no delivery evidence
-- `slow-pacing` (unit) [needs: a stage direction or the audio] **Slowing pace** - Speak more slowly, with longer pauses, as the session moves from induction into depth.
+- `slow-pacing` (unit) [needs: a stage direction or the recording] **Slowing pace** - Speak more slowly, with longer pauses, as the session moves from induction into depth.
   - Cues: Directions progressively slow the reading across phrases; Successive tempo or pause instructions spread the delivery out more and more. Punctuation alone is insufficient
-- `tone-shift` (unit) [needs: a stage direction or the audio] **Tone shift** - Change the voice's register for a passage: lower, firmer, softer or flatter than the lines before it.
+- `tone-shift` (unit) [needs: a stage direction or the recording] **Tone shift** - Change the voice's register for a passage: lower, firmer, softer or flatter than the lines before it.
   - Cues: Mark the direction that changes an established voice for a passage, such as '[lower voice]'. Stop at the direction. Brief emphasis with an immediate reset belongs to analog marking; A direction changes the voice to a whisper. Mark both tone shift and whisper. A lone '[whisper]' gives whisper alone. Ignore titles and tags
-- `whisper` (unit) [needs: a stage direction or the audio] **Whisper** - Deliver lines in a whisper or very close to the microphone so the voice feels near and private.
+- `whisper` (unit) [needs: a stage direction or the recording] **Whisper** - Deliver lines in a whisper or very close to the microphone so the voice feels near and private.
   - Cues: A direction calls for whispered delivery. Add tone shift for a change into whisper from an established voice; A direction combines very soft speech with close microphone placement. A title, tag or '[lower voice]' alone gives no whisper
-- `layered-voices` (unit) [needs: a stage direction or the audio] **Layered voices** - Overlap audible voices so the listener has several lines of speech to follow at once.
+- `layered-voices` (unit) [needs: a stage direction or the recording] **Layered voices** - Overlap audible voices so the listener has several lines of speech to follow at once.
   - Cues: Direct two or more audible voices to overlap. Include the lines assigned to each voice for that overlap; A second line runs underneath the lead or follows at a stated offset while the lead continues. Stop where the overlap ends
-- `subliminal-track` (unit) [needs: a stage direction or the audio] **Subliminal track** - Mix spoken suggestions below easy audibility, under music or the main voice, so they are not consciously heard.
+- `subliminal-track` (unit) [needs: a stage direction or the recording] **Subliminal track** - Mix spoken suggestions below easy audibility, under music or the main voice, so they are not consciously heard.
   - Cues: Mix speech below intelligibility or mask it under another sound by direction; A production note specifies hidden or subliminal speech under another track. A title or tag alone falls short
-- `stereo-panning` (unit) [needs: a stage direction or the audio] **Panning** - Place a voice on the left or right of a stereo recording, or move it between the two.
+- `stereo-panning` (unit) [needs: a stage direction or the recording] **Panning** - Place a voice on the left or right of a stereo recording, or move it between the two.
   - Cues: Direct a voice or sound to a stereo position or across the channels; Assign separate voices or lines to left and right ears in production notes
-- `metronome` (unit) [needs: a stage direction or the audio] **Metronome** - Run a steady tick, pulse or beat under the voice, and slow it if you want the session to slow with it.
+- `metronome` (unit) [needs: a stage direction or the recording] **Metronome** - Run a steady tick, pulse or beat under the voice, and slow it if you want the session to slow with it.
   - Cues: Direct a regular clock or metronome tick under speech; A marked repeating tick sets the timing of successive phrases or pauses
-- `background-music` (unit) [needs: a stage direction or the audio] **Background music** - Lay music, a drone or ambient sound under the voice for the whole session or a section.
+- `background-music` (unit) [needs: a stage direction or the recording] **Background music** - Lay music, a drone or ambient sound under the voice for the whole session or a section.
   - Cues: Mark the direction that starts, sustains or changes a musical bed under speech; Include a direction for continuing ambient sound under narration. A stop alone only locates the end
-- `sound-effects` (unit) [needs: a stage direction or the audio] **Sound effects** - Insert short non-speech sounds, such as a snap, bell or chime, as cues at chosen moments.
+- `sound-effects` (unit) [needs: a stage direction or the recording] **Sound effects** - Insert short non-speech sounds, such as a snap, bell or chime, as cues at chosen moments.
   - Cues: Mark a brief nonverbal sound for playback at a particular word or event; A stage direction calls for a discrete sound such as a snap, chime or buckle click within the scene
-- `echo-reverb` (unit) [needs: a stage direction or the audio] **Echo** - Give a word or phrase one or more distinct repeats in the recording.
+- `echo-reverb` (unit) [needs: a stage direction or the recording] **Echo** - Give a word or phrase one or more distinct repeats in the recording.
   - Cues: Direct a delayed copy of a sound or phrase that can be heard separately; Specify a number or fading series of distinct returns in the mix
-- `reverb` (unit) [needs: a stage direction or the audio] **Reverberation** - Let the voice ring briefly after each sound to suggest the space around it.
+- `reverb` (unit) [needs: a stage direction or the recording] **Reverberation** - Let the voice ring briefly after each sound to suggest the space around it.
   - Cues: Apply a room or hall effect that blends reflections into a fading tail; Direct a change between dry speech and a reverberant space without distinct repeats
-- `breath-synced-delivery` (unit) [needs: a stage direction or the audio] **Breath-synced pacing** - Time phrases to a breathing rhythm, usually placing suggestions on the out-breath.
+- `breath-synced-delivery` (unit) [needs: a stage direction or the recording] **Breath-synced pacing** - Time phrases to a breathing rhythm, usually placing suggestions on the out-breath.
   - Cues: Time speech explicitly to inhalation or exhalation in the delivery notes; Mark successive phrases to be spoken one per breath or leave a breath between them
-- `visual-accompaniment` (unit) [needs: a stage direction or the audio] **Visuals** - Pair the audio with something to watch, such as a spiral, captions, flashed words or moving images.
+- `visual-accompaniment` (unit) [needs: a stage direction or the recording] **Visuals** - Pair the audio with something to watch, such as a spiral, captions, flashed words or moving images.
   - Cues: Direct a video, pattern or scene to appear on screen alongside speech; Display words, captions or flashes in sync with the script by production direction
-- `silence` (unit) [needs: a stage direction or the audio] **Silence** - Leave deliberate stretches of silence in the recording, from a few seconds to minutes.
+- `silence` (unit) [needs: a stage direction or the recording] **Silence** - Leave deliberate stretches of silence in the recording, from a few seconds to minutes.
   - Cues: Specify a timed interval without speech in a stage direction; Direct a sustained break such as '[long pause]' or '[music only]'. A bare beat or pause is insufficient
-- `command-tonality` (unit) [needs: a stage direction or the audio] **Command tonality** - Let the voice drop at the end of a question or suggestion so that it lands as a command.
+- `command-tonality` (unit) [needs: a stage direction or the recording] **Command tonality** - Let the voice drop at the end of a question or suggestion so that it lands as a command.
   - Cues: A direction or the recording has the pitch fall at the end of a suggestion, such as '[voice falls]' on its last word; The same line is marked to rise when it is a real question and to fall when it asks for an action
-- `mismatching` (unit) [needs: a stage direction or the audio] **Mismatching** - Deliberately depart from the other person's pace, posture or tone to loosen rapport, change the energy or close an exchange.
+- `mismatching` (unit) [needs: a stage direction or the recording] **Mismatching** - Deliberately depart from the other person's pace, posture or tone to loosen rapport, change the energy or close an exchange.
   - Cues: [both required] Notice the other person's present pace, posture or tone; [both required] Direct the speaker to take up a clearly different one on purpose, such as sitting up while they slump or slowing down while they rush

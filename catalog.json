@@ -1896,7 +1896,7 @@
     "text": "The speaker invites the listener to sink deeper during a minute of silence that might feel as long as an hour. Only silence deepener when the announced quiet is just time to go deeper with no clock-versus-felt duration; only trance time expansion when the stretched interval is given while the voice keeps talking or without an announced silence."
    }
   ],
-  "scope": "passage",
+  "scope": "wording",
   "needs_audio": false
  },
  {
@@ -3235,7 +3235,7 @@
     "text": "Both lines can use 'might.' In 'You might feel warm,' the offer is yours. In 'Some people might feel warm,' you decide if the hint applies to you."
    }
   ],
-  "scope": "passage",
+  "scope": "wording",
   "needs_audio": false
  },
  {
@@ -7199,7 +7199,7 @@
     "text": "A snap, a tug or an interrupted gesture can lead straight to 'sleep' in seconds. In the confusion technique the command follows a long stretch of puzzling language."
    }
   ],
-  "scope": "wording",
+  "scope": "passage",
   "needs_audio": false
  },
  {
@@ -7744,7 +7744,7 @@
     "text": "Losing the numbers starts at a hundred and adds relaxation after each backward step until the numbers fade. A concurrent task keeps a checkable activity like counting by sevens going while the suggestions continue."
    }
   ],
-  "scope": "wording",
+  "scope": "passage",
   "needs_audio": false
  },
  {
@@ -8254,7 +8254,7 @@
     "text": "A traveling sensation moves along a path of named body parts, like warmth spreading from wrist to elbow. Guided imagery moves you through a place outside your body."
    }
   ],
-  "scope": "wording",
+  "scope": "passage",
   "needs_audio": false
  },
  {
@@ -8876,7 +8876,7 @@
     "text": "'You're halfway through your first induction when someone knocks on the door. Your volunteer opens one eye. Now what?' You're the one who has to find out. An immersive story can follow a third person through a plot without making 'you' the protagonist. Second-person narration alone can describe a brief action with little plot or suspense."
    }
   ],
-  "scope": "wording",
+  "scope": "passage",
   "needs_audio": false
  },
  {
@@ -9007,7 +9007,7 @@
     "text": "Mental rehearsal walks you through a real future task step by step. An imagined ritual makes a single symbolic act, like crossing a threshold, stand for the change itself."
    }
   ],
-  "scope": "wording",
+  "scope": "passage",
   "needs_audio": false
  },
  {
@@ -11819,7 +11819,7 @@
     "text": "Semantic satiation repeats one word until it seems to lose meaning. Satiation offers so much of a reward or activity that wanting it is supposed to fade, even if the reward includes repeated praise."
    }
   ],
-  "scope": "wording",
+  "scope": "passage",
   "needs_audio": false
  },
  {
@@ -11944,7 +11944,7 @@
     "text": "Anchoring introduces the signal at the height of a feeling. Trigger use gives a familiar signal to bring the feeling back."
    }
   ],
-  "scope": "wording",
+  "scope": "passage",
   "needs_audio": false
  },
  {
@@ -13266,7 +13266,7 @@
     "text": "Progressive muscle relaxation asks you to tighten, hold and release a muscle group. Small physical tasks involve different simple movements like a nod or a swallow without a cycle of tension and release."
    }
   ],
-  "scope": "passage",
+  "scope": "wording",
   "needs_audio": false
  },
  {
@@ -15007,7 +15007,7 @@
     "text": "A trigger word gets a response assigned to it and later appears alone to invite that response. In-group language uses a coined term as shared vocabulary without giving it that job."
    }
   ],
-  "scope": "passage",
+  "scope": "wording",
   "needs_audio": false
  },
  {
@@ -16255,7 +16255,7 @@
     "text": "'Floating Hands' on the cover sets up the experience before playback. 'Your hands may soon feel light' makes the prediction in the spoken session."
    }
   ],
-  "scope": "passage",
+  "scope": "wording",
   "needs_audio": false
  },
  {
@@ -16377,7 +16377,7 @@
     "text": "When attributing the idea to the listener, the speaker supplies a detail and credits the listener with inventing it. Using the listener's own material starts with something the listener actually supplied."
    }
   ],
-  "scope": "passage",
+  "scope": "wording",
   "needs_audio": false
  },
  {
@@ -16717,7 +16717,7 @@
     "text": "Self-persuasion asks for reasons in favor. Cartesian questions give both sides equal room, so the answers may argue against the change."
    }
   ],
-  "scope": "passage",
+  "scope": "wording",
   "needs_audio": false
  },
  {
@@ -16765,7 +16765,7 @@
     "text": "'You can let your hand rise' offers the response itself. 'When I tell your hand to rise, picture a balloon and let it go' explains how to take an offer that hasn't been made yet."
    }
   ],
-  "scope": "passage",
+  "scope": "wording",
   "needs_audio": false
  },
  {
@@ -16802,7 +16802,7 @@
     "text": "Future progression invites you to live a later moment as if you were there now. The miracle question asks how you'd recognize that a problem disappeared while you slept, and you can answer it without going there."
    }
   ],
-  "scope": "passage",
+  "scope": "wording",
   "needs_audio": false
  },
  {
@@ -18267,7 +18267,7 @@
     "text": "Which comes first? \"Follow that delight back to another time\" starts with a feeling to find a scene. \"Hear the crowd cheer again and feel that delight\" uses the scene to bring back the feeling."
    }
   ],
-  "scope": "passage",
+  "scope": "wording",
   "needs_audio": false
  },
  {
@@ -19537,7 +19537,7 @@
     "text": "A warning as lure makes listening sound tempting by warning you away from the recording, usually before it starts. Reverse psychology asks you to avoid a particular response during the session."
    }
   ],
-  "scope": "passage",
+  "scope": "wording",
   "needs_audio": false
  },
  {
@@ -19949,7 +19949,7 @@
     "text": "Symptom prescription asks for the trouble itself, tonight, to take the fight out of it. Prescribing a relapse waits until things are going well and gives one future slip a place in the plan."
    }
   ],
-  "scope": "passage",
+  "scope": "wording",
   "needs_audio": false
  },
  {
@@ -20031,7 +20031,7 @@
     "text": "'Don't you dare sulk' is reverse psychology, which forbids the very thing it hopes to get. 'Sulk at nine, for three minutes' is symptom scheduling. It asks for the sulk openly and gives it limits."
    }
   ],
-  "scope": "passage",
+  "scope": "wording",
   "needs_audio": false
  },
  {
@@ -21637,7 +21637,7 @@
     "text": "A persuasive definition declares what a word means, as in 'real strength is letting go.' A euphemism quietly substitutes a softer expression without defining it."
    }
   ],
-  "scope": "passage",
+  "scope": "wording",
   "needs_audio": false
  },
  {
@@ -22045,7 +22045,7 @@
     "text": "Where does the judgment come from? A collar pictured over and over beside a lover's smile borrows its appeal. Calling obedience 'purity' puts approval into the word itself."
    }
   ],
-  "scope": "passage",
+  "scope": "wording",
   "needs_audio": false
  },
  {
@@ -23099,7 +23099,7 @@
     "text": "'Listen every night this week' sets a schedule. 'Welcome to lesson two' tells you where this recording fits in a series."
    }
   ],
-  "scope": "passage",
+  "scope": "wording",
   "needs_audio": false
  },
  {
@@ -24519,7 +24519,7 @@
    "[both required] Discard or destroy that object in a gesture that releases what it represents"
   ],
   "boundaries": [],
-  "scope": "passage",
+  "scope": "wording",
   "needs_audio": false,
   "steps": [
    "externalization",
@@ -24688,7 +24688,7 @@
    "[both required] Locate pleasure in the gap it leaves"
   ],
   "boundaries": [],
-  "scope": "passage",
+  "scope": "wording",
   "needs_audio": false,
   "steps": [
    "amnesia-suggestion",
@@ -24750,7 +24750,7 @@
     "text": "Punishment gives the listener's action a cost. A two-sided anchor ties pleasure and discomfort to the presence and absence of a cue, whatever the listener does."
    }
   ],
-  "scope": "passage",
+  "scope": "wording",
   "needs_audio": false,
   "steps": [
    "pleasure-pairing",
@@ -24846,7 +24846,7 @@
    "[both required] Explicitly lose the memory of receiving that instruction or who gave it"
   ],
   "boundaries": [],
-  "scope": "passage",
+  "scope": "wording",
   "needs_audio": false,
   "steps": [
    "posthypnotic-suggestion",
@@ -24877,7 +24877,7 @@
     "text": "In a screen memory the spy forgets the interrogation and remembers flirting for that same hour. A suggested memory can supply the flirtation without a gap to fill."
    }
   ],
-  "scope": "passage",
+  "scope": "wording",
   "needs_audio": false,
   "steps": [
    "amnesia-suggestion",
