@@ -3260,7 +3260,7 @@
    {
     "id": "analog-marking",
     "relation": "both",
-    "text": "A change of voice can bring out the command 'close your eyes' tucked inside 'I wonder when you'll close your eyes.' Italics, capitals, dots or a voice direction can single out the command. Only embedded command when the inner command is unmarked; only analog marking when the marked words are not a command."
+    "text": "A change of voice can bring out the command 'close your eyes' tucked inside 'I wonder when you'll close your eyes.' Mark both when a voice direction or audible emphasis singles out the command. Only embedded command when nothing but italics, capitals or dots sets it apart, since those show how the line looks and not how it is said. Only analog marking when the emphasized words form a suggestion but are not an embedded command."
    },
    {
     "id": "command-tonality",
@@ -21424,7 +21424,7 @@
    {
     "id": "fast-speech",
     "relation": "distinct",
-    "text": "Rapid delivery uses speed directions, urging like 'keep up' or a rush of clauses joined by commas. Shortening sentences gradually cuts lines down to single words without signaling any change of pace."
+    "text": "Rapid delivery is about speed: a direction such as '[fast]', or a voice you can hear rushing. Shortening sentences gradually cuts lines down to single words, and the speaker can take them as slowly as they like."
    }
   ],
   "scope": "passage",
@@ -23482,7 +23482,7 @@
    {
     "id": "embedded-command",
     "relation": "both",
-    "text": "A change of voice can bring out the command 'close your eyes' tucked inside 'I wonder when you'll close your eyes.' Italics, capitals, dots or a voice direction can single out the command. Only embedded command when the inner command is unmarked; only analog marking when the marked words are not a command."
+    "text": "A change of voice can bring out the command 'close your eyes' tucked inside 'I wonder when you'll close your eyes.' Mark both when a voice direction or audible emphasis singles out the command. Only embedded command when nothing but italics, capitals or dots sets it apart, since those show how the line looks and not how it is said. Only analog marking when the emphasized words form a suggestion but are not an embedded command."
    },
    {
     "id": "interspersal",
@@ -23581,7 +23581,7 @@
    {
     "id": "sentence-shortening",
     "relation": "distinct",
-    "text": "Rapid delivery uses speed directions, urging like 'keep up' or a rush of clauses joined by commas. Shortening sentences gradually cuts lines down to single words without signaling any change of pace."
+    "text": "Rapid delivery is about speed: a direction such as '[fast]', or a voice you can hear rushing. Shortening sentences gradually cuts lines down to single words, and the speaker can take them as slowly as they like."
    }
   ],
   "scope": null,
